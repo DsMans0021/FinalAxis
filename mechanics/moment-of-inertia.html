@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ar" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0f766e">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/icon-192.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<script>(function(){try{var t=localStorage.getItem("ml-theme");if(t!=="light"&&t!=="dark"){t=matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";}document.documentElement.dataset.theme=t;}catch(e){}})();</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Moment of Inertia — عزم القصور الذاتي | FinalAxis</title>
+<meta name="description" content="Area moment of inertia, parallel axis theorem, and common shapes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="canonical" href="https://dsmans0021.com/FinalAxis/mechanics/moment-of-inertia.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="FinalAxis">
+<meta property="og:title" content="Moment of Inertia — عزم القصور الذاتي | FinalAxis">
+<meta property="og:description" content="Area moment of inertia, parallel axis theorem, and common shapes.">
+<meta property="og:url" content="https://dsmans0021.com/FinalAxis/mechanics/moment-of-inertia.html">
+<meta property="og:image" content="https://dsmans0021.com/FinalAxis/assets/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body class="lang-both" data-subject="mechanics" data-page="moment-of-inertia">
+<a class="skip" href="#main">Skip to content</a>
+<div data-site-header></div>
+<header class="page-hero">
+  <div class="container">
+    <div class="crumbs"><a href="../index.html">All subjects</a> / <a href="index.html">Mechanics</a> / Moment of Inertia</div>
+    <div class="eyebrow">FinalAxis · Full Term</div>
+    <h1>Moment of Inertia <span style="color:var(--muted);font-weight:700">· عزم القصور الذاتي</span></h1>
+    <p class="lead en">Area moment of inertia, parallel axis theorem, and common shapes.</p>
+    <p class="lead ar">Area moment of inertia, parallel axis theorem, and common shapes.</p>
+    <div class="topic-tags"><span class="badge I_x, I_y">green</span><span class="badge Parallel axis">gold</span><span class="badge Composite"></span></div>
+  </div>
+</header>
+<div class="container layout" id="main">
+  <article>
+    <section id="idea" class="section"><div class="callout tip"><div class="icon">1</div><div><h4>الفكرة ببساطة · The big idea</h4><p class="en">Area moment of inertia measures how an area is distributed relative to an axis. It is crucial for beam bending and structural analysis. Parallel axis theorem moves inertia from centroidal axis to any parallel axis.</p><p class="ar">عزم القصور الذاتي للمساحة بيقيس توزيع المساحة بالنسبة لمحور. مهم جدًا لانحناء الكمرات والتحليل الإنشائي. نظرية المحور الموازي بتنقل العزم من محور مركزي لأي محور موازي.</p></div></div></section>
+<section id="laws" class="section"><div class="section-head"><div><div class="kicker">Laws · القوانين</div><h2>القوانين والمعادلات</h2></div></div><div class="formula-grid"><div class="formula"><div class="flabel">Definition</div><div class="fbody">I_x = ∫ y² dA,  I_y = ∫ x² dA</div><div class="fnote">mm⁴ or m⁴</div></div><div class="formula"><div class="flabel">Polar moment</div><div class="fbody">J_O = I_x + I_y = ∫ r² dA</div><div class="fnote"></div></div><div class="formula"><div class="flabel">Parallel axis theorem</div><div class="fbody">I = I_c + A d²</div><div class="fnote">d = distance between axes</div></div><div class="formula"><div class="flabel">Rectangle centroidal</div><div class="fbody">I_x = b h³ / 12</div><div class="fnote">About centroidal x-axis</div></div><div class="formula"><div class="flabel">Circle centroidal</div><div class="fbody">I_x = I_y = π r⁴ / 4</div><div class="fnote"></div></div></div></section>
+<section id="examples" class="section"><div class="section-head"><div><div class="kicker">Examples · أمثلة</div><h2>أمثلة محلولة</h2></div></div><div class="card mt-2"><h3>Parallel axis</h3><p class="en">Rectangle b×h about base: I_base = bh³/12 + bh(h/2)² = bh³/3.</p><p class="ar">لمستطيل حول قاعدته: I = bh³/12 + Ad² = bh³/3.</p></div><div class="card mt-2"><h3>Composite</h3><p class="en">Compute I of each simple shape about same axis using parallel axis theorem, then sum.</p><p class="ar">احسب I لكل شكل بسيط حول نفس المحور باستخدام نظرية المحور الموازي ثم اجمع.</p></div></section>
+<section id="quiz" class="section"><div class="section-head"><div><div class="kicker">Quiz · أسئلة</div><h2>اختبر فهمك</h2></div></div><div class="quiz"><div class="q"><h4>1. Parallel axis theorem is:</h4><div class="choices"><label><input type="radio" name="q1" data-correct="true"> I=I_c+Ad²</label><label><input type="radio" name="q1"> I=I_c−Ad²</label><label><input type="radio" name="q1"> I=Ad²</label><label><input type="radio" name="q1"> I=I_c/A</label></div><button class="reveal">تحقق · Check answer</button><div class="answer"><p>Add Ad² to centroidal inertia.</p></div></div><div class="q"><h4>2. Centroidal I_x of rectangle b×h is:</h4><div class="choices"><label><input type="radio" name="q2"> bh³/3</label><label><input type="radio" name="q2" data-correct="true"> bh³/12</label><label><input type="radio" name="q2"> bh³/36</label><label><input type="radio" name="q2"> b³h/12</label></div><button class="reveal">تحقق · Check answer</button><div class="answer"><p>bh³/12 about centroidal axis.</p></div></div><div class="q"><h4>3. Polar moment J_O equals:</h4><div class="choices"><label><input type="radio" name="q3"> I_x−I_y</label><label><input type="radio" name="q3"> I_x×I_y</label><label><input type="radio" name="q3" data-correct="true"> I_x+I_y</label><label><input type="radio" name="q3"> I_x/I_y</label></div><button class="reveal">تحقق · Check answer</button><div class="answer"><p>J_O = I_x + I_y.</p></div></div></div></section>
+    <div class="section" style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap">
+      <a class="btn" href="centroids.html">← Centroids</a><a class="btn primary" href="formulas.html">Formula Vault →</a>
+    </div>
+  </article>
+  <aside class="sidebar">
+    <div class="sidecard">
+      <h4>On this page · في الصفحة</h4>
+      <div class="mini-nav">
+        <a href="#idea">الفكرة الأساسية</a>
+        <a href="#laws">القوانين</a>
+        <a href="#examples">أمثلة</a>
+        <a href="#quiz">أسئلة</a>
+      </div>
+    </div>
+  </aside>
+</div>
+<div data-site-footer></div>
+<script src="../assets/site.js"></script>
+</body>
+</html>
