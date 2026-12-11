@@ -124,6 +124,7 @@ main{padding:20px 0 80px}
 .badge.green{color:#bffbe9;border-color:rgba(69,224,192,.4);background:rgba(69,224,192,.1)}
 .badge.gold{color:#ffe8b8;border-color:rgba(255,203,107,.38);background:rgba(255,203,107,.1)}
 .badge.pink{color:#ffd4e6;border-color:rgba(255,122,182,.38);background:rgba(255,122,182,.1)}
+.badge.blue{color:#cfe4ff;border-color:rgba(96,165,250,.4);background:rgba(96,165,250,.12)}
 .muted{color:var(--muted)}
 .center{text-align:center}
 .mt-0{margin-top:0}.mt-1{margin-top:8px}.mt-2{margin-top:16px}.mt-3{margin-top:26px}.mb-0{margin-bottom:0}
@@ -716,6 +717,7 @@ html[data-theme="light"] .badge{background:#f8f3e8;color:#475569;border-color:va
 html[data-theme="light"] .badge.green{background:rgba(21,128,61,.08);color:#166534;border-color:rgba(21,128,61,.25)}
 html[data-theme="light"] .badge.gold{background:rgba(161,98,7,.09);color:#854d0e;border-color:rgba(161,98,7,.25)}
 html[data-theme="light"] .badge.pink{background:rgba(157,23,77,.08);color:#9d174d;border-color:rgba(157,23,77,.22)}
+html[data-theme="light"] .badge.blue{background:rgba(29,78,216,.08);color:#1e40af;border-color:rgba(29,78,216,.25)}
 html[data-theme="light"] .callout .icon{background:rgba(15,118,110,.1)}
 html[data-theme="light"] .callout.warn .icon{background:rgba(185,28,28,.09)}
 html[data-theme="light"] .callout.tip .icon{background:rgba(161,98,7,.1)}

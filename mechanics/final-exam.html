@@ -11,7 +11,7 @@
 <script>(function(){try{var t=localStorage.getItem("ml-theme");if(t!=="light"&&t!=="dark"){t=matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";}document.documentElement.dataset.theme=t;}catch(e){}})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Mechanics Final Exam · امتحان الميكانيكا الشامل</title>
-<meta name="description" content="امتحان استاتيكا شامل: المتجهات، القوى، العزوم، الاتزان، المفتاح، والاحتكاك، مع إجابات نموذجية.">
+<meta name="description" content="امتحان ميكانيكا شامل (استاتيكا وديناميكا): المتجهات، القوى، العزوم، الاتزان، المفتاح، الاحتكاك، مراكز الثقل، عزم القصور، الهياكل، الكينماتيكا، المقذوفات، الحركة النسبية، الدفع، والشغل والطاقة، مع إجابات نموذجية.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/style.css">
@@ -22,7 +22,7 @@
 <meta property="og:locale" content="ar_AR">
 <meta property="og:locale:alternate" content="en_US">
 <meta property="og:title" content="Mechanics Final Exam · امتحان الميكانيكا الشامل">
-<meta property="og:description" content="امتحان استاتيكا شامل: المتجهات، القوى، العزوم، الاتزان، المفتاح، والاحتكاك، مع إجابات نموذجية.">
+<meta property="og:description" content="امتحان ميكانيكا شامل (استاتيكا وديناميكا): المتجهات، القوى، العزوم، الاتزان، المفتاح، الاحتكاك، مراكز الثقل، عزم القصور، الهياكل، الكينماتيكا، المقذوفات، الحركة النسبية، الدفع، والشغل والطاقة، مع إجابات نموذجية.">
 <meta property="og:url" content="https://dsmans0021.com/FinalAxis/mechanics/final-exam.html">
 <meta property="og:image" content="https://dsmans0021.com/FinalAxis/assets/og-image.jpg">
 <meta property="og:image:width" content="1200">
@@ -31,7 +31,7 @@
 <meta property="og:image:alt" content="FinalAxis — منصة مراجعة الفاينال الشاملة 2027">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Mechanics Final Exam · امتحان الميكانيكا الشامل">
-<meta name="twitter:description" content="امتحان استاتيكا شامل: المتجهات، القوى، العزوم، الاتزان، المفتاح، والاحتكاك، مع إجابات نموذجية.">
+<meta name="twitter:description" content="امتحان ميكانيكا شامل (استاتيكا وديناميكا): المتجهات، القوى، العزوم، الاتزان، المفتاح، الاحتكاك، مراكز الثقل، عزم القصور، الهياكل، الكينماتيكا، المقذوفات، الحركة النسبية، الدفع، والشغل والطاقة، مع إجابات نموذجية.">
 <meta name="twitter:image" content="https://dsmans0021.com/FinalAxis/assets/og-image.jpg">
 <meta name="twitter:image:alt" content="FinalAxis — منصة مراجعة الفاينال الشاملة 2027">
 </head>
@@ -44,12 +44,13 @@
     <div class="crumbs"><a href="../index.html">All subjects</a> / <a href="index.html">Mechanics</a> / Final Exam</div>
     <div class="eyebrow">Assessment · امتحان</div>
     <h1>Mechanics Final Exam <span style="color:var(--muted);font-weight:700">· امتحان شامل</span></h1>
-    <p class="lead en">A mixed mock final on statics. Attempt it closed-book, show all working, then reveal the model answers. Suggested time: 120 minutes. Total: 100 marks.</p>
-    <p class="lead ar">امتحان فاينال تجريبي مختلط على الاستاتيكا. حله من غير كتاب، اكتب كل الخطوات، وبعدين اكشف الإجابات النموذجية. الوقت المقترح: 120 دقيقة. الدرجة: 100.</p>
+    <p class="lead en">A mixed mock final on the full mechanics course — statics and dynamics. Attempt it closed-book, show all working, then reveal the model answers. Suggested time: 120 minutes. Total: 100 marks.</p>
+    <p class="lead ar">امتحان فاينال تجريبي مختلط على الميكانيكا كاملة — استاتيكا وديناميكا. حله من غير كتاب، اكتب كل الخطوات، وبعدين اكشف الإجابات النموذجية. الوقت المقترح: 120 دقيقة. الدرجة: 100.</p>
     <div class="topic-tags">
       <span class="badge gold">20 MCQ · 40 marks</span>
       <span class="badge green">6 problems · 42 marks</span>
       <span class="badge pink">4 written · 18 marks</span>
+      <span class="badge blue">Dynamics &amp; extended</span>
     </div>
   </div>
 </header>
@@ -350,13 +351,171 @@
       </div>
     </section>
 
+    <section id="extended" class="section">
+      <div class="section-head"><div><div class="kicker">Part IV · Extended coverage</div><h2>الديناميكا وموضوعات إضافية · Dynamics &amp; Extended Topics</h2><p class="muted">Centroids, moment of inertia, trusses, kinematics, projectiles, relative motion, impulse–momentum, and work–energy.</p></div></div>
+      <div class="quiz">
+        <div class="q"><div class="qhead"><div class="num">E1</div><div class="qtext">The centroid of a semicircular area of radius r lies on the axis of symmetry, at a distance from the diameter equal to: · مركز نصف الدائرة:</div></div>
+          <div class="opts">
+            <label><input type="radio" name="me1" data-correct="false"> a) r/2</label>
+            <label><input type="radio" name="me1" data-correct="true"> b) 4r/3π</label>
+            <label><input type="radio" name="me1" data-correct="false"> c) 2r/π</label>
+            <label><input type="radio" name="me1" data-correct="false"> d) 3r/4</label>
+          </div>
+          <button class="reveal" type="button">الإجابة · Answer</button>
+          <div class="answer"><b>b)</b> ȳ = 4r/(3π) ≈ 0.424 r measured from the diameter.</div>
+        </div>
+
+        <div class="q"><div class="qhead"><div class="num">E2</div><div class="qtext">The centroid of a triangle is measured from its base at a height of: · مركز المثلث من القاعدة:</div></div>
+          <div class="opts">
+            <label><input type="radio" name="me2" data-correct="false"> a) h/2</label>
+            <label><input type="radio" name="me2" data-correct="true"> b) h/3</label>
+            <label><input type="radio" name="me2" data-correct="false"> c) 2h/3</label>
+            <label><input type="radio" name="me2" data-correct="false"> d) h/4</label>
+          </div>
+          <button class="reveal" type="button">الإجابة · Answer</button>
+          <div class="answer"><b>b)</b> The centroid is one-third of the height above the base (or 2h/3 below the apex).</div>
+        </div>
+
+        <div class="q"><div class="qhead"><div class="num">E3</div><div class="qtext">The parallel-axis theorem states: · نظرية المحور الموازي:</div></div>
+          <div class="opts">
+            <label><input type="radio" name="me3" data-correct="true"> a) I = I<sub>G</sub> + A d²</label>
+            <label><input type="radio" name="me3" data-correct="false"> b) I = I<sub>G</sub> − A d²</label>
+            <label><input type="radio" name="me3" data-correct="false"> c) I = A d²/I<sub>G</sub></label>
+            <label><input type="radio" name="me3" data-correct="false"> d) I = I<sub>G</sub> / d²</label>
+          </div>
+          <button class="reveal" type="button">الإجابة · Answer</button>
+          <div class="answer"><b>a)</b> d is the distance between the centroidal axis and the parallel axis; A is the area.</div>
+        </div>
+
+        <div class="q"><div class="qhead"><div class="num">E4</div><div class="qtext">The moment of inertia of a thin uniform rod of mass M and length L about its centre is: · عزم قصور قضيب رقيق حول مركزه:</div></div>
+          <div class="opts">
+            <label><input type="radio" name="me4" data-correct="false"> a) ML²/3</label>
+            <label><input type="radio" name="me4" data-correct="true"> b) ML²/12</label>
+            <label><input type="radio" name="me4" data-correct="false"> c) ML²</label>
+            <label><input type="radio" name="me4" data-correct="false"> d) ML²/2</label>
+          </div>
+          <button class="reveal" type="button">الإجابة · Answer</button>
+          <div class="answer"><b>b)</b> About an end it is ML²/3; about the centre it is ML²/12.</div>
+        </div>
+
+        <div class="q"><div class="qhead"><div class="num">E5</div><div class="qtext">At an unloaded joint where only two non-collinear members meet, the member forces are: · عضو صفري القوة:</div></div>
+          <div class="opts">
+            <label><input type="radio" name="me5" data-correct="true"> a) both zero</label>
+            <label><input type="radio" name="me5" data-correct="false"> b) equal to the load</label>
+            <label><input type="radio" name="me5" data-correct="false"> c) both in tension</label>
+            <label><input type="radio" name="me5" data-correct="false"> d) both in compression</label>
+          </div>
+          <button class="reveal" type="button">الإجابة · Answer</button>
+          <div class="answer"><b>a)</b> With no external load and two non-collinear members, equilibrium at the joint forces both member forces to zero.</div>
+        </div>
+
+        <div class="q"><div class="qhead"><div class="num">E6</div><div class="qtext">For constant acceleration, the velocity–displacement relation is: · علاقة السرعة والإزاحة:</div></div>
+          <div class="opts">
+            <label><input type="radio" name="me6" data-correct="false"> a) v = u + at</label>
+            <label><input type="radio" name="me6" data-correct="false"> b) s = ut + ½at²</label>
+            <label><input type="radio" name="me6" data-correct="true"> c) v² = u² + 2as</label>
+            <label><input type="radio" name="me6" data-correct="false"> d) s = vt</label>
+          </div>
+          <button class="reveal" type="button">الإجابة · Answer</button>
+          <div class="answer"><b>c)</b> v² = u² + 2as relates velocity and displacement without time.</div>
+        </div>
+
+        <div class="q"><div class="qhead"><div class="num">E7</div><div class="qtext">Ignoring air resistance, the horizontal velocity of a projectile is: · السرعة الأفقية للمقذوف:</div></div>
+          <div class="opts">
+            <label><input type="radio" name="me7" data-correct="true"> a) constant throughout the flight</label>
+            <label><input type="radio" name="me7" data-correct="false"> b) zero at the top</label>
+            <label><input type="radio" name="me7" data-correct="false"> c) equal to g</label>
+            <label><input type="radio" name="me7" data-correct="false"> d) always increasing</label>
+          </div>
+          <button class="reveal" type="button">الإجابة · Answer</button>
+          <div class="answer"><b>a)</b> There is no horizontal acceleration, so u<sub>x</sub> = u cos θ stays constant.</div>
+        </div>
+
+        <div class="q"><div class="qhead"><div class="num">E8</div><div class="qtext">The time of flight of a projectile on level ground is: · زمن تحليق المقذوف:</div></div>
+          <div class="opts">
+            <label><input type="radio" name="me8" data-correct="false"> a) u sin θ / g</label>
+            <label><input type="radio" name="me8" data-correct="true"> b) 2u sin θ / g</label>
+            <label><input type="radio" name="me8" data-correct="false"> c) u cos θ / g</label>
+            <label><input type="radio" name="me8" data-correct="false"> d) u² sin 2θ / g</label>
+          </div>
+          <button class="reveal" type="button">الإجابة · Answer</button>
+          <div class="answer"><b>b)</b> T = 2u sin θ / g (twice the time to reach the highest point).</div>
+        </div>
+
+        <div class="q"><div class="qhead"><div class="num">E9</div><div class="qtext">The velocity of A relative to B is given by: · سرعة A بالنسبة لـB:</div></div>
+          <div class="opts">
+            <label><input type="radio" name="me9" data-correct="true"> a) v<sub>A</sub> − v<sub>B</sub></label>
+            <label><input type="radio" name="me9" data-correct="false"> b) v<sub>A</sub> + v<sub>B</sub></label>
+            <label><input type="radio" name="me9" data-correct="false"> c) v<sub>B</sub> − v<sub>A</sub></label>
+            <label><input type="radio" name="me9" data-correct="false"> d) v<sub>A</sub> v<sub>B</sub></label>
+          </div>
+          <button class="reveal" type="button">الإجابة · Answer</button>
+          <div class="answer"><b>a)</b> v<sub>A/B</sub> = v<sub>A</sub> − v<sub>B</sub>, so v<sub>B/A</sub> = −v<sub>A/B</sub>.</div>
+        </div>
+
+        <div class="q"><div class="qhead"><div class="num">E10</div><div class="qtext">Impulse equals the change in: · الدفع يساوي تغير:</div></div>
+          <div class="opts">
+            <label><input type="radio" name="me10" data-correct="true"> a) linear momentum</label>
+            <label><input type="radio" name="me10" data-correct="false"> b) kinetic energy</label>
+            <label><input type="radio" name="me10" data-correct="false"> c) position</label>
+            <label><input type="radio" name="me10" data-correct="false"> d) acceleration</label>
+          </div>
+          <button class="reveal" type="button">الإجابة · Answer</button>
+          <div class="answer"><b>a)</b> Impulse J = ∫F dt = Δp = m v₂ − m v₁.</div>
+        </div>
+
+        <div class="q"><div class="qhead"><div class="num">E11</div><div class="qtext">The work–energy theorem states that the net work done equals: · نظرية الشغل والطاقة:</div></div>
+          <div class="opts">
+            <label><input type="radio" name="me11" data-correct="true"> a) the change in kinetic energy</label>
+            <label><input type="radio" name="me11" data-correct="false"> b) the change in momentum</label>
+            <label><input type="radio" name="me11" data-correct="false"> c) the impulse</label>
+            <label><input type="radio" name="me11" data-correct="false"> d) the power</label>
+          </div>
+          <button class="reveal" type="button">الإجابة · Answer</button>
+          <div class="answer"><b>a)</b> W<sub>net</sub> = ΔKE = ½m v₂² − ½m v₁².</div>
+        </div>
+
+        <div class="q"><div class="qhead"><div class="num">E12</div><div class="qtext">Linear momentum is conserved in a system when: · حفظ كمية الحركة:</div></div>
+          <div class="opts">
+            <label><input type="radio" name="me12" data-correct="true"> a) the net external force is zero</label>
+            <label><input type="radio" name="me12" data-correct="false"> b) the net torque is zero</label>
+            <label><input type="radio" name="me12" data-correct="false"> c) kinetic energy is conserved</label>
+            <label><input type="radio" name="me12" data-correct="false"> d) there is friction</label>
+          </div>
+          <button class="reveal" type="button">الإجابة · Answer</button>
+          <div class="answer"><b>a)</b> If ΣF<sub>ext</sub> = 0, total momentum stays constant (energy need not be conserved).</div>
+        </div>
+      </div>
+
+      <h3 class="mt-2">Extended problems · مسائل إضافية</h3>
+      <div class="q"><div class="qhead"><div class="num">X1</div><div class="qtext">Find the centroid ȳ of a T-section with a flange 100 mm × 20 mm on top of a web 20 mm × 80 mm, measured from the bottom.</div></div>
+        <button class="reveal" type="button">الحل · Solution</button>
+        <div class="answer">Areas: flange A₁ = 2000 mm², ȳ₁ = 90 mm; web A₂ = 1600 mm², ȳ₂ = 40 mm. Total A = 3600 mm². ȳ = (2000×90 + 1600×40)/3600 = 244000/3600 ≈ 67.8 mm from the bottom.</div>
+      </div>
+
+      <div class="q"><div class="qhead"><div class="num">X2</div><div class="qtext">A rectangle is 40 mm wide and 60 mm high. Its I<sub>G</sub> about the centroidal axis parallel to the base is 720000 mm⁴. Find its second moment of area about the base.</div></div>
+        <button class="reveal" type="button">الحل · Solution</button>
+        <div class="answer">A = 40×60 = 2400 mm², d = 30 mm. I<sub>base</sub> = I<sub>G</sub> + A d² = 720000 + 2400×30² = 720000 + 2,160,000 = 2,880,000 mm⁴. Check: bh³/3 = 40×60³/3 = 2,880,000 mm⁴.</div>
+      </div>
+
+      <div class="q"><div class="qhead"><div class="num">X3</div><div class="qtext">A ball is projected at 20 m/s at 30° to the horizontal from level ground. Find (a) the time of flight, (b) the maximum height, and (c) the horizontal range. (g = 9.81 m/s²)</div></div>
+        <button class="reveal" type="button">الحل · Solution</button>
+        <div class="answer">u<sub>y</sub> = 20 sin 30° = 10 m/s, u<sub>x</sub> = 17.32 m/s. (a) T = 2u<sub>y</sub>/g = 20/9.81 ≈ 2.04 s. (b) H = u<sub>y</sub>²/(2g) = 100/19.62 ≈ 5.10 m. (c) R = u<sub>x</sub>·T = 17.32×2.04 ≈ 35.3 m (= u² sin 2θ/g).</div>
+      </div>
+
+      <div class="q"><div class="qhead"><div class="num">X4</div><div class="qtext">A 2 kg ball moving at 6 m/s strikes a wall and rebounds at 4 m/s. Find the magnitude of the impulse on the ball.</div></div>
+        <button class="reveal" type="button">الحل · Solution</button>
+        <div class="answer">Take the initial direction positive: Δp = m(v₂ − v₁) = 2(−4 − 6) = −20 kg·m/s. The impulse is 20 N·s directed away from the wall.</div>
+      </div>
+    </section>
+
     <section class="section">
       <div class="callout tip">
         <div class="icon">→</div>
         <div>
           <h4>Marking guide · توزيع الدرجات</h4>
-          <p class="en">90–100: ready. 75–89: revise missed topics. 60–74: redo the weak topic's quiz and examples. Below 60: work through vectors, forces, and moments again before attempting equilibrium and the wrench.</p>
-          <p class="ar">90–100: جاهز. 75–89: راجع المواضيع اللي غلطت فيها. 60–74: أعد كويز وأمثلة الموضوع الضعيف. أقل من 60: ابدأ بالمتجهات والقوى والعزوم تاني قبل الاتزان والمفتاح.</p>
+          <p class="en">90–100: ready. 75–89: revise missed topics. 60–74: redo the weak topic's quiz and examples. Below 60: work through vectors, forces, and moments again before attempting equilibrium, the wrench, and the dynamics topics (kinematics, work–energy).</p>
+          <p class="ar">90–100: جاهز. 75–89: راجع المواضيع اللي غلطت فيها. 60–74: أعد كويز وأمثلة الموضوع الضعيف. أقل من 60: ابدأ بالمتجهات والقوى والعزوم تاني قبل الاتزان والمفتاح ومواضيع الديناميكا (الكينماتيكا والشغل والطاقة).</p>
         </div>
       </div>
     </section>
@@ -384,6 +543,7 @@
         <a href="#mcq"><span class="dot"></span>Part I · MCQ</a>
         <a href="#problems"><span class="dot gold"></span>Part II · Problems</a>
         <a href="#written"><span class="dot blue"></span>Part III · Written</a>
+        <a href="#extended"><span class="dot pink"></span>Part IV · Extended</a>
       </div>
     </div>
     <div class="sidecard">
