@@ -10,52 +10,233 @@
 <link rel="manifest" href="../manifest.webmanifest">
 <script>(function(){try{var t=localStorage.getItem("ml-theme");if(t!=="light"&&t!=="dark"){t=matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";}document.documentElement.dataset.theme=t;}catch(e){}})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Moment of Inertia — عزم القصور الذاتي | FinalAxis</title>
-<meta name="description" content="Area moment of inertia, parallel axis theorem, and common shapes.">
+<title>Moment of Inertia — Mechanics FinalAxis</title>
+<meta name="description" content="عزم القصور: التعريف، المحور الموازي، نصف قطر القصور، المقاطع المركبة والفتحات، مع أمثلة محلولة وأسئلة.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/style.css">
 <link rel="canonical" href="https://dsmans0021.com/FinalAxis/mechanics/moment-of-inertia.html">
+<meta name="robots" content="index,follow">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="FinalAxis">
-<meta property="og:title" content="Moment of Inertia — عزم القصور الذاتي | FinalAxis">
-<meta property="og:description" content="Area moment of inertia, parallel axis theorem, and common shapes.">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="Moment of Inertia — Mechanics FinalAxis">
+<meta property="og:description" content="Moment of inertia: definition, parallel axis theorem, radius of gyration, composite sections, holes, solved examples and practice.">
 <meta property="og:url" content="https://dsmans0021.com/FinalAxis/mechanics/moment-of-inertia.html">
 <meta property="og:image" content="https://dsmans0021.com/FinalAxis/assets/og-image.jpg">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Moment of Inertia — Mechanics FinalAxis">
+<meta name="twitter:description" content="Moment of inertia: definition, parallel axis theorem, radius of gyration, composite sections, holes, solved examples and practice.">
+<meta name="twitter:image" content="https://dsmans0021.com/FinalAxis/assets/og-image.jpg">
 </head>
 <body class="lang-both" data-subject="mechanics" data-page="moment-of-inertia">
 <a class="skip" href="#main">Skip to content</a>
 <div data-site-header></div>
+
 <header class="page-hero">
   <div class="container">
-    <div class="crumbs"><a href="../index.html">All subjects</a> / <a href="index.html">Mechanics</a> / Moment of Inertia</div>
-    <div class="eyebrow">FinalAxis · Full Term</div>
+    <div class="crumbs"><a href="../index.html">All subjects · كل المواد</a> / <a href="index.html">Mechanics · الميكانيكا</a> / Moment of Inertia</div>    <div class="eyebrow">Topic 08 · Statics</div>
     <h1>Moment of Inertia <span style="color:var(--muted);font-weight:700">· عزم القصور الذاتي</span></h1>
-    <p class="lead en">Area moment of inertia, parallel axis theorem, and common shapes.</p>
-    <p class="lead ar">Area moment of inertia, parallel axis theorem, and common shapes.</p>
-    <div class="topic-tags"><span class="badge I_x, I_y">green</span><span class="badge Parallel axis">gold</span><span class="badge Composite"></span></div>
+    <p class="lead en">How strongly does a section resist bending? The answer is the second moment of area. Learn the table, the parallel axis shift, and the composite method.</p>
+    <p class="lead ar">المقطع يقاوم الانحناء قد إيه؟ الإجابة هي عزم القصور الثاني. اتعلم الجدول ونقلة المحور الموازي وطريقة المركبات.</p>
+    <div class="topic-tags"><span class="badge green">I = ∫y²dA</span><span class="badge gold">Parallel axis</span><span class="badge pink">Composite</span><span class="badge">Radius of gyration</span></div>
   </div>
 </header>
 <div class="container layout" id="main">
   <article>
-    <section id="idea" class="section"><div class="callout tip"><div class="icon">1</div><div><h4>الفكرة ببساطة · The big idea</h4><p class="en">Area moment of inertia measures how an area is distributed relative to an axis. It is crucial for beam bending and structural analysis. Parallel axis theorem moves inertia from centroidal axis to any parallel axis.</p><p class="ar">عزم القصور الذاتي للمساحة بيقيس توزيع المساحة بالنسبة لمحور. مهم جدًا لانحناء الكمرات والتحليل الإنشائي. نظرية المحور الموازي بتنقل العزم من محور مركزي لأي محور موازي.</p></div></div></section>
-<section id="laws" class="section"><div class="section-head"><div><div class="kicker">Laws · القوانين</div><h2>القوانين والمعادلات</h2></div></div><div class="formula-grid"><div class="formula"><div class="flabel">Definition</div><div class="fbody">I_x = ∫ y² dA,  I_y = ∫ x² dA</div><div class="fnote">mm⁴ or m⁴</div></div><div class="formula"><div class="flabel">Polar moment</div><div class="fbody">J_O = I_x + I_y = ∫ r² dA</div><div class="fnote"></div></div><div class="formula"><div class="flabel">Parallel axis theorem</div><div class="fbody">I = I_c + A d²</div><div class="fnote">d = distance between axes</div></div><div class="formula"><div class="flabel">Rectangle centroidal</div><div class="fbody">I_x = b h³ / 12</div><div class="fnote">About centroidal x-axis</div></div><div class="formula"><div class="flabel">Circle centroidal</div><div class="fbody">I_x = I_y = π r⁴ / 4</div><div class="fnote"></div></div></div></section>
-<section id="examples" class="section"><div class="section-head"><div><div class="kicker">Examples · أمثلة</div><h2>أمثلة محلولة</h2></div></div><div class="card mt-2"><h3>Parallel axis</h3><p class="en">Rectangle b×h about base: I_base = bh³/12 + bh(h/2)² = bh³/3.</p><p class="ar">لمستطيل حول قاعدته: I = bh³/12 + Ad² = bh³/3.</p></div><div class="card mt-2"><h3>Composite</h3><p class="en">Compute I of each simple shape about same axis using parallel axis theorem, then sum.</p><p class="ar">احسب I لكل شكل بسيط حول نفس المحور باستخدام نظرية المحور الموازي ثم اجمع.</p></div></section>
-<section id="quiz" class="section"><div class="section-head"><div><div class="kicker">Quiz · أسئلة</div><h2>اختبر فهمك</h2></div></div><div class="quiz"><div class="q"><h4>1. Parallel axis theorem is:</h4><div class="choices"><label><input type="radio" name="q1" data-correct="true"> I=I_c+Ad²</label><label><input type="radio" name="q1"> I=I_c−Ad²</label><label><input type="radio" name="q1"> I=Ad²</label><label><input type="radio" name="q1"> I=I_c/A</label></div><button class="reveal">تحقق · Check answer</button><div class="answer"><p>Add Ad² to centroidal inertia.</p></div></div><div class="q"><h4>2. Centroidal I_x of rectangle b×h is:</h4><div class="choices"><label><input type="radio" name="q2"> bh³/3</label><label><input type="radio" name="q2" data-correct="true"> bh³/12</label><label><input type="radio" name="q2"> bh³/36</label><label><input type="radio" name="q2"> b³h/12</label></div><button class="reveal">تحقق · Check answer</button><div class="answer"><p>bh³/12 about centroidal axis.</p></div></div><div class="q"><h4>3. Polar moment J_O equals:</h4><div class="choices"><label><input type="radio" name="q3"> I_x−I_y</label><label><input type="radio" name="q3"> I_x×I_y</label><label><input type="radio" name="q3" data-correct="true"> I_x+I_y</label><label><input type="radio" name="q3"> I_x/I_y</label></div><button class="reveal">تحقق · Check answer</button><div class="answer"><p>J_O = I_x + I_y.</p></div></div></div></section>
-    <div class="section" style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap">
-      <a class="btn" href="centroids.html">← Centroids</a><a class="btn primary" href="formulas.html">Formula Vault →</a>
+    <section class="section" id="idea">
+      <div class="callout tip">
+        <div class="icon">1</div>
+        <div>
+          <h4>الفكرة ببساطة · The big idea</h4>
+          <p class="en">The second moment of area measures how an area is distributed about an axis. A shape with material far from the axis has a large I and resists bending strongly. That is why an I-beam puts most of its steel in the flanges: far from the neutral axis, where it does the most good.</p>
+          <p class="ar">عزم القصور الثاني للمساحة بيقيس توزيع المساحة حول محور. الشكل اللي مادته بعيدة عن المحور له I كبير ويقاوم الانحناء بقوة. عشان كده كمرة I بتحط معظم الصلب في الشفتين: بعيد عن المحور المحايد، حيث بيأدي أقصى فايدة.</p>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="concept">
+      <div class="section-head"><div><div class="kicker">1 · Definitions</div><h2>المفاهيم · Definitions</h2></div></div>
+      <div class="grid two">
+        <div class="card"><span class="badge green">I = ∫y² dA</span><h3 class="mt-2">Second moment of area · عزم القصور</h3><p class="en">I about the x-axis is the integral of y² over the area. Unit: mm⁴ or m⁴. It is always positive.</p><p class="ar">I حول محور x هو تكامل y² على المساحة. الوحدة mm⁴ أو m⁴. دائمًا موجب.</p></div>
+        <div class="card"><span class="badge gold">J = Ix + Iy</span><h3 class="mt-2">Polar moment · العزم القطبي</h3><p class="en">For a lamina, J about the z-axis perpendicular to the plane equals Ix + Iy. It controls torsion of a circular shaft.</p><p class="ar">لصفيحة، J حول محور z العمودي على المستوى يساوي Ix + Iy. بيتحكم في اللي في عمود دائري.</p></div>
+        <div class="card"><span class="badge pink">k = √(I/A)</span><h3 class="mt-2">Radius of gyration · نصف قطر القصور</h3><p class="en">k is the distance at which the whole area could be concentrated to give the same I. It has units of length.</p><p class="ar">k هي المسافة اللي لو تركزت عندها المساحة كلها تعطي نفس I. وحدتها طول.</p></div>
+        <div class="card"><span class="badge ">I = Ī + A d²</span><h3 class="mt-2">Parallel axis theorem · نظرية المحور الموازي</h3><p class="en">I about any axis equals the centroidal I plus area times the square of the distance between the axes. The centroidal I is the minimum.</p><p class="ar">I حول أي محور يساوي I حول المحور المار بالمركز زائد المساحة في مربع المسافة بين المحورين. I حول المركز هو الأصغر.</p></div>
+      </div>
+    </section>
+    <section class="section" id="laws">
+      <div class="section-head"><div><div class="kicker">2 · Laws</div><h2>القوانين · Core formulas</h2></div></div>
+      <div class="formula-grid">
+        <div class="formula"><div class="flabel">Definition</div><div class="fbody">I_x = ∫y² dA,  I_y = ∫x² dA</div><div class="fnote">Second moment of area</div></div>
+        <div class="formula"><div class="flabel">Polar (perpendicular axis)</div><div class="fbody">J = I_x + I_y</div><div class="fnote">For a thin lamina</div></div>
+        <div class="formula"><div class="flabel">Parallel axis</div><div class="fbody">I = Ī + A d²</div><div class="fnote">d between parallel axes</div></div>
+        <div class="formula"><div class="flabel">Radius of gyration</div><div class="fbody">k = √(I/A)</div><div class="fnote">I = A k²</div></div>
+        <div class="formula"><div class="flabel">Composite section</div><div class="fbody">I = Σ(Ī_i + A_i d_i²)</div><div class="fnote">About a common axis</div></div>
+        <div class="formula"><div class="flabel">Rectangle about centroid</div><div class="fbody">I_x = b h³/12</div><div class="fnote">Base b, height h</div></div>
+        <div class="formula"><div class="flabel">Rectangle about base</div><div class="fbody">I_base = b h³/3</div><div class="fnote">Parallel axis result</div></div>
+        <div class="formula"><div class="flabel">Triangle about centroid</div><div class="fbody">I_x = b h³/36</div><div class="fnote">Axis parallel to base</div></div>
+        <div class="formula"><div class="flabel">Circle about diameter</div><div class="fbody">I = πr⁴/4 = πd⁴/64</div><div class="fnote">Centroidal</div></div>
+        <div class="formula"><div class="flabel">Circle polar</div><div class="fbody">J = πr⁴/2 = πd⁴/32</div><div class="fnote">Torsion</div></div>
+        <div class="formula"><div class="flabel">Hollow circle</div><div class="fbody">I = π(R⁴ − r⁴)/4</div><div class="fnote">Outer R, inner r</div></div>
+        <div class="formula"><div class="flabel">Semicircle about diameter</div><div class="fbody">I = πr⁴/8</div><div class="fnote">Base axis</div></div>
+      </div>
+      <div class="table-wrap">
+        <table><thead><tr><th>Section</th><th>I about centroidal x-axis</th><th>Notes</th></tr></thead><tbody><tr><td>Rectangle b × h</td><td>b h³/12</td><td>Axis parallel to b</td></tr><tr><td>Triangle base b, height h</td><td>b h³/36</td><td>Axis parallel to base</td></tr><tr><td>Circle radius r</td><td>πr⁴/4</td><td>Any diameter</td></tr><tr><td>Semicircle radius r</td><td>0.1098 r⁴</td><td>Axis parallel to diameter, through centroid</td></tr><tr><td>Quarter circle radius r</td><td>πr⁴/16</td><td>About each radius</td></tr><tr><td>Hollow circle R, r</td><td>π(R⁴ − r⁴)/4</td><td>Any diameter</td></tr></tbody></table>
+      </div>
+    </section>
+    <section class="section" id="examples">
+      <div class="section-head"><div><div class="kicker">3 · Solved examples</div><h2>أمثلة محلولة · Worked examples</h2></div></div>
+      <div class="example">
+        <div class="tag">Worked example · مثال محلول</div>
+        <h4>T-section about its centroidal axis</h4>
+        <div class="work"><span class="step">Web 20 × 80 mm, flange 100 × 20 mm. Take the bottom of the web as y = 0.</span><span class="step">A_web = 1600, ȳ_web = 40; A_flange = 2000, ȳ_flange = 90.</span><span class="step">ȳ = (1600×40 + 2000×90)/3600 = 244000/3600 = 67.78 mm.</span><span class="step">I_base = 20×80³/3 + [100×20³/12 + 2000×90²] = 3.413×10⁶ + 16.267×10⁶ = 19.68×10⁶ mm⁴.</span><span class="step">I_centroid = I_base − A ȳ² = 19.68×10⁶ − 3600×(67.78)² ≈ 3.14×10⁶ mm⁴.</span></div>
+        <p class="en mt-1">Compute about the base first, then shift to the centroid. It is usually faster than three parallel-axis shifts.</p><p class="ar mt-1">احسب حول القاعدة الأول ثم انقل للمركز. ده عادة أسرع من ثلاث نقلات للمحور الموازي.</p>
+      </div>
+      <div class="example">
+        <div class="tag">Worked example · مثال محلول</div>
+        <h4>Rectangle with a centred circular hole</h4>
+        <div class="work"><span class="step">Plate 200 × 120 mm, hole radius 30 mm at the centroid.</span><span class="step">Plate: I = 200×120³/12 = 28.80×10⁶ mm⁴.</span><span class="step">Hole: I = π×30⁴/4 = 0.636×10⁶ mm⁴.</span><span class="step">Net I = 28.80×10⁶ − 0.636×10⁶ = 28.16×10⁶ mm⁴.</span></div>
+        <p class="en mt-1">If the hole is off-centre, add A d² to the hole before subtracting it.</p><p class="ar mt-1">لو الفتحة غير مركزية، أضف A d² للفتحة قبل طرحها.</p>
+      </div>
+      <div class="example">
+        <div class="tag">Worked example · مثال محلول</div>
+        <h4>Radius of gyration</h4>
+        <div class="work"><span class="step">A rectangle is 100 mm wide and 60 mm deep.</span><span class="step">A = 6000 mm², I = 100×60³/12 = 1.80×10⁶ mm⁴.</span><span class="step">k = √(I/A) = √(1.80×10⁶/6000) = √300 = 17.32 mm.</span><span class="step">Check: k = h/√12 = 60/3.464 = 17.32 mm.</span></div>
+        <p class="en mt-1">For a rectangle about its centroidal axis, k = h/√12 independent of the width.</p><p class="ar mt-1">للمستطيل حول محوره المركزي، k = h/√12 ومستقل عن العرض.</p>
+      </div>
+    </section>
+    <section class="section" id="apps">
+      <div class="section-head"><div><div class="kicker">4 · Applications</div><h2>تطبيقات · Where it matters</h2></div></div>
+      <div class="grid two">
+        <div class="card"><span class="badge green">bending</span><h3 class="mt-2">Beam design · تصميم الكمرات</h3><p class="en">Bending stress is σ = M y / I. A larger I means lower stress for the same moment.</p><p class="ar">إجهاد الانحناء σ = M y / I. I أكبر يعني إجهاد أقل لنفس العزم.</p></div>
+        <div class="card"><span class="badge gold">flanges</span><h3 class="mt-2">I-beams · كمرات I</h3><p class="en">Flanges are placed far from the neutral axis to maximise I with minimum material.</p><p class="ar">الشفتين بيتحطوا بعيد عن المحور المحايد لتعظيم I بأقل مادة.</p></div>
+        <div class="card"><span class="badge pink">J</span><h3 class="mt-2">Torsion · اللي</h3><p class="en">For a circular shaft, shear stress is τ = T r / J, so the polar moment controls twisting.</p><p class="ar">للعمود الدائري، إجهاد القص τ = T r / J، فالعزم القطبي بيتحكم في اللي.</p></div>
+        <div class="card"><span class="badge ">I_min</span><h3 class="mt-2">Buckling · الانبعاج</h3><p class="en">Columns buckle about the axis with the smallest I, so the minimum second moment governs the design.</p><p class="ar">الأعمدة بتنبعج حول المحور صاحب أصغر I، فالعزم الثاني الأصغر بيحكم التصميم.</p></div>
+      </div>
+    </section>
+    <section class="section" id="traps">
+      <div class="section-head"><div><div class="kicker">5 · Exam traps</div><h2>أخطاء شائعة · Common mistakes</h2></div></div>
+      <div class="grid two">
+        <div class="card"><h3 class="mt-2">Base vs centroid</h3><p class="en">Rectangle: bh³/12 about the centroid, bh³/3 about the base. Read the axis before choosing.</p><p class="ar">المستطيل: bh³/12 حول المركز، bh³/3 حول القاعدة. اقرأ المحور قبل الاختيار.</p></div>
+        <div class="card"><h3 class="mt-2">d is between axes</h3><p class="en">In I = Ī + A d², d is the perpendicular distance between the two parallel axes, not the distance to a point.</p><p class="ar">في I = Ī + A d²، d هي المسافة العمودية بين المحورين المتوازيين، مش المسافة لنقطة.</p></div>
+        <div class="card"><h3 class="mt-2">Holes subtract</h3><p class="en">For a hole, subtract its own I and its A d² contribution about the common axis.</p><p class="ar">للفتحة، اطرح I الخاصة بها ومساهمة A d² حول المحور المشترك.</p></div>
+        <div class="card"><h3 class="mt-2">Units</h3><p class="en">I has units of length⁴ (mm⁴, m⁴), never mm³ or mm².</p><p class="ar">وحدة I هي طول⁴ (mm⁴, m⁴)، مش mm³ أو mm².</p></div>
+        <div class="card"><h3 class="mt-2">Minimum I</h3><p class="en">For a given shape, the centroidal axis gives the minimum I, not the maximum.</p><p class="ar">لشكل معين، المحور المار بالمركز يعطي أصغر I مش أكبرها.</p></div>
+      </div>
+    </section>
+    <section class="section" id="quiz">
+      <div class="section-head"><div><div class="kicker">6 · Practice</div><h2>أسئلة تفاعلية · Check yourself</h2></div></div>
+<p class="muted">اختر إجابتك ثم اضغط "تحقق".</p>
+      <div class="quiz">
+        <div class="q">
+          <div class="qhead"><div class="num">1</div><div class="qtext">The second moment of area has units of: · وحدة عزم القصور الثاني:</div></div>
+          <div class="opts">
+            <label><input type="radio" name="q1"> a) mm²</label>
+            <label><input type="radio" name="q1"> b) mm³</label>
+            <label><input type="radio" name="q1" data-correct="true"> c) mm⁴</label>
+            <label><input type="radio" name="q1"> d) mm</label>
+          </div>
+          <button class="reveal">تحقق · Check answer</button>
+          <div class="answer"><b>Answer: c.</b> I = ∫y² dA has dimensions length⁴.</div>
+        </div>
+        <div class="q">
+          <div class="qhead"><div class="num">2</div><div class="qtext">The parallel axis theorem is: · نظرية المحور الموازي:</div></div>
+          <div class="opts">
+            <label><input type="radio" name="q2" data-correct="true"> a) I = Ī + A d²</label>
+            <label><input type="radio" name="q2"> b) I = Ī − A d²</label>
+            <label><input type="radio" name="q2"> c) I = A d²</label>
+            <label><input type="radio" name="q2"> d) I = Ī / A</label>
+          </div>
+          <button class="reveal">تحقق · Check answer</button>
+          <div class="answer"><b>Answer: a.</b> I = Ī + A d² about an axis parallel to the centroidal one.</div>
+        </div>
+        <div class="q">
+          <div class="qhead"><div class="num">3</div><div class="qtext">For a rectangle b × h about its centroidal axis parallel to b, I equals: · عزم المستطيل حول محوره المركزي:</div></div>
+          <div class="opts">
+            <label><input type="radio" name="q3"> a) b h³/3</label>
+            <label><input type="radio" name="q3" data-correct="true"> b) b h³/12</label>
+            <label><input type="radio" name="q3"> c) b h³/36</label>
+            <label><input type="radio" name="q3"> d) b² h/12</label>
+          </div>
+          <button class="reveal">تحقق · Check answer</button>
+          <div class="answer"><b>Answer: b.</b> I = b h³/12 about the centroid, b h³/3 about the base.</div>
+        </div>
+        <div class="q">
+          <div class="qhead"><div class="num">4</div><div class="qtext">The polar moment of a circle of radius r is: · العزم القطبي لدائرة:</div></div>
+          <div class="opts">
+            <label><input type="radio" name="q4"> a) πr⁴/4</label>
+            <label><input type="radio" name="q4" data-correct="true"> b) πr⁴/2</label>
+            <label><input type="radio" name="q4"> c) πr⁴/8</label>
+            <label><input type="radio" name="q4"> d) πr³/3</label>
+          </div>
+          <button class="reveal">تحقق · Check answer</button>
+          <div class="answer"><b>Answer: b.</b> J = Ix + Iy = πr⁴/4 + πr⁴/4 = πr⁴/2.</div>
+        </div>
+        <div class="q">
+          <div class="qhead"><div class="num">5</div><div class="qtext">The radius of gyration is defined as: · نصف قطر القصور:</div></div>
+          <div class="opts">
+            <label><input type="radio" name="q5" data-correct="true"> a) √(I/A)</label>
+            <label><input type="radio" name="q5"> b) I/A</label>
+            <label><input type="radio" name="q5"> c) A/I</label>
+            <label><input type="radio" name="q5"> d) √(A/I)</label>
+          </div>
+          <button class="reveal">تحقق · Check answer</button>
+          <div class="answer"><b>Answer: a.</b> k = √(I/A), so I = A k².</div>
+        </div>
+        <div class="q">
+          <div class="qhead"><div class="num">6</div><div class="qtext">The centroidal axis gives: · المحور المار بالمركز يعطي:</div></div>
+          <div class="opts">
+            <label><input type="radio" name="q6"> a) Maximum I</label>
+            <label><input type="radio" name="q6" data-correct="true"> b) Minimum I</label>
+            <label><input type="radio" name="q6"> c) Zero I</label>
+            <label><input type="radio" name="q6"> d) The same I as the base</label>
+          </div>
+          <button class="reveal">تحقق · Check answer</button>
+          <div class="answer"><b>Answer: b.</b> By the parallel axis theorem, I increases as the axis moves away from the centroid.</div>
+        </div>
+        <div class="q">
+          <div class="qhead"><div class="num">7</div><div class="qtext">For a triangle of base b and height h about its centroidal axis parallel to the base, I is: · عزم المثلث:</div></div>
+          <div class="opts">
+            <label><input type="radio" name="q7"> a) b h³/12</label>
+            <label><input type="radio" name="q7" data-correct="true"> b) b h³/36</label>
+            <label><input type="radio" name="q7"> c) b h³/3</label>
+            <label><input type="radio" name="q7"> d) b h³/24</label>
+          </div>
+          <button class="reveal">تحقق · Check answer</button>
+          <div class="answer"><b>Answer: b.</b> I_centroid = b h³/36; about the base it is b h³/12.</div>
+        </div>
+        <div class="q">
+          <div class="qhead"><div class="num">8</div><div class="qtext">A hole in a section is handled by: · الفتحة في المقطع تتعامل بـ:</div></div>
+          <div class="opts">
+            <label><input type="radio" name="q8"> a) Adding its I</label>
+            <label><input type="radio" name="q8" data-correct="true"> b) Subtracting its I</label>
+            <label><input type="radio" name="q8"> c) Ignoring it</label>
+            <label><input type="radio" name="q8"> d) Doubling it</label>
+          </div>
+          <button class="reveal">تحقق · Check answer</button>
+          <div class="answer"><b>Answer: b.</b> Treat the hole as negative area and subtract its contribution.</div>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="summary">
+      <div class="section-head"><div><div class="kicker">7 · Summary</div><h2>قبل ما تسيب الصفحة · Before you leave</h2></div></div>
+<div class="callout tip mb-0"><div class="icon">✓</div><div><p class="en">You should be able to compute I for rectangles, triangles, circles, and composite sections, apply the parallel axis theorem, handle holes, and use the radius of gyration.</p><p class="ar">لازم تكون قادر تحسب I للمستطيل والمثلث والدائرة والمقاطع المركبة، تطبق نظرية المحور الموازي، تتعامل مع الفتحات، وتستخدم نصف قطر القصور.</p></div></div>
+    </section>
+    <div class="pager">
+      <a href="centroids.html"><span>← Previous</span><b>Centroids</b></a>
+      <a href="structures.html" class="next"><span>Next →</span><b>Trusses & Structures</b></a>
     </div>
   </article>
   <aside class="sidebar">
     <div class="sidecard">
       <h4>On this page · في الصفحة</h4>
       <div class="mini-nav">
-        <a href="#idea">الفكرة الأساسية</a>
-        <a href="#laws">القوانين</a>
-        <a href="#examples">أمثلة</a>
-        <a href="#quiz">أسئلة</a>
+        <a href="#idea"><span class="dot "></span>الفكرة ببساطة</a>        <a href="#concept"><span class="dot gold"></span>المفاهيم</a>        <a href="#laws"><span class="dot blue"></span>القوانين</a>        <a href="#examples"><span class="dot "></span>أمثلة محلولة</a>        <a href="#apps"><span class="dot pink"></span>التطبيقات</a>        <a href="#quiz"><span class="dot gold"></span>الأسئلة</a>
       </div>
+    </div>
+    <div class="sidecard">
+      <h4>Quick reminders · تذكير سريع</h4>
+      <p class="muted" style="font-size:13px;margin:0">I = Ī + A d²<br>k = √(I/A)<br>Rect: bh³/12<br>Circle: πr⁴/4<br>J = Ix + Iy</p>
     </div>
   </aside>
 </div>

@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="ar" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0f766e">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/icon-192.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<script>(function(){try{var t=localStorage.getItem("ml-theme");if(t!=="light"&&t!=="dark"){t=matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";}document.documentElement.dataset.theme=t;}catch(e){}})();</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projectiles — Mechanics FinalAxis</title>
+<meta name="description" content="المقذوفات: المركبات، معادلة المسار، زمن الطيران، أقصى ارتفاع، المدى، والزوايا المتتامة مع أمثلة وأسئلة.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="canonical" href="https://dsmans0021.com/FinalAxis/mechanics/projectiles.html">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="FinalAxis">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="Projectiles — Mechanics FinalAxis">
+<meta property="og:description" content="Projectiles: components, trajectory, time of flight, maximum height, range, complementary angles, solved examples and practice.">
+<meta property="og:url" content="https://dsmans0021.com/FinalAxis/mechanics/projectiles.html">
+<meta property="og:image" content="https://dsmans0021.com/FinalAxis/assets/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Projectiles — Mechanics FinalAxis">
+<meta name="twitter:description" content="Projectiles: components, trajectory, time of flight, maximum height, range, complementary angles, solved examples and practice.">
+<meta name="twitter:image" content="https://dsmans0021.com/FinalAxis/assets/og-image.jpg">
+</head>
+<body class="lang-both" data-subject="mechanics" data-page="projectiles">
+<a class="skip" href="#main">Skip to content</a>
+<div data-site-header></div>
+
+<header class="page-hero">
+  <div class="container">
+    <div class="crumbs"><a href="../index.html">All subjects · كل المواد</a> / <a href="index.html">Mechanics · الميكانيكا</a> / Projectiles</div>    <div class="eyebrow">Topic 11 · Dynamics</div>
+    <h1>Projectiles <span style="color:var(--muted);font-weight:700">· المقذوفات</span></h1>
+    <p class="lead en">Throw a particle and gravity writes its path as a parabola. Separate the motion into constant horizontal velocity and uniformly accelerated vertical motion, and every question splits into two easy ones.</p>
+    <p class="lead ar">ارمِ جزيء والجاذبية هتكتب مساره قطع مكافئ. افصل الحركة لسرعة أفقية ثابتة وحركة رأسية بعجلة منتظمة، وكل سؤال ينقسم لسؤالين سهلين.</p>
+    <div class="topic-tags"><span class="badge green">Components</span><span class="badge gold">Trajectory</span><span class="badge pink">Range</span><span class="badge">Height</span></div>
+  </div>
+</header>
+<div class="container layout" id="main">
+  <article>
+    <section class="section" id="idea">
+      <div class="callout tip">
+        <div class="icon">1</div>
+        <div>
+          <h4>الفكرة ببساطة · The big idea</h4>
+          <p class="en">A projectile is a particle thrown into the air and then moving only under gravity. The horizontal and vertical motions are independent: horizontal velocity stays constant (no air resistance), while vertical motion has constant acceleration g downward. Combine the two and you get a parabola.</p>
+          <p class="ar">المقذوف جزيء بيترمي في الهوا وبعدها بيتحرك تحت الجاذبية فقط. الحركة الأفقية والرأسية مستقلتين: السرعة الأفقية ثابتة (بدون مقاومة هواء)، والحركة الرأسية بعجلة ثابتة g لأسفل. اجمع الاتنين وهتحصل على قطع مكافئ.</p>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="concept">
+      <div class="section-head"><div><div class="kicker">1 · Components</div><h2>المركبات · Components</h2></div></div>
+      <div class="grid two">
+        <div class="card"><span class="badge green">u cos α, u sin α</span><h3 class="mt-2">Initial components · المركبات الابتدائية</h3><p class="en">The launch velocity u at angle α has horizontal component u cos α and vertical component u sin α.</p><p class="ar">سرعة القذف u بزاوية α لها مركبة أفقية u cos α ومركبة رأسية u sin α.</p></div>
+        <div class="card"><span class="badge gold">a_x = 0</span><h3 class="mt-2">Horizontal motion · الحركة الأفقية</h3><p class="en">Constant velocity: x = u cos α · t. There is no horizontal acceleration when air resistance is ignored.</p><p class="ar">سرعة ثابتة: x = u cos α · t. مفيش عجلة أفقية لما نتجاهل مقاومة الهواء.</p></div>
+        <div class="card"><span class="badge pink">a_y = −g</span><h3 class="mt-2">Vertical motion · الحركة الرأسية</h3><p class="en">Constant acceleration downward: v_y = u sin α − gt and y = u sin α · t − ½gt².</p><p class="ar">عجلة ثابتة لأسفل: v_y = u sin α − gt وy = u sin α · t − ½gt².</p></div>
+        <div class="card"><span class="badge ">two motions</span><h3 class="mt-2">Independence · الاستقلال</h3><p class="en">The time is common to both motions, but the horizontal and vertical equations can be solved separately. This is the key to every projectile problem.</p><p class="ar">الزمن مشترك بين الحركتين، لكن المعادلات الأفقية والرأسية تتحل منفصلة. ده مفتاح كل مسائل المقذوفات.</p></div>
+      </div>
+    </section>
+    <section class="section" id="laws">
+      <div class="section-head"><div><div class="kicker">2 · Laws</div><h2>القوانين · Core formulas</h2></div></div>
+      <div class="formula-grid">
+        <div class="formula"><div class="flabel">Horizontal position</div><div class="fbody">x = u cos α · t</div><div class="fnote">Constant velocity</div></div>
+        <div class="formula"><div class="flabel">Vertical position</div><div class="fbody">y = u sin α · t − ½ g t²</div><div class="fnote">Upward positive</div></div>
+        <div class="formula"><div class="flabel">Horizontal velocity</div><div class="fbody">v_x = u cos α</div><div class="fnote">Constant</div></div>
+        <div class="formula"><div class="flabel">Vertical velocity</div><div class="fbody">v_y = u sin α − g t</div><div class="fnote">Changes with time</div></div>
+        <div class="formula"><div class="flabel">Speed at time t</div><div class="fbody">v = √(v_x² + v_y²)</div><div class="fnote">Vector magnitude</div></div>
+        <div class="formula"><div class="flabel">Direction at time t</div><div class="fbody">tan θ = v_y / v_x</div><div class="fnote">Angle to horizontal</div></div>
+        <div class="formula"><div class="flabel">Trajectory</div><div class="fbody">y = x tan α − g x²/(2u² cos²α)</div><div class="fnote">Parabola</div></div>
+        <div class="formula"><div class="flabel">Time of flight</div><div class="fbody">T = 2u sin α / g</div><div class="fnote">Return to same height</div></div>
+        <div class="formula"><div class="flabel">Maximum height</div><div class="fbody">H = u² sin²α / (2g)</div><div class="fnote">At v_y = 0</div></div>
+        <div class="formula"><div class="flabel">Range</div><div class="fbody">R = u² sin 2α / g</div><div class="fnote">Same-level landing</div></div>
+        <div class="formula"><div class="flabel">Maximum range</div><div class="fbody">R_max = u² / g</div><div class="fnote">α = 45°</div></div>
+        <div class="formula"><div class="flabel">Range relation</div><div class="fbody">R = 4H / tan α</div><div class="fnote">Useful check</div></div>
+      </div>
+      <div class="callout tip mt-2">
+        <div class="icon">↗</div>
+        <div><h4>Complementary angles · الزوايا المتتامة</h4><p class="en">For a fixed speed u, two launch angles that add to 90° give the same range. The smaller angle has the shorter flight time and lower maximum height; the larger angle stays in the air longer.</p><p class="ar">لسرعة u ثابتة، زاويتان مجموعهما 90° بيعطوا نفس المدى. الزاوية الأصغر لها زمن طيران أقصر وارتفاع أقل؛ الأكبر تفضل في الهوا أطول.</p></div>
+      </div>
+    </section>
+    <section class="section" id="examples">
+      <div class="section-head"><div><div class="kicker">3 · Solved examples</div><h2>أمثلة محلولة · Worked examples</h2></div></div>
+      <div class="example">
+        <div class="tag">Worked example · مثال محلول</div>
+        <h4>Full trajectory</h4>
+        <div class="work"><span class="step">u = 30 m/s, α = 40°, g = 9.81 m/s².</span><span class="step">u_x = 30 cos40 = 22.98 m/s, u_y = 30 sin40 = 19.28 m/s.</span><span class="step">T = 2u_y/g = 38.57/9.81 = 3.93 s.</span><span class="step">H = u_y²/(2g) = 371.9/19.62 = 18.95 m.</span><span class="step">R = u² sin80/g = 900×0.9848/9.81 = 90.35 m.</span></div>
+        <p class="en mt-1">Compute the components first, then use the vertical motion for time and height and the horizontal motion for range.</p><p class="ar mt-1">احسب المركبات الأول، ثم استخدم الحركة الرأسية للزمن والارتفاع والأفقية للمدى.</p>
+      </div>
+      <div class="example">
+        <div class="tag">Worked example · مثال محلول</div>
+        <h4>Range equals three times the height</h4>
+        <div class="work"><span class="step">Given R = 3H. Use R = 2u² sinα cosα/g and H = u² sin²α/(2g).</span><span class="step">2 sinα cosα = 3 sin²α/2.</span><span class="step">Divide by sinα (nonzero): 4 cosα = 3 sinα.</span><span class="step">tan α = 4/3 → α = 53.13°.</span></div>
+        <p class="en mt-1">This is a classic exam question. Cancel sinα carefully and remember tanα = sinα/cosα.</p><p class="ar mt-1">ده سؤال امتحان كلاسيكي. اختصر sinα بحرص وافتكر tanα = sinα/cosα.</p>
+      </div>
+      <div class="example">
+        <div class="tag">Worked example · مثال محلول</div>
+        <h4>Horizontal launch from a height</h4>
+        <div class="work"><span class="step">A ball leaves a 20 m high table horizontally at 15 m/s.</span><span class="step">Vertical: 20 = ½×9.81×t² → t = √(40/9.81) = 2.02 s.</span><span class="step">Horizontal range: x = 15×2.02 = 30.3 m.</span><span class="step">Vertical velocity at impact: v_y = 9.81×2.02 = 19.8 m/s.</span><span class="step">Impact speed: v = √(15² + 19.8²) = 24.8 m/s.</span></div>
+        <p class="en mt-1">For a horizontal launch, u_y = 0. The time is set entirely by the fall height.</p><p class="ar mt-1">في القذف الأفقي، u_y = 0. الزمن بيتحدد من ارتفاع السقوط فقط.</p>
+      </div>
+    </section>
+    <section class="section" id="apps">
+      <div class="section-head"><div><div class="kicker">4 · Applications</div><h2>تطبيقات · Where it appears</h2></div></div>
+      <div class="grid two">
+        <div class="card"><span class="badge green">45°</span><h3 class="mt-2">Sports · الرياضة</h3><p class="en">Shot put, javelin, and football kicks trade launch angle against height and air resistance for maximum range.</p><p class="ar">دفع الجلة والرمح وركلات الكرة بتوازن زاوية القذف مع الارتفاع ومقاومة الهواء لأقصى مدى.</p></div>
+        <div class="card"><span class="badge gold">range</span><h3 class="mt-2">Artillery · المدفعية</h3><p class="en">The same range formula predicts shell landing points; air resistance and Earth curvature are corrections.</p><p class="ar">نفس قانون المدى بيتنبأ بنقاط سقوط القذائف؛ مقاومة الهواء وانحناء الأرض تصحيحات.</p></div>
+        <div class="card"><span class="badge pink">jet</span><h3 class="mt-2">Fire hoses · خراطيم الحريق</h3><p class="en">The jet follows a parabola; pressure and nozzle angle determine where the water lands.</p><p class="ar">تيار الماء بيتبع قطع مكافئ؛ الضغط وزاوية الفوهة بيحددوا مكان وصول الماء.</p></div>
+        <div class="card"><span class="badge ">height</span><h3 class="mt-2">Dropped supplies · الإنزال الجوي</h3><p class="en">A package released from a moving plane keeps the plane's horizontal velocity and lands ahead of the release point.</p><p class="ar">الصندوق اللي بيتساب من طيارة متحركة بيحتفظ بالسرعة الأفقية ويسقط قدام نقطة الإطلاق.</p></div>
+      </div>
+    </section>
+    <section class="section" id="traps">
+      <div class="section-head"><div><div class="kicker">5 · Exam traps</div><h2>أخطاء شائعة · Common mistakes</h2></div></div>
+      <div class="grid two">
+        <div class="card"><h3 class="mt-2">Vertical velocity is zero at the top</h3><p class="en">v_y = 0 at the highest point, but v_x is unchanged and the speed is not zero.</p><p class="ar">v_y = 0 عند أعلى نقطة، لكن v_x ثابتة والسرعة مش صفر.</p></div>
+        <div class="card"><h3 class="mt-2">Time is shared</h3><p class="en">The time to fall vertically is the same time used in the horizontal equation.</p><p class="ar">زمن السقوط الرأسي هو نفسه المستخدم في المعادلة الأفقية.</p></div>
+        <div class="card"><h3 class="mt-2">Range formula conditions</h3><p class="en">R = u² sin2α/g assumes launch and landing at the same height. From a height, solve the vertical equation.</p><p class="ar">R = u² sin2α/g بافتراض الإطلاق والهبوط على نفس الارتفاع. من ارتفاع، حل المعادلة الرأسية.</p></div>
+        <div class="card"><h3 class="mt-2">g is positive in magnitude</h3><p class="en">Write g = 9.81 m/s² and put the negative sign in the equation, not in both places.</p><p class="ar">اكتب g = 9.81 m/s² وحط السالب في المعادلة، مش في الاتنين.</p></div>
+        <div class="card"><h3 class="mt-2">Complementary angles</h3><p class="en">30° and 60° give the same range but different times of flight and heights.</p><p class="ar">30° و60° بيعطوا نفس المدى لكن زمن وارتفاع مختلفين.</p></div>
+      </div>
+    </section>
+    <section class="section" id="quiz">
+      <div class="section-head"><div><div class="kicker">6 · Practice</div><h2>أسئلة تفاعلية · Check yourself</h2></div></div>
+<p class="muted">اختر إجابتك ثم اضغط "تحقق".</p>
+      <div class="quiz">
+        <div class="q">
+          <div class="qhead"><div class="num">1</div><div class="qtext">In projectile motion, the horizontal acceleration is: · العجلة الأفقية في المقذوف:</div></div>
+          <div class="opts">
+            <label><input type="radio" name="q1"> a) g</label>
+            <label><input type="radio" name="q1" data-correct="true"> b) Zero</label>
+            <label><input type="radio" name="q1"> c) −g</label>
+            <label><input type="radio" name="q1"> d) u cos α</label>
+          </div>
+          <button class="reveal">تحقق · Check answer</button>
+          <div class="answer"><b>Answer: b.</b> Ignoring air resistance, there is no horizontal force, so a_x = 0.</div>
+        </div>
+        <div class="q">
+          <div class="qhead"><div class="num">2</div><div class="qtext">The time of flight for a projectile on level ground is: · زمن الطيران:</div></div>
+          <div class="opts">
+            <label><input type="radio" name="q2"> a) u sin α / g</label>
+            <label><input type="radio" name="q2" data-correct="true"> b) 2u sin α / g</label>
+            <label><input type="radio" name="q2"> c) u cos α / g</label>
+            <label><input type="radio" name="q2"> d) 2u cos α / g</label>
+          </div>
+          <button class="reveal">تحقق · Check answer</button>
+          <div class="answer"><b>Answer: b.</b> T = 2u sinα/g.</div>
+        </div>
+        <div class="q">
+          <div class="qhead"><div class="num">3</div><div class="qtext">The maximum range is obtained at a launch angle of: · أقصى مدى عند زاوية:</div></div>
+          <div class="opts">
+            <label><input type="radio" name="q3"> a) 30°</label>
+            <label><input type="radio" name="q3" data-correct="true"> b) 45°</label>
+            <label><input type="radio" name="q3"> c) 60°</label>
+            <label><input type="radio" name="q3"> d) 90°</label>
+          </div>
+          <button class="reveal">تحقق · Check answer</button>
+          <div class="answer"><b>Answer: b.</b> R = u² sin2α/g is maximum when sin2α = 1, so α = 45°.</div>
+        </div>
+        <div class="q">
+          <div class="qhead"><div class="num">4</div><div class="qtext">At the highest point of a projectile, the speed is: · السرعة عند أعلى نقطة:</div></div>
+          <div class="opts">
+            <label><input type="radio" name="q4"> a) Zero</label>
+            <label><input type="radio" name="q4"> b) Equal to u</label>
+            <label><input type="radio" name="q4" data-correct="true"> c) Equal to u cos α</label>
+            <label><input type="radio" name="q4"> d) Equal to u sin α</label>
+          </div>
+          <button class="reveal">تحقق · Check answer</button>
+          <div class="answer"><b>Answer: c.</b> Vertical velocity is zero, so only the horizontal component u cosα remains.</div>
+        </div>
+        <div class="q">
+          <div class="qhead"><div class="num">5</div><div class="qtext">The trajectory of a projectile (no air resistance) is: · مسار المقذوف:</div></div>
+          <div class="opts">
+            <label><input type="radio" name="q5"> a) A straight line</label>
+            <label><input type="radio" name="q5"> b) A circle</label>
+            <label><input type="radio" name="q5" data-correct="true"> c) A parabola</label>
+            <label><input type="radio" name="q5"> d) An ellipse</label>
+          </div>
+          <button class="reveal">تحقق · Check answer</button>
+          <div class="answer"><b>Answer: c.</b> Eliminating t from x and y gives y = x tanα − gx²/(2u²cos²α), a parabola.</div>
+        </div>
+        <div class="q">
+          <div class="qhead"><div class="num">6</div><div class="qtext">For the same speed, which pair gives equal range? · أي زاويتين تعطيان نفس المدى:</div></div>
+          <div class="opts">
+            <label><input type="radio" name="q6" data-correct="true"> a) 20° and 70°</label>
+            <label><input type="radio" name="q6"> b) 20° and 40°</label>
+            <label><input type="radio" name="q6"> c) 30° and 45°</label>
+            <label><input type="radio" name="q6"> d) 10° and 80°</label>
+          </div>
+          <button class="reveal">تحقق · Check answer</button>
+          <div class="answer"><b>Answer: a.</b> Complementary angles add to 90° and give the same range.</div>
+        </div>
+        <div class="q">
+          <div class="qhead"><div class="num">7</div><div class="qtext">Maximum height is given by: · أقصى ارتفاع:</div></div>
+          <div class="opts">
+            <label><input type="radio" name="q7" data-correct="true"> a) u² sin²α/(2g)</label>
+            <label><input type="radio" name="q7"> b) u² sin2α/g</label>
+            <label><input type="radio" name="q7"> c) u sinα/g</label>
+            <label><input type="radio" name="q7"> d) u²/(2g)</label>
+          </div>
+          <button class="reveal">تحقق · Check answer</button>
+          <div class="answer"><b>Answer: a.</b> H = u² sin²α/(2g).</div>
+        </div>
+        <div class="q">
+          <div class="qhead"><div class="num">8</div><div class="qtext">A ball is launched horizontally from a height. Its vertical initial velocity is: · في القذف الأفقي، السرعة الرأسية الابتدائية:</div></div>
+          <div class="opts">
+            <label><input type="radio" name="q8"> a) u</label>
+            <label><input type="radio" name="q8"> b) u sin α</label>
+            <label><input type="radio" name="q8" data-correct="true"> c) Zero</label>
+            <label><input type="radio" name="q8"> d) g</label>
+          </div>
+          <button class="reveal">تحقق · Check answer</button>
+          <div class="answer"><b>Answer: c.</b> Horizontal launch means the initial vertical component is zero.</div>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="summary">
+      <div class="section-head"><div><div class="kicker">7 · Summary</div><h2>قبل ما تسيب الصفحة · Before you leave</h2></div></div>
+<div class="callout tip mb-0"><div class="icon">✓</div><div><p class="en">You should be able to resolve the launch velocity, write the horizontal and vertical equations, find time of flight, maximum height, and range, and handle a horizontal launch from a height.</p><p class="ar">لازم تكون قادر تحلل سرعة القذف، تكتب المعادلات الأفقية والرأسية، تحسب زمن الطيران وأقصى ارتفاع والمدى، وتتعامل مع القذف الأفقي من ارتفاع.</p></div></div>
+    </section>
+    <div class="pager">
+      <a href="kinematics.html"><span>← Previous</span><b>Kinematics</b></a>
+      <a href="relative-motion.html" class="next"><span>Next →</span><b>Relative Motion</b></a>
+    </div>
+  </article>
+  <aside class="sidebar">
+    <div class="sidecard">
+      <h4>On this page · في الصفحة</h4>
+      <div class="mini-nav">
+        <a href="#idea"><span class="dot "></span>الفكرة ببساطة</a>        <a href="#concept"><span class="dot gold"></span>المركبات</a>        <a href="#laws"><span class="dot blue"></span>القوانين</a>        <a href="#examples"><span class="dot "></span>أمثلة محلولة</a>        <a href="#apps"><span class="dot pink"></span>التطبيقات</a>        <a href="#quiz"><span class="dot gold"></span>الأسئلة</a>
+      </div>
+    </div>
+    <div class="sidecard">
+      <h4>Quick reminders · تذكير سريع</h4>
+      <p class="muted" style="font-size:13px;margin:0">x = u cosα · t<br>y = u sinα · t − ½gt²<br>T = 2u sinα/g<br>H = u²sin²α/(2g)<br>R = u²sin2α/g</p>
+    </div>
+  </aside>
+</div>
+<div data-site-footer></div>
+<script src="../assets/site.js"></script>
+</body>
+</html>

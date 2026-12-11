@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="ar" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0f766e">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/icon-192.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<script>(function(){try{var t=localStorage.getItem("ml-theme");if(t!=="light"&&t!=="dark"){t=matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";}document.documentElement.dataset.theme=t;}catch(e){}})();</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Introduction & Units — Chemistry FinalAxis</title>
+<meta name="description" content="مقدمة الهندسة الكيميائية والوحدات: الأبعاد، التحويلات، المول، الكثافة، معدلات السريان، والتركيب.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="canonical" href="https://dsmans0021.com/FinalAxis/chemistry/intro.html">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="FinalAxis">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="Introduction & Units — Chemistry FinalAxis">
+<meta property="og:description" content="Introduction to chemical engineering and units: dimensions, conversions, mole concept, density, flow rates, and composition.">
+<meta property="og:url" content="https://dsmans0021.com/FinalAxis/chemistry/intro.html">
+<meta property="og:image" content="https://dsmans0021.com/FinalAxis/assets/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Introduction & Units — Chemistry FinalAxis">
+<meta name="twitter:description" content="Introduction to chemical engineering and units: dimensions, conversions, mole concept, density, flow rates, and composition.">
+<meta name="twitter:image" content="https://dsmans0021.com/FinalAxis/assets/og-image.jpg">
+</head>
+<body class="lang-both" data-subject="chemistry" data-page="intro">
+<a class="skip" href="#main">Skip to content</a>
+<div data-site-header></div>
+
+<header class="page-hero">
+  <div class="container">
+    <div class="crumbs"><a href="../index.html">All subjects · كل المواد</a> / <a href="index.html">Chemistry · الكيمياء</a> / Introduction & Units</div>    <div class="eyebrow">Topic 01 · Foundations</div>
+    <h1>Introduction & Units <span style="color:var(--muted);font-weight:700">· المقدمة والوحدات</span></h1>
+    <p class="lead en">Chemical engineering starts with a simple discipline: describe every stream correctly in units. This page builds that foundation before gases, balances, and reactions.</p>
+    <p class="lead ar">الهندسة الكيميائية بتبدأ بانضباط بسيط: وصف كل تيار بوحدات صح. الصفحة دي بتبني الأساس قبل الغازات والموازين والتفاعلات.</p>
+    <div class="topic-tags"><span class="badge green">SI units</span><span class="badge gold">Mole concept</span><span class="badge">Flow rates</span><span class="badge pink">Conversions</span></div>
+  </div>
+</header>
+<div class="container layout" id="main">
+  <article>
+    <section class="section" id="idea">
+      <div class="callout tip">
+        <div class="icon">1</div>
+        <div>
+          <h4>الفكرة ببساطة · The big idea</h4>
+          <p class="en">Chemical engineering applies chemistry, physics, and mathematics to turn raw materials into useful products at industrial scale. Before any reactor or separation, you must master the language of units: mass, moles, flow rate, pressure, temperature, and composition. A number without a unit is meaningless.</p>
+          <p class="ar">الهندسة الكيميائية بتطبّق الكيمياء والفيزياء والرياضيات لتحويل المواد الخام لمنتجات مفيدة على مقياس صناعي. قبل أي مفاعل أو فصل، لازم تتقن لغة الوحدات: الكتلة، المولات، معدل السريان، الضغط، الحرارة، والتركيب. رقم بدون وحدة مالوش معنى.</p>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="scope">
+      <div class="section-head"><div><div class="kicker">1 · Scope</div><h2>الهندسة الكيميائية · What chemical engineers do</h2></div></div>
+      <div class="grid two">
+        <div class="card"><span class="badge green">flow sheet</span><h3 class="mt-2">Process · العملية</h3><p class="en">A process is a sequence of units that converts feed into product. It is drawn as a block flow diagram (BFD) or process flow diagram (PFD).</p><p class="ar">العملية سلسلة وحدات بتحول التغذية لمنتج. بترسم كمخطط صناديق (BFD) أو مخطط سريان عملية (PFD).</p></div>
+        <div class="card"><span class="badge gold">physical</span><h3 class="mt-2">Unit operations · عمليات الوحدات</h3><p class="en">Physical steps such as distillation, filtration, drying, evaporation, extraction, and heat exchange.</p><p class="ar">خطوات فيزيائية زي التقطير، الترشيح، التجفيف، التبخير، الاستخلاص، وتبادل الحرارة.</p></div>
+        <div class="card"><span class="badge pink">reaction</span><h3 class="mt-2">Unit processes · العمليات الكيميائية</h3><p class="en">Chemical steps where reactions occur: oxidation, hydrogenation, polymerisation, cracking, and fermentation.</p><p class="ar">خطوات كيميائية بتحصل فيها تفاعلات: أكسدة، هدرجة، بلمرة، تكسير، وتخمر.</p></div>
+        <div class="card"><span class="badge ">lab → plant</span><h3 class="mt-2">Scale-up · التوسيع</h3><p class="en">Laboratory results must be scaled safely to industrial capacity while controlling heat, pressure, safety, and cost.</p><p class="ar">نتائج المعمل لازم تتوسع بأمان لسعة صناعية مع التحكم في الحرارة والضغط والسلامة والتكلفة.</p></div>
+      </div>
+    </section>
+    <section class="section" id="units">
+      <div class="section-head"><div><div class="kicker">2 · Units</div><h2>الوحدات والأبعاد · Units and dimensions</h2></div></div>
+      <div class="table-wrap">
+        <table><thead><tr><th>Quantity · الكمية</th><th>SI unit · الوحدة</th><th>Symbol</th><th>Dimension</th></tr></thead><tbody><tr><td>Length · الطول</td><td>metre · متر</td><td>m</td><td>L</td></tr><tr><td>Mass · الكتلة</td><td>kilogram · كيلوجرام</td><td>kg</td><td>M</td></tr><tr><td>Time · الزمن</td><td>second · ثانية</td><td>s</td><td>T</td></tr><tr><td>Temperature · الحرارة</td><td>kelvin · كلفن</td><td>K</td><td>Θ</td></tr><tr><td>Amount · كمية المادة</td><td>mole · مول</td><td>mol</td><td>N</td></tr><tr><td>Current · التيار</td><td>ampere · أمبير</td><td>A</td><td>I</td></tr><tr><td>Pressure · الضغط</td><td>pascal · باسكال</td><td>Pa = N/m²</td><td>ML⁻¹T⁻²</td></tr><tr><td>Energy · الطاقة</td><td>joule · جول</td><td>J = N·m</td><td>ML²T⁻²</td></tr><tr><td>Power · القدرة</td><td>watt · وات</td><td>W = J/s</td><td>ML²T⁻³</td></tr></tbody></table>
+      </div>
+      <div class="callout tip mt-2">
+        <div class="icon">↔</div>
+        <div><h4>Conversion factors · عوامل التحويل</h4><p class="en">1 kg = 1000 g · 1 m³ = 1000 L · 1 atm = 101.325 kPa = 760 mmHg · 1 bar = 10⁵ Pa · 1 cal = 4.184 J · 1 kWh = 3.6 MJ · 1 lb = 0.4536 kg · 1 ft = 0.3048 m.</p><p class="ar">1 كجم = 1000 جم · 1 م³ = 1000 لتر · 1 ضغط جوي = 101.325 كيلوباسكال = 760 مم زئبق · 1 بار = 10⁵ باسكال · 1 كالوري = 4.184 جول · 1 كيلووات ساعة = 3.6 ميجاجول · 1 باوند = 0.4536 كجم · 1 قدم = 0.3048 م.</p></div>
+      </div>
+    </section>
+    <section class="section" id="laws">
+      <div class="section-head"><div><div class="kicker">3 · Core relations</div><h2>العلاقات الأساسية · Core relations</h2></div></div>
+      <div class="formula-grid">
+        <div class="formula"><div class="flabel">Mass and moles</div><div class="fbody">n = m / M</div><div class="fnote">n mol, m g, M g/mol</div></div>
+        <div class="formula"><div class="flabel">Density</div><div class="fbody">ρ = m / V</div><div class="fnote">kg/m³</div></div>
+        <div class="formula"><div class="flabel">Specific gravity</div><div class="fbody">SG = ρ / ρ_water</div><div class="fnote">Dimensionless</div></div>
+        <div class="formula"><div class="flabel">Mass flow rate</div><div class="fbody">ṁ = ρ Q = ρ A v</div><div class="fnote">kg/s</div></div>
+        <div class="formula"><div class="flabel">Molar flow rate</div><div class="fbody">ṅ = ṁ / M</div><div class="fnote">mol/s</div></div>
+        <div class="formula"><div class="flabel">Mass fraction</div><div class="fbody">w_i = m_i / m_total</div><div class="fnote">Σw_i = 1</div></div>
+        <div class="formula"><div class="flabel">Mole fraction</div><div class="fbody">x_i = n_i / n_total</div><div class="fnote">Σx_i = 1</div></div>
+        <div class="formula"><div class="flabel">Average molar mass</div><div class="fbody">M_avg = Σ x_i M_i</div><div class="fnote">g/mol</div></div>
+        <div class="formula"><div class="flabel">Mass % to mole %</div><div class="fbody">x_i = (w_i/M_i) / Σ(w_j/M_j)</div><div class="fnote">Convert basis carefully</div></div>
+        <div class="formula"><div class="flabel">Pressure</div><div class="fbody">P = F / A</div><div class="fnote">1 Pa = 1 N/m²</div></div>
+        <div class="formula"><div class="flabel">Temperature</div><div class="fbody">T(K) = T(°C) + 273.15</div><div class="fnote">Absolute temperature</div></div>
+      </div>
+    </section>
+    <section class="section" id="examples">
+      <div class="section-head"><div><div class="kicker">4 · Solved examples</div><h2>أمثلة محلولة · Worked examples</h2></div></div>
+      <div class="example">
+        <div class="tag">Worked example · مثال محلول</div>
+        <h4>Convert a density</h4>
+        <div class="work"><span class="step">ρ = 2.7 g/cm³</span><span class="step">1 g/cm³ = 1000 kg/m³</span><span class="step">ρ = 2.7 × 1000 = 2700 kg/m³</span></div>
+        <p class="en mt-1">A quick check: g/cm³ × 1000 = kg/m³.</p><p class="ar mt-1">تحقق سريع: g/cm³ × 1000 = kg/m³.</p>
+      </div>
+      <div class="example">
+        <div class="tag">Worked example · مثال محلول</div>
+        <h4>Mass flow to molar flow</h4>
+        <div class="work"><span class="step">Water flow ṁ = 100 kg/h, M = 18 g/mol = 0.018 kg/mol</span><span class="step">ṅ = ṁ/M = 100/0.018 = 5556 mol/h</span><span class="step">ṅ = 5556/3600 = 1.54 mol/s</span></div>
+        <p class="en mt-1">Always match the time unit: per hour versus per second.</p><p class="ar mt-1">لازم توحّد وحدة الزمن: لكل ساعة أو لكل ثانية.</p>
+      </div>
+      <div class="example">
+        <div class="tag">Worked example · مثال محلول</div>
+        <h4>Convert mass % to mole %</h4>
+        <div class="work"><span class="step">A mixture is 40% A (M = 40) and 60% B (M = 60) by mass.</span><span class="step">Take 100 g: n_A = 40/40 = 1 mol, n_B = 60/60 = 1 mol.</span><span class="step">x_A = 1/(1+1) = 0.50, x_B = 0.50.</span><span class="step">So 40 mass% is 50 mole%.</span></div>
+        <p class="en mt-1">Never use mass fractions directly in gas-law calculations; convert to moles first.</p><p class="ar mt-1">متستخدمش الكسر الكتلي مباشرة في قوانين الغاز؛ حوّل للمولات الأول.</p>
+      </div>
+    </section>
+    <section class="section" id="traps">
+      <div class="section-head"><div><div class="kicker">5 · Exam traps</div><h2>أخطاء شائعة · Common mistakes</h2></div></div>
+      <div class="grid two">
+        <div class="card"><h3 class="mt-2">Number without unit</h3><p class="en">Every answer must carry a unit. State the basis (kg, mol, hour) before calculating.</p><p class="ar">كل إجابة لازم يكون معاها وحدة. اكتب الأساس (كجم، مول، ساعة) قبل الحساب.</p></div>
+        <div class="card"><h3 class="mt-2">Mass% vs mole%</h3><p class="en">They are not interchangeable. Convert using molar masses before using gas laws or mole balances.</p><p class="ar">مش بديلين لبعض. حوّل باستخدام الكتل المولية قبل قوانين الغاز أو موازين المولات.</p></div>
+        <div class="card"><h3 class="mt-2">Gauge vs absolute</h3><p class="en">Gas laws use absolute pressure. Absolute = gauge + atmospheric.</p><p class="ar">قوانين الغاز بتستخدم الضغط المطلق. المطلق = المقاس + الضغط الجوي.</p></div>
+        <div class="card"><h3 class="mt-2">Temperature in °C</h3><p class="en">Gas-law calculations require kelvin, not Celsius.</p><p class="ar">حسابات الغاز لازم بالكلفن مش بالدرجة المئوية.</p></div>
+      </div>
+    </section>
+    <section class="section" id="quiz">
+      <div class="section-head"><div><div class="kicker">6 · Practice</div><h2>أسئلة تفاعلية · Check yourself</h2></div></div>
+<p class="muted">اختر إجابتك ثم اضغط "تحقق".</p>
+      <div class="quiz">
+        <div class="q">
+          <div class="qhead"><div class="num">1</div><div class="qtext">The SI base unit of amount of substance is: · وحدة كمية المادة:</div></div>
+          <div class="opts">
+            <label><input type="radio" name="q1"> a) gram</label>
+            <label><input type="radio" name="q1" data-correct="true"> b) mole</label>
+            <label><input type="radio" name="q1"> c) kilogram</label>
+            <label><input type="radio" name="q1"> d) litre</label>
+          </div>
+          <button class="reveal">تحقق · Check answer</button>
+          <div class="answer"><b>Answer: b.</b> The mole is the SI base unit for amount of substance.</div>
+        </div>
+        <div class="q">
+          <div class="qhead"><div class="num">2</div><div class="qtext">1 g/cm³ equals: · 1 جم/سم³ تساوي:</div></div>
+          <div class="opts">
+            <label><input type="radio" name="q2"> a) 100 kg/m³</label>
+            <label><input type="radio" name="q2" data-correct="true"> b) 1000 kg/m³</label>
+            <label><input type="radio" name="q2"> c) 0.001 kg/m³</label>
+            <label><input type="radio" name="q2"> d) 10 000 kg/m³</label>
+          </div>
+          <button class="reveal">تحقق · Check answer</button>
+          <div class="answer"><b>Answer: b.</b> 1 g/cm³ = 1000 kg/m³.</div>
+        </div>
+        <div class="q">
+          <div class="qhead"><div class="num">3</div><div class="qtext">The number of moles in 36 g of water (M = 18 g/mol) is: · عدد مولات 36 جم ماء:</div></div>
+          <div class="opts">
+            <label><input type="radio" name="q3"> a) 0.5</label>
+            <label><input type="radio" name="q3"> b) 1</label>
+            <label><input type="radio" name="q3" data-correct="true"> c) 2</label>
+            <label><input type="radio" name="q3"> d) 18</label>
+          </div>
+          <button class="reveal">تحقق · Check answer</button>
+          <div class="answer"><b>Answer: c.</b> n = m/M = 36/18 = 2 mol.</div>
+        </div>
+        <div class="q">
+          <div class="qhead"><div class="num">4</div><div class="qtext">Absolute pressure equals: · الضغط المطلق يساوي:</div></div>
+          <div class="opts">
+            <label><input type="radio" name="q4"> a) Gauge pressure only</label>
+            <label><input type="radio" name="q4" data-correct="true"> b) Gauge + atmospheric</label>
+            <label><input type="radio" name="q4"> c) Atmospheric − gauge</label>
+            <label><input type="radio" name="q4"> d) Gauge − atmospheric</label>
+          </div>
+          <button class="reveal">تحقق · Check answer</button>
+          <div class="answer"><b>Answer: b.</b> P_abs = P_gauge + P_atm.</div>
+        </div>
+        <div class="q">
+          <div class="qhead"><div class="num">5</div><div class="qtext">Which is a unit operation, not a unit process? · أي مما يلي عملية وحدة فيزيائية؟</div></div>
+          <div class="opts">
+            <label><input type="radio" name="q5" data-correct="true"> a) Distillation</label>
+            <label><input type="radio" name="q5"> b) Oxidation</label>
+            <label><input type="radio" name="q5"> c) Hydrogenation</label>
+            <label><input type="radio" name="q5"> d) Polymerisation</label>
+          </div>
+          <button class="reveal">تحقق · Check answer</button>
+          <div class="answer"><b>Answer: a.</b> Distillation is a physical separation; the others are chemical reactions.</div>
+        </div>
+        <div class="q">
+          <div class="qhead"><div class="num">6</div><div class="qtext">A mass fraction of 0.20 means: · الكسر الكتلي 0.20 يعني:</div></div>
+          <div class="opts">
+            <label><input type="radio" name="q6" data-correct="true"> a) 20% by mass</label>
+            <label><input type="radio" name="q6"> b) 20% by moles</label>
+            <label><input type="radio" name="q6"> c) 20 g total</label>
+            <label><input type="radio" name="q6"> d) 2% by mass</label>
+          </div>
+          <button class="reveal">تحقق · Check answer</button>
+          <div class="answer"><b>Answer: a.</b> Mass fraction 0.20 = 20 mass%.</div>
+        </div>
+        <div class="q">
+          <div class="qhead"><div class="num">7</div><div class="qtext">The dimension of pressure is: · أبعاد الضغط:</div></div>
+          <div class="opts">
+            <label><input type="radio" name="q7"> a) MLT⁻²</label>
+            <label><input type="radio" name="q7" data-correct="true"> b) ML⁻¹T⁻²</label>
+            <label><input type="radio" name="q7"> c) ML²T⁻²</label>
+            <label><input type="radio" name="q7"> d) ML⁻³</label>
+          </div>
+          <button class="reveal">تحقق · Check answer</button>
+          <div class="answer"><b>Answer: b.</b> P = F/A = MLT⁻²/L² = ML⁻¹T⁻².</div>
+        </div>
+        <div class="q">
+          <div class="qhead"><div class="num">8</div><div class="qtext">100 kg/h of water is about how many mol/s? · 100 كجم/ساعة ماء ≈ كم مول/ثانية:</div></div>
+          <div class="opts">
+            <label><input type="radio" name="q8"> a) 0.15</label>
+            <label><input type="radio" name="q8" data-correct="true"> b) 1.54</label>
+            <label><input type="radio" name="q8"> c) 15.4</label>
+            <label><input type="radio" name="q8"> d) 154</label>
+          </div>
+          <button class="reveal">تحقق · Check answer</button>
+          <div class="answer"><b>Answer: b.</b> 100/0.018 = 5556 mol/h = 1.54 mol/s.</div>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="summary">
+      <div class="section-head"><div><div class="kicker">7 · Summary</div><h2>قبل ما تسيب الصفحة · Before you leave</h2></div></div>
+<div class="callout tip mb-0"><div class="icon">✓</div><div><p class="en">You should be able to convert units, move between mass and moles, convert mass% to mole%, use absolute pressure and kelvin, and describe unit operations versus unit processes.</p><p class="ar">لازم تكون قادر تحوّل وحدات، تنتقل بين الكتلة والمولات، تحوّل كتلي لمولي، تستخدم الضغط المطلق والكلفن، وتفرق بين عمليات الوحدات والعمليات الكيميائية.</p></div></div>
+    </section>
+    <div class="pager">
+      <a href="index.html"><span>← Previous</span><b>Overview</b></a>
+      <a href="gases.html" class="next"><span>Next →</span><b>Gases</b></a>
+    </div>
+  </article>
+  <aside class="sidebar">
+    <div class="sidecard">
+      <h4>On this page · في الصفحة</h4>
+      <div class="mini-nav">
+        <a href="#idea"><span class="dot "></span>الفكرة ببساطة</a>        <a href="#scope"><span class="dot gold"></span>المجال</a>        <a href="#units"><span class="dot blue"></span>الوحدات</a>        <a href="#laws"><span class="dot "></span>العلاقات</a>        <a href="#examples"><span class="dot pink"></span>أمثلة محلولة</a>        <a href="#quiz"><span class="dot gold"></span>الأسئلة</a>
+      </div>
+    </div>
+    <div class="sidecard">
+      <h4>Quick reminders · تذكير سريع</h4>
+      <p class="muted" style="font-size:13px;margin:0">n = m/M<br>ρ = m/V<br>ṁ = ρQ<br>ṅ = ṁ/M<br>T(K) = T(°C) + 273.15</p>
+    </div>
+  </aside>
+</div>
+<div data-site-footer></div>
+<script src="../assets/site.js"></script>
+</body>
+</html>

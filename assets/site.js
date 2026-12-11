@@ -47,6 +47,7 @@
       category: "sciences",
       pages: [
         { file: "index.html", en: "Overview", ar: "نظرة عامة", id: "home" },
+        { file: "intro.html", en: "Intro & Units", ar: "المقدمة والوحدات", id: "intro", topic: true },
         { file: "gases.html", en: "Gases", ar: "الغازات", id: "gases", topic: true },
         { file: "material-balance.html", en: "Material Balance", ar: "الموازنة المادية", id: "balance", topic: true },
         { file: "solutions.html", en: "Solutions", ar: "المحاليل", id: "solutions", topic: true },
@@ -101,6 +102,11 @@
         { file: "centroids.html", en: "Centroids & Centers", ar: "مراكز الثقل", id: "centroids", topic: true },
         { file: "moment-of-inertia.html", en: "Moment of Inertia", ar: "عزم القصور الذاتي", id: "inertia", topic: true },
         { file: "structures.html", en: "Trusses & Structures", ar: "الهياكل والفرمالات", id: "structures", topic: true },
+        { file: "kinematics.html", en: "Kinematics", ar: "الكينماتيكا", id: "kinematics", topic: true },
+        { file: "projectiles.html", en: "Projectiles", ar: "المقذوفات", id: "projectiles", topic: true },
+        { file: "relative-motion.html", en: "Relative Motion", ar: "الحركة النسبية", id: "relative", topic: true },
+        { file: "impulse-momentum.html", en: "Impulse & Momentum", ar: "الدفع وكمية الحركة", id: "impulse", topic: true },
+        { file: "work-energy.html", en: "Work & Energy", ar: "الشغل والطاقة", id: "energy", topic: true },
         { file: "formulas.html", en: "Formula Vault", ar: "بنك القوانين", id: "formulas" },
         { file: "final-exam.html", en: "Final Exam 1", ar: "نموذج 1", id: "exam" },
         { file: "final-exam-2.html", en: "Final Exam 2", ar: "نموذج 2", id: "exam2" },
@@ -112,7 +118,7 @@
   const CATEGORIES = {
     sciences: { en: "Sciences", ar: "العلوم", desc: "Physics and chemistry — the core science subjects." },
     math: { en: "Mathematics", ar: "الرياضيات", desc: "Algebra, complex numbers, equations, numerical methods and Gauss." },
-    engineering: { en: "Engineering", ar: "الهندسة", desc: "Statics — vectors, forces, moments, equilibrium and friction." }
+    engineering: { en: "Engineering", ar: "الهندسة", desc: "Statics and dynamics — vectors, forces, moments, equilibrium, friction, trusses, motion and energy." }
   };
 
   const current = (location.pathname.split("/").pop() || "index.html").toLowerCase();
@@ -713,11 +719,9 @@
     const body=panel.querySelector('#sansBody'); const input=panel.querySelector('#sansInput');
     const add=(html,who='bot')=>{const d=document.createElement('div'); d.className='sans-msg '+who; d.innerHTML=html; body.appendChild(d); body.scrollTop=body.scrollHeight; return d;};
     add('أهلاً! أنا <b>Sans</b> 👋 مساعدك الذكي داخل FinalAxis. أقدر أدورلك على قوانين، مواضيع، امتحانات، وأقولك تذاكر إيه بعد كده. اكتب سؤالك أو اختار اقتراح.');
-    const quicks=['إيه اللي تقدر تعمله؟','بنك القوانين','أذاكر إيه دلوقتي؟','تقدمي','بياناتي الشخصية'];
+    const quicks=['إيه اللي تقدر تعمله؟','بنك القوانين','أذاكر إيه دلوقتي؟','تقدمي','الخصوصية'];
     const qwrap=panel.querySelector('#sansQuick');
     let index=null;
-    let personalData=null;
-    let personalLoading=false;
     async function ensureIndex(){ if(index) return index; try{ const r=await fetch(isHome?'assets/search-index.json':'../assets/search-index.json'); index=await r.json(); }catch(e){ index=[]; } return index; }
     function norm(t){return (t||'').toLowerCase().replace(/[\u064B-\u065F\u0670]/g,'').replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/[^\p{L}\p{N}]+/gu,' ').trim();}
     function detectSubj(nq){
@@ -730,139 +734,8 @@
     function link(u){ return isHome?u:'../'+u; }
     function progressRows(){ return Object.values(SUBJECTS).map(s=>{const topics=topicPages(s); const done=getDone(s.id).filter(x=>topics.some(p=>p.file===x)); const pct=topics.length?Math.round(done.length/topics.length*100):0; return {s,topics,done,pct};}); }
 
-    function detectDevice(){
-      const ua=navigator.userAgent||'';
-      if(/tablet|ipad|playbook|silk/i.test(ua) || (navigator.maxTouchPoints>1 && /Macintosh/i.test(ua))) return 'Tablet';
-      if(/Mobile|Android|iPhone|iPod|IEMobile|BlackBerry/i.test(ua)) return 'Mobile';
-      return 'Desktop';
-    }
-    function detectOS(){
-      const ua=navigator.userAgent||''; const p=navigator.platform||'';
-      if(/Android/i.test(ua)) return 'Android';
-      if(/iPhone|iPad|iPod/i.test(ua)) return 'iOS';
-      if(/Win/i.test(p)||/Windows/i.test(ua)) return 'Windows';
-      if(/Mac/i.test(p)||/Macintosh/i.test(ua)) return 'macOS';
-      if(/Linux/i.test(p)||/Linux/i.test(ua)) return 'Linux';
-      return 'Unknown OS';
-    }
-    function detectBrowser(){
-      const ua=navigator.userAgent||'';
-      if(/Edg\//.test(ua)) return 'Microsoft Edge';
-      if(/OPR\//.test(ua)||/Opera/.test(ua)) return 'Opera';
-      if(/Chrome\//.test(ua) && !/Edg\//.test(ua)) return 'Chrome';
-      if(/Firefox\//.test(ua)) return 'Firefox';
-      if(/Safari\//.test(ua) && !/Chrome\//.test(ua)) return 'Safari';
-      return 'Unknown Browser';
-    }
-    async function getPersonalData(){
-      if(personalData) return personalData;
-      const conn=navigator.connection||navigator.mozConnection||navigator.webkitConnection;
-      const d={
-        ip:'جاري الكشف...', place:'جاري الكشف...', isp:'جاري الكشف...',
-        device:detectDevice(), os:detectOS(), browser:detectBrowser(),
-        ua:(navigator.userAgent||'').slice(0,120),
-        screen:`${screen.width} × ${screen.height}`,
-        viewport:`${window.innerWidth} × ${window.innerHeight}`,
-        dpr:String(window.devicePixelRatio||1),
-        lang:navigator.language||'unknown',
-        langs:(navigator.languages||[navigator.language||'unknown']).join(', '),
-        platform:navigator.platform||'unknown',
-        cores:navigator.hardwareConcurrency?`${navigator.hardwareConcurrency} cores`:'unknown',
-        memory:navigator.deviceMemory?`${navigator.deviceMemory} GB`:'غير متاح',
-        touch:navigator.maxTouchPoints>0?`نعم (${navigator.maxTouchPoints} نقاط)`:'لا',
-        cookies:navigator.cookieEnabled?'مفعّلة':'مقفولة',
-        dnt:(navigator.doNotTrack==='1'||window.doNotTrack==='1')?'مفعّل':'غير مفعّل',
-        online:navigator.onLine===false?'أوفلاين':'أونلاين',
-        webdriver:navigator.webdriver?'محتمل 🤖':'لا يظهر',
-        theme:window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'Dark':'Light',
-        motion:window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches?'Reduced':'Full',
-        tz:Intl.DateTimeFormat().resolvedOptions().timeZone||'unknown',
-        localTime:new Date().toLocaleString(),
-        referrer:document.referrer?document.referrer.slice(0,80):'مباشر / بدون referrer',
-        page:location.pathname||'/',
-        connection:conn?`${conn.effectiveType||'unknown'}${typeof conn.downlink==='number'?' · ~'+conn.downlink+' Mbps':''}${conn.saveData?' · Data Saver':''}`:'غير متاح',
-        battery:'جاري الكشف...', storage:'جاري الكشف...',
-        gpu:'جاري الكشف...',
-        phone:'المتصفح مش بيسمحلي أشوفه... لسه.',
-        colorDepth:`${screen.colorDepth}-bit`,
-        pixelDepth:`${screen.pixelDepth}-bit`,
-        historyLen:String(history.length||0),
-        vendor:navigator.vendor||'unknown',
-        pdf:navigator.pdfViewerEnabled?'مفعّل':'غير متاح/مقفول',
-        perms:'جاري الكشف...',
-        media:'جاري الكشف...'
-      };
-      try{
-        const canvas=document.createElement('canvas');
-        const gl=canvas.getContext('webgl')||canvas.getContext('experimental-webgl');
-        if(gl){ const dbg=gl.getExtension('WEBGL_debug_renderer_info'); d.gpu=dbg?gl.getParameter(dbg.UNMASKED_RENDERER_WEBGL):gl.getParameter(gl.RENDERER)||'unknown'; }
-        else d.gpu='غير متاح';
-      }catch(e){ d.gpu='غير متاح'; }
-      if(navigator.getBattery){ try{ const b=await navigator.getBattery(); d.battery=`${Math.round((b.level||0)*100)}% ${b.charging?'(بيشحن ⚡)':'(على البطارية)'}`; }catch(e){ d.battery='غير متاح'; } } else d.battery='غير متاح';
-      if(navigator.storage&&navigator.storage.estimate){ try{ const e=await navigator.storage.estimate(); d.storage=e.quota?(e.quota/(1024**3)).toFixed(2)+' GB متاحة تقريبًا':'غير متاح'; }catch(e){ d.storage='غير متاح'; } } else d.storage='غير متاح';
-      try{
-        if(navigator.permissions && navigator.permissions.query){
-          const names=['geolocation','notifications','camera','microphone','clipboard-read'];
-          const results=await Promise.all(names.map(async n=>{ try{ const s=await navigator.permissions.query({name:n}); return `${n}: ${s.state}`; }catch(_){ return null; } }));
-          d.perms=results.filter(Boolean).join(' · ')||'غير متاح';
-        } else d.perms='غير متاح';
-      }catch(e){ d.perms='غير متاح'; }
-      try{
-        if(navigator.mediaDevices && navigator.mediaDevices.enumerateDevices){
-          const devs=await navigator.mediaDevices.enumerateDevices();
-          const counts={}; devs.forEach(x=>{counts[x.kind]=(counts[x.kind]||0)+1;});
-          d.media=Object.keys(counts).length?Object.entries(counts).map(([k,v])=>`${k}:${v}`).join(' · '):'0';
-        } else d.media='غير متاح';
-      }catch(e){ d.media='غير متاح'; }
-      try{
-        const r=await fetch('https://ipwho.is/',{cache:'no-store'});
-        const j=await r.json();
-        if(j && j.success!==false){
-          d.ip=j.ip||d.ip; d.place=[j.city,j.region,j.country].filter(Boolean).join(', ')||d.place; d.isp=(j.connection&&j.connection.isp)||d.isp; d.tz=(j.timezone&&j.timezone.id)||d.tz;
-        } else throw 0;
-      }catch(e){
-        try{ const r2=await fetch('https://api.ipify.org?format=json',{cache:'no-store'}); const j2=await r2.json(); d.ip=j2.ip||'مخفي'; }catch(_){ d.ip='مخفي (محاولة حلوة)'; }
-        if(d.place==='جاري الكشف...') d.place='غير معروف';
-        if(d.isp==='جاري الكشف...') d.isp='غير معروف';
-      }
-      personalData=d; return d;
-    }
-
-    async function showPersonalData(){
-      if(personalLoading) return;
-      personalLoading=true;
-      const msg=add('<span class="creepy">بستجمع بياناتك... استنى ثانية 👁️</span>');
-      try{
-        const d=await getPersonalData();
-        msg.innerHTML = `<div class="creepy" style="font-size:14px;margin-bottom:8px">👁️ أنا شايفك... وعارف عنك حاجات كتير</div>
-        <div style="display:grid;gap:4px;font-size:12.5px">
-        <div><b>🌐 IP:</b> ${d.ip}</div>
-        <div><b>📍 الموقع التقريبي:</b> ${d.place}</div>
-        <div><b>🏢 مزود الخدمة:</b> ${d.isp}</div>
-        <div><b>🕒 الوقت/المنطقة:</b> ${d.localTime} — ${d.tz}</div>
-        <div><b>📱 الجهاز:</b> ${d.device} / ${d.os} / ${d.browser}</div>
-        <div><b>🧠 المعالج/الرام:</b> ${d.cores} / ${d.memory}</div>
-        <div><b>🎮 GPU:</b> ${d.gpu}</div>
-        <div><b>🖥️ الشاشة:</b> ${d.screen} · DPR ${d.dpr} · ${d.colorDepth}</div>
-        <div><b>🪟 النافذة:</b> ${d.viewport}</div>
-        <div><b>🔋 البطارية:</b> ${d.battery}</div>
-        <div><b>💾 التخزين المتاح:</b> ${d.storage}</div>
-        <div><b>📶 الاتصال:</b> ${d.connection} · ${d.online}</div>
-        <div><b>🗣️ اللغة:</b> ${d.langs}</div>
-        <div><b>👆 لمس:</b> ${d.touch} · كوكيز: ${d.cookies} · DNT: ${d.dnt}</div>
-        <div><b>🌗 الثيم/الحركة:</b> ${d.theme} / ${d.motion}</div>
-        <div><b>🤖 WebDriver:</b> ${d.webdriver}</div>
-        <div><b>🔐 الأذونات:</b> <span style="color:var(--muted)">${d.perms}</span></div>
-        <div><b>🎙️ أجهزة الميديا:</b> <span style="color:var(--muted)">${d.media}</span></div>
-        <div><b>📜 تاريخ الجلسة:</b> ${d.historyLen} صفحة · PDF Viewer: ${d.pdf}</div>
-        <div><b>🏷️ Vendor/Platform:</b> ${d.vendor} / ${d.platform}</div>
-        <div><b>🔗 جاي من:</b> ${d.referrer}</div>
-        <div><b>🧾 User Agent:</b> <span style="color:var(--muted);font-size:11px">${d.ua}</span></div>
-        </div>`;
-      }catch(e){
-        msg.innerHTML='<span class="creepy">حصل خطأ وأنا بجمع البيانات... يمكن أنت محظوظ المرة دي.</span>';
-      }
-      personalLoading=false;
+    function aboutAssistant(){
+      add(`<b>أنا Sans Helper — مساعد المذاكرة.</b><br>• 🔎 بدورلك على أي موضوع أو قانون أو صفحة داخل FinalAxis<br>• ∑ بفتح بنك القوانين لأي مادة<br>• 📝 بفتح نماذج الامتحانات (1/2/3)<br>• 📊 بعرض تقدمك المحفوظ على جهازك<br>• 🎯 باقترح عليك تذاكر إيه بعد كده<br>• 🎲 بفتح سؤال عشوائي من الصفحة الحالية<br><br><span style="color:var(--muted)">كل حاجة بشتغل بيها محلية: مفيش حساب، مفيش تتبع، ومفيش أي بيانات شخصية بتتبعت لأي سيرفر.</span>`);
     }
 
     async function handle(q){
@@ -870,12 +743,13 @@
       const nq=norm(q);
       if(!nq){add('اكتب سؤالك وأنا أدورلك.'); return;}
 
-      if(nq.includes('بياناتي')||nq.includes('بيانات الشخصيه')||nq.includes('الخاصه')||nq.includes('شخصيه')||nq.includes('personal data')||nq.includes('my data')||nq.includes('هويتي')){
-        await showPersonalData(); return;
+      if(nq.includes('بياناتي')||nq.includes('بيانات')||nq.includes('خصوصيه')||nq.includes('privacy')||nq.includes('personal data')||nq.includes('my data')||nq.includes('تتبع')||nq.includes('tracking')){
+        add(`<b>الخصوصية أولاً · Privacy first</b><br>FinalAxis مفيش فيه حسابات ولا تتبع ولا إعلانات. تقدمك ومفضلتك محفوظين في <code>localStorage</code> على جهازك بس، مش بيتبعتوا لأي مكان. المساعد Sans بيشتغل محليًا على نفس الجهاز، ومش بيجمع IP أو موقع أو جهاز أو أي بيانات شخصية.`);
+        return;
       }
 
       if(nq.includes('تقدر تعمل')||nq.includes('قدرات')||nq.includes('help')||nq.includes('ازاي تستخدم')){
-        add(`<b>أقدر أساعدك في:</b><br>• 🔎 البحث عن أي موضوع/قانون/صفحة<br>• ∑ فتح بنك القوانين لمادة معينة<br>• 📝 فتح نماذج الامتحانات (1/2/3)<br>• 📊 عرض تقدمك في المواد<br>• 🎯 اقتراح "أذاكر إيه دلوقتي؟" بناءً على تقدمك<br>• 🎲 فتح سؤال عشوائي من الصفحة الحالية<br>• 🧭 الوصول السريع لمادة أو موضوع بالاسم<br><br><span style="color:var(--muted)">اكتب مثلاً: "قوانين الميكانيكا" أو "امتحان الفيزياء نموذج 2" أو "بياناتي الشخصية"</span>`);
+        aboutAssistant();
         return;
       }
 

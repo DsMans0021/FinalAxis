@@ -11,7 +11,7 @@
 <script>(function(){try{var t=localStorage.getItem("ml-theme");if(t!=="light"&&t!=="dark"){t=matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";}document.documentElement.dataset.theme=t;}catch(e){}})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Mechanics Formula Vault · بنك قوانين الميكانيكا</title>
-<meta name="description" content="كل قوانين الاستاتيكا للفاينال: المتجهات، القوى، العزوم، الاتزان، المفتاح، والاحتكاك.">
+<meta name="description" content="كل قوانين الميكانيكا للفاينال: المتجهات، القوى، العزوم، الاتزان، المفتاح، الاحتكاك، مراكز الثقل، عزم القصور، الهياكل، الكينماتيكا، المقذوفات، الحركة النسبية، الدفع وكمية الحركة، والشغل والطاقة.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/style.css">
@@ -22,7 +22,7 @@
 <meta property="og:locale" content="ar_AR">
 <meta property="og:locale:alternate" content="en_US">
 <meta property="og:title" content="Mechanics Formula Vault · بنك قوانين الميكانيكا">
-<meta property="og:description" content="كل قوانين الاستاتيكا للفاينال: المتجهات، القوى، العزوم، الاتزان، المفتاح، والاحتكاك.">
+<meta property="og:description" content="كل قوانين الميكانيكا للفاينال: المتجهات، القوى، العزوم، الاتزان، المفتاح، الاحتكاك، مراكز الثقل، عزم القصور، الهياكل، الكينماتيكا، المقذوفات، الحركة النسبية، الدفع وكمية الحركة، والشغل والطاقة.">
 <meta property="og:url" content="https://dsmans0021.com/FinalAxis/mechanics/formulas.html">
 <meta property="og:image" content="https://dsmans0021.com/FinalAxis/assets/og-image.jpg">
 <meta property="og:image:width" content="1200">
@@ -31,7 +31,7 @@
 <meta property="og:image:alt" content="FinalAxis — منصة مراجعة الفاينال الشاملة 2027">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Mechanics Formula Vault · بنك قوانين الميكانيكا">
-<meta name="twitter:description" content="كل قوانين الاستاتيكا للفاينال: المتجهات، القوى، العزوم، الاتزان، المفتاح، والاحتكاك.">
+<meta name="twitter:description" content="كل قوانين الميكانيكا للفاينال: المتجهات، القوى، العزوم، الاتزان، المفتاح، الاحتكاك، مراكز الثقل، عزم القصور، الهياكل، الكينماتيكا، المقذوفات، الحركة النسبية، الدفع وكمية الحركة، والشغل والطاقة.">
 <meta name="twitter:image" content="https://dsmans0021.com/FinalAxis/assets/og-image.jpg">
 <meta name="twitter:image:alt" content="FinalAxis — منصة مراجعة الفاينال الشاملة 2027">
 </head>
@@ -44,11 +44,11 @@
     <div class="crumbs"><a href="../index.html">All subjects</a> / <a href="index.html">Mechanics</a> / Formula Vault</div>
     <div class="eyebrow">Reference · مرجع سريع</div>
     <h1>Mechanics Formula Vault <span style="color:var(--muted);font-weight:700">· بنك القوانين</span></h1>
-    <p class="lead en">Every formula for statics: vectors, forces, moments, equilibrium, the wrench, and friction — with the conditions that decide when each one applies.</p>
-    <p class="lead ar">كل قوانين الاستاتيكا: المتجهات، القوى، العزوم، الاتزان، المفتاح، والاحتكاك — مع الشروط اللي بتحدد متى تنطبق.</p>
+    <p class="lead en">Every formula for mechanics: vectors, forces, moments, equilibrium, the wrench, friction, centroids, inertia, trusses, kinematics, projectiles, relative motion, impulse, and energy — with the conditions that decide when each one applies.</p>
+    <p class="lead ar">كل قوانين الميكانيكا: المتجهات، القوى، العزوم، الاتزان، المفتاح، الاحتكاك، مراكز الثقل، عزم القصور، الهياكل، الكينماتيكا، المقذوفات، الحركة النسبية، والدفع والشغل والطاقة — مع الشروط اللي بتحدد متى تنطبق.</p>
     <div class="topic-tags">
       <span class="badge gold">Print-ready</span>
-      <span class="badge green">All 6 topics</span>
+      <span class="badge green">All 14 topics</span>
       <span class="badge pink">Exam checklist</span>
     </div>
   </div>
@@ -138,6 +138,118 @@
       <div class="formula"><div class="flabel">Screw lowering</div><div class="fbody">P = W tan(α−φ)</div></div>
       <div class="formula"><div class="flabel">Belt</div><div class="fbody">T₂/T₁ = e<sup>μβ</sup></div></div>
       <div class="formula"><div class="flabel">Rolling</div><div class="fbody">M = W a</div></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-head"><div><div class="kicker">7 · Centroids</div><h2>مراكز الثقل</h2></div></div>
+    <div class="formula-grid">
+      <div class="formula"><div class="flabel">Area centroid</div><div class="fbody">x̄ = ∫x dA / ∫dA,  ȳ = ∫y dA / ∫dA</div></div>
+      <div class="formula"><div class="flabel">Composite area</div><div class="fbody">x̄ = Σx̄ᵢAᵢ / ΣAᵢ</div></div>
+      <div class="formula"><div class="flabel">Composite ȳ</div><div class="fbody">ȳ = ΣȳᵢAᵢ / ΣAᵢ</div></div>
+      <div class="formula"><div class="flabel">Hole</div><div class="fbody">A<sub>hole</sub> &lt; 0</div></div>
+      <div class="formula"><div class="flabel">Pappus surface</div><div class="fbody">S = 2π x̄ L</div></div>
+      <div class="formula"><div class="flabel">Pappus volume</div><div class="fbody">V = 2π x̄ A</div></div>
+      <div class="formula"><div class="flabel">Triangle</div><div class="fbody">h/3 from base</div></div>
+      <div class="formula"><div class="flabel">Semicircle</div><div class="fbody">4r/(3π) from diameter</div></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-head"><div><div class="kicker">8 · Moment of Inertia</div><h2>عزم القصور</h2></div></div>
+    <div class="formula-grid">
+      <div class="formula"><div class="flabel">Definition</div><div class="fbody">I<sub>x</sub> = ∫y² dA</div></div>
+      <div class="formula"><div class="flabel">Parallel axis</div><div class="fbody">I = Ī + A d²</div></div>
+      <div class="formula"><div class="flabel">Radius of gyration</div><div class="fbody">k = √(I/A)</div></div>
+      <div class="formula"><div class="flabel">Polar</div><div class="fbody">J = I<sub>x</sub> + I<sub>y</sub></div></div>
+      <div class="formula"><div class="flabel">Rectangle (centroid)</div><div class="fbody">I = b h³/12</div></div>
+      <div class="formula"><div class="flabel">Rectangle (base)</div><div class="fbody">I = b h³/3</div></div>
+      <div class="formula"><div class="flabel">Triangle (centroid)</div><div class="fbody">I = b h³/36</div></div>
+      <div class="formula"><div class="flabel">Circle</div><div class="fbody">I = πr⁴/4,  J = πr⁴/2</div></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-head"><div><div class="kicker">9 · Trusses</div><h2>الهياكل والفرمالات</h2></div></div>
+    <div class="formula-grid">
+      <div class="formula"><div class="flabel">Perfect truss</div><div class="fbody">m = 2j − 3</div></div>
+      <div class="formula"><div class="flabel">Deficient</div><div class="fbody">m &lt; 2j − 3</div></div>
+      <div class="formula"><div class="flabel">Redundant</div><div class="fbody">m &gt; 2j − 3</div></div>
+      <div class="formula"><div class="flabel">Joint equilibrium</div><div class="fbody">ΣF<sub>x</sub> = 0, ΣF<sub>y</sub> = 0</div></div>
+      <div class="formula"><div class="flabel">Uniform load</div><div class="fbody">W = wL at L/2</div></div>
+      <div class="formula"><div class="flabel">Triangular load</div><div class="fbody">W = ½wL at L/3</div></div>
+      <div class="formula"><div class="flabel">Roller reaction</div><div class="fbody">One normal force</div></div>
+      <div class="formula"><div class="flabel">Zero-force joint</div><div class="fbody">No load, ≤2 members → 0</div></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-head"><div><div class="kicker">10 · Kinematics</div><h2>الكينماتيكا</h2></div></div>
+    <div class="formula-grid">
+      <div class="formula"><div class="flabel">Velocity</div><div class="fbody">v = ds/dt</div></div>
+      <div class="formula"><div class="flabel">Acceleration</div><div class="fbody">a = dv/dt = v dv/ds</div></div>
+      <div class="formula"><div class="flabel">First equation</div><div class="fbody">v = u + at</div></div>
+      <div class="formula"><div class="flabel">Second equation</div><div class="fbody">s = ut + ½at²</div></div>
+      <div class="formula"><div class="flabel">Third equation</div><div class="fbody">v² = u² + 2as</div></div>
+      <div class="formula"><div class="flabel">Average velocity</div><div class="fbody">s = ½(u+v)t</div></div>
+      <div class="formula"><div class="flabel">nth second</div><div class="fbody">s<sub>n</sub> = u + a(n − ½)</div></div>
+      <div class="formula"><div class="flabel">Free fall</div><div class="fbody">v = u − gt,  h = ut − ½gt²</div></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-head"><div><div class="kicker">11 · Projectiles</div><h2>المقذوفات</h2></div></div>
+    <div class="formula-grid">
+      <div class="formula"><div class="flabel">Horizontal</div><div class="fbody">x = u cos α · t</div></div>
+      <div class="formula"><div class="flabel">Vertical</div><div class="fbody">y = u sin α · t − ½gt²</div></div>
+      <div class="formula"><div class="flabel">Vertical velocity</div><div class="fbody">v<sub>y</sub> = u sin α − gt</div></div>
+      <div class="formula"><div class="flabel">Trajectory</div><div class="fbody">y = x tan α − gx²/(2u²cos²α)</div></div>
+      <div class="formula"><div class="flabel">Time of flight</div><div class="fbody">T = 2u sin α / g</div></div>
+      <div class="formula"><div class="flabel">Maximum height</div><div class="fbody">H = u² sin²α / (2g)</div></div>
+      <div class="formula"><div class="flabel">Range</div><div class="fbody">R = u² sin 2α / g</div></div>
+      <div class="formula"><div class="flabel">Max range</div><div class="fbody">R<sub>max</sub> = u²/g at 45°</div></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-head"><div><div class="kicker">12 · Relative Motion</div><h2>الحركة النسبية</h2></div></div>
+    <div class="formula-grid">
+      <div class="formula"><div class="flabel">Relative velocity</div><div class="fbody">v<sub>A/B</sub> = v<sub>A</sub> − v<sub>B</sub></div></div>
+      <div class="formula"><div class="flabel">Relative acceleration</div><div class="fbody">a<sub>A/B</sub> = a<sub>A</sub> − a<sub>B</sub></div></div>
+      <div class="formula"><div class="flabel">Same direction</div><div class="fbody">v<sub>rel</sub> = |v<sub>A</sub> − v<sub>B</sub>|</div></div>
+      <div class="formula"><div class="flabel">Opposite direction</div><div class="fbody">v<sub>rel</sub> = v<sub>A</sub> + v<sub>B</sub></div></div>
+      <div class="formula"><div class="flabel">Straight across</div><div class="fbody">t = d / v<sub>s</sub></div></div>
+      <div class="formula"><div class="flabel">Drift</div><div class="fbody">x = v<sub>r</sub> t</div></div>
+      <div class="formula"><div class="flabel">Shortest path heading</div><div class="fbody">sin θ = v<sub>r</sub>/v<sub>s</sub></div></div>
+      <div class="formula"><div class="flabel">Shortest path speed</div><div class="fbody">v = √(v<sub>s</sub>² − v<sub>r</sub>²)</div></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-head"><div><div class="kicker">13 · Impulse &amp; Momentum</div><h2>الدفع وكمية الحركة</h2></div></div>
+    <div class="formula-grid">
+      <div class="formula"><div class="flabel">Momentum</div><div class="fbody">p = mv</div></div>
+      <div class="formula"><div class="flabel">Impulse</div><div class="fbody">J = ∫F dt = mv − mu</div></div>
+      <div class="formula"><div class="flabel">Average force</div><div class="fbody">F<sub>avg</sub> = Δp / Δt</div></div>
+      <div class="formula"><div class="flabel">Conservation</div><div class="fbody">m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂</div></div>
+      <div class="formula"><div class="flabel">Restitution</div><div class="fbody">e = (v₂ − v₁)/(u₁ − u₂)</div></div>
+      <div class="formula"><div class="flabel">Perfectly inelastic</div><div class="fbody">v = (m₁u₁ + m₂u₂)/(m₁+m₂)</div></div>
+      <div class="formula"><div class="flabel">Energy loss</div><div class="fbody">ΔKE = ½·m₁m₂/(m₁+m₂)·(1−e²)(u₁−u₂)²</div></div>
+      <div class="formula"><div class="flabel">Rebound height</div><div class="fbody">h′ = e²h</div></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-head"><div><div class="kicker">14 · Work &amp; Energy</div><h2>الشغل والطاقة</h2></div></div>
+    <div class="formula-grid">
+      <div class="formula"><div class="flabel">Work</div><div class="fbody">W = Fs cos θ</div></div>
+      <div class="formula"><div class="flabel">Variable force</div><div class="fbody">W = ∫F ds</div></div>
+      <div class="formula"><div class="flabel">Kinetic energy</div><div class="fbody">KE = ½mv²</div></div>
+      <div class="formula"><div class="flabel">Work–energy theorem</div><div class="fbody">W<sub>net</sub> = ΔKE</div></div>
+      <div class="formula"><div class="flabel">Gravitational PE</div><div class="fbody">PE = mgh</div></div>
+      <div class="formula"><div class="flabel">Elastic PE</div><div class="fbody">PE = ½kx²</div></div>
+      <div class="formula"><div class="flabel">Conservation</div><div class="fbody">KE₁ + PE₁ = KE₂ + PE₂</div></div>
+      <div class="formula"><div class="flabel">Power</div><div class="fbody">P = W/t = Fv</div></div>
     </div>
   </section>
 

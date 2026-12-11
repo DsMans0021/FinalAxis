@@ -10,52 +10,225 @@
 <link rel="manifest" href="../manifest.webmanifest">
 <script>(function(){try{var t=localStorage.getItem("ml-theme");if(t!=="light"&&t!=="dark"){t=matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";}document.documentElement.dataset.theme=t;}catch(e){}})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Viscosity — اللزوجة | FinalAxis</title>
-<meta name="description" content="Viscous flow, Poiseuille law, Stokes law, and Reynolds number.">
+<title>Viscosity — Physics FinalAxis</title>
+<meta name="description" content="اللزوجة: قانون نيوتن، بوازوي، ستوكس، السرعة الحدية، ورقم رينولدز مع أمثلة محلولة وأسئلة.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/style.css">
 <link rel="canonical" href="https://dsmans0021.com/FinalAxis/physics/viscosity.html">
+<meta name="robots" content="index,follow">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="FinalAxis">
-<meta property="og:title" content="Viscosity — اللزوجة | FinalAxis">
-<meta property="og:description" content="Viscous flow, Poiseuille law, Stokes law, and Reynolds number.">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="Viscosity — Physics FinalAxis">
+<meta property="og:description" content="Viscosity: Newton's law, Poiseuille flow, Stokes drag, terminal velocity, Reynolds number, solved examples and practice.">
 <meta property="og:url" content="https://dsmans0021.com/FinalAxis/physics/viscosity.html">
 <meta property="og:image" content="https://dsmans0021.com/FinalAxis/assets/og-image.jpg">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Viscosity — Physics FinalAxis">
+<meta name="twitter:description" content="Viscosity: Newton's law, Poiseuille flow, Stokes drag, terminal velocity, Reynolds number, solved examples and practice.">
+<meta name="twitter:image" content="https://dsmans0021.com/FinalAxis/assets/og-image.jpg">
 </head>
 <body class="lang-both" data-subject="physics" data-page="viscosity">
 <a class="skip" href="#main">Skip to content</a>
 <div data-site-header></div>
+
 <header class="page-hero">
   <div class="container">
-    <div class="crumbs"><a href="../index.html">All subjects</a> / <a href="index.html">Physics</a> / Viscosity</div>
-    <div class="eyebrow">FinalAxis · Full Term</div>
+    <div class="crumbs"><a href="../index.html">All subjects · كل المواد</a> / <a href="index.html">Physics · الفيزياء</a> / Viscosity</div>    <div class="eyebrow">Topic 05 · Fluids</div>
     <h1>Viscosity <span style="color:var(--muted);font-weight:700">· اللزوجة</span></h1>
-    <p class="lead en">Viscous flow, Poiseuille law, Stokes law, and Reynolds number.</p>
-    <p class="lead ar">Viscous flow, Poiseuille law, Stokes law, and Reynolds number.</p>
-    <div class="topic-tags"><span class="badge Viscous drag">green</span><span class="badge Poiseuille"></span><span class="badge Stokes">pink</span></div>
+    <p class="lead en">Viscosity is the fluid's internal friction. It explains why honey pours slowly, why a ball reaches terminal speed in oil, and why artery radius matters so much.</p>
+    <p class="lead ar">اللزوجة هي الاحتكاك الداخلي للسائل. بتفسر ليه العسل يصب ببطء، ليه الكرة توصل لسرعة حدية في الزيت، وليه نصف قطر الشريان مهم جدًا.</p>
+    <div class="topic-tags"><span class="badge green">Newton's law</span><span class="badge gold">Poiseuille</span><span class="badge pink">Stokes</span><span class="badge">Reynolds</span></div>
   </div>
 </header>
 <div class="container layout" id="main">
   <article>
-    <section id="idea" class="section"><div class="callout tip"><div class="icon">1</div><div><h4>الفكرة ببساطة · The big idea</h4><p class="en">Viscosity is the internal friction in a fluid that resists relative motion between layers. Honey is more viscous than water.</p><p class="ar">اللزوجة هي الاحتكاك الداخلي في المائع اللي بيقاوم حركة الطبقات بالنسبة لبعض. العسل لزوجته أعلى من الماء.</p></div></div></section>
-<section id="laws" class="section"><div class="section-head"><div><div class="kicker">Laws · القوانين</div><h2>القوانين والمعادلات</h2></div></div><div class="formula-grid"><div class="formula"><div class="flabel">Viscous force</div><div class="fbody">F = η A (dv/dy)</div><div class="fnote">η = coefficient of viscosity, Pa·s</div></div><div class="formula"><div class="flabel">Poiseuille law</div><div class="fbody">Q = π r⁴ ΔP / (8 η L)</div><div class="fnote">Laminar flow in a tube</div></div><div class="formula"><div class="flabel">Stokes law</div><div class="fbody">F_d = 6π η r v</div><div class="fnote">Drag on a sphere in viscous fluid</div></div><div class="formula"><div class="flabel">Terminal velocity</div><div class="fbody">v_t = 2r²(ρ_s−ρ_f)g / (9η)</div><div class="fnote">Sphere falling in viscous fluid</div></div></div></section>
-<section id="examples" class="section"><div class="section-head"><div><div class="kicker">Examples · أمثلة</div><h2>أمثلة محلولة</h2></div></div><div class="card mt-2"><h3>Stokes</h3><p class="en">A small sphere falling in oil reaches terminal velocity when weight = buoyancy + viscous drag.</p><p class="ar">كرة صغيرة ساقطة في زيت توصل لسرعة حدية لما الوزن = الطفو + قوة اللزوجة.</p></div><div class="card mt-2"><h3>Poiseuille</h3><p class="en">Flow rate depends strongly on radius (r⁴), so doubling radius gives 16× flow.</p><p class="ar">معدل السريان يعتمد على نصف القطر أس 4، فمضاعفة نصف القطر تضاعف السريان 16 مرة.</p></div></section>
-<section id="quiz" class="section"><div class="section-head"><div><div class="kicker">Quiz · أسئلة</div><h2>اختبر فهمك</h2></div></div><div class="quiz"><div class="q"><h4>1. SI unit of viscosity is:</h4><div class="choices"><label><input type="radio" name="q1"> N/m</label><label><input type="radio" name="q1" data-correct="true"> Pa·s</label><label><input type="radio" name="q1"> J/kg</label><label><input type="radio" name="q1"> W/m</label></div><button class="reveal">تحقق · Check answer</button><div class="answer"><p>η is measured in Pascal-second.</p></div></div><div class="q"><h4>2. Stokes drag force is:</h4><div class="choices"><label><input type="radio" name="q2" data-correct="true"> 6πηrv</label><label><input type="radio" name="q2"> ½ρv²</label><label><input type="radio" name="q2"> mg</label><label><input type="radio" name="q2"> ρVg</label></div><button class="reveal">تحقق · Check answer</button><div class="answer"><p>F_d = 6πηrv.</p></div></div><div class="q"><h4>3. In Poiseuille law, flow rate is proportional to:</h4><div class="choices"><label><input type="radio" name="q3"> r</label><label><input type="radio" name="q3"> r²</label><label><input type="radio" name="q3"> r³</label><label><input type="radio" name="q3" data-correct="true"> r⁴</label></div><button class="reveal">تحقق · Check answer</button><div class="answer"><p>Q ∝ r⁴.</p></div></div></div></section>
-    <div class="section" style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap">
-      <a class="btn" href="hydrodynamics.html">← Hydrodynamics</a><a class="btn primary" href="deformation.html">Deformation →</a>
+    <section class="section" id="idea">
+      <div class="callout tip">
+        <div class="icon">1</div>
+        <div>
+          <h4>الفكرة ببساطة · The big idea</h4>
+          <p class="en">Viscosity is internal friction between layers of fluid moving at different speeds. Honey has high viscosity; water has low viscosity. The slower layer drags the faster one back, so a force is needed to keep the flow going. Viscosity converts mechanical energy into heat.</p>
+          <p class="ar">اللزوجة هي احتكاك داخلي بين طبقات السائل اللي بتتحرك بسرعات مختلفة. العسل لزوجته عالية والماء لزوجته قليلة. الطبقة الأبطأ بتشد الأسرع للخلف، فمحتاج قوة عشان السريان يستمر. اللزوجة بتحول الطاقة الميكانيكية لحرارة.</p>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="concept">
+      <div class="section-head"><div><div class="kicker">1 · Concept</div><h2>المفهوم · What viscosity means</h2></div></div>
+      <div class="grid two">
+        <div class="card"><span class="badge green">F = ηA dv/dx</span><h3 class="mt-2">Newton's law of viscosity</h3><p class="en">The shear force between layers is proportional to area and velocity gradient. The constant η is the coefficient of viscosity.</p><p class="ar">قوة القص بين الطبقات تتناسب مع المساحة وتدرج السرعة. الثابت η هو معامل اللزوجة.</p></div>
+        <div class="card"><span class="badge gold">Pa·s</span><h3 class="mt-2">Units</h3><p class="en">SI unit is Pa·s (N·s/m²). The older unit is poise: 1 poise = 0.1 Pa·s; 1 centipoise = 1 mPa·s.</p><p class="ar">الوحدة SI هي Pa·s. الوحدة القديمة poise: 1 poise = 0.1 Pa·s، و1 centipoise = 1 mPa·s.</p></div>
+        <div class="card"><span class="badge pink">T effect</span><h3 class="mt-2">Liquids vs gases</h3><p class="en">For liquids, viscosity decreases as temperature rises. For gases, it increases with temperature because molecular momentum transfer grows.</p><p class="ar">للسوائل اللزوجة تقل بزيادة الحرارة. للغازات تزيد مع الحرارة لأن انتقال كمية الحركة الجزيئي يزيد.</p></div>
+        <div class="card"><span class="badge ">a = 0</span><h3 class="mt-2">Terminal velocity</h3><p class="en">A falling sphere reaches constant speed when weight = buoyancy + viscous drag. Then the net force is zero.</p><p class="ar">الكرة الساقطة توصل لسرعة ثابتة لما الوزن = قوة الطفو + مقاومة اللزوجة. ساعتها القوة المحصلة صفر.</p></div>
+      </div>
+    </section>
+    <section class="section" id="laws">
+      <div class="section-head"><div><div class="kicker">2 · Laws</div><h2>القوانين · Core formulas</h2></div></div>
+      <div class="formula-grid">
+        <div class="formula"><div class="flabel">Newton's law</div><div class="fbody">F = η A (dv/dx)</div><div class="fnote">Shear force between layers</div></div>
+        <div class="formula"><div class="flabel">Poiseuille flow</div><div class="fbody">Q = π P r⁴ / (8 η L)</div><div class="fnote">P = pressure drop</div></div>
+        <div class="formula"><div class="flabel">Poiseuille resistance</div><div class="fbody">R = 8ηL / (πr⁴)</div><div class="fnote">Q = P/R</div></div>
+        <div class="formula"><div class="flabel">Stokes drag</div><div class="fbody">F = 6π η r v</div><div class="fnote">Slow sphere in fluid</div></div>
+        <div class="formula"><div class="flabel">Terminal velocity</div><div class="fbody">v_t = 2r²(ρ − σ)g / (9η)</div><div class="fnote">ρ sphere, σ fluid</div></div>
+        <div class="formula"><div class="flabel">Reynolds number</div><div class="fbody">Re = ρ v D / η</div><div class="fnote">D = diameter</div></div>
+        <div class="formula"><div class="flabel">Continuity for pipes</div><div class="fbody">Q = A v</div><div class="fnote">Average speed</div></div>
+        <div class="formula"><div class="flabel">Viscous power loss</div><div class="fbody">P = Q ΔP</div><div class="fnote">Watts</div></div>
+      </div>
+    </section>
+    <section class="section" id="examples">
+      <div class="section-head"><div><div class="kicker">3 · Solved examples</div><h2>أمثلة محلولة · Worked examples</h2></div></div>
+      <div class="example">
+        <div class="tag">Worked example · مثال محلول</div>
+        <h4>Terminal velocity of a steel ball in oil</h4>
+        <div class="work"><span class="step">r = 1 mm = 10⁻³ m, ρ_steel = 7800 kg/m³, σ_oil = 900 kg/m³, η = 0.20 Pa·s</span><span class="step">v_t = 2r²(ρ − σ)g / (9η)</span><span class="step">v_t = 2 × 10⁻⁶ × 6900 × 9.8 / (9 × 0.20)</span><span class="step">v_t = 0.13524 / 1.8 = 0.075 m/s ≈ 7.5 cm/s</span></div>
+        <p class="en mt-1">The ball quickly reaches a constant speed; after that, weight is balanced by buoyancy and drag.</p><p class="ar mt-1">الكرة توصل بسرعة لسرعة ثابتة؛ بعدها الوزن يتوازن مع الطفو والمقاومة.</p>
+      </div>
+      <div class="example">
+        <div class="tag">Worked example · مثال محلول</div>
+        <h4>Poiseuille flow through a tube</h4>
+        <div class="work"><span class="step">r = 1 mm = 10⁻³ m, L = 1 m, ΔP = 1000 Pa, η = 1.0×10⁻³ Pa·s</span><span class="step">Q = π ΔP r⁴ / (8ηL)</span><span class="step">Q = π × 1000 × 10⁻¹² / (8 × 10⁻³ × 1)</span><span class="step">Q ≈ 3.93×10⁻⁷ m³/s ≈ 0.393 mL/s</span></div>
+        <p class="en mt-1">Because Q ∝ r⁴, a 10% reduction in radius cuts flow by about 34% — the reason artery narrowing is dangerous.</p><p class="ar mt-1">لأن Q ∝ r⁴، تقليل نصف القطر 10% يقلل السريان حوالي 34% — وده خطورة ضيق الشرايين.</p>
+      </div>
+      <div class="example">
+        <div class="tag">Worked example · مثال محلول</div>
+        <h4>Reynolds number</h4>
+        <div class="work"><span class="step">Water: ρ = 1000 kg/m³, v = 1 m/s, D = 5 cm = 0.05 m, η = 10⁻³ Pa·s</span><span class="step">Re = ρvD/η = (1000 × 1 × 0.05) / 10⁻³</span><span class="step">Re = 50 000</span></div>
+        <p class="en mt-1">Re > 4000 usually indicates turbulent flow, so this pipe flow is strongly turbulent.</p><p class="ar mt-1">Re > 4000 عادة يعني سريان مضطرب، فالسريان هنا مضطرب بوضوح.</p>
+      </div>
+    </section>
+    <section class="section" id="apps">
+      <div class="section-head"><div><div class="kicker">4 · Applications</div><h2>تطبيقات · Where it matters</h2></div></div>
+      <div class="grid two">
+        <div class="card"><span class="badge green">oil film</span><h3 class="mt-2">Lubrication · التزييت</h3><p class="en">Engine oil forms a viscous film that prevents direct metal contact and carries heat away.</p><p class="ar">زيت المحرك بيكوّن غشاء لزج يمنع التلامس المباشر للمعادن ويشيل الحرارة.</p></div>
+        <div class="card"><span class="badge pink">r⁴</span><h3 class="mt-2">Blood flow · سريان الدم</h3><p class="en">Poiseuille's r⁴ dependence explains why small changes in vessel radius strongly affect blood flow and pressure.</p><p class="ar">اعتماد بوازوي على r⁴ يفسر ليه تغييرات صغيرة في نصف قطر الوعاء تأثر بشدة على سريان الدم والضغط.</p></div>
+        <div class="card"><span class="badge gold">Stokes</span><h3 class="mt-2">Sedimentation · الترسيب</h3><p class="en">Stokes' law is used to size particles and design settling tanks and centrifuges.</p><p class="ar">قانون ستوكس بيستخدم لتحديد حجم الجسيمات وتصميم أحواض الترسيب والطرد المركزي.</p></div>
+        <div class="card"><span class="badge ">losses</span><h3 class="mt-2">Pipes and pumps · الأنابيب والمضخات</h3><p class="en">Viscous losses mean pumps must supply extra pressure to maintain flow through long pipes.</p><p class="ar">فقد اللزوجة معناه إن المضخات لازم توفر ضغط إضافي للحفاظ على السريان في الأنابيب الطويلة.</p></div>
+      </div>
+    </section>
+    <section class="section" id="traps">
+      <div class="section-head"><div><div class="kicker">5 · Exam traps</div><h2>أخطاء شائعة · Common mistakes</h2></div></div>
+      <div class="grid two">
+        <div class="card"><h3 class="mt-2">Poiseuille uses radius, not diameter</h3><p class="en">Q ∝ r⁴. Substituting diameter in place of radius is a very common error.</p><p class="ar">Q ∝ r⁴. التعويض بالقطر بدل نصف القطر غلطة شائعة جدًا.</p></div>
+        <div class="card"><h3 class="mt-2">Terminal speed is not zero</h3><p class="en">At terminal velocity the acceleration is zero, but the sphere still moves at constant speed.</p><p class="ar">عند السرعة الحدية العجلة صفر، لكن الكرة لسه بتتحرك بسرعة ثابتة.</p></div>
+        <div class="card"><h3 class="mt-2">Temperature direction</h3><p class="en">Liquid viscosity falls with heating; gas viscosity rises with heating.</p><p class="ar">لزوجة السائل تقل بالحرارة؛ لزوجة الغاز تزيد بالحرارة.</p></div>
+        <div class="card"><h3 class="mt-2">Reynolds is dimensionless</h3><p class="en">Check units cancel: (kg/m³)(m/s)(m)/(Pa·s) = 1.</p><p class="ar">الوحدات بتلغي: (kg/m³)(m/s)(m)/(Pa·s) = 1.</p></div>
+      </div>
+    </section>
+    <section class="section" id="quiz">
+      <div class="section-head"><div><div class="kicker">6 · Practice</div><h2>أسئلة تفاعلية · Check yourself</h2></div></div>
+<p class="muted">اختر إجابتك ثم اضغط "تحقق".</p>
+      <div class="quiz">
+        <div class="q">
+          <div class="qhead"><div class="num">1</div><div class="qtext">The SI unit of the coefficient of viscosity is: · وحدة معامل اللزوجة:</div></div>
+          <div class="opts">
+            <label><input type="radio" name="q1" data-correct="true"> a) Pa·s</label>
+            <label><input type="radio" name="q1"> b) N/m</label>
+            <label><input type="radio" name="q1"> c) Pa/s</label>
+            <label><input type="radio" name="q1"> d) kg/m³</label>
+          </div>
+          <button class="reveal">تحقق · Check answer</button>
+          <div class="answer"><b>Answer: a.</b> η has units N·s/m² = Pa·s.</div>
+        </div>
+        <div class="q">
+          <div class="qhead"><div class="num">2</div><div class="qtext">Poiseuille's law shows that flow rate is proportional to: · معدل السريان يتناسب مع:</div></div>
+          <div class="opts">
+            <label><input type="radio" name="q2"> a) r</label>
+            <label><input type="radio" name="q2"> b) r²</label>
+            <label><input type="radio" name="q2"> c) r³</label>
+            <label><input type="radio" name="q2" data-correct="true"> d) r⁴</label>
+          </div>
+          <button class="reveal">تحقق · Check answer</button>
+          <div class="answer"><b>Answer: d.</b> Q ∝ r⁴, a very strong dependence on radius.</div>
+        </div>
+        <div class="q">
+          <div class="qhead"><div class="num">3</div><div class="qtext">Stokes' drag force on a small sphere is: · قوة مقاومة ستوكس:</div></div>
+          <div class="opts">
+            <label><input type="radio" name="q3" data-correct="true"> a) 6πηrv</label>
+            <label><input type="radio" name="q3"> b) 2πηrv</label>
+            <label><input type="radio" name="q3"> c) 4πηr²v</label>
+            <label><input type="radio" name="q3"> d) πηr²v</label>
+          </div>
+          <button class="reveal">تحقق · Check answer</button>
+          <div class="answer"><b>Answer: a.</b> F = 6πηrv for slow, laminar motion.</div>
+        </div>
+        <div class="q">
+          <div class="qhead"><div class="num">4</div><div class="qtext">At terminal velocity, the acceleration of the falling sphere is: · عند السرعة الحدية العجلة:</div></div>
+          <div class="opts">
+            <label><input type="radio" name="q4"> a) g</label>
+            <label><input type="radio" name="q4" data-correct="true"> b) Zero</label>
+            <label><input type="radio" name="q4"> c) Maximum</label>
+            <label><input type="radio" name="q4"> d) Infinite</label>
+          </div>
+          <button class="reveal">تحقق · Check answer</button>
+          <div class="answer"><b>Answer: b.</b> Net force is zero, so acceleration is zero and speed is constant.</div>
+        </div>
+        <div class="q">
+          <div class="qhead"><div class="num">5</div><div class="qtext">For liquids, increasing temperature usually makes viscosity: · لزوجة السائل مع الحرارة:</div></div>
+          <div class="opts">
+            <label><input type="radio" name="q5"> a) Increase</label>
+            <label><input type="radio" name="q5" data-correct="true"> b) Decrease</label>
+            <label><input type="radio" name="q5"> c) Stay exactly constant</label>
+            <label><input type="radio" name="q5"> d) Become zero at 0 °C</label>
+          </div>
+          <button class="reveal">تحقق · Check answer</button>
+          <div class="answer"><b>Answer: b.</b> Liquid molecules gain energy and slip past each other more easily, so η decreases.</div>
+        </div>
+        <div class="q">
+          <div class="qhead"><div class="num">6</div><div class="qtext">The Reynolds number is used to decide whether flow is: · رقم رينولدز يحدد إذا كان السريان:</div></div>
+          <div class="opts">
+            <label><input type="radio" name="q6" data-correct="true"> a) Laminar or turbulent</label>
+            <label><input type="radio" name="q6"> b) Hot or cold</label>
+            <label><input type="radio" name="q6"> c) Positive or negative</label>
+            <label><input type="radio" name="q6"> d) Compressible or not</label>
+          </div>
+          <button class="reveal">تحقق · Check answer</button>
+          <div class="answer"><b>Answer: a.</b> Re compares inertia to viscous forces; high Re tends to turbulence.</div>
+        </div>
+        <div class="q">
+          <div class="qhead"><div class="num">7</div><div class="qtext">If the radius of a pipe is doubled, the flow rate (same pressure gradient) becomes: · لو نصف القطر اتضاعف:</div></div>
+          <div class="opts">
+            <label><input type="radio" name="q7"> a) 2 times</label>
+            <label><input type="radio" name="q7"> b) 4 times</label>
+            <label><input type="radio" name="q7"> c) 8 times</label>
+            <label><input type="radio" name="q7" data-correct="true"> d) 16 times</label>
+          </div>
+          <button class="reveal">تحقق · Check answer</button>
+          <div class="answer"><b>Answer: d.</b> Q ∝ r⁴, and 2⁴ = 16.</div>
+        </div>
+        <div class="q">
+          <div class="qhead"><div class="num">8</div><div class="qtext">Viscosity converts mechanical energy mainly into: · اللزوجة تحول الطاقة الميكانيكية إلى:</div></div>
+          <div class="opts">
+            <label><input type="radio" name="q8" data-correct="true"> a) Heat</label>
+            <label><input type="radio" name="q8"> b) Light</label>
+            <label><input type="radio" name="q8"> c) Electric charge</label>
+            <label><input type="radio" name="q8"> d) Sound only</label>
+          </div>
+          <button class="reveal">تحقق · Check answer</button>
+          <div class="answer"><b>Answer: a.</b> Viscous friction dissipates mechanical energy as thermal energy.</div>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="summary">
+      <div class="section-head"><div><div class="kicker">7 · Summary</div><h2>قبل ما تسيب الصفحة · Before you leave</h2></div></div>
+<div class="callout tip mb-0"><div class="icon">✓</div><div><p class="en">You should be able to state Newton's viscosity law, use Poiseuille and Stokes, calculate terminal velocity, and interpret Reynolds number.</p><p class="ar">لازم تكون قادر تكتب قانون نيوتن للزوجة، تستخدم بوازوي وستوكس، تحسب السرعة الحدية، وتفسر رقم رينولدز.</p></div></div>
+    </section>
+    <div class="pager">
+      <a href="hydrodynamics.html"><span>← Previous</span><b>Hydrodynamics</b></a>
+      <a href="deformation.html" class="next"><span>Next →</span><b>Deformation</b></a>
     </div>
   </article>
   <aside class="sidebar">
     <div class="sidecard">
       <h4>On this page · في الصفحة</h4>
       <div class="mini-nav">
-        <a href="#idea">الفكرة الأساسية</a>
-        <a href="#laws">القوانين</a>
-        <a href="#examples">أمثلة</a>
-        <a href="#quiz">أسئلة</a>
+        <a href="#idea"><span class="dot "></span>الفكرة ببساطة</a>        <a href="#concept"><span class="dot gold"></span>المفهوم</a>        <a href="#laws"><span class="dot blue"></span>القوانين</a>        <a href="#examples"><span class="dot "></span>أمثلة محلولة</a>        <a href="#apps"><span class="dot pink"></span>التطبيقات</a>        <a href="#quiz"><span class="dot gold"></span>الأسئلة</a>
       </div>
+    </div>
+    <div class="sidecard">
+      <h4>Quick reminders · تذكير سريع</h4>
+      <p class="muted" style="font-size:13px;margin:0">F = ηA dv/dx<br>Q = πPr⁴/(8ηL)<br>F = 6πηrv<br>v_t = 2r²(ρ−σ)g/(9η)</p>
     </div>
   </aside>
 </div>

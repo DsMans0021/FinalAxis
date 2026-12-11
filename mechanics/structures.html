@@ -1,17 +1,252 @@
-<!DOCTYPE html><html lang="ar" dir="ltr"><head><meta charset="UTF-8"><meta name="color-scheme" content="dark light"><meta name="theme-color" content="#0f766e"><link rel="icon" href="../assets/icon.svg" type="image/svg+xml"><link rel="manifest" href="../manifest.webmanifest"><script>(function(){try{var t=localStorage.getItem("ml-theme");if(t!=="light"&&t!=="dark"){t=matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";}document.documentElement.dataset.theme=t;}catch(e){}})();</script><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Trusses & Structures — الهياكل والفرمالات | FinalAxis</title><meta name="description" content="Trusses, method of joints, method of sections, frames, and distributed loads."><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet"><link rel="stylesheet" href="../assets/style.css"></head>
-<body class="lang-both" data-subject="mechanics" data-page="structures"><a class="skip" href="#main">Skip to content</a><div data-site-header></div>
-<header class="page-hero"><div class="container"><div class="crumbs"><a href="../index.html">All subjects</a> / <a href="index.html">Mechanics</a> / Trusses & Structures</div><div class="eyebrow">FinalAxis · Full Term</div><h1>Trusses &amp; Structures <span style="color:var(--muted);font-weight:700">· الهياكل والفرمالات</span></h1><p class="lead ar">تحليل الفرمالات والهياكل: طريقة المفاصل، طريقة القطاعات، والأحمال الموزعة.</p><p class="lead en">Analyze trusses and structures using method of joints, method of sections, and distributed load equivalents.</p></div></header>
-<div class="container layout" id="main"><article>
-<section class="section"><div class="callout tip"><div class="icon">T</div><div><h4>الفكرة الأساسية</h4><p class="ar">الفرملة (Truss) هي هيكل مكون من أعضاء مستقيمة متصلة عند المفاصل. في الفرملة البسيطة نفترض الأعضاء two-force members والأحمال عند المفاصل.</p><p class="en">A truss is a structure of straight members connected at joints. In simple trusses, members are two-force members and loads are applied at joints.</p></div></div></section>
-<section class="section"><div class="section-head"><div><div class="kicker">Methods</div><h2>طرق التحليل</h2></div></div>
-<div class="grid two"><div class="card"><h3>Method of Joints · طريقة المفاصل</h3><p class="ar">اعزل مفصل وطبق ΣFx=0, ΣFy=0. ابدأ بمفصل فيه مجهولين فقط.</p><p class="en">Isolate a joint and apply ΣFx=0, ΣFy=0. Start at a joint with at most two unknowns.</p></div>
-<div class="card"><h3>Method of Sections · طريقة القطاعات</h3><p class="ar">اقطع الفرملة بقطاع وطبق معادلات الاتزان على جزء واحد. مفيدة لما تحتاج قوة عضو محدد.</p><p class="en">Cut through the truss and apply equilibrium to one part. Useful when you need a specific member force.</p></div></div>
-<div class="formula-grid mt-2"><div class="formula"><div class="flabel">Joint equilibrium</div><div class="fbody">ΣF<sub>x</sub>=0, ΣF<sub>y</sub>=0</div><div class="fnote">Each joint</div></div><div class="formula"><div class="flabel">Section equilibrium</div><div class="fbody">ΣF<sub>x</sub>=0, ΣF<sub>y</sub>=0, ΣM=0</div><div class="fnote">One cut part</div></div></div>
-</section>
-<section class="section"><div class="section-head"><div><div class="kicker">Distributed loads</div><h2>الأحمال الموزعة</h2></div></div>
-<div class="card"><p class="ar">الحمل الموزع المنتظم يمكن استبداله بقوة مركزة = الشدة × الطول، تؤثر في منتصف طول التوزيع. للحمل المثلثي القوة = ½ × القاعدة × الارتفاع وتؤثر عند ثلث القاعدة من الجانب الأكبر.</p><p class="en">A uniform distributed load can be replaced by a resultant force = intensity × length acting at the midpoint. A triangular load has resultant = ½ × base × height acting at 1/3 from the larger end.</p></div></section>
-<section class="section"><div class="section-head"><div><div class="kicker">Quiz</div><h2>أسئلة سريعة</h2></div></div><div class="quiz">
-<div class="q"><h4>1. In method of joints, you start with a joint that has:</h4><div class="choices"><label><input type="radio" name="t1"> Any number of unknowns</label><label><input type="radio" name="t1" data-correct="true"> At most two unknowns</label><label><input type="radio" name="t1"> No forces</label></div><button class="reveal">تحقق · Check answer</button><div class="answer"><p>Two equilibrium equations can solve at most two unknowns.</p></div></div>
-<div class="q"><h4>2. A uniform distributed load w over length L is equivalent to:</h4><div class="choices"><label><input type="radio" name="t2" data-correct="true"> wL at midpoint</label><label><input type="radio" name="t2"> w/L at end</label><label><input type="radio" name="t2"> wL at one end</label></div><button class="reveal">تحقق · Check answer</button><div class="answer"><p>Resultant magnitude is area under load diagram; location at centroid.</p></div></div>
-</div></section>
-</article><aside class="sidebar"><div class="sidecard"><h4>On this page</h4><div class="mini-nav"><a href="#main">Top</a></div></div></aside></div><div data-site-footer></div><script src="../assets/site.js"></script></body></html>
+<!DOCTYPE html>
+<html lang="ar" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0f766e">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/icon-192.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<script>(function(){try{var t=localStorage.getItem("ml-theme");if(t!=="light"&&t!=="dark"){t=matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";}document.documentElement.dataset.theme=t;}catch(e){}})();</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trusses & Structures — Mechanics FinalAxis</title>
+<meta name="description" content="الهياكل والفرمالات: الأنواع، شرط الصلابة، ردود الأفعال، طريقة المفاصل والمقاطع، والأعضاء الصفرية مع أمثلة وأسئلة.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="canonical" href="https://dsmans0021.com/FinalAxis/mechanics/structures.html">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="FinalAxis">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="Trusses & Structures — Mechanics FinalAxis">
+<meta property="og:description" content="Trusses and structures: types, rigidity condition, reactions, method of joints and sections, zero-force members, examples and practice.">
+<meta property="og:url" content="https://dsmans0021.com/FinalAxis/mechanics/structures.html">
+<meta property="og:image" content="https://dsmans0021.com/FinalAxis/assets/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Trusses & Structures — Mechanics FinalAxis">
+<meta name="twitter:description" content="Trusses and structures: types, rigidity condition, reactions, method of joints and sections, zero-force members, examples and practice.">
+<meta name="twitter:image" content="https://dsmans0021.com/FinalAxis/assets/og-image.jpg">
+</head>
+<body class="lang-both" data-subject="mechanics" data-page="structures">
+<a class="skip" href="#main">Skip to content</a>
+<div data-site-header></div>
+
+<header class="page-hero">
+  <div class="container">
+    <div class="crumbs"><a href="../index.html">All subjects · كل المواد</a> / <a href="index.html">Mechanics · الميكانيكا</a> / Trusses & Structures</div>    <div class="eyebrow">Topic 09 · Statics</div>
+    <h1>Trusses & Structures <span style="color:var(--muted);font-weight:700">· الهياكل والفرمالات</span></h1>
+    <p class="lead en">A truss carries loads through pure tension and compression. Master the rigidity test, the reactions, and the two analysis methods, and every truss becomes a set of simple triangles.</p>
+    <p class="lead ar">الفرملة بتنقل الأحمال عبر شد وضغط صافي. اتقن اختبار الصلابة وردود الأفعال وطريقتي التحليل، وكل فرملة تبقى مجموعة مثلثات بسيطة.</p>
+    <div class="topic-tags"><span class="badge green">Trusses</span><span class="badge gold">Joints</span><span class="badge pink">Sections</span><span class="badge">Zero-force</span></div>
+  </div>
+</header>
+<div class="container layout" id="main">
+  <article>
+    <section class="section" id="idea">
+      <div class="callout tip">
+        <div class="icon">1</div>
+        <div>
+          <h4>الفكرة ببساطة · The big idea</h4>
+          <p class="en">A truss is a light, stiff structure made of straight two-force members pinned at their ends. Loads are applied only at the joints, so every member carries either tension or compression — never bending. If the number of members is exactly 2j − 3, the truss is rigid and statically determinate.</p>
+          <p class="ar">الفرمالة (Truss) هيكل خفيف وصلب من أعضاء مستقيمة كل واحد قوة مزدوجة ومفصلية عند أطرافه. الأحمال بتتطبق على المفاصل فقط، فكل عضو بيحمل شد أو ضغط — مش انحناء. لو عدد الأعضاء بالضبط 2j − 3، الفرملة صلبة ومحددة استاتيكيًا.</p>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="types">
+      <div class="section-head"><div><div class="kicker">1 · Types</div><h2>أنواع الهياكل · Structure types</h2></div></div>
+      <div class="grid two">
+        <div class="card"><span class="badge green">two-force</span><h3 class="mt-2">Truss · فرملة</h3><p class="en">Straight members, pin joints, loads only at joints. Members carry axial tension or compression.</p><p class="ar">أعضاء مستقيمة، مفاصل، وأحمال على المفاصل فقط. الأعضاء تحمل شد أو ضغط محوري.</p></div>
+        <div class="card"><span class="badge gold">multi-force</span><h3 class="mt-2">Frame · إطار</h3><p class="en">Members can carry bending, shear, and axial force. At least one member has three or more forces.</p><p class="ar">الأعضاء ممكن تحمل انحناء وقص وقوة محورية. عضو واحد على الأقل عليه ثلاث قوى أو أكثر.</p></div>
+        <div class="card"><span class="badge pink">moving</span><h3 class="mt-2">Machine · آلة</h3><p class="en">A frame with moving parts, designed to transmit or modify motion and force.</p><p class="ar">إطار بأجزاء متحركة، مصمم لنقل أو تعديل الحركة والقوة.</p></div>
+        <div class="card"><span class="badge ">bending</span><h3 class="mt-2">Beam · كمرة</h3><p class="en">A horizontal member supported at one or both ends, carrying transverse loads by bending.</p><p class="ar">عضو أفقي مدعوم من طرف أو طرفين، بيحمل أحمال عرضية بالانحناء.</p></div>
+      </div>
+    </section>
+    <section class="section" id="laws">
+      <div class="section-head"><div><div class="kicker">2 · Laws</div><h2>القوانين · Core formulas</h2></div></div>
+      <div class="formula-grid">
+        <div class="formula"><div class="flabel">Perfect truss</div><div class="fbody">m = 2j − 3</div><div class="fnote">Rigid and determinate</div></div>
+        <div class="formula"><div class="flabel">Deficient truss</div><div class="fbody">m < 2j − 3</div><div class="fnote">Mechanism, unstable</div></div>
+        <div class="formula"><div class="flabel">Redundant truss</div><div class="fbody">m > 2j − 3</div><div class="fnote">Statically indeterminate</div></div>
+        <div class="formula"><div class="flabel">Joint equilibrium</div><div class="fbody">ΣF_x = 0,  ΣF_y = 0</div><div class="fnote">Two equations per joint</div></div>
+        <div class="formula"><div class="flabel">Reaction at a pin</div><div class="fbody">R_x and R_y</div><div class="fnote">Two unknowns</div></div>
+        <div class="formula"><div class="flabel">Reaction at a roller</div><div class="fbody">R perpendicular to the surface</div><div class="fnote">One unknown</div></div>
+        <div class="formula"><div class="flabel">Reaction at a fixed support</div><div class="fbody">R_x, R_y, M</div><div class="fnote">Three unknowns</div></div>
+        <div class="formula"><div class="flabel">Uniform distributed load</div><div class="fbody">W = w L at L/2</div><div class="fnote">Equivalent point load</div></div>
+        <div class="formula"><div class="flabel">Triangular distributed load</div><div class="fbody">W = ½ w L at L/3 from the maximum end</div><div class="fnote">Equivalent point load</div></div>
+        <div class="formula"><div class="flabel">Moment equilibrium</div><div class="fbody">ΣM = 0</div><div class="fnote">Take moments about a pin to remove its reactions</div></div>
+      </div>
+      <div class="callout tip mt-2">
+        <div class="icon">0</div>
+        <div><h4>Zero-force members · الأعضاء الصفرية</h4><p class="en">If two non-collinear members meet at an unloaded joint, both carry zero force. If three members meet and two are collinear with no external load, the third carries zero force. Identifying these first makes the joint method much faster.</p><p class="ar">لو عضوان غير متداخلين في خط واحد يتقابلوا عند مفصل غير محمّل، القوة في الاتنين صفر. لو ثلاثة أعضاء يتقابلوا واثنان على خط واحد بدون حمل خارجي، الثالث قوته صفر. تحديدهم الأول بيسرّع طريقة المفاصل جدًا.</p></div>
+      </div>
+    </section>
+    <section class="section" id="joints">
+      <div class="section-head"><div><div class="kicker">3 · Method of joints</div><h2>طريقة المفاصل · Method of joints</h2></div></div>
+      <div class="grid two">
+        <div class="card"><span class="badge green">whole truss</span><h3 class="mt-2">Step 1 · Reactions</h3><p class="en">Draw the free body diagram of the whole truss and use ΣF = 0 and ΣM = 0 to find support reactions.</p><p class="ar">ارسم مخطط الجسم الحر للفرملة كلها واستخدم ΣF = 0 وΣM = 0 لإيجاد ردود الأفعال.</p></div>
+        <div class="card"><span class="badge gold">≤ 2 unknowns</span><h3 class="mt-2">Step 2 · Pick a joint</h3><p class="en">Start at a joint with at most two unknown member forces. A support joint is usually the best start.</p><p class="ar">ابدأ بمفصل فيه على الأكثر قوتين مجهولتين. مفصل الدعامة عادة أفضل بداية.</p></div>
+        <div class="card"><span class="badge pink">arrows away</span><h3 class="mt-2">Step 3 · Assume tension</h3><p class="en">Draw every unknown member force pointing away from the joint (tension). A negative result means compression.</p><p class="ar">ارسم كل قوة عضو مجهولة بعيدة عن المفصل (شد). النتيجة السالبة معناها ضغط.</p></div>
+        <div class="card"><span class="badge ">ΣFx, ΣFy</span><h3 class="mt-2">Step 4 · Solve and move</h3><p class="en">Solve the two equilibrium equations, record the sign, then move to the next joint with the results you now know.</p><p class="ar">حل معادلتي الاتزان، سجّل الإشارة، ثم انتقل للمفصل التالي بالنتائج المعروفة.</p></div>
+      </div>
+    </section>
+    <section class="section" id="sections">
+      <div class="section-head"><div><div class="kicker">4 · Method of sections</div><h2>طريقة المقاطع · Method of sections</h2></div></div>
+      <div class="callout tip mt-2">
+        <div class="icon">✂</div>
+        <div><h4>When to cut the truss · امتى تقطع الفرملة</h4><p class="en">Use the method of sections when you need the force in only one or two specific members. Cut through at most three members, then apply the three equilibrium equations to either half of the truss. Take moments about the intersection of two cut members to find the third directly.</p><p class="ar">استخدم طريقة المقاطع لما تحتاج القوة في عضو أو عضوين محددين فقط. اقطع على الأكثر ثلاثة أعضاء، ثم طبّق معادلات الاتزان الثلاث على أي نصف من الفرملة. خد عزوم حول تقاطع عضوين مقطوعين لإيجاد الثالث مباشرة.</p></div>
+      </div>
+    </section>
+    <section class="section" id="examples">
+      <div class="section-head"><div><div class="kicker">5 · Solved examples</div><h2>أمثلة محلولة · Worked examples</h2></div></div>
+      <div class="example">
+        <div class="tag">Worked example · مثال محلول</div>
+        <h4>Symmetric triangular truss</h4>
+        <div class="work"><span class="step">A truss has supports A and B 6 m apart and an apex C at 3 m height, with a 12 kN load at C.</span><span class="step">By symmetry, each reaction is 6 kN upward.</span><span class="step">Joint A: the diagonal AC makes 45° with the horizontal. ΣF_y: 6 + F_AC sin45 = 0 → F_AC = −8.485 kN (compression).</span><span class="step">ΣF_x: F_AB + F_AC cos45 = 0 → F_AB = 6 kN (tension).</span><span class="step">By symmetry, F_BC = −8.485 kN (compression). At C, 2×8.485×sin45 = 12 kN upward, balancing the load.</span></div>
+        <p class="en mt-1">Negative assumed-tension means compression. State tension or compression explicitly in the answer.</p><p class="ar mt-1">الشد المفترض السالب معناه ضغط. اكتب شد أو ضغط بوضوح في الإجابة.</p>
+      </div>
+      <div class="example">
+        <div class="tag">Worked example · مثال محلول</div>
+        <h4>Support reactions with a distributed load</h4>
+        <div class="work"><span class="step">A simply supported beam spans 4 m and carries a uniform load w = 5 kN/m over its full length.</span><span class="step">Equivalent point load W = wL = 5×4 = 20 kN at the midpoint (2 m from each support).</span><span class="step">By symmetry, each vertical reaction is 10 kN.</span><span class="step">Check: ΣF_y = 10 + 10 − 20 = 0.</span></div>
+        <p class="en mt-1">Replace a uniform load by a single force at its centroid before taking moments.</p><p class="ar mt-1">استبدل الحمل المنتظم بقوة واحدة عند مركزه قبل أخذ العزوم.</p>
+      </div>
+      <div class="example">
+        <div class="tag">Worked example · مثال محلول</div>
+        <h4>Zero-force member</h4>
+        <div class="work"><span class="step">At an unloaded joint, two members meet at 90° and no external force acts.</span><span class="step">ΣF_x = 0 and ΣF_y = 0 separately, with no other forces at the joint.</span><span class="step">Both member forces must be zero.</span><span class="step">These members still stabilise the truss against buckling and are kept in practice.</span></div>
+        <p class="en mt-1">Zero force does not mean zero importance: such members reduce the buckling length of others.</p><p class="ar mt-1">القوة الصفرية مش معناها عدم أهمية: الأعضاء دي بتقلل طول الانبعاج للأعضاء التانية.</p>
+      </div>
+    </section>
+    <section class="section" id="traps">
+      <div class="section-head"><div><div class="kicker">6 · Exam traps</div><h2>أخطاء شائعة · Common mistakes</h2></div></div>
+      <div class="grid two">
+        <div class="card"><h3 class="mt-2">Loads at joints only</h3><p class="en">If a load acts between joints, the member also bends and the pure two-force truss model no longer applies.</p><p class="ar">لو الحمل بين المفاصل، العضو بيتحنى ونموذج القوة المزدوجة ما يبقاش صالح.</p></div>
+        <div class="card"><h3 class="mt-2">m = 2j − 3</h3><p class="en">Count members and joints carefully. A truss that fails this test is a mechanism or indeterminate.</p><p class="ar">اعد الأعضاء والمفاصل بدقة. الفرملة اللي تفشل الاختبار تكون آلية أو غير محددة.</p></div>
+        <div class="card"><h3 class="mt-2">Sign convention</h3><p class="en">Assume tension (arrows away from the joint). A negative answer is compression, not an error.</p><p class="ar">افترض الشد (أسهم بعيدة عن المفصل). الإجابة السالبة ضغط مش خطأ.</p></div>
+        <div class="card"><h3 class="mt-2">Roller direction</h3><p class="en">A roller reaction is perpendicular to the supporting surface, not always vertical.</p><p class="ar">رد فعل الرولة عمودي على سطح الدعم، مش دائمًا رأسي.</p></div>
+        <div class="card"><h3 class="mt-2">Take moments wisely</h3><p class="en">Take moments about a point where two unknowns intersect to eliminate both at once.</p><p class="ar">خد العزوم حول نقطة تقاطع مجهولين لتلغي الاتنين مرة واحدة.</p></div>
+      </div>
+    </section>
+    <section class="section" id="quiz">
+      <div class="section-head"><div><div class="kicker">7 · Practice</div><h2>أسئلة تفاعلية · Check yourself</h2></div></div>
+<p class="muted">اختر إجابتك ثم اضغط "تحقق".</p>
+      <div class="quiz">
+        <div class="q">
+          <div class="qhead"><div class="num">1</div><div class="qtext">A perfect truss satisfies: · الفرملة التامة تحقق:</div></div>
+          <div class="opts">
+            <label><input type="radio" name="q1" data-correct="true"> a) m = 2j − 3</label>
+            <label><input type="radio" name="q1"> b) m = j − 3</label>
+            <label><input type="radio" name="q1"> c) m = 3j − 2</label>
+            <label><input type="radio" name="q1"> d) m = 2j + 3</label>
+          </div>
+          <button class="reveal">تحقق · Check answer</button>
+          <div class="answer"><b>Answer: a.</b> A rigid, statically determinate plane truss has m = 2j − 3.</div>
+        </div>
+        <div class="q">
+          <div class="qhead"><div class="num">2</div><div class="qtext">Truss members are assumed to carry: · أعضاء الفرملة بتتحمل:</div></div>
+          <div class="opts">
+            <label><input type="radio" name="q2"> a) Bending only</label>
+            <label><input type="radio" name="q2" data-correct="true"> b) Axial tension or compression</label>
+            <label><input type="radio" name="q2"> c) Torsion only</label>
+            <label><input type="radio" name="q2"> d) Shear only</label>
+          </div>
+          <button class="reveal">تحقق · Check answer</button>
+          <div class="answer"><b>Answer: b.</b> Pin joints and joint loads make each member a two-force member.</div>
+        </div>
+        <div class="q">
+          <div class="qhead"><div class="num">3</div><div class="qtext">A roller support provides: · دعامة الرولة توفر:</div></div>
+          <div class="opts">
+            <label><input type="radio" name="q3"> a) Two reactions</label>
+            <label><input type="radio" name="q3" data-correct="true"> b) One reaction perpendicular to the surface</label>
+            <label><input type="radio" name="q3"> c) Three reactions</label>
+            <label><input type="radio" name="q3"> d) No reaction</label>
+          </div>
+          <button class="reveal">تحقق · Check answer</button>
+          <div class="answer"><b>Answer: b.</b> A roller has one unknown normal reaction.</div>
+        </div>
+        <div class="q">
+          <div class="qhead"><div class="num">4</div><div class="qtext">If two non-collinear members meet at an unloaded joint, their forces are: · عضوين عند مفصل غير محمل:</div></div>
+          <div class="opts">
+            <label><input type="radio" name="q4"> a) Equal and nonzero</label>
+            <label><input type="radio" name="q4" data-correct="true"> b) Both zero</label>
+            <label><input type="radio" name="q4"> c) Both maximum</label>
+            <label><input type="radio" name="q4"> d) Opposite but nonzero</label>
+          </div>
+          <button class="reveal">تحقق · Check answer</button>
+          <div class="answer"><b>Answer: b.</b> There is no other force to balance them, so both are zero.</div>
+        </div>
+        <div class="q">
+          <div class="qhead"><div class="num">5</div><div class="qtext">The method of sections is best when: · طريقة المقاطع أفضل لما:</div></div>
+          <div class="opts">
+            <label><input type="radio" name="q5" data-correct="true"> a) You need one or two member forces</label>
+            <label><input type="radio" name="q5"> b) You need every member force</label>
+            <label><input type="radio" name="q5"> c) The truss is a mechanism</label>
+            <label><input type="radio" name="q5"> d) There are no supports</label>
+          </div>
+          <button class="reveal">تحقق · Check answer</button>
+          <div class="answer"><b>Answer: a.</b> It avoids solving every joint when only a few members matter.</div>
+        </div>
+        <div class="q">
+          <div class="qhead"><div class="num">6</div><div class="qtext">A uniform load w over length L is equivalent to: · الحمل المنتظم يكافئ:</div></div>
+          <div class="opts">
+            <label><input type="radio" name="q6"> a) wL at the left end</label>
+            <label><input type="radio" name="q6" data-correct="true"> b) wL at midspan</label>
+            <label><input type="radio" name="q6"> c) wL/2 at midspan</label>
+            <label><input type="radio" name="q6"> d) wL at the right end</label>
+          </div>
+          <button class="reveal">تحقق · Check answer</button>
+          <div class="answer"><b>Answer: b.</b> W = wL acting at the centroid, L/2.</div>
+        </div>
+        <div class="q">
+          <div class="qhead"><div class="num">7</div><div class="qtext">A negative member force from a tension assumption means: · القوة السالبة مع افتراض الشد تعني:</div></div>
+          <div class="opts">
+            <label><input type="radio" name="q7"> a) Tension</label>
+            <label><input type="radio" name="q7" data-correct="true"> b) Compression</label>
+            <label><input type="radio" name="q7"> c) Zero</label>
+            <label><input type="radio" name="q7"> d) Error</label>
+          </div>
+          <button class="reveal">تحقق · Check answer</button>
+          <div class="answer"><b>Answer: b.</b> The member is in compression, opposite to the assumed direction.</div>
+        </div>
+        <div class="q">
+          <div class="qhead"><div class="num">8</div><div class="qtext">If m > 2j − 3, the truss is: · لو m > 2j − 3 فالفرملة:</div></div>
+          <div class="opts">
+            <label><input type="radio" name="q8"> a) A mechanism</label>
+            <label><input type="radio" name="q8" data-correct="true"> b) Statically indeterminate</label>
+            <label><input type="radio" name="q8"> c) Perfect</label>
+            <label><input type="radio" name="q8"> d) Unstable</label>
+          </div>
+          <button class="reveal">تحقق · Check answer</button>
+          <div class="answer"><b>Answer: b.</b> Extra members make it redundant and statically indeterminate.</div>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="summary">
+      <div class="section-head"><div><div class="kicker">8 · Summary</div><h2>قبل ما تسيب الصفحة · Before you leave</h2></div></div>
+<div class="callout tip mb-0"><div class="icon">✓</div><div><p class="en">You should be able to classify structures, test a truss with m = 2j − 3, find support reactions, apply the method of joints and sections, and spot zero-force members.</p><p class="ar">لازم تكون قادر تصنف الهياكل، تختبر الفرملة بـ m = 2j − 3، تحسب ردود الأفعال، تطبق طريقة المفاصل والمقاطع، وتحدد الأعضاء الصفرية.</p></div></div>
+    </section>
+    <div class="pager">
+      <a href="moment-of-inertia.html"><span>← Previous</span><b>Moment of Inertia</b></a>
+      <a href="kinematics.html" class="next"><span>Next →</span><b>Kinematics</b></a>
+    </div>
+  </article>
+  <aside class="sidebar">
+    <div class="sidecard">
+      <h4>On this page · في الصفحة</h4>
+      <div class="mini-nav">
+        <a href="#idea"><span class="dot "></span>الفكرة ببساطة</a>        <a href="#types"><span class="dot gold"></span>الأنواع</a>        <a href="#laws"><span class="dot blue"></span>القوانين</a>        <a href="#joints"><span class="dot "></span>طريقة المفاصل</a>        <a href="#examples"><span class="dot pink"></span>أمثلة محلولة</a>        <a href="#quiz"><span class="dot gold"></span>الأسئلة</a>
+      </div>
+    </div>
+    <div class="sidecard">
+      <h4>Quick reminders · تذكير سريع</h4>
+      <p class="muted" style="font-size:13px;margin:0">m = 2j − 3<br>ΣFx = 0, ΣFy = 0<br>ΣM = 0<br>W = wL at L/2</p>
+    </div>
+  </aside>
+</div>
+<div data-site-footer></div>
+<script src="../assets/site.js"></script>
+</body>
+</html>

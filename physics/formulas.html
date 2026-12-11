@@ -44,12 +44,12 @@
     <div class="crumbs"><a href="../index.html">All subjects · كل المواد</a> / <a href="index.html">Physics · الفيزياء</a> / Formula Vault</div>
     <div class="eyebrow">Reference · مرجع سريع</div>
     <h1>Formula Vault <span style="color:var(--muted);font-weight:700">· بنك القوانين</span></h1>
-    <p class="lead en">Every equation you need for the final, grouped by topic, with units and the condition under which it applies. Print it and put it in front of you while solving.</p>
-    <p class="lead ar">كل معادلة محتاجها في الفاينال، مرتبة حسب الموضوع، مع الوحدات والشرط اللي تنطبق فيه. اطبعها وحطها قدامك وأنت بتحل.</p>
+    <p class="lead en">Every equation you need for the final, grouped by topic: mechanics of solids and fluids, surface tension, viscosity, gravitation, oscillations, waves, heat, gases, and thermodynamics. Print it and keep it in front of you while solving.</p>
+    <p class="lead ar">كل معادلة محتاجها في الفاينال، مرتبة حسب الموضوع: ميكانيكا المواد والموائع، التوتر السطحي، اللزوجة، الجذب العام، الاهتزازات، الموجات، الحرارة، الغازات، والديناميكا الحرارية. اطبعها وحطها قدامك وأنت بتحل.</p>
     <div class="topic-tags">
       <span class="badge green">One-page revision</span>
       <span class="badge gold">Print-ready</span>
-      <span class="badge pink">First Law included</span>
+      <span class="badge pink">All 15 sections</span>
     </div>
   </div>
 </header>
@@ -131,8 +131,104 @@
     </div>
   </section>
 
+  <section id="surface-tension" class="section">
+    <div class="section-head"><div><div class="kicker">4 · Surface tension &amp; capillarity</div><h2>التوتر السطحي والشعرية</h2></div></div>
+    <div class="formula-grid">
+      <div class="formula"><div class="flabel">Surface tension</div><div class="fbody">γ = F / L</div><div class="fnote">N/m; force per unit length of the surface</div></div>
+      <div class="formula"><div class="flabel">Surface energy</div><div class="fbody">E = γ A</div><div class="fnote">J; work to create new surface area A</div></div>
+      <div class="formula"><div class="flabel">Soap film (two surfaces)</div><div class="fbody">F = 2 γ L</div><div class="fnote">Film has two free surfaces</div></div>
+      <div class="formula"><div class="flabel">Excess pressure in a drop</div><div class="fbody">ΔP = 2γ / r</div><div class="fnote">Soap bubble: ΔP = 4γ/r</div></div>
+      <div class="formula"><div class="flabel">Capillary rise</div><div class="fbody">h = 2γ cos θ / (ρ g r)</div><div class="fnote">θ = contact angle; r = tube radius</div></div>
+      <div class="formula"><div class="flabel">Capillary rise (water, glass)</div><div class="fbody">h ≈ 2γ / (ρ g r)</div><div class="fnote">θ ≈ 0°, so cos θ ≈ 1</div></div>
+      <div class="formula"><div class="flabel">Capillary depression</div><div class="fbody">h = 2γ cos θ / (ρ g r)</div><div class="fnote">Mercury: θ &gt; 90°, h is negative</div></div>
+      <div class="formula"><div class="flabel">Two soap bubbles merge</div><div class="fbody">R = r₁r₂ / (r₁ − r₂)</div><div class="fnote">Smaller bubble empties into the larger</div></div>
+    </div>
+  </section>
+
+  <section id="hydrodynamics" class="section">
+    <div class="section-head"><div><div class="kicker">5 · Hydrodynamics</div><h2>هيدروديناميكا</h2></div></div>
+    <div class="formula-grid">
+      <div class="formula"><div class="flabel">Continuity equation</div><div class="fbody">A₁v₁ = A₂v₂ = Q</div><div class="fnote">Incompressible, steady flow</div></div>
+      <div class="formula"><div class="flabel">Volume flow rate</div><div class="fbody">Q = A v</div><div class="fnote">m³/s</div></div>
+      <div class="formula"><div class="flabel">Mass flow rate</div><div class="fbody">ṁ = ρ A v</div><div class="fnote">kg/s; constant in steady flow</div></div>
+      <div class="formula"><div class="flabel">Bernoulli's equation</div><div class="fbody">P + ½ρv² + ρgh = constant</div><div class="fnote">Ideal, incompressible, steady, along a streamline</div></div>
+      <div class="formula"><div class="flabel">Bernoulli between two points</div><div class="fbody">P₁ + ½ρv₁² + ρgh₁ = P₂ + ½ρv₂² + ρgh₂</div><div class="fnote">No pump or turbine losses</div></div>
+      <div class="formula"><div class="flabel">Torricelli's law</div><div class="fbody">v = √(2gh)</div><div class="fnote">Efflux speed from a small hole</div></div>
+      <div class="formula"><div class="flabel">Venturi meter</div><div class="fbody">Q = A₁A₂√(2ΔP / [ρ(A₁² − A₂²)])</div><div class="fnote">Horizontal venturi, ideal fluid</div></div>
+      <div class="formula"><div class="flabel">Power of a pump</div><div class="fbody">P = ρ g Q H / η</div><div class="fnote">H = total head, η = efficiency</div></div>
+      <div class="formula"><div class="flabel">Dynamic pressure</div><div class="fbody">q = ½ρv²</div><div class="fnote">Pitot tube measures q</div></div>
+      <div class="formula"><div class="flabel">Hydraulic power</div><div class="fbody">P = Q ΔP</div><div class="fnote">W; Q in m³/s, ΔP in Pa</div></div>
+    </div>
+  </section>
+
+  <section id="viscosity" class="section">
+    <div class="section-head"><div><div class="kicker">6 · Viscosity</div><h2>اللزوجة</h2></div></div>
+    <div class="formula-grid">
+      <div class="formula"><div class="flabel">Newton's law of viscosity</div><div class="fbody">F = η A (dv/dy)</div><div class="fnote">η = dynamic viscosity (Pa·s)</div></div>
+      <div class="formula"><div class="flabel">Shear stress</div><div class="fbody">τ = η (dv/dy)</div><div class="fnote">Newtonian fluid</div></div>
+      <div class="formula"><div class="flabel">Kinematic viscosity</div><div class="fbody">ν = η / ρ</div><div class="fnote">m²/s</div></div>
+      <div class="formula"><div class="flabel">Poiseuille's law</div><div class="fbody">Q = π r⁴ ΔP / (8 η L)</div><div class="fnote">Laminar flow in a horizontal tube</div></div>
+      <div class="formula"><div class="flabel">Poiseuille (resistance form)</div><div class="fbody">ΔP = 8 η L Q / (π r⁴)</div><div class="fnote">R = 8ηL/(πr⁴)</div></div>
+      <div class="formula"><div class="flabel">Stokes' law</div><div class="fbody">F = 6π η r v</div><div class="fnote">Small sphere, slow laminar flow</div></div>
+      <div class="formula"><div class="flabel">Terminal velocity</div><div class="fbody">v<sub>t</sub> = 2r²(ρ<sub>s</sub> − ρ<sub>f</sub>)g / (9η)</div><div class="fnote">Sphere falling in a fluid</div></div>
+      <div class="formula"><div class="flabel">Reynolds number</div><div class="fbody">Re = ρ v D / η = v D / ν</div><div class="fnote">Laminar &lt; 2000, turbulent &gt; 4000 (pipe)</div></div>
+      <div class="formula"><div class="flabel">Critical velocity</div><div class="fbody">v<sub>c</sub> = Re<sub>c</sub> η / (ρ D)</div><div class="fnote">Re<sub>c</sub> ≈ 2000 for pipes</div></div>
+      <div class="formula"><div class="flabel">Hagen–Poiseuille mean speed</div><div class="fbody">v<sub>avg</sub> = r² ΔP / (8 η L)</div><div class="fnote">Q = A v<sub>avg</sub></div></div>
+    </div>
+  </section>
+
+  <section id="gravitation" class="section">
+    <div class="section-head"><div><div class="kicker">7 · Gravitation</div><h2>الجذب العام</h2></div></div>
+    <div class="formula-grid">
+      <div class="formula"><div class="flabel">Newton's law of gravitation</div><div class="fbody">F = G m₁m₂ / r²</div><div class="fnote">G = 6.67 × 10⁻¹¹ N·m²/kg²</div></div>
+      <div class="formula"><div class="flabel">Gravitational field strength</div><div class="fbody">g = G M / r²</div><div class="fnote">r measured from the centre</div></div>
+      <div class="formula"><div class="flabel">Variation with height</div><div class="fbody">g<sub>h</sub> = g (R/(R + h))²</div><div class="fnote">Decreases with altitude</div></div>
+      <div class="formula"><div class="flabel">Variation with depth</div><div class="fbody">g<sub>d</sub> = g (1 − d/R)</div><div class="fnote">Decreases linearly inside Earth</div></div>
+      <div class="formula"><div class="flabel">Gravitational potential</div><div class="fbody">V = − G M / r</div><div class="fnote">Zero at infinity; negative everywhere</div></div>
+      <div class="formula"><div class="flabel">Gravitational potential energy</div><div class="fbody">U = − G m₁m₂ / r</div><div class="fnote">Near Earth: U = mgh</div></div>
+      <div class="formula"><div class="flabel">Escape velocity</div><div class="fbody">v<sub>esc</sub> = √(2GM/R) = √(2gR)</div><div class="fnote">Earth: ≈ 11.2 km/s</div></div>
+      <div class="formula"><div class="flabel">Orbital speed</div><div class="fbody">v = √(GM/r)</div><div class="fnote">Circular orbit of radius r</div></div>
+      <div class="formula"><div class="flabel">Orbital period</div><div class="fbody">T = 2π√(r³/(GM))</div><div class="fnote">Kepler's third law</div></div>
+      <div class="formula"><div class="flabel">Kepler's third law</div><div class="fbody">T² / r³ = 4π²/(GM) = constant</div><div class="fnote">Same constant for all orbits about M</div></div>
+    </div>
+  </section>
+
+  <section id="oscillations" class="section">
+    <div class="section-head"><div><div class="kicker">8 · Oscillations</div><h2>الاهتزازات</h2></div></div>
+    <div class="formula-grid">
+      <div class="formula"><div class="flabel">Angular frequency</div><div class="fbody">ω = 2πf = 2π/T</div><div class="fnote">rad/s</div></div>
+      <div class="formula"><div class="flabel">SHM displacement</div><div class="fbody">x = A sin(ωt + φ)</div><div class="fnote">A = amplitude, φ = phase constant</div></div>
+      <div class="formula"><div class="flabel">Velocity in SHM</div><div class="fbody">v = ±ω√(A² − x²)</div><div class="fnote">Maximum ωA at x = 0</div></div>
+      <div class="formula"><div class="flabel">Acceleration in SHM</div><div class="fbody">a = −ω²x</div><div class="fnote">Directed toward equilibrium</div></div>
+      <div class="formula"><div class="flabel">Spring–mass period</div><div class="fbody">T = 2π√(m/k)</div><div class="fnote">Horizontal or vertical spring</div></div>
+      <div class="formula"><div class="flabel">Simple pendulum period</div><div class="fbody">T = 2π√(L/g)</div><div class="fnote">Small angle, θ &lt; 10°</div></div>
+      <div class="formula"><div class="flabel">Total energy in SHM</div><div class="fbody">E = ½ k A² = ½ m ω² A²</div><div class="fnote">KE + PE, constant</div></div>
+      <div class="formula"><div class="flabel">KE and PE in SHM</div><div class="fbody">KE = ½mω²(A² − x²), PE = ½mω²x²</div><div class="fnote">Equal at x = A/√2</div></div>
+      <div class="formula"><div class="flabel">Damped amplitude</div><div class="fbody">A = A₀ e<sup>−bt/2m</sup></div><div class="fnote">Light damping; b = damping constant</div></div>
+      <div class="formula"><div class="flabel">Resonance</div><div class="fbody">f<sub>driving</sub> = f<sub>natural</sub></div><div class="fnote">Maximum amplitude</div></div>
+    </div>
+  </section>
+
+  <section id="waves" class="section">
+    <div class="section-head"><div><div class="kicker">9 · Waves</div><h2>الموجات</h2></div></div>
+    <div class="formula-grid">
+      <div class="formula"><div class="flabel">Wave equation</div><div class="fbody">v = f λ</div><div class="fnote">v = wave speed, f = frequency, λ = wavelength</div></div>
+      <div class="formula"><div class="flabel">Period</div><div class="fbody">T = 1/f</div><div class="fnote">Seconds per cycle</div></div>
+      <div class="formula"><div class="flabel">String wave speed</div><div class="fbody">v = √(T/μ)</div><div class="fnote">T = tension, μ = mass per unit length</div></div>
+      <div class="formula"><div class="flabel">Standing wave (string)</div><div class="fbody">λ<sub>n</sub> = 2L/n</div><div class="fnote">n = 1, 2, 3…; both ends fixed</div></div>
+      <div class="formula"><div class="flabel">String frequency</div><div class="fbody">f<sub>n</sub> = n v / (2L)</div><div class="fnote">n-th harmonic</div></div>
+      <div class="formula"><div class="flabel">Sound speed in air</div><div class="fbody">v ≈ 331 + 0.6 T(°C)</div><div class="fnote">m/s, T in Celsius</div></div>
+      <div class="formula"><div class="flabel">Open pipe</div><div class="fbody">f<sub>n</sub> = n v / (2L)</div><div class="fnote">Both ends open; all harmonics</div></div>
+      <div class="formula"><div class="flabel">Closed pipe</div><div class="fbody">f<sub>n</sub> = (2n − 1) v / (4L)</div><div class="fnote">One end closed; odd harmonics only</div></div>
+      <div class="formula"><div class="flabel">Beat frequency</div><div class="fbody">f<sub>beat</sub> = |f₁ − f₂|</div><div class="fnote">Two close frequencies</div></div>
+      <div class="formula"><div class="flabel">Doppler effect</div><div class="fbody">f′ = f (v ± v<sub>o</sub>) / (v ∓ v<sub>s</sub>)</div><div class="fnote">Signs depend on motion toward/away</div></div>
+      <div class="formula"><div class="flabel">Intensity</div><div class="fbody">I = P / (4πr²)</div><div class="fnote">Point source, spherical spreading</div></div>
+      <div class="formula"><div class="flabel">Intensity level</div><div class="fbody">β = 10 log₁₀(I/I₀)</div><div class="fnote">dB; I₀ = 10⁻¹² W/m²</div></div>
+    </div>
+  </section>
+
   <section id="temperature" class="section">
-    <div class="section-head"><div><div class="kicker">4 · Temperature &amp; thermometry</div><h2>درجة الحرارة والترمومترات</h2></div></div>
+    <div class="section-head"><div><div class="kicker">10 · Temperature &amp; thermometry</div><h2>درجة الحرارة والترمومترات</h2></div></div>
     <div class="formula-grid">
       <div class="formula"><div class="flabel">Celsius ↔ Kelvin</div><div class="fbody">T(K) = T(°C) + 273</div><div class="fnote">Use 273.15 for precise work</div></div>
       <div class="formula"><div class="flabel">Fahrenheit ↔ Celsius</div><div class="fbody">T<sub>F</sub> = (9/5)T<sub>C</sub> + 32</div></div>
@@ -144,7 +240,7 @@
   </section>
 
   <section id="expansion" class="section">
-    <div class="section-head"><div><div class="kicker">5 · Thermal expansion</div><h2>التمدد الحراري</h2></div></div>
+    <div class="section-head"><div><div class="kicker">11 · Thermal expansion</div><h2>التمدد الحراري</h2></div></div>
     <div class="formula-grid">
       <div class="formula"><div class="flabel">Linear expansion</div><div class="fbody">ΔL = α L₀ ΔT</div><div class="fnote">α in °C⁻¹ or K⁻¹</div></div>
       <div class="formula"><div class="flabel">Area expansion</div><div class="fbody">ΔA = 2α A₀ ΔT = β A₀ ΔT</div><div class="fnote">β ≈ 2α</div></div>
@@ -156,7 +252,7 @@
   </section>
 
   <section id="thermal-energy" class="section">
-    <div class="section-head"><div><div class="kicker">6 · Thermal energy &amp; heat</div><h2>الطاقة الحرارية</h2></div></div>
+    <div class="section-head"><div><div class="kicker">12 · Thermal energy &amp; heat</div><h2>الطاقة الحرارية</h2></div></div>
     <div class="formula-grid">
       <div class="formula"><div class="flabel">Heat gained/lost</div><div class="fbody">Q = m c ΔT</div><div class="fnote">c = specific heat (J/kg·°C)</div></div>
       <div class="formula"><div class="flabel">Calorimetry</div><div class="fbody">ΣQ = 0 → Q<sub>lost</sub> = Q<sub>gained</sub></div><div class="fnote">Isolated system</div></div>
@@ -170,7 +266,7 @@
   </section>
 
   <section id="gas" class="section">
-    <div class="section-head"><div><div class="kicker">7 · Ideal gas &amp; kinetic theory</div><h2>الغاز المثالي</h2></div></div>
+    <div class="section-head"><div><div class="kicker">13 · Ideal gas &amp; kinetic theory</div><h2>الغاز المثالي</h2></div></div>
     <div class="formula-grid">
       <div class="formula"><div class="flabel">Ideal gas law</div><div class="fbody">PV = nRT = Nk<sub>B</sub>T</div><div class="fnote">T in kelvin, P absolute</div></div>
       <div class="formula"><div class="flabel">Combined gas law</div><div class="fbody">P₁V₁/T₁ = P₂V₂/T₂</div><div class="fnote">Fixed amount of gas</div></div>
@@ -188,7 +284,7 @@
   </section>
 
   <section id="thermodynamics" class="section">
-    <div class="section-head"><div><div class="kicker">8 · Thermodynamics</div><h2>الديناميكا الحرارية</h2></div></div>
+    <div class="section-head"><div><div class="kicker">14 · Thermodynamics</div><h2>الديناميكا الحرارية</h2></div></div>
     <div class="formula-grid">
       <div class="formula"><div class="flabel">First law</div><div class="fbody">ΔU = Q − W</div><div class="fnote">Q to system; W by system</div></div>
       <div class="formula"><div class="flabel">First law (expanded)</div><div class="fbody">Q = ΔU + W</div><div class="fnote">Energy conservation</div></div>
@@ -208,7 +304,7 @@
   </section>
 
   <section id="symbols" class="section">
-    <div class="section-head"><div><div class="kicker">9 · Symbols</div><h2>دليل الرموز</h2></div></div>
+    <div class="section-head"><div><div class="kicker">15 · Symbols</div><h2>دليل الرموز</h2></div></div>
     <div class="table-wrap">
       <table>
         <thead><tr><th>Symbol</th><th>Meaning</th><th>SI unit</th></tr></thead>
@@ -230,7 +326,14 @@
           <tr><td>W</td><td>work done by the system</td><td>J</td></tr>
           <tr><td>U</td><td>internal energy</td><td>J</td></tr>
           <tr><td>C<sub>v</sub>, C<sub>p</sub></td><td>molar heat capacities</td><td>J/(mol·K)</td></tr>
-          <tr><td>γ</td><td>ratio of specific heats</td><td>—</td></tr>
+          <tr><td>γ</td><td>ratio of specific heats (also surface tension)</td><td>— / N·m⁻¹</td></tr>
+          <tr><td>η</td><td>dynamic viscosity</td><td>Pa·s</td></tr>
+          <tr><td>ν</td><td>kinematic viscosity</td><td>m²/s</td></tr>
+          <tr><td>G</td><td>universal gravitational constant</td><td>N·m²/kg²</td></tr>
+          <tr><td>ω</td><td>angular frequency</td><td>rad/s</td></tr>
+          <tr><td>λ</td><td>wavelength</td><td>m</td></tr>
+          <tr><td>μ</td><td>mass per unit length of a string</td><td>kg/m</td></tr>
+          <tr><td>β</td><td>sound intensity level or area expansion coefficient</td><td>dB / K⁻¹</td></tr>
         </tbody>
       </table>
     </div>

@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="ar" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0f766e">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/icon-192.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<script>(function(){try{var t=localStorage.getItem("ml-theme");if(t!=="light"&&t!=="dark"){t=matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";}document.documentElement.dataset.theme=t;}catch(e){}})();</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Relative Motion — Mechanics FinalAxis</title>
+<meta name="description" content="الحركة النسبية: طرح السرعات، عبور النهر، المطر والقطار، والرياح مع أمثلة محلولة وأسئلة.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="canonical" href="https://dsmans0021.com/FinalAxis/mechanics/relative-motion.html">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="FinalAxis">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="Relative Motion — Mechanics FinalAxis">
+<meta property="og:description" content="Relative motion: velocity subtraction, river crossing, rain and train, wind problems, solved examples and practice.">
+<meta property="og:url" content="https://dsmans0021.com/FinalAxis/mechanics/relative-motion.html">
+<meta property="og:image" content="https://dsmans0021.com/FinalAxis/assets/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Relative Motion — Mechanics FinalAxis">
+<meta name="twitter:description" content="Relative motion: velocity subtraction, river crossing, rain and train, wind problems, solved examples and practice.">
+<meta name="twitter:image" content="https://dsmans0021.com/FinalAxis/assets/og-image.jpg">
+</head>
+<body class="lang-both" data-subject="mechanics" data-page="relative-motion">
+<a class="skip" href="#main">Skip to content</a>
+<div data-site-header></div>
+
+<header class="page-hero">
+  <div class="container">
+    <div class="crumbs"><a href="../index.html">All subjects · كل المواد</a> / <a href="index.html">Mechanics · الميكانيكا</a> / Relative Motion</div>    <div class="eyebrow">Topic 12 · Dynamics</div>
+    <h1>Relative Motion <span style="color:var(--muted);font-weight:700">· الحركة النسبية</span></h1>
+    <p class="lead en">Motion depends on who is watching. Subtract the observer's velocity and you can solve river crossings, rain angles, and wind problems with one vector rule.</p>
+    <p class="lead ar">الحركة بتعتمد على مين اللي بيشوف. اطرح سرعة الراصد وتحل عبور النهر وزوايا المطر والرياح بقاعدة متجهات واحدة.</p>
+    <div class="topic-tags"><span class="badge green">Vector subtraction</span><span class="badge gold">River crossing</span><span class="badge pink">Rain & wind</span><span class="badge">Frames</span></div>
+  </div>
+</header>
+<div class="container layout" id="main">
+  <article>
+    <section class="section" id="idea">
+      <div class="callout tip">
+        <div class="icon">1</div>
+        <div>
+          <h4>الفكرة ببساطة · The big idea</h4>
+          <p class="en">Every velocity is measured relative to something. If you sit on a train, the ground seems to move backward. The rule is simple: the velocity of A relative to B is v_A/B = v_A − v_B. Subtract the observer's velocity from the object's velocity, and you get what the observer actually sees.</p>
+          <p class="ar">كل سرعة بتتقاس بالنسبة لحاجة. لو قاعد في قطار، الأرض بتبان بتتحرك لورا. القاعدة بسيطة: سرعة A بالنسبة لـ B هي v_A/B = v_A − v_B. اطرح سرعة الراصد من سرعة الجسم، وهتحصل على اللي الراصد بيشوفه فعلًا.</p>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="concept">
+      <div class="section-head"><div><div class="kicker">1 · Concepts</div><h2>المفاهيم · Key ideas</h2></div></div>
+      <div class="grid two">
+        <div class="card"><span class="badge green">r_A = r_B + r_A/B</span><h3 class="mt-2">Relative position · الموضع النسبي</h3><p class="en">The position of A is the position of B plus the position of A relative to B. Rearrange to get r_A/B = r_A − r_B.</p><p class="ar">موضع A هو موضع B زائد موضع A بالنسبة لـ B. رتبها لتحصل على r_A/B = r_A − r_B.</p></div>
+        <div class="card"><span class="badge gold">v_A/B = v_A − v_B</span><h3 class="mt-2">Relative velocity · السرعة النسبية</h3><p class="en">Vector subtraction. In one dimension it is simple addition with signs; in two dimensions resolve into x and y components.</p><p class="ar">طرح متجهات. في بعد واحد جمع بسيط بالإشارات؛ في بعدين حلل لمركبات x وy.</p></div>
+        <div class="card"><span class="badge pink">a_A/B = a_A − a_B</span><h3 class="mt-2">Relative acceleration · العجلة النسبية</h3><p class="en">Two projectiles both have acceleration g downward, so their relative acceleration is zero and their relative velocity stays constant.</p><p class="ar">مقذوفان كلاهما عجلته g لأسفل، فعجلتهما النسبية صفر وسرعتهما النسبية ثابتة.</p></div>
+        <div class="card"><span class="badge ">frame</span><h3 class="mt-2">Observer frame · إطار الراصد</h3><p class="en">Changing the observer changes the apparent velocity, not the real motion. Choose the frame that makes the question easiest.</p><p class="ar">تغيير الراصد بيغير السرعة الظاهرة مش الحركة الحقيقية. اختار الإطار اللي يسهل السؤال.</p></div>
+      </div>
+    </section>
+    <section class="section" id="laws">
+      <div class="section-head"><div><div class="kicker">2 · Laws</div><h2>القوانين · Core formulas</h2></div></div>
+      <div class="formula-grid">
+        <div class="formula"><div class="flabel">Relative velocity</div><div class="fbody">v_A/B = v_A − v_B</div><div class="fnote">A as seen by B</div></div>
+        <div class="formula"><div class="flabel">Relative position</div><div class="fbody">r_A/B = r_A − r_B</div><div class="fnote">Vector form</div></div>
+        <div class="formula"><div class="flabel">Relative acceleration</div><div class="fbody">a_A/B = a_A − a_B</div><div class="fnote">Vector form</div></div>
+        <div class="formula"><div class="flabel">Same direction</div><div class="fbody">v_rel = |v_A − v_B|</div><div class="fnote">1D</div></div>
+        <div class="formula"><div class="flabel">Opposite direction</div><div class="fbody">v_rel = v_A + v_B</div><div class="fnote">1D</div></div>
+        <div class="formula"><div class="flabel">River: straight across</div><div class="fbody">t = d / v_s</div><div class="fnote">Heading perpendicular</div></div>
+        <div class="formula"><div class="flabel">River: drift</div><div class="fbody">x = v_r t</div><div class="fnote">Downstream distance</div></div>
+        <div class="formula"><div class="flabel">River: resultant</div><div class="fbody">v = √(v_s² + v_r²)</div><div class="fnote">When heading across</div></div>
+        <div class="formula"><div class="flabel">Shortest path heading</div><div class="fbody">sin θ = v_r / v_s</div><div class="fnote">Upstream angle, v_s > v_r</div></div>
+        <div class="formula"><div class="flabel">Shortest path speed</div><div class="fbody">v = √(v_s² − v_r²)</div><div class="fnote">Resultant along the bank</div></div>
+        <div class="formula"><div class="flabel">Rain relative to a moving observer</div><div class="fbody">tan θ = v_observer / v_rain</div><div class="fnote">Angle from vertical</div></div>
+      </div>
+      <div class="callout tip mt-2">
+        <div class="icon">↘</div>
+        <div><h4>Choose your axes · اختار محاورك</h4><p class="en">Resolve every velocity into x (east) and y (north) components. Subtract component by component, then rebuild the magnitude and direction with Pythagoras and tanθ. Drawing a vector triangle prevents sign mistakes.</p><p class="ar">حلل كل سرعة لمركبات x (شرق) وy (شمال). اطرح مركبة بمركبة، ثم أعد بناء المقدار والاتجاه بفيثاغورس وtanθ. رسم مثلث المتجهات بيمنع أخطاء الإشارة.</p></div>
+      </div>
+    </section>
+    <section class="section" id="examples">
+      <div class="section-head"><div><div class="kicker">3 · Solved examples</div><h2>أمثلة محلولة · Worked examples</h2></div></div>
+      <div class="example">
+        <div class="tag">Worked example · مثال محلول</div>
+        <h4>Rain seen from a moving train</h4>
+        <div class="work"><span class="step">A train moves east at 48 km/h. A passenger sees rain at 60° to the vertical, while a person on the ground sees it fall vertically.</span><span class="step">Ground frame: rain has no horizontal component, so v_rain = (0, −v).</span><span class="step">Relative to the train: v_rain/train = (0 − 48, −v) = (−48, −v).</span><span class="step">The angle with the vertical satisfies tan60 = 48/v.</span><span class="step">v = 48/tan60 = 48/1.732 = 27.7 km/h.</span></div>
+        <p class="en mt-1">The horizontal component is entirely due to the observer's motion. The ground observer sees the true vertical rain.</p><p class="ar mt-1">المركبة الأفقية كلها ناتجة عن حركة الراصد. راصد الأرض بيشوف المطر الحقيقي الرأسي.</p>
+      </div>
+      <div class="example">
+        <div class="tag">Worked example · مثال محلول</div>
+        <h4>Crossing a river in the shortest time</h4>
+        <div class="work"><span class="step">River width d = 200 m, current v_r = 3 m/s, swimmer speed v_s = 5 m/s.</span><span class="step">Head straight across: t = d/v_s = 200/5 = 40 s.</span><span class="step">Drift downstream = v_r t = 3×40 = 120 m.</span><span class="step">Resultant speed = √(5² + 3²) = 5.83 m/s.</span><span class="step">Path angle to the bank: tanθ = 5/3 → θ = 59°.</span></div>
+        <p class="en mt-1">Shortest time always means heading straight across. You will drift, but the crossing time is minimum.</p><p class="ar mt-1">أقصر زمن معناه الاتجاه عمودي على الضفة. هتنجرف، لكن زمن العبور أقل ما يمكن.</p>
+      </div>
+      <div class="example">
+        <div class="tag">Worked example · مثال محلول</div>
+        <h4>Crossing by the shortest path</h4>
+        <div class="work"><span class="step">Same river: d = 200 m, v_r = 3 m/s, v_s = 5 m/s.</span><span class="step">To land directly opposite, head upstream at angle θ with sinθ = v_r/v_s = 3/5.</span><span class="step">θ = 36.87° upstream from the perpendicular.</span><span class="step">Resultant speed across = √(5² − 3²) = 4 m/s.</span><span class="step">Time = 200/4 = 50 s.</span></div>
+        <p class="en mt-1">The shortest path takes longer than the shortest time because part of the swimmer's speed cancels the current.</p><p class="ar mt-1">أقصر مسار بياخد وقت أطول من أقصر زمن لأن جزء من سرعة السباح بيلغي التيار.</p>
+      </div>
+      <div class="example">
+        <div class="tag">Worked example · مثال محلول</div>
+        <h4>Wind felt by a runner</h4>
+        <div class="work"><span class="step">A runner at 6 km/h east feels the wind coming from the north.</span><span class="step">At 12 km/h east, he feels the wind coming from the northeast.</span><span class="step">Let wind velocity be (x, y). Relative at 6 km/h: (x − 6, y) must point south, so x = 6.</span><span class="step">Relative at 12 km/h: (6 − 12, y) = (−6, y) must point southwest, so y = −6.</span><span class="step">Actual wind = (6, −6) km/h, speed = √72 = 8.49 km/h, blowing toward the southeast (from the northwest).</span></div>
+        <p class="en mt-1">Translate 'from the north' into the direction the relative wind points: toward the south.</p><p class="ar mt-1">ترجم 'من الشمال' لاتجاه رياح السرعة النسبية: نحو الجنوب.</p>
+      </div>
+    </section>
+    <section class="section" id="apps">
+      <div class="section-head"><div><div class="kicker">4 · Applications</div><h2>تطبيقات · Where it appears</h2></div></div>
+      <div class="grid two">
+        <div class="card"><span class="badge green">wind</span><h3 class="mt-2">Aircraft navigation · الملاحة الجوية</h3><p class="en">The pilot's heading plus the wind vector gives the ground track. Crosswind requires a crab angle.</p><p class="ar">اتجاه الطيارة زائد متجه الرياح بيعطي المسار الأرضي. الرياح الجانبية تحتاج زاوية تعويض.</p></div>
+        <div class="card"><span class="badge gold">current</span><h3 class="mt-2">River ferries · المعديات</h3><p class="en">Ferry headings are chosen to cancel the current and land at the correct pier.</p><p class="ar">اتجاه المعدية بيتختار لإلغاء التيار والوصول للرصيف الصحيح.</p></div>
+        <div class="card"><span class="badge pink">apparent</span><h3 class="mt-2">Rain and vehicles · المطر والمركبات</h3><p class="en">The faster you drive, the more horizontal the rain appears. This is relative velocity, not a change in the rain.</p><p class="ar">كل ما تسرع، المطر يبان أفقي أكتر. دي سرعة نسبية مش تغير في المطر.</p></div>
+        <div class="card"><span class="badge ">closing speed</span><h3 class="mt-2">Sports · الرياضة</h3><p class="en">Closing speed between two players is the magnitude of their relative velocity.</p><p class="ar">سرعة التقارب بين لاعبين هي مقدار سرعتهما النسبية.</p></div>
+      </div>
+    </section>
+    <section class="section" id="traps">
+      <div class="section-head"><div><div class="kicker">5 · Exam traps</div><h2>أخطاء شائعة · Common mistakes</h2></div></div>
+      <div class="grid two">
+        <div class="card"><h3 class="mt-2">Subtract, do not add</h3><p class="en">v_A/B = v_A − v_B. Adding velocities is only correct when they point in opposite directions.</p><p class="ar">v_A/B = v_A − v_B. جمع السرعات صح فقط لما يكونوا في اتجاهين متعاكسين.</p></div>
+        <div class="card"><h3 class="mt-2">Observer vs object</h3><p class="en">v_A/B is the velocity of A as seen by B. Do not reverse the order.</p><p class="ar">v_A/B هي سرعة A كما يراها B. متعكسش الترتيب.</p></div>
+        <div class="card"><h3 class="mt-2">Shortest time vs shortest path</h3><p class="en">Shortest time heads straight across; shortest path heads upstream to cancel the current.</p><p class="ar">أقصر زمن اتجاه عمودي؛ أقصر مسار اتجاه ضد التيار لإلغائه.</p></div>
+        <div class="card"><h3 class="mt-2">Angle reference</h3><p class="en">State whether the angle is measured from the vertical or the horizontal before using tan.</p><p class="ar">حدد إذا كانت الزاوية من الرأسي أو الأفقي قبل استخدام tan.</p></div>
+      </div>
+    </section>
+    <section class="section" id="quiz">
+      <div class="section-head"><div><div class="kicker">6 · Practice</div><h2>أسئلة تفاعلية · Check yourself</h2></div></div>
+<p class="muted">اختر إجابتك ثم اضغط "تحقق".</p>
+      <div class="quiz">
+        <div class="q">
+          <div class="qhead"><div class="num">1</div><div class="qtext">The velocity of A relative to B is: · سرعة A بالنسبة لـ B:</div></div>
+          <div class="opts">
+            <label><input type="radio" name="q1"> a) v_A + v_B</label>
+            <label><input type="radio" name="q1" data-correct="true"> b) v_A − v_B</label>
+            <label><input type="radio" name="q1"> c) v_B − v_A</label>
+            <label><input type="radio" name="q1"> d) v_A v_B</label>
+          </div>
+          <button class="reveal">تحقق · Check answer</button>
+          <div class="answer"><b>Answer: b.</b> Subtract the observer velocity: v_A/B = v_A − v_B.</div>
+        </div>
+        <div class="q">
+          <div class="qhead"><div class="num">2</div><div class="qtext">Two trains move in opposite directions at 60 and 40 km/h. Their relative speed is: · سرعتهما النسبية:</div></div>
+          <div class="opts">
+            <label><input type="radio" name="q2"> a) 20 km/h</label>
+            <label><input type="radio" name="q2"> b) 40 km/h</label>
+            <label><input type="radio" name="q2" data-correct="true"> c) 100 km/h</label>
+            <label><input type="radio" name="q2"> d) 2400 km/h</label>
+          </div>
+          <button class="reveal">تحقق · Check answer</button>
+          <div class="answer"><b>Answer: c.</b> Opposite directions add: 60 + 40 = 100 km/h.</div>
+        </div>
+        <div class="q">
+          <div class="qhead"><div class="num">3</div><div class="qtext">To cross a river in the shortest time, the swimmer should head: · لأقصر زمن، السباح يتجه:</div></div>
+          <div class="opts">
+            <label><input type="radio" name="q3" data-correct="true"> a) Straight across</label>
+            <label><input type="radio" name="q3"> b) Upstream</label>
+            <label><input type="radio" name="q3"> c) Downstream</label>
+            <label><input type="radio" name="q3"> d) At 45°</label>
+          </div>
+          <button class="reveal">تحقق · Check answer</button>
+          <div class="answer"><b>Answer: a.</b> Heading straight across maximises the across-river component of velocity.</div>
+        </div>
+        <div class="q">
+          <div class="qhead"><div class="num">4</div><div class="qtext">A 200 m river flows at 3 m/s and a swimmer moves at 5 m/s. Heading straight across, the crossing time is: · زمن العبور:</div></div>
+          <div class="opts">
+            <label><input type="radio" name="q4" data-correct="true"> a) 40 s</label>
+            <label><input type="radio" name="q4"> b) 50 s</label>
+            <label><input type="radio" name="q4"> c) 66.7 s</label>
+            <label><input type="radio" name="q4"> d) 25 s</label>
+          </div>
+          <button class="reveal">تحقق · Check answer</button>
+          <div class="answer"><b>Answer: a.</b> t = d/v_s = 200/5 = 40 s.</div>
+        </div>
+        <div class="q">
+          <div class="qhead"><div class="num">5</div><div class="qtext">For the same river, to land directly opposite the start, the swimmer heads: · للوصول مباشرة أمام نقطة البداية:</div></div>
+          <div class="opts">
+            <label><input type="radio" name="q5"> a) Straight across</label>
+            <label><input type="radio" name="q5" data-correct="true"> b) Upstream at sinθ = 3/5</label>
+            <label><input type="radio" name="q5"> c) Downstream at sinθ = 3/5</label>
+            <label><input type="radio" name="q5"> d) At 45° downstream</label>
+          </div>
+          <button class="reveal">تحقق · Check answer</button>
+          <div class="answer"><b>Answer: b.</b> Head upstream so the current cancels the downstream component.</div>
+        </div>
+        <div class="q">
+          <div class="qhead"><div class="num">6</div><div class="qtext">Two stones are thrown horizontally from the same height. Their relative acceleration is: · عجلة أحدهما بالنسبة للآخر:</div></div>
+          <div class="opts">
+            <label><input type="radio" name="q6"> a) g</label>
+            <label><input type="radio" name="q6" data-correct="true"> b) Zero</label>
+            <label><input type="radio" name="q6"> c) 2g</label>
+            <label><input type="radio" name="q6"> d) Depends on speed</label>
+          </div>
+          <button class="reveal">تحقق · Check answer</button>
+          <div class="answer"><b>Answer: b.</b> Both have acceleration g downward, so the difference is zero.</div>
+        </div>
+        <div class="q">
+          <div class="qhead"><div class="num">7</div><div class="qtext">A passenger in a train moving east sees rain falling at an angle. The horizontal component of the relative rain velocity is: · المركبة الأفقية للمطر النسبي:</div></div>
+          <div class="opts">
+            <label><input type="radio" name="q7"> a) The rain's true horizontal velocity</label>
+            <label><input type="radio" name="q7" data-correct="true"> b) Equal and opposite to the train velocity</label>
+            <label><input type="radio" name="q7"> c) Zero</label>
+            <label><input type="radio" name="q7"> d) Equal to g</label>
+          </div>
+          <button class="reveal">تحقق · Check answer</button>
+          <div class="answer"><b>Answer: b.</b> v_rain/train = v_rain − v_train; if the rain is vertical, the horizontal part is −v_train.</div>
+        </div>
+        <div class="q">
+          <div class="qhead"><div class="num">8</div><div class="qtext">Relative velocity in one dimension when both bodies move the same direction is: · في نفس الاتجاه:</div></div>
+          <div class="opts">
+            <label><input type="radio" name="q8"> a) The sum of speeds</label>
+            <label><input type="radio" name="q8" data-correct="true"> b) The difference of speeds</label>
+            <label><input type="radio" name="q8"> c) The product</label>
+            <label><input type="radio" name="q8"> d) Always zero</label>
+          </div>
+          <button class="reveal">تحقق · Check answer</button>
+          <div class="answer"><b>Answer: b.</b> Same direction: subtract the speeds to get the magnitude of the relative velocity.</div>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="summary">
+      <div class="section-head"><div><div class="kicker">7 · Summary</div><h2>قبل ما تسيب الصفحة · Before you leave</h2></div></div>
+<div class="callout tip mb-0"><div class="icon">✓</div><div><p class="en">You should be able to subtract velocity vectors, solve river-crossing problems for shortest time and shortest path, and interpret rain, wind, and moving-observer situations.</p><p class="ar">لازم تكون قادر تطرح متجهات السرعة، تحل مسائل عبور النهر لأقصر زمن وأقصر مسار، وتفسر حالات المطر والرياح والراصد المتحرك.</p></div></div>
+    </section>
+    <div class="pager">
+      <a href="projectiles.html"><span>← Previous</span><b>Projectiles</b></a>
+      <a href="impulse-momentum.html" class="next"><span>Next →</span><b>Impulse & Momentum</b></a>
+    </div>
+  </article>
+  <aside class="sidebar">
+    <div class="sidecard">
+      <h4>On this page · في الصفحة</h4>
+      <div class="mini-nav">
+        <a href="#idea"><span class="dot "></span>الفكرة ببساطة</a>        <a href="#concept"><span class="dot gold"></span>المفاهيم</a>        <a href="#laws"><span class="dot blue"></span>القوانين</a>        <a href="#examples"><span class="dot "></span>أمثلة محلولة</a>        <a href="#apps"><span class="dot pink"></span>التطبيقات</a>        <a href="#quiz"><span class="dot gold"></span>الأسئلة</a>
+      </div>
+    </div>
+    <div class="sidecard">
+      <h4>Quick reminders · تذكير سريع</h4>
+      <p class="muted" style="font-size:13px;margin:0">v_A/B = v_A − v_B<br>a_A/B = a_A − a_B<br>t = d/v_s<br>sinθ = v_r/v_s</p>
+    </div>
+  </aside>
+</div>
+<div data-site-footer></div>
+<script src="../assets/site.js"></script>
+</body>
+</html>

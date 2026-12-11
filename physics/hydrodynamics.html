@@ -10,52 +10,226 @@
 <link rel="manifest" href="../manifest.webmanifest">
 <script>(function(){try{var t=localStorage.getItem("ml-theme");if(t!=="light"&&t!=="dark"){t=matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";}document.documentElement.dataset.theme=t;}catch(e){}})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Hydrodynamics — ديناميكا الموائع | FinalAxis</title>
-<meta name="description" content="Fluid flow, continuity equation, Bernoulli equation, and applications.">
+<title>Hydrodynamics — Physics FinalAxis</title>
+<meta name="description" content="ديناميكا الموائع: الاستمرارية، برنولي، تورشيللي، فنتوري، وتطبيقات السريان مع أمثلة محلولة وأسئلة.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/style.css">
 <link rel="canonical" href="https://dsmans0021.com/FinalAxis/physics/hydrodynamics.html">
+<meta name="robots" content="index,follow">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="FinalAxis">
-<meta property="og:title" content="Hydrodynamics — ديناميكا الموائع | FinalAxis">
-<meta property="og:description" content="Fluid flow, continuity equation, Bernoulli equation, and applications.">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="Hydrodynamics — Physics FinalAxis">
+<meta property="og:description" content="Hydrodynamics: continuity, Bernoulli, Torricelli, Venturi, flow applications, solved examples and practice questions.">
 <meta property="og:url" content="https://dsmans0021.com/FinalAxis/physics/hydrodynamics.html">
 <meta property="og:image" content="https://dsmans0021.com/FinalAxis/assets/og-image.jpg">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Hydrodynamics — Physics FinalAxis">
+<meta name="twitter:description" content="Hydrodynamics: continuity, Bernoulli, Torricelli, Venturi, flow applications, solved examples and practice questions.">
+<meta name="twitter:image" content="https://dsmans0021.com/FinalAxis/assets/og-image.jpg">
 </head>
 <body class="lang-both" data-subject="physics" data-page="hydrodynamics">
 <a class="skip" href="#main">Skip to content</a>
 <div data-site-header></div>
+
 <header class="page-hero">
   <div class="container">
-    <div class="crumbs"><a href="../index.html">All subjects</a> / <a href="index.html">Physics</a> / Hydrodynamics</div>
-    <div class="eyebrow">FinalAxis · Full Term</div>
+    <div class="crumbs"><a href="../index.html">All subjects · كل المواد</a> / <a href="index.html">Physics · الفيزياء</a> / Hydrodynamics</div>    <div class="eyebrow">Topic 04 · Fluids</div>
     <h1>Hydrodynamics <span style="color:var(--muted);font-weight:700">· ديناميكا الموائع</span></h1>
-    <p class="lead en">Fluid flow, continuity equation, Bernoulli equation, and applications.</p>
-    <p class="lead ar">Fluid flow, continuity equation, Bernoulli equation, and applications.</p>
-    <div class="topic-tags"><span class="badge Continuity">green</span><span class="badge Bernoulli"></span><span class="badge Flow">gold</span></div>
+    <p class="lead en">Moving fluids obey two powerful rules: what goes in must come out, and energy along a streamline is conserved. Master these and most flow problems become algebra.</p>
+    <p class="lead ar">الموائع المتحركة بتخضع لقاعدتين: اللي يدخل لازم يخرج، والطاقة على خط الانسياب محفوظة. لو فهمتهم معظم مسائل السريان تبقى جبر بسيط.</p>
+    <div class="topic-tags"><span class="badge green">Continuity</span><span class="badge gold">Bernoulli</span><span class="badge">Torricelli</span><span class="badge pink">Venturi</span></div>
   </div>
 </header>
 <div class="container layout" id="main">
   <article>
-    <section id="idea" class="section"><div class="callout tip"><div class="icon">1</div><div><h4>الفكرة ببساطة · The big idea</h4><p class="en">Hydrodynamics studies fluids in motion. For an ideal incompressible fluid, flow rate is conserved and Bernoulli's equation relates pressure, velocity, and height.</p><p class="ar">ديناميكا الموائع بتدرس حركة السوائل. للسائل المثالي غير القابل للانضغاط، معدل السريان ثابت ومعادلة برنولي تربط الضغط والسرعة والارتفاع.</p></div></div></section>
-<section id="laws" class="section"><div class="section-head"><div><div class="kicker">Laws · القوانين</div><h2>القوانين والمعادلات</h2></div></div><div class="formula-grid"><div class="formula"><div class="flabel">Continuity equation</div><div class="fbody">A₁v₁ = A₂v₂</div><div class="fnote">For incompressible steady flow</div></div><div class="formula"><div class="flabel">Volume flow rate</div><div class="fbody">Q = A v</div><div class="fnote">m³/s</div></div><div class="formula"><div class="flabel">Bernoulli equation</div><div class="fbody">P + ½ρv² + ρgh = constant</div><div class="fnote">Along a streamline</div></div><div class="formula"><div class="flabel">Torricelli</div><div class="fbody">v = √(2gh)</div><div class="fnote">Speed of efflux from a hole</div></div></div></section>
-<section id="examples" class="section"><div class="section-head"><div><div class="kicker">Examples · أمثلة</div><h2>أمثلة محلولة</h2></div></div><div class="card mt-2"><h3>Narrow pipe</h3><p class="en">If pipe area halves, velocity doubles to keep A v constant.</p><p class="ar">لو مساحة الأنبوب قلت للنص، السرعة تتضاعف عشان السريان يفضل ثابت.</p></div><div class="card mt-2"><h3>Bernoulli</h3><p class="en">Where fluid speed increases, pressure decreases (Venturi effect).</p><p class="ar">لما سرعة السائل تزيد، الضغط يقل — ده تأثير فنتوري.</p></div></section>
-<section id="quiz" class="section"><div class="section-head"><div><div class="kicker">Quiz · أسئلة</div><h2>اختبر فهمك</h2></div></div><div class="quiz"><div class="q"><h4>1. Continuity equation for incompressible flow is:</h4><div class="choices"><label><input type="radio" name="q1" data-correct="true"> A₁v₁=A₂v₂</label><label><input type="radio" name="q1"> P₁V₁=P₂V₂</label><label><input type="radio" name="q1"> F=ma</label><label><input type="radio" name="q1"> ρ=m/V</label></div><button class="reveal">تحقق · Check answer</button><div class="answer"><p>Mass conservation gives A₁v₁=A₂v₂.</p></div></div><div class="q"><h4>2. According to Bernoulli, higher fluid speed means:</h4><div class="choices"><label><input type="radio" name="q2"> Higher pressure</label><label><input type="radio" name="q2" data-correct="true"> Lower pressure</label><label><input type="radio" name="q2"> Same pressure</label><label><input type="radio" name="q2"> Zero pressure</label></div><button class="reveal">تحقق · Check answer</button><div class="answer"><p>P + ½ρv² + ρgh = constant.</p></div></div><div class="q"><h4>3. Torricelli speed is:</h4><div class="choices"><label><input type="radio" name="q3"> gh</label><label><input type="radio" name="q3"> 2gh</label><label><input type="radio" name="q3" data-correct="true"> √(2gh)</label><label><input type="radio" name="q3"> ρgh</label></div><button class="reveal">تحقق · Check answer</button><div class="answer"><p>v = √(2gh).</p></div></div></div></section>
-    <div class="section" style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap">
-      <a class="btn" href="surface-tension.html">← Surface Tension</a><a class="btn primary" href="viscosity.html">Viscosity →</a>
+    <section class="section" id="idea">
+      <div class="callout tip">
+        <div class="icon">1</div>
+        <div>
+          <h4>الفكرة ببساطة · The big idea</h4>
+          <p class="en">Hydrodynamics studies fluids in motion. For an ideal fluid we assume it is incompressible, non-viscous, and flows steadily. Two ideas do most of the work: mass cannot disappear (continuity), and energy is conserved along a streamline (Bernoulli). Together they explain nozzles, Venturi meters, aerofoils, and Torricelli's law.</p>
+          <p class="ar">ديناميكا الموائع بتدرس السوائل وهي متحركة. السائل المثالي: غير قابل للانضغاط، بدون لزوجة، وسريانه مستقر. فكرتان بتحلوا معظم المسائل: الكتلة لا تفنى (الاستمرارية)، والطاقة محفوظة على خط الانسياب (برنولي). بيفسروا الفوهات وفنتوري والأجنحة وقانون تورشيللي.</p>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="types">
+      <div class="section-head"><div><div class="kicker">1 · Flow types</div><h2>أنواع السريان · Types of flow</h2></div></div>
+      <div class="grid two">
+        <div class="card"><span class="badge green">laminar</span><h3 class="mt-2">Steady / streamline · مستقر</h3><p class="en">Every particle passing a given point follows the same path at the same speed. Streamlines never cross.</p><p class="ar">كل جزيء يمر بنقطة معينة يتبع نفس المسار وبنفس السرعة. خطوط الانسياب لا تتقاطع.</p></div>
+        <div class="card"><span class="badge pink">eddies</span><h3 class="mt-2">Turbulent · مضطرب</h3><p class="en">Irregular, chaotic motion with eddies. It occurs at high speed or low viscosity, and it dissipates much more energy.</p><p class="ar">حركة غير منتظمة بدوامات. بتحصل عند سرعة عالية أو لزوجة قليلة، وبتستهلك طاقة أكبر بكتير.</p></div>
+        <div class="card"><span class="badge gold">gas</span><h3 class="mt-2">Compressible · قابل للانضغاط</h3><p class="en">Density changes significantly, as in high-speed gas flow. For liquids we usually treat flow as incompressible.</p><p class="ar">الكثافة بتتغير بشكل ملحوظ، زي الغازات عالية السرعة. أما السوائل فبنعتبرها غير قابلة للانضغاط عادة.</p></div>
+        <div class="card"><span class="badge ">model</span><h3 class="mt-2">Ideal fluid · سائل مثالي</h3><p class="en">Incompressible, inviscid, steady, irrotational. A model, not a real liquid — but very useful.</p><p class="ar">غير قابل للانضغاط، بدون لزوجة، مستقر، وبدون دوران. ده نموذج مش سائل حقيقي، لكنه مفيد جدًا.</p></div>
+      </div>
+    </section>
+    <section class="section" id="laws">
+      <div class="section-head"><div><div class="kicker">2 · Laws</div><h2>قوانين السريان · Flow equations</h2></div></div>
+      <div class="formula-grid">
+        <div class="formula"><div class="flabel">Volume flow rate</div><div class="fbody">Q = A v</div><div class="fnote">m³/s</div></div>
+        <div class="formula"><div class="flabel">Equation of continuity</div><div class="fbody">A₁v₁ = A₂v₂</div><div class="fnote">Incompressible fluid</div></div>
+        <div class="formula"><div class="flabel">Mass flow rate</div><div class="fbody">ṁ = ρ A v</div><div class="fnote">kg/s</div></div>
+        <div class="formula"><div class="flabel">Bernoulli equation</div><div class="fbody">P + ½ρv² + ρgh = constant</div><div class="fnote">Along a streamline</div></div>
+        <div class="formula"><div class="flabel">Bernoulli (two points)</div><div class="fbody">P₁ + ½ρv₁² + ρgh₁ = P₂ + ½ρv₂² + ρgh₂</div><div class="fnote">No losses</div></div>
+        <div class="formula"><div class="flabel">Torricelli speed</div><div class="fbody">v = √(2gh)</div><div class="fnote">Tank opening</div></div>
+        <div class="formula"><div class="flabel">Venturi meter</div><div class="fbody">v₂ = √(2ΔP / [ρ(1 − (A₂/A₁)²)])</div><div class="fnote">ΔP = P₁ − P₂</div></div>
+        <div class="formula"><div class="flabel">Pressure head</div><div class="fbody">h = P / (ρg)</div><div class="fnote">Metres of fluid</div></div>
+        <div class="formula"><div class="flabel">Power of a jet</div><div class="fbody">P = ½ρQv²</div><div class="fnote">Kinetic power</div></div>
+      </div>
+    </section>
+    <section class="section" id="examples">
+      <div class="section-head"><div><div class="kicker">3 · Solved examples</div><h2>أمثلة محلولة · Worked examples</h2></div></div>
+      <div class="example">
+        <div class="tag">Worked example · مثال محلول</div>
+        <h4>Continuity in a pipe</h4>
+        <div class="work"><span class="step">A₁ = π(0.04)²/4? Use diameters: d₁ = 4 cm, d₂ = 2 cm, v₁ = 1 m/s.</span><span class="step">A₁v₁ = A₂v₂ → v₂ = v₁(A₁/A₂) = v₁(d₁/d₂)²</span><span class="step">v₂ = 1 × (4/2)² = 1 × 4</span><span class="step">v₂ = 4 m/s</span></div>
+        <p class="en mt-1">The narrower section has four times the area ratio squared, so the speed is four times larger.</p><p class="ar mt-1">المقطع الأضيق مساحته أقل 4 مرات، فالسرعة تزيد 4 مرات.</p>
+      </div>
+      <div class="example">
+        <div class="tag">Worked example · مثال محلول</div>
+        <h4>Torricelli efflux speed</h4>
+        <div class="work"><span class="step">A large tank has water depth h = 5 m. The top is open to air.</span><span class="step">v = √(2gh) = √(2 × 9.8 × 5)</span><span class="step">v = √98 = 9.9 m/s</span></div>
+        <p class="en mt-1">The result is the same as free fall from height h. It assumes the hole is small and the top area is much larger.</p><p class="ar mt-1">النتيجة نفس السقوط الحر من ارتفاع h. الشرط إن الثقب صغير ومساحة السطح كبيرة.</p>
+      </div>
+      <div class="example">
+        <div class="tag">Worked example · مثال محلول</div>
+        <h4>Venturi pressure difference</h4>
+        <div class="work"><span class="step">Water flows at v₁ = 1 m/s where A₁/A₂ = 2, so v₂ = 2 m/s.</span><span class="step">ΔP = ½ρ(v₂² − v₁²) = ½ × 1000 × (4 − 1)</span><span class="step">ΔP = 500 × 3 = 1500 Pa</span></div>
+        <p class="en mt-1">The pressure drops where the speed rises. That is the working principle of a carburettor and a spray atomiser.</p><p class="ar mt-1">الضغط بيقل لما السرعة تزيد. ده مبدأ عمل الكربراتير والبخاخ.</p>
+      </div>
+    </section>
+    <section class="section" id="apps">
+      <div class="section-head"><div><div class="kicker">4 · Applications</div><h2>تطبيقات · Real systems</h2></div></div>
+      <div class="grid two">
+        <div class="card"><span class="badge green">flow meter</span><h3 class="mt-2">Venturi meter</h3><p class="en">A narrowing section increases speed and lowers pressure; measuring ΔP gives the flow rate.</p><p class="ar">مقطع ضيق يزيد السرعة ويقلل الضغط؛ قياس فرق الضغط يعطي معدل السريان.</p></div>
+        <div class="card"><span class="badge gold">pressure</span><h3 class="mt-2">Aerofoil lift</h3><p class="en">Air moves faster over the curved upper surface, so pressure there is lower and a net upward force appears.</p><p class="ar">الهواء يتحرك أسرع فوق السطح العلوي المنحني، فالضغط يقل وتظهر قوة لأعلى.</p></div>
+        <div class="card"><span class="badge pink">low P</span><h3 class="mt-2">Atomiser / spray</h3><p class="en">Fast air across a tube mouth lowers pressure and sucks liquid up, where it breaks into droplets.</p><p class="ar">هواء سريع فوق فتحة أنبوب يقلل الضغط ويسحب السائل لأعلى، فيتفتت لقطرات.</p></div>
+        <div class="card"><span class="badge ">continuity</span><h3 class="mt-2">Blood flow</h3><p class="en">In a narrowed artery, blood speeds up and pressure falls; severe narrowing disturbs flow and stresses the vessel.</p><p class="ar">في شريان ضيق، الدم يسرع والضغط يقل؛ الضيق الشديد يعطّل السريان ويجهد الوعاء.</p></div>
+      </div>
+    </section>
+    <section class="section" id="traps">
+      <div class="section-head"><div><div class="kicker">5 · Exam traps</div><h2>أخطاء شائعة · Common mistakes</h2></div></div>
+      <div class="grid two">
+        <div class="card"><h3 class="mt-2">Bernoulli needs a streamline</h3><p class="en">Apply Bernoulli between two points on the same streamline. Do not mix points in different streams.</p><p class="ar">طبّق برنولي بين نقطتين على نفس خط الانسياب. متخلطش نقاط من خطوط مختلفة.</p></div>
+        <div class="card"><h3 class="mt-2">Use gauge or absolute consistently</h3><p class="en">P in Bernoulli can be gauge or absolute as long as both sides use the same reference.</p><p class="ar">الضغط في برنولي ممكن يكون gauge أو absolute بشرط تستخدم نفس المرجع في الطرفين.</p></div>
+        <div class="card"><h3 class="mt-2">Continuity is about area</h3><p class="en">v ∝ 1/A for incompressible flow. If diameter doubles, area quadruples and speed becomes one quarter.</p><p class="ar">v ∝ 1/A للسائل غير القابل للانضغاط. لو القطر اتضاعف، المساحة تتضاعف 4 مرات والسرعة تبقى الربع.</p></div>
+        <div class="card"><h3 class="mt-2">Torricelli assumptions</h3><p class="en">v = √(2gh) assumes a small hole, no viscosity, and a much larger tank surface.</p><p class="ar">v = √(2gh) بافتراض ثقب صغير، بدون لزوجة، وسطح خزان أكبر بكتير.</p></div>
+      </div>
+    </section>
+    <section class="section" id="quiz">
+      <div class="section-head"><div><div class="kicker">6 · Practice</div><h2>أسئلة تفاعلية · Check yourself</h2></div></div>
+<p class="muted">اختر إجابتك ثم اضغط "تحقق".</p>
+      <div class="quiz">
+        <div class="q">
+          <div class="qhead"><div class="num">1</div><div class="qtext">The equation of continuity for an incompressible fluid is: · معادلة الاستمرارية:</div></div>
+          <div class="opts">
+            <label><input type="radio" name="q1" data-correct="true"> a) A₁v₁ = A₂v₂</label>
+            <label><input type="radio" name="q1"> b) P₁V₁ = P₂V₂</label>
+            <label><input type="radio" name="q1"> c) A₁v₁² = A₂v₂²</label>
+            <label><input type="radio" name="q1"> d) P₁ + v₁ = P₂ + v₂</label>
+          </div>
+          <button class="reveal">تحقق · Check answer</button>
+          <div class="answer"><b>Answer: a.</b> Mass conservation for constant density gives A₁v₁ = A₂v₂.</div>
+        </div>
+        <div class="q">
+          <div class="qhead"><div class="num">2</div><div class="qtext">Water flows from a 4 cm pipe into a 2 cm pipe. If v₁ = 1 m/s, v₂ equals: · سرعة الماء في المقطع الأضيق:</div></div>
+          <div class="opts">
+            <label><input type="radio" name="q2"> a) 0.5 m/s</label>
+            <label><input type="radio" name="q2"> b) 1 m/s</label>
+            <label><input type="radio" name="q2"> c) 2 m/s</label>
+            <label><input type="radio" name="q2" data-correct="true"> d) 4 m/s</label>
+          </div>
+          <button class="reveal">تحقق · Check answer</button>
+          <div class="answer"><b>Answer: d.</b> v₂ = v₁(d₁/d₂)² = 1 × 4 = 4 m/s.</div>
+        </div>
+        <div class="q">
+          <div class="qhead"><div class="num">3</div><div class="qtext">Bernoulli's equation expresses conservation of: · معادلة برنولي تعبر عن حفظ:</div></div>
+          <div class="opts">
+            <label><input type="radio" name="q3"> a) Mass</label>
+            <label><input type="radio" name="q3" data-correct="true"> b) Energy</label>
+            <label><input type="radio" name="q3"> c) Momentum</label>
+            <label><input type="radio" name="q3"> d) Charge</label>
+          </div>
+          <button class="reveal">تحقق · Check answer</button>
+          <div class="answer"><b>Answer: b.</b> It is energy per unit volume: pressure + kinetic + potential terms.</div>
+        </div>
+        <div class="q">
+          <div class="qhead"><div class="num">4</div><div class="qtext">The speed of efflux from a tank of depth h is: · سرعة خروج الماء من ثقب:</div></div>
+          <div class="opts">
+            <label><input type="radio" name="q4"> a) √(gh)</label>
+            <label><input type="radio" name="q4" data-correct="true"> b) √(2gh)</label>
+            <label><input type="radio" name="q4"> c) 2gh</label>
+            <label><input type="radio" name="q4"> d) gh²</label>
+          </div>
+          <button class="reveal">تحقق · Check answer</button>
+          <div class="answer"><b>Answer: b.</b> Torricelli's theorem gives v = √(2gh).</div>
+        </div>
+        <div class="q">
+          <div class="qhead"><div class="num">5</div><div class="qtext">In a horizontal Venturi tube, where the speed is highest the pressure is: · عند أعلى سرعة الضغط:</div></div>
+          <div class="opts">
+            <label><input type="radio" name="q5"> a) Highest</label>
+            <label><input type="radio" name="q5" data-correct="true"> b) Lowest</label>
+            <label><input type="radio" name="q5"> c) Equal</label>
+            <label><input type="radio" name="q5"> d) Zero always</label>
+          </div>
+          <button class="reveal">تحقق · Check answer</button>
+          <div class="answer"><b>Answer: b.</b> Bernoulli: higher speed means lower pressure at the same height.</div>
+        </div>
+        <div class="q">
+          <div class="qhead"><div class="num">6</div><div class="qtext">The SI unit of volume flow rate Q is: · وحدة معدل السريان:</div></div>
+          <div class="opts">
+            <label><input type="radio" name="q6"> a) m/s</label>
+            <label><input type="radio" name="q6"> b) m²/s</label>
+            <label><input type="radio" name="q6" data-correct="true"> c) m³/s</label>
+            <label><input type="radio" name="q6"> d) kg/s</label>
+          </div>
+          <button class="reveal">تحقق · Check answer</button>
+          <div class="answer"><b>Answer: c.</b> Q = Av has units m² × m/s = m³/s.</div>
+        </div>
+        <div class="q">
+          <div class="qhead"><div class="num">7</div><div class="qtext">If the cross-sectional area is halved, the speed of an incompressible fluid: · لو المساحة اتقسمت لنصف:</div></div>
+          <div class="opts">
+            <label><input type="radio" name="q7"> a) Halves</label>
+            <label><input type="radio" name="q7"> b) Stays the same</label>
+            <label><input type="radio" name="q7" data-correct="true"> c) Doubles</label>
+            <label><input type="radio" name="q7"> d) Quadruples</label>
+          </div>
+          <button class="reveal">تحقق · Check answer</button>
+          <div class="answer"><b>Answer: c.</b> v ∝ 1/A, so halving area doubles speed.</div>
+        </div>
+        <div class="q">
+          <div class="qhead"><div class="num">8</div><div class="qtext">Aerofoil lift is mainly explained by: · قوة رفع الجنح تفسر أساسًا بـ:</div></div>
+          <div class="opts">
+            <label><input type="radio" name="q8" data-correct="true"> a) Pressure difference due to speed difference</label>
+            <label><input type="radio" name="q8"> b) Weight of the wing</label>
+            <label><input type="radio" name="q8"> c) Temperature of air</label>
+            <label><input type="radio" name="q8"> d) Colour of the wing</label>
+          </div>
+          <button class="reveal">تحقق · Check answer</button>
+          <div class="answer"><b>Answer: a.</b> Faster air over the top gives lower pressure, producing a net upward force.</div>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="summary">
+      <div class="section-head"><div><div class="kicker">7 · Summary</div><h2>قبل ما تسيب الصفحة · Before you leave</h2></div></div>
+<div class="callout tip mb-0"><div class="icon">✓</div><div><p class="en">You should be able to use continuity, apply Bernoulli between two points, derive Torricelli, and explain a Venturi meter and aerofoil lift.</p><p class="ar">لازم تكون قادر تستخدم الاستمرارية، تطبق برنولي بين نقطتين، تستنتج تورشيللي، وتفسر فنتوري ورفع الجنح.</p></div></div>
+    </section>
+    <div class="pager">
+      <a href="surface-tension.html"><span>← Previous</span><b>Surface Tension</b></a>
+      <a href="viscosity.html" class="next"><span>Next →</span><b>Viscosity</b></a>
     </div>
   </article>
   <aside class="sidebar">
     <div class="sidecard">
       <h4>On this page · في الصفحة</h4>
       <div class="mini-nav">
-        <a href="#idea">الفكرة الأساسية</a>
-        <a href="#laws">القوانين</a>
-        <a href="#examples">أمثلة</a>
-        <a href="#quiz">أسئلة</a>
+        <a href="#idea"><span class="dot "></span>الفكرة ببساطة</a>        <a href="#types"><span class="dot gold"></span>أنواع السريان</a>        <a href="#laws"><span class="dot blue"></span>القوانين</a>        <a href="#examples"><span class="dot "></span>أمثلة محلولة</a>        <a href="#apps"><span class="dot pink"></span>التطبيقات</a>        <a href="#quiz"><span class="dot gold"></span>الأسئلة</a>
       </div>
+    </div>
+    <div class="sidecard">
+      <h4>Quick reminders · تذكير سريع</h4>
+      <p class="muted" style="font-size:13px;margin:0">Q = Av<br>A₁v₁ = A₂v₂<br>P + ½ρv² + ρgh = const<br>v = √(2gh)</p>
     </div>
   </aside>
 </div>
