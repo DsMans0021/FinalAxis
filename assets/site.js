@@ -123,7 +123,7 @@
 
   const CATEGORIES = {
     sciences: { en: "Sciences", ar: "العلوم", desc: "Physics and chemistry — the core science subjects." },
-    math: { en: "Mathematics", ar: "الرياضيات", desc: "Algebra, complex numbers, equations, numerical methods and Gauss." },
+    math: { en: "Mathematics", ar: "الرياضيات", desc: "Complex numbers, theory of equations, numerical analysis, Gauss's elimination and conic sections." },
     engineering: { en: "Engineering", ar: "الهندسة", desc: "Statics and dynamics — vectors, forces, moments, equilibrium, wrench, friction, linear and plane motion, relative motion, projectiles and impulsive motion." }
   };
 
