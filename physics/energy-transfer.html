@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ar" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0f766e">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/icon-192.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<script>(function(){try{var t=localStorage.getItem("ml-theme");if(t!=="light"&&t!=="dark"){t=matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";}document.documentElement.dataset.theme=t;}catch(e){}})();</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Energy Transfer — Physics FinalAxis</title>
+<meta name="description" content="Conduction, convection, radiation, specific heat and latent heat.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="canonical" href="https://dsmans0021.com/FinalAxis/physics/energy-transfer.html">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="FinalAxis">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="Energy Transfer — Physics FinalAxis">
+<meta property="og:description" content="Conduction, convection, radiation, specific heat and latent heat.">
+<meta property="og:url" content="https://dsmans0021.com/FinalAxis/physics/energy-transfer.html">
+<meta property="og:image" content="https://dsmans0021.com/FinalAxis/assets/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Energy Transfer — Physics FinalAxis">
+<meta name="twitter:description" content="Conduction, convection, radiation, specific heat and latent heat.">
+<meta name="twitter:image" content="https://dsmans0021.com/FinalAxis/assets/og-image.jpg">
+</head>
+<body class="lang-both" data-subject="physics" data-page="energy-transfer">
+<a class="skip" href="#main">Skip to content</a>
+<div data-site-header></div>
+
+<header class="page-hero">
+  <div class="container">
+    <div class="crumbs"><a href="../index.html">All subjects · كل المواد</a> / <a href="index.html">Physics · الفيزياء</a> / Energy Transfer</div>    <div class="eyebrow">Physics · First term final</div>
+    <h1>Energy Transfer <span style="color:var(--muted);font-weight:700">· انتقال الطاقة</span></h1>
+    <p class="lead en">Conduction, convection and radiation move energy from hot to cold; calorimetry uses energy balance to find the final equilibrium temperature.</p>
+    <p class="lead ar">التوصيل والحمل والإشعاع تنقل الطاقة من الساخن للبارد، والسعرات بتستخدم موازنة الطاقة لإيجاد درجة التوازن.</p>
+    <div class="topic-tags"><span class="badge">Conduction · Convection</span><span class="badge blue">Stefan–Boltzmann</span></div>
+  </div>
+</header>
+<div class="container layout" id="main">
+  <article>
+    <section class="section" id="idea">
+      <div class="callout tip">
+        <div class="icon">🔥</div>
+        <div>
+          <h4>The big idea · الفكرة الأساسية</h4>
+          <p class="en">Heat moves from higher to lower temperature by three mechanisms: conduction (through a material without bulk motion), convection (by movement of a fluid), and radiation (electromagnetic waves, which need no medium).</p>
+          <p class="ar">الحرارة بتنتقل من الأعلى للأقل درجة بثلاث طرق: التوصيل (خلال مادة من غير حركة كتلية)، الحمل (بحركة مائع)، والإشعاع (موجات كهرومغناطيسية ما تحتاجش وسط).</p>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="conduction">
+      <div class="section-head"><div><div class="kicker">1 · Conduction</div><h2>التوصيل الحراري</h2></div></div>
+      <div class="formula-grid">
+        <div class="formula"><div class="flabel">Steady conduction rate</div><div class="fbody">P_cond = k A (T_h − T_c) / L</div><div class="fnote">k = thermal conductivity (W/m·K); L = thickness in the direction of heat flow.</div></div>
+        <div class="formula"><div class="flabel">Composite wall (series)</div><div class="fbody">Σ R_th = Σ (L_i / k_i A)</div><div class="fnote">Rate = ΔT / ΣR_th; same heat rate passes through each layer.</div></div>
+      </div>      <div class="callout tip mt-2">
+        <div class="icon">📐</div>
+        <div><h4>Doubling test</h4><p class="en">Doubling A doubles P; doubling L halves P; quadrupling A and doubling L gives P × 2.</p><p class="ar">مضاعفة المساحة تضاعف المعدل، ومضاعفة الطول تنصّفه؛ 4× المساحة و2× الطول = 2× المعدل.</p></div>
+      </div>
+    </section>
+    <section class="section" id="radiation">
+      <div class="section-head"><div><div class="kicker">2 · Radiation</div><h2>الإشعاع الحراري</h2></div></div>
+      <div class="formula-grid">
+        <div class="formula"><div class="flabel">Stefan–Boltzmann law</div><div class="fbody">P_rad = σ e A T⁴</div><div class="fnote">σ = 5.67×10⁻⁸ W/m²K⁴, e = emissivity (0–1), T in KELVIN.</div></div>
+        <div class="formula"><div class="flabel">Net exchange with surroundings</div><div class="fbody">P_net = σ e A (T⁴ − T_s⁴)</div><div class="fnote">At e = 1 the body is a blackbody; a silvered Dewar surface lowers e to cut radiation.</div></div>
+        <div class="formula"><div class="flabel">Temperature–power scaling</div><div class="fbody">P₂/P₁ = (T₂/T₁)⁴</div><div class="fnote">Doubling absolute temperature multiplies radiated power by 16.</div></div>
+      </div>
+    </section>
+    <section class="section" id="convection">
+      <div class="section-head"><div><div class="kicker">3 · Convection</div><h2>الحمل الحراري</h2></div></div>
+      <div class="grid two">
+        <div class="card"><h3 class="mt-2">Natural convection</h3><p class="en">Density differences caused by heating drive fluid circulation (warm air rises).</p><p class="ar">فروق الكثافة الناتجة عن التسخين بتحرك الدوران (الهواء الساخن بيطلع).</p></div>
+        <div class="card"><h3 class="mt-2">Forced convection</h3><p class="en">A fan or pump moves the fluid across a surface to raise the heat-transfer rate.</p><p class="ar">مروحة أو مضخة بتحرك المائع فوق السطح لزيادة معدل انتقال الحرارة.</p></div>
+        <div class="card"><h3 class="mt-2">Heat capacity & latent heat</h3><p class="en">Q = mcΔT for a temperature change; Q = mL for a phase change (no temperature change).</p><p class="ar">Q = mcΔT لتغيير الدرجة؛ Q = mL لتغيير الطور (الدرجة ثابتة).</p></div>
+      </div>
+    </section>
+    <section class="section" id="equilibrium">
+      <div class="section-head"><div><div class="kicker">4 · Calorimetry</div><h2>السعرات والتوازن الحراري</h2></div></div>
+      <div class="formula-grid">
+        <div class="formula"><div class="flabel">Heat capacity</div><div class="fbody">Q = C ΔT = m c ΔT</div><div class="fnote">Water: c = 4186 J/kg·K ≈ 1 cal/g·°C.</div></div>
+        <div class="formula"><div class="flabel">Latent heat</div><div class="fbody">Q = m L</div><div class="fnote">L_f(ice) ≈ 3.33×10⁵ J/kg, L_v(water) ≈ 2.26×10⁶ J/kg.</div></div>
+        <div class="formula"><div class="flabel">Isolated mixture</div><div class="fbody">Σ Q = 0</div><div class="fnote">Heat lost by hot bodies = heat gained by cold bodies.</div></div>
+      </div>      <div class="example">
+        <div class="tag">Worked example · مثال محلول</div>
+        <h4>Mixing hot metal with water</h4>
+        <div class="work"><span class="step">Heat lost by metal = heat gained by water</span><span class="step">m_m c_m (T_m − T_f) = m_w c_w (T_f − T_w)</span><span class="step">Solve for T_f (no phase change).</span></div>
+        <p class="en mt-1">Check that T_f lies between T_w and T_m.</p><p class="ar mt-1">تأكد إن T_f بين درجتي الجسمين قبل ما تكتب الإجابة.</p>
+      </div>
+    </section>
+    <section class="section" id="traps">
+      <div class="section-head"><div><div class="kicker">5 · Exam traps</div><h2>أخطاء متكررة</h2></div></div>
+      <div class="grid two">
+        <div class="card"><h3 class="mt-2">Use Kelvin in T⁴</h3><p class="en">Doubling °C is NOT doubling absolute temperature; convert to kelvin first.</p><p class="ar">مضاعفة سيلزيوس مش مضاعفة الدرجة المطلقة؛ حوّل لكلفن أولاً.</p></div>
+        <div class="card"><h3 class="mt-2">Dewar flask silvering</h3><p class="en">The silvered surface reduces radiation (low emissivity), not conduction.</p><p class="ar">التفضيض بيقلّل الإشعاع (انخفاض الانبعاثية)، مش التوصيل.</p></div>
+        <div class="card"><h3 class="mt-2">Phase change plateau</h3><p class="en">During melting/boiling, temperature stays constant while latent heat is absorbed.</p><p class="ar">أثناء الذوبان أو الغليان الدرجة ثابتة والحرارة الكامنة بتت امتص.</p></div>
+      </div>
+    </section>
+        <section class="section" id="quiz">
+      <div class="section-head"><div><div class="kicker">Practice · أسئلة الكتاب</div><h2>أسئلة من الكتاب · Course-book questions</h2><p class="muted">أسئلة من نص الكتاب نفسه، بإجابات/حلول الكتاب. حاول قبل ما تضغط «تحقق».</p></div></div>
+
+      <div class="quiz book-quiz">
+        <div class="q book-q">
+          <div class="qhead"><div class="num">1</div><div class="qtext">Suppose a steel strut having a cross -sectional area of 5 x 10 24 m2 and length 2.5 m is bolted between two rigid bulkheads in the engine room of a submarine. Assume the density of the steel is the same as that of iron. Calculate the change in temperature of the strut if it absorbs 3 x 105 J of thermal energy.</div></div>
+          <div class="qmeta">Course book · من الكتاب</div>
+          <button class="reveal">تحقق · Check book answer</button>
+          <div class="answer"><b>Book answer / solution · حل الكتاب:</b> 68.2°C</div>
+        </div>
+        <div class="q book-q">
+          <div class="qhead"><div class="num">2</div><div class="qtext">A 255-g block of gold at 85.0°C is immersed in 155 g of water at 25.0°C. Find the equilibrium temperature, assuming the system is isolated and the heat capacity of the cup can be neglected.</div></div>
+          <div class="qmeta">Course book · من الكتاب</div>
+          <button class="reveal">تحقق · Check book answer</button>
+          <div class="answer"><b>Book answer / solution · حل الكتاب:</b> 27.9°C</div>
+        </div>
+        <div class="q book-q">
+          <div class="qhead"><div class="num">3</div><div class="qtext">A 20.0 -kg gold bar at 35.0°C is placed in a large, insulated 0.800-kg glass container at 15.0°C and 2.00 kg of water at 25.0°C. Calculate the final equilibrium temperature.</div></div>
+          <div class="qmeta">Course book · من الكتاب</div>
+          <button class="reveal">تحقق · Check book answer</button>
+          <div class="answer"><b>Book answer / solution · حل الكتاب:</b> 26.6°C</div>
+        </div>
+        <div class="q book-q">
+          <div class="qhead"><div class="num">4</div><div class="qtext">If 8.00 kg of ice at 25.00°C is added to 12.0 kg of water at 20.0°C, compute the final temperature. How much ice remains, if any?.</div></div>
+          <div class="qmeta">Course book · من الكتاب</div>
+          <button class="reveal">تحقق · Check book answer</button>
+          <div class="answer"><b>Book answer / solution · حل الكتاب:</b> T = 5 0°C; 5.23 kg</div>
+        </div>
+        <div class="q book-q">
+          <div class="qhead"><div class="num">5</div><div class="qtext">A 125-g block of an unknown substance with a temperature of 90°C is placed in a Styrofoam cup containing 0.326 kg of water at 20 °C. The system reaches an equilibrium temperature of 22.4°C. What is the specific heat, cx, of the unknown substance if the heat capacity of the cup is neglected?.</div></div>
+          <div class="qmeta">Course book · من الكتاب</div>
+          <button class="reveal">تحقق · Check book answer</button>
+          <div class="answer"><b>Book answer / solution · حل الكتاب:</b> Let T be the final temperature, and let Tw and Tx be the initial temperatures of the water and block, respectively. By a pplying Equations 3 and 4, then: Solving for cx and substituting the numerical values: As long as there are no more than two substances involved, Equation 4 ca</div>
+        </div>
+        <div class="q book-q">
+          <div class="qhead"><div class="num">6</div><div class="qtext">Suppose 0.4 kg of water initially at 40°C is poured into a 0.3 -kg glass beaker having a temperature of 25°C. A 0.5 -kg block of aluminum at 37°C is placed in the water and the system insulated. Calculate the final equilibrium temperature of the system?</div></div>
+          <div class="qmeta">Course book · من الكتاب</div>
+          <button class="reveal">تحقق · Check book answer</button>
+          <div class="answer"><b>Book answer / solution · حل الكتاب:</b> By applying Equation 5 to the system: Construct a data table: Using the table, substitute into Equation (2): 3.3. Latent Heat and Phase Change A substance usually undergoes a change in temperature when energy is transferred between the substance and its environment. In some cases</div>
+        </div>
+        <div class="q book-q">
+          <div class="qhead"><div class="num">7</div><div class="qtext">6 kg of ice at 25 °C is added to a cooler ho lding 30 liters of water at 20°C. What is the temperature of the water when it comes to equilibrium?.</div></div>
+          <div class="qmeta">Course book · من الكتاب</div>
+          <button class="reveal">تحقق · Check book answer</button>
+          <div class="answer"><b>Book answer / solution · حل الكتاب:</b> Calculate the mass of the liquid: water: Write the equation of thermal equilibrium: Construct a comprehensive table: Substitute all quantities in the second through sixth columns into the last column and sum, and solve for T:</div>
+        </div>
+        <div class="q book-q">
+          <div class="qhead"><div class="num">8</div><div class="qtext">A 5.00 -kg block of ice at 0°C is added to an insulated container partially filled with 10 kg of water at 15°C. (a) Find the final temperature, neglecting the heat capacity of the container. (b) Find the mass of the ice that was melted.</div></div>
+          <div class="qmeta">Course book · من الكتاب</div>
+          <button class="reveal">تحقق · Check book answer</button>
+          <div class="answer"><b>Book answer / solution · حل الكتاب:</b> First, compute the amount of energy necessary to melt the ice: Calculate the maximum energy that can be lost by the initial mass of liquid water without freezing it: This result is less than half the energy necessary to melt all the ice, so the final state of the sy stem is a mix</div>
+        </div>
+        <div class="q book-q">
+          <div class="qhead"><div class="num">9</div><div class="qtext">Book recall · أكمل من نص الكتاب: &quot;In this section we take a closer look at heat as a means of energy transfer and consider the processes of thermal ______, convection, and radiation.&quot;</div></div>
+          <div class="qmeta">Course book · من الكتاب</div>
+          <button class="reveal">تحقق · Check book answer</button>
+          <div class="answer"><b>Book answer / solution · حل الكتاب:</b> **conduction** — In this section we take a closer look at heat as a means of energy transfer and consider the processes of thermal conduction, convection, and radiation.</div>
+        </div>
+      </div>
+    </section>
+            <div class="pager">
+      <a href="second-law.html"><span>← Previous</span><b>Second Law of Thermodynamics</b></a>
+      <a href="formulas.html" class="next"><span>Next →</span><b>Formula Vault</b></a>
+    </div>
+</article>
+  <aside class="sidebar">
+    <div class="sidecard">
+      <h4>On this page · في الصفحة</h4>
+      <div class="mini-nav">
+
+      </div>
+    </div>
+    <div class="sidecard">
+      <h4>Quick reminders · تذكير سريع</h4>
+      <p class="muted" style="font-size:13px;margin:0">P = kAΔT/L · P = σeAT⁴ (K!) · Q = mcΔT · Q = mL.</p>
+    </div>
+  </aside>
+</div>
+<div data-site-footer></div>
+<script src="../assets/site.js"></script>
+</body>
+</html>

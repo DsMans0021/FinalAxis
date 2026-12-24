@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ar" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0f766e">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/icon-192.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<script>(function(){try{var t=localStorage.getItem("ml-theme");if(t!=="light"&&t!=="dark"){t=matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";}document.documentElement.dataset.theme=t;}catch(e){}})();</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Plane Motion — Mechanics FinalAxis</title>
+<meta name="description" content="Cartesian, polar and intrinsic coordinates; tangential and normal components of acceleration.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="canonical" href="https://dsmans0021.com/FinalAxis/mechanics/plane-motion.html">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="FinalAxis">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="Plane Motion — Mechanics FinalAxis">
+<meta property="og:description" content="Cartesian, polar and intrinsic coordinates; tangential and normal components of acceleration.">
+<meta property="og:url" content="https://dsmans0021.com/FinalAxis/mechanics/plane-motion.html">
+<meta property="og:image" content="https://dsmans0021.com/FinalAxis/assets/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Plane Motion — Mechanics FinalAxis">
+<meta name="twitter:description" content="Cartesian, polar and intrinsic coordinates; tangential and normal components of acceleration.">
+<meta name="twitter:image" content="https://dsmans0021.com/FinalAxis/assets/og-image.jpg">
+</head>
+<body class="lang-both" data-subject="mechanics" data-page="plane-motion">
+<a class="skip" href="#main">Skip to content</a>
+<div data-site-header></div>
+
+<header class="page-hero">
+  <div class="container">
+    <div class="crumbs"><a href="../index.html">All subjects · كل المواد</a> / <a href="index.html">Mechanics · الميكانيكا</a> / Plane Motion</div>    <div class="eyebrow">Mechanics · First term final</div>
+    <h1>Plane Motion <span style="color:var(--muted);font-weight:700">· الحركة في مستوى</span></h1>
+    <p class="lead en">Plane curvilinear motion: velocity is tangent to the trajectory; acceleration splits into tangential (a_t = dv/dt) and normal (a_n = v²/ρ) parts.</p>
+    <p class="lead ar">الحركة المنحنية: السرعة مماسية للمسار، والتسارع يتقسم لمماسي a_t = dv/dt وعمودي a_n = v²/ρ.</p>
+    <div class="topic-tags"><span class="badge">Polar r–θ</span><span class="badge blue">Tangential–normal</span></div>
+  </div>
+</header>
+<div class="container layout" id="main">
+  <article>
+    <section class="section" id="idea">
+      <div class="callout tip">
+        <div class="icon">🌀</div>
+        <div>
+          <h4>The big idea · الفكرة الأساسية</h4>
+          <p class="en">Curvilinear plane motion is described by a position vector r(t). Its velocity is always tangent to the path, while acceleration splits into a tangential component a_t = dv/dt (changing speed) and a normal component a_n = v²/ρ (changing direction).</p>
+          <p class="ar">الحركة المنحنية في مستوى توصف بمتجه الموضع r(t). السرعة دايماً مماسية للمسار، أما التسارع فينقسم لمكون مماسي a_t = dv/dt (يغير المقدار) ومكون عمودي a_n = v²/ρ (يغير الاتجاه).</p>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="cartesian">
+      <div class="section-head"><div><div class="kicker">1 · Cartesian coordinates</div><h2>الإحداثيات الديكارتية</h2></div></div>
+      <div class="formula-grid">
+        <div class="formula"><div class="flabel">Position</div><div class="fbody">r = x i + y j</div><div class="fnote">Path equation relates x and y.</div></div>
+        <div class="formula"><div class="flabel">Velocity</div><div class="fbody">v = ẋ i + ẏ j</div><div class="fnote">Speed = √(ẋ² + ẏ²), direction = atan2(ẏ, ẋ).</div></div>
+        <div class="formula"><div class="flabel">Acceleration</div><div class="fbody">a = ẍ i + ÿ j</div><div class="fnote">Differentiate each component twice.</div></div>
+      </div>
+    </section>
+    <section class="section" id="polar">
+      <div class="section-head"><div><div class="kicker">2 · Polar / cylindrical coordinates</div><h2>الإحداثيات القطبية</h2></div></div>
+      <div class="formula-grid">
+        <div class="formula"><div class="flabel">Velocity</div><div class="fbody">v = ṙ e_r + r θ̇ e_θ</div><div class="fnote">Transverse velocity grows with radius r.</div></div>
+        <div class="formula"><div class="flabel">Acceleration</div><div class="fbody">a = (r̈ − r θ̇²) e_r + (r θ̈ + 2 ṙ θ̇) e_θ</div><div class="fnote">−rθ̇² = centripetal; 2ṙθ̇ = Coriolis term.</div></div>
+        <div class="formula"><div class="flabel">Circular path (r = const)</div><div class="fbody">v = r θ̇ e_θ,  a = −r θ̇² e_r + r θ̈ e_θ</div><div class="fnote">Radial acceleration is always inward.</div></div>
+      </div>
+    </section>
+    <section class="section" id="intrinsic">
+      <div class="section-head"><div><div class="kicker">3 · Tangential–normal (intrinsic)</div><h2>الإحداثيات الطبيعية (مماسي–عمودي)</h2></div></div>
+      <div class="formula-grid">
+        <div class="formula"><div class="flabel">Acceleration split</div><div class="fbody">a = a_t e_t + a_n e_n</div><div class="fnote">e_t along velocity; e_n towards centre of curvature.</div></div>
+        <div class="formula"><div class="flabel">Tangential component</div><div class="fbody">a_t = dv/dt = v dv/ds</div><div class="fnote">Zero when speed is constant.</div></div>
+        <div class="formula"><div class="flabel">Normal component</div><div class="fbody">a_n = v²/ρ</div><div class="fnote">ρ = radius of curvature.</div></div>
+        <div class="formula"><div class="flabel">Curvature from v and a</div><div class="fbody">ρ = v³ / |v × a|</div><div class="fnote">Useful in 3D and when ρ is not given directly.</div></div>
+        <div class="formula"><div class="flabel">Vector decomposition</div><div class="fbody">a_t = (a·v)/|v|,  a_n = √(|a|² − a_t²)</div><div class="fnote">Project acceleration onto velocity to find a_t.</div></div>
+      </div>
+    </section>
+    <section class="section" id="examples">
+      <div class="section-head"><div><div class="kicker">4 · Worked example</div><h2>مثال محلول</h2></div></div>
+      <div class="example">
+        <div class="tag">Worked example · مثال محلول</div>
+        <h4>Particle on r = 6t i + 4t² j</h4>
+        <div class="work"><span class="step">v = 6 i + 8t j,  a = 8 j</span><span class="step">At t = 1: v = 6i + 8j, |v| = 10</span><span class="step">a_t = (a·v)/|v| = 64/10 = 6.4; a_n = √(64 − 6.4²) = 4.8</span><span class="step">ρ = v²/a_n = 100/4.8 ≈ 20.8</span></div>
+        <p class="en mt-1">Project the acceleration on the velocity, then take the remainder as the normal part.</p><p class="ar mt-1">نُسقط التسارع على السرعة عشان نلاقي a_t، والباقي هو a_n.</p>
+      </div>
+    </section>
+    <section class="section" id="traps">
+      <div class="section-head"><div><div class="kicker">5 · Exam traps</div><h2>أخطاء متكررة</h2></div></div>
+      <div class="grid two">
+        <div class="card"><h3 class="mt-2">Constant speed ≠ zero acceleration</h3><p class="en">Even at constant speed, a_n = v²/ρ is nonzero on a curved path.</p><p class="ar">حتى بسرعة ثابتة، a_n = v²/ρ مش صفر على مسار منحني.</p></div>
+        <div class="card"><h3 class="mt-2">Coriolis factor 2ṙθ̇</h3><p class="en">Missing the factor 2 in the transverse acceleration is the most common polar-coordinate error.</p><p class="ar">نسيان المعامل 2 في المركبة العرضية هو أكتر غلط شائع في الإحداثيات القطبية.</p></div>
+        <div class="card"><h3 class="mt-2">'Wind from the north-east'</h3><p class="en">Means the wind blows TOWARDS the south-west; directions describe origin, not destination.</p><p class="ar">معناها إن الرياح بتهب ناحية الجنوب الغربي؛ الاتجاه بيوصف المصدر مش الوجهة.</p></div>
+      </div>
+    </section>
+        <section class="section" id="quiz">
+      <div class="section-head"><div><div class="kicker">Practice · أسئلة الكتاب</div><h2>أسئلة من الكتاب · Course-book questions</h2><p class="muted">أسئلة من نص الكتاب نفسه، بإجابات/حلول الكتاب. حاول قبل ما تضغط «تحقق».</p></div></div>
+
+      <div class="quiz book-quiz">
+        <div class="q book-q">
+          <div class="qhead"><div class="num">1</div><div class="qtext">If the position of a moving particle is given by , 𝑥 = 30𝑡 𝑚 and 𝑦 = 9𝑡2 𝑚 , where the time 𝑡 in seconds. Determine the path equation. Also, the magnitude and direction of both the velocity and acceleration of this particle after two seconds of starting the motion. :Solution The path equation is given as follows 𝑥 = 30𝑡 ∴ 𝑡 = 𝑥/30 𝑦 = 9(𝑥/30)2 ∴ 𝑥2 = 100𝑦 At 𝑡 = 2 𝑠𝑒𝑐, the velocity is, 𝑣⃗ = 𝑑𝑟⃗ 𝑑𝑡 = 30𝑖̂ + 18𝑡𝑗̂ = 30𝑖̂ + 36𝑗̂ |𝑣| = √𝑥̇ 2 + 𝑦̇ 2 = √(30)2 + (36)2 = 46.9𝑚/𝑠 𝜃 = 𝑡𝑎𝑛−1( 𝑦̇ 𝑥̇) = 𝑡𝑎𝑛−1( 36 30) Also, the acceleration is given by, 𝑎⃗ = 𝑑𝑣 𝑑𝑡 = 0𝑖̂ + 18𝑗̂ ∴ 𝑎 = 18𝑚/𝑠𝑒𝑐2 and its direction is vertical</div></div>
+          <div class="qmeta">Course book · من الكتاب</div>
+          <button class="reveal">تحقق · Check book answer</button>
+          <div class="answer"><b>Book answer · إجابة الكتاب:</b> راجع الإجابة في نهاية الفصل بالكتاب / See the answer in the book's chapter answer key.</div>
+        </div>
+        <div class="q book-q">
+          <div class="qhead"><div class="num">2</div><div class="qtext">Find the velocity of a particle moves on a circle with radius 𝑎. :Solution 𝑟⃗ = 𝑥𝑖⃗ + 𝑦𝑗⃗ = 𝑎 𝑐𝑜𝑠 𝜃 𝑖⃗ + 𝑎 𝑠𝑖𝑛 𝜃 𝑗⃗ 𝑣⃗ = 𝑑𝑟⃗ 𝑑𝑡 = −𝑎 𝑠𝑖𝑛 𝜃 . 𝜃̇𝑖⃗ + 𝑎 𝑐𝑜𝑠 𝜃 . 𝜃̇𝑗⃗, 𝑣 = √(−𝑎 𝑠𝑖𝑛 𝜃 . 𝜃̇)2 + (𝑎 𝑐𝑜𝑠 𝜃 . 𝜃̇)2 = 𝑎𝜃̇. 𝑡𝑎𝑛 𝛼 = 𝑦̇ 𝑥̇ = − 𝑐𝑜𝑡 𝜃 = 𝑡𝑎𝑛( 𝜃 + 90∘) Since 𝜃 is the angular velocity. It is noted that, the velocity direction is perpendicular on the radius of circle, this means the velocity is in tangent direction.</div></div>
+          <div class="qmeta">Course book · من الكتاب</div>
+          <button class="reveal">تحقق · Check book answer</button>
+          <div class="answer"><b>Book answer · إجابة الكتاب:</b> راجع الإجابة في نهاية الفصل بالكتاب / See the answer in the book's chapter answer key.</div>
+        </div>
+        <div class="q book-q">
+          <div class="qhead"><div class="num">3</div><div class="qtext">Find the path equation and the acceleration vector of a moving particle has 𝑟⃗ = ( 2 𝑎𝑡2)𝑖⃗ − ( 2 𝑎𝑡2 + 𝑐𝑡)𝑗.⃗⃗⃗</div></div>
+          <div class="qmeta">Course book · من الكتاب</div>
+          <button class="reveal">تحقق · Check book answer</button>
+          <div class="answer"><b>Book answer / solution · حل الكتاب:</b> From the position vector, we have 𝑥 = 1 2 𝑎 𝑡2 ; 𝑦 = 1 2 𝑎𝑡2 + 𝑐𝑡 ∴ 𝑡 = √2 𝑥 𝑎 The path equation is, 𝑦 = 1 2 𝑎 2 𝑥 𝑎 + 𝑐√2 𝑥 𝑎 ∴ 𝑦 = 𝑥 + 𝑐√2 𝑥 𝑎 The acceleration vector given by, 𝑉⃗⃗ = (𝑎𝑡)𝑖⃗ − (𝑎 𝑡 + 𝑐)𝑗.⃗⃗⃗ 𝑎⃗ = 𝑎 𝑖⃗ − 𝑎 𝑗.⃗⃗⃗ :)4Example( Find the path equation and the accelera</div>
+        </div>
+        <div class="q book-q">
+          <div class="qhead"><div class="num">4</div><div class="qtext">Book recall · أكمل من نص الكتاب: &quot;Kinamatics of the particle: Plane motion A body is said to be in plane, if it s position is determined by two coordinates for example: (i) ______ coordinates (𝑥, 𝑦).&quot;</div></div>
+          <div class="qmeta">Course book · من الكتاب</div>
+          <button class="reveal">تحقق · Check book answer</button>
+          <div class="answer"><b>Book answer / solution · حل الكتاب:</b> **Cartesian** — Kinamatics of the particle: Plane motion A body is said to be in plane, if it s position is determined by two coordinates for example: (i) Cartesian coordinates (𝑥, 𝑦).</div>
+        </div>
+        <div class="q book-q">
+          <div class="qhead"><div class="num">5</div><div class="qtext">Book recall · أكمل من نص الكتاب: &quot;Now, we turn our attention to discuss the motion by using the ______ coordinates ( Natural coordinates).&quot;</div></div>
+          <div class="qmeta">Course book · من الكتاب</div>
+          <button class="reveal">تحقق · Check book answer</button>
+          <div class="answer"><b>Book answer / solution · حل الكتاب:</b> **intrinsic** — Now, we turn our attention to discuss the motion by using the intrinsic coordinates ( Natural coordinates).</div>
+        </div>
+        <div class="q book-q">
+          <div class="qhead"><div class="num">6</div><div class="qtext">Book recall · أكمل من نص الكتاب: &quot;(ii) The ______ and normal components of acceleration.&quot;</div></div>
+          <div class="qmeta">Course book · من الكتاب</div>
+          <button class="reveal">تحقق · Check book answer</button>
+          <div class="answer"><b>Book answer / solution · حل الكتاب:</b> **tangential** — (ii) The tangential and normal components of acceleration.</div>
+        </div>
+        <div class="q book-q">
+          <div class="qhead"><div class="num">7</div><div class="qtext">Book recall · أكمل من نص الكتاب: &quot;(ii) The tangential and ______s of acceleration.&quot;</div></div>
+          <div class="qmeta">Course book · من الكتاب</div>
+          <button class="reveal">تحقق · Check book answer</button>
+          <div class="answer"><b>Book answer / solution · حل الكتاب:</b> **normal component** — (ii) The tangential and normal components of acceleration.</div>
+        </div>
+      </div>
+    </section>
+            <div class="pager">
+      <a href="linear-motion.html"><span>← Previous</span><b>Linear Motion</b></a>
+      <a href="relative-motion.html" class="next"><span>Next →</span><b>Relative Motion</b></a>
+    </div>
+</article>
+  <aside class="sidebar">
+    <div class="sidecard">
+      <h4>On this page · في الصفحة</h4>
+      <div class="mini-nav">
+
+      </div>
+    </div>
+    <div class="sidecard">
+      <h4>Quick reminders · تذكير سريع</h4>
+      <p class="muted" style="font-size:13px;margin:0">a_r = r̈ − rθ̇² · a_θ = rθ̈ + 2ṙθ̇ · a_t = v̇ · a_n = v²/ρ.</p>
+    </div>
+  </aside>
+</div>
+<div data-site-footer></div>
+<script src="../assets/site.js"></script>
+</body>
+</html>

@@ -10,8 +10,8 @@
 <link rel="manifest" href="../manifest.webmanifest">
 <script>(function(){try{var t=localStorage.getItem("ml-theme");if(t!=="light"&&t!=="dark"){t=matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";}document.documentElement.dataset.theme=t;}catch(e){}})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Gauss's Method · طريقة جاوس — Algebra</title>
-<meta name="description" content="طريقة جاوس: حذف جاوس، عمليات الصفوف، الصورة السلمية، التعويض العكسي، جاوس-جوردان، مع مثال محلول وأسئلة.">
+<title>Gauss&#x27;s Elimination Method — Algebra FinalAxis</title>
+<meta name="description" content="Augmented matrices, Gaussian and Gauss-Jordan elimination, pivoting and back-substitution.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/style.css">
@@ -21,8 +21,8 @@
 <meta property="og:site_name" content="FinalAxis">
 <meta property="og:locale" content="ar_AR">
 <meta property="og:locale:alternate" content="en_US">
-<meta property="og:title" content="Gauss&#x27;s Method · طريقة جاوس — Algebra">
-<meta property="og:description" content="طريقة جاوس: حذف جاوس، عمليات الصفوف، الصورة السلمية، التعويض العكسي، جاوس-جوردان، مع مثال محلول وأسئلة.">
+<meta property="og:title" content="Gauss&#x27;s Elimination Method — Algebra FinalAxis">
+<meta property="og:description" content="Augmented matrices, Gaussian and Gauss-Jordan elimination, pivoting and back-substitution.">
 <meta property="og:url" content="https://dsmans0021.com/FinalAxis/algebra/gauss-method.html">
 <meta property="og:image" content="https://dsmans0021.com/FinalAxis/assets/og-image.jpg">
 <meta property="og:image:width" content="1200">
@@ -30,12 +30,12 @@
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:alt" content="FinalAxis — منصة مراجعة الفاينال الشاملة 2027">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Gauss&#x27;s Method · طريقة جاوس — Algebra">
-<meta name="twitter:description" content="طريقة جاوس: حذف جاوس، عمليات الصفوف، الصورة السلمية، التعويض العكسي، جاوس-جوردان، مع مثال محلول وأسئلة.">
+<meta name="twitter:title" content="Gauss&#x27;s Elimination Method — Algebra FinalAxis">
+<meta name="twitter:description" content="Augmented matrices, Gaussian and Gauss-Jordan elimination, pivoting and back-substitution.">
 <meta name="twitter:image" content="https://dsmans0021.com/FinalAxis/assets/og-image.jpg">
 <meta name="twitter:image:alt" content="FinalAxis — منصة مراجعة الفاينال الشاملة 2027">
 </head>
-<body class="lang-both" data-subject="algebra" data-page="gauss-method.html">
+<body class="lang-both" data-subject="algebra" data-page="gauss-method">
 <a class="skip" href="#main">Skip to content</a>
 <div data-site-header></div>
 
@@ -43,7 +43,7 @@
   <div class="container">
     <div class="crumbs"><a href="../index.html">All subjects</a> / <a href="index.html">Algebra</a> / Gauss's Method</div>
     <div class="eyebrow">Algebra · Topic 04 · Gauss's Method</div>
-    <h1>Gauss's Method <span style="color:var(--muted);font-weight:700">· طريقة جاوس</span></h1>
+    <h1>Gauss&#x27;s Elimination Method <span style="color:var(--muted);font-weight:700">· طريقة جاوس للحذف</span></h1>
     <p class="lead en">Gaussian elimination solves a system of linear equations by turning its augmented matrix into row-echelon form, then back-substituting. This page covers row operations, the algorithm, Gauss–Jordan, and Cramer's rule as a check.</p>
     <p class="lead ar">حذف جاوس بيحل نظام معادلات خطية بتحويل المصفوفة الممتدة للصورة السلمية، وبعدين التعويض العكسي. الصفحة دي بتغطي عمليات الصفوف، الخوارزمية، جاوس–جوردان، وكرامر كتحقق.</p>
     <div class="topic-tags">
@@ -162,84 +162,60 @@
         <p class="ar">لو عمود متغير مالوش عنصر محوري، بيبقى بارامتر حر. اكتب المتغيرات التانية بدلالته.</p>
       </section>
 
-      <section class="section" id="quiz">
-        <div class="kicker">6 · Test yourself</div>
-        <h2>أسئلة تفاعلية · Interactive quiz</h2>
-        <div class="quiz">
-          <div class="q"><div class="qhead"><div class="num">1</div><div class="qtext">The augmented matrix includes: · المصفوفة الممتدة تشمل:</div></div>
-            <div class="opts">
-              <label><input type="radio" name="ga1" data-correct="true"> a) coefficients and constants</label>
-              <label><input type="radio" name="ga1" data-correct="false"> b) only coefficients</label>
-              <label><input type="radio" name="ga1" data-correct="false"> c) only constants</label>
-              <label><input type="radio" name="ga1" data-correct="false"> d) only variables</label>
-            </div>
-            <button class="reveal" type="button">تحقق · Check answer</button>
-            <div class="answer"><b>a)</b> The augmented matrix is [A | b], coefficients plus the constants column.</div>
-          </div>
+              <section class="section" id="quiz">
+      <div class="section-head"><div><div class="kicker">Practice · أسئلة الكتاب</div><h2>أسئلة من الكتاب · Course-book questions</h2><p class="muted">أسئلة من نص الكتاب نفسه، بإجابات/حلول الكتاب. حاول قبل ما تضغط «تحقق».</p></div></div>
 
-          <div class="q"><div class="qhead"><div class="num">2</div><div class="qtext">Which is NOT an elementary row operation? · أي عملية مش مسموحة؟</div></div>
-            <div class="opts">
-              <label><input type="radio" name="ga2" data-correct="false"> a) Swap two rows</label>
-              <label><input type="radio" name="ga2" data-correct="false"> b) Multiply a row by 2</label>
-              <label><input type="radio" name="ga2" data-correct="false"> c) Add 3 times row 1 to row 2</label>
-              <label><input type="radio" name="ga2" data-correct="true"> d) Multiply a row by 0</label>
-            </div>
-            <button class="reveal" type="button">تحقق · Check answer</button>
-            <div class="answer"><b>d)</b> Multiplying a row by zero destroys information and is not allowed.</div>
-          </div>
-
-          <div class="q"><div class="qhead"><div class="num">3</div><div class="qtext">Gaussian elimination produces: · حذف جاوس ينتج:</div></div>
-            <div class="opts">
-              <label><input type="radio" name="ga3" data-correct="true"> a) row-echelon form</label>
-              <label><input type="radio" name="ga3" data-correct="false"> b) identity matrix always</label>
-              <label><input type="radio" name="ga3" data-correct="false"> c) inverse matrix</label>
-              <label><input type="radio" name="ga3" data-correct="false"> d) determinant only</label>
-            </div>
-            <button class="reveal" type="button">تحقق · Check answer</button>
-            <div class="answer"><b>a)</b> Then back substitution gives the solution.</div>
-          </div>
-
-          <div class="q"><div class="qhead"><div class="num">4</div><div class="qtext">A row [0 0 0 | 5] means: · الصف [0 0 0 | 5] معناه:</div></div>
-            <div class="opts">
-              <label><input type="radio" name="ga4" data-correct="true"> a) no solution</label>
-              <label><input type="radio" name="ga4" data-correct="false"> b) infinite solutions</label>
-              <label><input type="radio" name="ga4" data-correct="false"> c) x = 5</label>
-              <label><input type="radio" name="ga4" data-correct="false"> d) unique solution</label>
-            </div>
-            <button class="reveal" type="button">تحقق · Check answer</button>
-            <div class="answer"><b>a)</b> 0 = 5 is impossible, so the system is inconsistent.</div>
-          </div>
-
-          <div class="q"><div class="qhead"><div class="num">5</div><div class="qtext">Gauss–Jordan differs from Gaussian elimination by: · جاوس–جوردان بيختلف بـ:</div></div>
-            <div class="opts">
-              <label><input type="radio" name="ga5" data-correct="true"> a) eliminating above and below pivots</label>
-              <label><input type="radio" name="ga5" data-correct="false"> b) using no row operations</label>
-              <label><input type="radio" name="ga5" data-correct="false"> c) using only Cramer</label>
-              <label><input type="radio" name="ga5" data-correct="false"> d) ignoring constants</label>
-            </div>
-            <button class="reveal" type="button">تحقق · Check answer</button>
-            <div class="answer"><b>a)</b> It continues to reduced row-echelon form, so the solution is read directly.</div>
-          </div>
-
-          <div class="q"><div class="qhead"><div class="num">6</div><div class="qtext">If a variable column has no pivot, the system may have: · لو عمود مالوش pivot:</div></div>
-            <div class="opts">
-              <label><input type="radio" name="ga6" data-correct="true"> a) infinitely many solutions</label>
-              <label><input type="radio" name="ga6" data-correct="false"> b) always no solution</label>
-              <label><input type="radio" name="ga6" data-correct="false"> c) always a unique solution</label>
-              <label><input type="radio" name="ga6" data-correct="false"> d) no variables</label>
-            </div>
-            <button class="reveal" type="button">تحقق · Check answer</button>
-            <div class="answer"><b>a)</b> A missing pivot means a free variable, which usually gives infinitely many solutions.</div>
-          </div>
+      <div class="quiz book-quiz">
+        <div class="q book-q">
+          <div class="qhead"><div class="num">1</div><div class="qtext">Elementary Row Operations a. Interchange the first and second rows. b. Multiply the first row by 12 to produce a new first row. c. Add −2 times the first row to the third row to produce a new third row. Notice that adding −2 times row 1 to row 3 does not change row 1. ∞ In Example 1.10 , you used Gaussian elimination with back ‑ substitution to solve a system of linear equations. The next example demonstrates the matrix version of Gaussian elimination. The two methods are essentially the same. The basic difference is that with matrices you do not need to keep writing the variables.</div></div>
+          <div class="qmeta">Course book · من الكتاب</div>
+          <button class="reveal">تحقق · Check book answer</button>
+          <div class="answer"><b>Book answer · إجابة الكتاب:</b> راجع الإجابة في نهاية الفصل بالكتاب / See the answer in the book's chapter answer key.</div>
         </div>
-        <div class="mt-2"><button class="btn" type="button" data-answers="show">أظهر كل الإجابات · Show all answers</button> <button class="btn ghost" type="button" data-answers="hide">إخفاء · Hide</button></div>
-      </section>
-
-      <div class="pager">
-        <a href="numerical-analysis.html"><span>← Previous</span><b>Numerical Analysis</b></a>
-        <a href="formulas.html" class="next"><span>Next →</span><b>Formula Vault</b></a>
+        <div class="q book-q">
+          <div class="qhead"><div class="num">2</div><div class="qtext">Solve the following systems using either Gaussian elimination with back- substitution or Gauss-Jordan elimination. x 3 y 11 3x y 9(1) += += 2x 6 y 16 2x 2 y 16( 2 ) += − − =− x 2 y 1.5 2x 4 y 3( 3 ) − + = −= 3x 5 y 22 ( 4 ) 3x 4 y 4 4x 8 y 32 − + =− += −= x 2 y 0 ( 5 ) x y 6 3x 2 y 8 += += −= 1 2 3 1 2 3 x 3x 2</div></div>
+          <div class="qmeta">Course book · من الكتاب</div>
+          <button class="reveal">تحقق · Check book answer</button>
+          <div class="answer"><b>Book answer · إجابة الكتاب:</b> راجع الإجابة في نهاية الفصل بالكتاب / See the answer in the book's chapter answer key.</div>
+        </div>
+        <div class="q book-q">
+          <div class="qhead"><div class="num">3</div><div class="qtext">A parabola is the set of all points in the plane that are equidistant from a fixed</div></div>
+          <div class="qmeta">Course book · من الكتاب</div>
+          <button class="reveal">تحقق · Check book answer</button>
+          <div class="answer"><b>Book answer · إجابة الكتاب:</b> راجع الإجابة في نهاية الفصل بالكتاب / See the answer in the book's chapter answer key.</div>
+        </div>
+        <div class="q book-q">
+          <div class="qhead"><div class="num">4</div><div class="qtext">Book recall · أكمل من نص الكتاب: &quot;The key to recognizing an inconsistent system is that at some stage of the ______ process, you obtain a false statement such as 0 = −2.&quot;</div></div>
+          <div class="qmeta">Course book · من الكتاب</div>
+          <button class="reveal">تحقق · Check book answer</button>
+          <div class="answer"><b>Book answer / solution · حل الكتاب:</b> **Gaussian elimination** — The key to recognizing an inconsistent system is that at some stage of the Gaussian elimination process, you obtain a false statement such as 0 = −2.</div>
+        </div>
+        <div class="q book-q">
+          <div class="qhead"><div class="num">5</div><div class="qtext">Book recall · أكمل من نص الكتاب: &quot;A second method of elimination, called ______ elimination after Carl Friedrich Gauss and Wilhelm Jordan (1842–1899), continues the reduction process until a reduced row-echelon form is obtained.&quot;</div></div>
+          <div class="qmeta">Course book · من الكتاب</div>
+          <button class="reveal">تحقق · Check book answer</button>
+          <div class="answer"><b>Book answer / solution · حل الكتاب:</b> **Gauss-Jordan** — A second method of elimination, called Gauss-Jordan elimination after Carl Friedrich Gauss and Wilhelm Jordan (1842–1899), continues the reduction process until a reduced row-echelon form is obtained.</div>
+        </div>
+        <div class="q book-q">
+          <div class="qhead"><div class="num">6</div><div class="qtext">Book recall · أكمل من نص الكتاب: &quot;The matrix derived from the coefficients and constant terms of a system of linear equations is the ______ of the system.&quot;</div></div>
+          <div class="qmeta">Course book · من الكتاب</div>
+          <button class="reveal">تحقق · Check book answer</button>
+          <div class="answer"><b>Book answer / solution · حل الكتاب:</b> **augmented matrix** — The matrix derived from the coefficients and constant terms of a system of linear equations is the augmented matrix of the system.</div>
+        </div>
+        <div class="q book-q">
+          <div class="qhead"><div class="num">7</div><div class="qtext">Book recall · أكمل من نص الكتاب: &quot;Theorem 1 The Number of Solutions of a ______ System Every homogeneous system of linear equations is consistent.&quot;</div></div>
+          <div class="qmeta">Course book · من الكتاب</div>
+          <button class="reveal">تحقق · Check book answer</button>
+          <div class="answer"><b>Book answer / solution · حل الكتاب:</b> **Homogeneous** — Theorem 1 The Number of Solutions of a Homogeneous System Every homogeneous system of linear equations is consistent.</div>
+        </div>
       </div>
-    </article>
+    </section>
+
+          <div class="pager">
+      <a href="numerical-analysis.html"><span>← Previous</span><b>Numerical Analysis</b></a>
+      <a href="conic-sections.html" class="next"><span>Next →</span><b>Conic Sections</b></a>
+    </div>
+</article>
 
     <aside class="sidebar">
       <div class="sidecard">

@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ar" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0f766e">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/icon-192.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<script>(function(){try{var t=localStorage.getItem("ml-theme");if(t!=="light"&&t!=="dark"){t=matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";}document.documentElement.dataset.theme=t;}catch(e){}})();</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Linear Motion — Mechanics FinalAxis</title>
+<meta name="description" content="Rectilinear motion, velocity, acceleration and constant-acceleration equations.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="canonical" href="https://dsmans0021.com/FinalAxis/mechanics/linear-motion.html">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="FinalAxis">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="Linear Motion — Mechanics FinalAxis">
+<meta property="og:description" content="Rectilinear motion, velocity, acceleration and constant-acceleration equations.">
+<meta property="og:url" content="https://dsmans0021.com/FinalAxis/mechanics/linear-motion.html">
+<meta property="og:image" content="https://dsmans0021.com/FinalAxis/assets/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Linear Motion — Mechanics FinalAxis">
+<meta name="twitter:description" content="Rectilinear motion, velocity, acceleration and constant-acceleration equations.">
+<meta name="twitter:image" content="https://dsmans0021.com/FinalAxis/assets/og-image.jpg">
+</head>
+<body class="lang-both" data-subject="mechanics" data-page="linear-motion">
+<a class="skip" href="#main">Skip to content</a>
+<div data-site-header></div>
+
+<header class="page-hero">
+  <div class="container">
+    <div class="crumbs"><a href="../index.html">All subjects · كل المواد</a> / <a href="index.html">Mechanics · الميكانيكا</a> / Linear Motion</div>    <div class="eyebrow">Mechanics · First term final</div>
+    <h1>Linear Motion <span style="color:var(--muted);font-weight:700">· الحركة الخطية</span></h1>
+    <p class="lead en">Rectilinear motion along a straight line: differentiate position to get velocity and acceleration, and use the constant-acceleration equations.</p>
+    <p class="lead ar">الحركة على خط مستقيم: نشتق الموضع للسرعة والتسارع، ونستخدم معادلات التسارع الثابت.</p>
+    <div class="topic-tags"><span class="badge">v = u + at</span><span class="badge blue">s = ut + ½at²</span></div>
+  </div>
+</header>
+<div class="container layout" id="main">
+  <article>
+    <section class="section" id="idea">
+      <div class="callout tip">
+        <div class="icon">📏</div>
+        <div>
+          <h4>The big idea · الفكرة الأساسية</h4>
+          <p class="en">Linear (rectilinear) motion is motion along a straight line. Position s(t), velocity v = ds/dt and acceleration a = dv/dt completely describe it; with constant acceleration, three kinematic equations connect s, v, a and t.</p>
+          <p class="ar">الحركة الخطية هي حركة على خط مستقيم. الموضع s(t) والسرعة v = ds/dt والتسارع a = dv/dt بيوصفوها بالكامل؛ ومع تسارع ثابت تلات معادلات بتربط s وv وa وt.</p>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="defs">
+      <div class="section-head"><div><div class="kicker">1 · Definitions</div><h2>التعريفات الأساسية</h2></div></div>
+      <div class="grid two">
+        <div class="card"><h3 class="mt-2">Displacement · الإزاحة</h3><p class="en">Change in position Δs = s₂ − s₁; a vector along the line (signed).</p><p class="ar">تغير الموضع Δs = s₂ − s₁؛ متجه على الخط (بإشارة موجبة أو سالبة).</p></div>
+        <div class="card"><h3 class="mt-2">Velocity · السرعة المتجهة</h3><p class="en">v = ds/dt; average velocity = Δs/Δt; speed is |v|.</p><p class="ar">v = ds/dt؛ السرعة المتوسطة = Δs/Δt؛ والسرعة المقدارية = |v|.</p></div>
+        <div class="card"><h3 class="mt-2">Acceleration · التسارع</h3><p class="en">a = dv/dt = d²s/dt²; can also be written a = v(dv/ds) when a depends on position.</p><p class="ar">a = dv/dt = d²s/dt²؛ وتقدر تكتبها a = v(dv/ds) لما التسارع يعتمد على الموضع.</p></div>
+      </div>
+    </section>
+    <section class="section" id="equations">
+      <div class="section-head"><div><div class="kicker">2 · Constant acceleration</div><h2>معادلات التسارع الثابت</h2></div></div>
+      <div class="formula-grid">
+        <div class="formula"><div class="flabel">Velocity–time</div><div class="fbody">v = u + at</div><div class="fnote">u = initial velocity at t = 0.</div></div>
+        <div class="formula"><div class="flabel">Position–time</div><div class="fbody">s = s₀ + ut + ½at²</div><div class="fnote">Take s₀ = 0 when measuring displacement from the start.</div></div>
+        <div class="formula"><div class="flabel">Velocity–position</div><div class="fbody">v² = u² + 2a(s − s₀)</div><div class="fnote">Useful when time is not given.</div></div>
+        <div class="formula"><div class="flabel">Mean velocity</div><div class="fbody">s − s₀ = ½(u + v)t</div><div class="fnote">Only valid for constant acceleration.</div></div>
+        <div class="formula"><div class="flabel">Motion from rest under gravity</div><div class="fbody">v = gt, h = ½gt², v² = 2gh</div><div class="fnote">g ≈ 9.81 m/s² downward; sign depends on chosen axis.</div></div>
+      </div>
+    </section>
+    <section class="section" id="variable">
+      <div class="section-head"><div><div class="kicker">3 · Variable acceleration</div><h2>التسارع المتغير</h2></div></div>
+      <div class="formula-grid">
+        <div class="formula"><div class="flabel">From acceleration</div><div class="fbody">v = u + ∫ a dt,  s = s₀ + ∫ v dt</div><div class="fnote">Always apply initial conditions after integrating.</div></div>
+        <div class="formula"><div class="flabel">Position-dependent a(s)</div><div class="fbody">a = v dv/ds</div><div class="fnote">Integrate ∫v dv = ∫a(s) ds.</div></div>
+        <div class="formula"><div class="flabel">Velocity-dependent a(v)</div><div class="fbody">t = ∫ dv/a(v),  s = ∫ v dv/a(v)</div><div class="fnote">Separate variables before integrating.</div></div>
+      </div>
+    </section>
+    <section class="section" id="examples">
+      <div class="section-head"><div><div class="kicker">4 · Worked example</div><h2>مثال محلول</h2></div></div>
+      <div class="example">
+        <div class="tag">Worked example · مثال محلول</div>
+        <h4>Position s = At² + Bt + C</h4>
+        <div class="work"><span class="step">v = ds/dt = 2At + B</span><span class="step">Initial velocity (t = 0): u = B</span><span class="step">a = dv/dt = 2A (constant)</span></div>
+        <p class="en mt-1">Differentiate position once for velocity and twice for acceleration.</p><p class="ar mt-1">نشتق الموضع مرة للسرعة ومرتين للتسارع.</p>
+      </div>
+    </section>
+    <section class="section" id="traps">
+      <div class="section-head"><div><div class="kicker">5 · Exam traps</div><h2>أخطاء متكررة</h2></div></div>
+      <div class="grid two">
+        <div class="card"><h3 class="mt-2">Choose a positive direction</h3><p class="en">Fix the sign convention before writing equations; downward motion can be negative.</p><p class="ar">حدد اتجاه الإشارة قبل كتابة المعادلات؛ الحركة لأسفل ممكن تكون سالبة.</p></div>
+        <div class="card"><h3 class="mt-2">Distance vs displacement</h3><p class="en">If velocity reverses, total distance ≠ |displacement|; split the motion at v = 0.</p><p class="ar">لو السرعة عكست اتجاهها، المسافة الكلية ≠ |الإزاحة|؛ قسّم الحركة عند v = 0.</p></div>
+        <div class="card"><h3 class="mt-2">s = ut + ½at² needs constant a</h3><p class="en">When a varies, integrate instead of substituting into the constant-acceleration formulas.</p><p class="ar">لما التسارع متغير، استخدم التكامل بدل المعادلات الثابتة.</p></div>
+      </div>
+    </section>
+        <section class="section" id="quiz">
+      <div class="section-head"><div><div class="kicker">Practice · أسئلة الكتاب</div><h2>أسئلة من الكتاب · Course-book questions</h2><p class="muted">أسئلة من نص الكتاب نفسه، بإجابات/حلول الكتاب. حاول قبل ما تضغط «تحقق».</p></div></div>
+
+      <div class="quiz book-quiz">
+        <div class="q book-q">
+          <div class="qhead"><div class="num">1</div><div class="qtext">Discuss the motion of a particle moves by a constant acceleration.</div></div>
+          <div class="qmeta">Course book · من الكتاب</div>
+          <button class="reveal">تحقق · Check book answer</button>
+          <div class="answer"><b>Book answer / solution · حل الكتاب:</b> 𝒂 = 𝒅𝒗 𝒅𝒕 = 𝛼 ∴ 𝒗 = 𝑢 + 𝛼 ∫ 𝒅𝒕 = 𝑢 + 𝛼 𝑡 and 𝒔 = ∫ [𝑢 + ∫ 𝒇(𝒕)𝒅𝒕] 𝒔 = 𝜶 𝒕 + 𝟏 𝟐 𝜶 𝒕𝟐 When the acceleration depends on the displacement: (II) 𝒂 = 𝒇(𝒔) 𝒂 = 𝒅𝒗 𝒅𝒕 = 𝒗 𝒅𝒗 𝒅 𝒔 = 𝜶 𝒗 𝒅 𝒗 = 𝜶 𝒅𝒔 𝒗𝟐 = 𝒖𝟐 + 𝟐 𝜶 𝒔 When the acceleration depends on the velocity: (III) 𝒂 = 𝒇(𝒗) 𝒅𝒕 = 𝟏 𝒇(𝒗) 𝒅𝒗</div>
+        </div>
+        <div class="q book-q">
+          <div class="qhead"><div class="num">2</div><div class="qtext">The position of a moving particle is given by 𝒔 = 𝑨 𝒕𝟐 + 𝑩 𝒕 + 𝑪, where 𝑨, 𝑩 and 𝑪 are constants. Find the initial velocity for this particle and also its acceleration at any time 𝒕.</div></div>
+          <div class="qmeta">Course book · من الكتاب</div>
+          <button class="reveal">تحقق · Check book answer</button>
+          <div class="answer"><b>Book answer / solution · حل الكتاب:</b> 𝒗 = 𝒅𝒔 𝒅𝒕 = 𝟐𝑨𝒕 + 𝑩 The initial velocity is, 𝒖 = 𝑩 Its acceleration is given as, 𝑎 = 𝑑𝑣 𝑑𝑡 = 2𝐴</div>
+        </div>
+        <div class="q book-q">
+          <div class="qhead"><div class="num">3</div><div class="qtext">If the relation between displacement and velocity for a moving particle is given by 𝒗 = 𝑨 𝒙𝟐 + 𝑩 𝒙 + 𝑪, where 𝑨, 𝑩 and 𝑪 are constants. Find the particle acceleration at any time.</div></div>
+          <div class="qmeta">Course book · من الكتاب</div>
+          <button class="reveal">تحقق · Check book answer</button>
+          <div class="answer"><b>Book answer / solution · حل الكتاب:</b> 𝒗 = 𝑨 𝒙𝟐 + 𝑩 𝒙 + 𝑪 𝒂 = 𝒗 𝒅𝒗 𝒅𝒙 𝒅𝒗 𝒅𝒙 = 𝟐𝑨𝒙 + 𝑩 𝒂 = (𝑨 𝒙𝟐 + 𝑩 𝒙 + 𝑪)(𝑨𝒙 + 𝑩 𝟐)</div>
+        </div>
+        <div class="q book-q">
+          <div class="qhead"><div class="num">4</div><div class="qtext">If the relation between displacement and velocity for a moving particle is given by 𝒗𝟐 = 𝑨 𝒙𝟐 + 𝑩 𝒙 + 𝑪, where 𝑨, 𝑩 and 𝑪 are constants. Find the particle acceleration at any time.</div></div>
+          <div class="qmeta">Course book · من الكتاب</div>
+          <button class="reveal">تحقق · Check book answer</button>
+          <div class="answer"><b>Book answer / solution · حل الكتاب:</b> 𝒗𝟐 = 𝑨 𝒙𝟐 + 𝑩 𝒙 + 𝑪 𝒂 = 𝒗 𝒅𝒗 𝒅𝒙 𝒗 𝒅𝒗 𝒅𝒙 = 𝟐𝑨𝒙 + 𝑩 𝒂 = 𝑨𝒙 + 𝑩</div>
+        </div>
+        <div class="q book-q">
+          <div class="qhead"><div class="num">5</div><div class="qtext">If the displacement of a moving particle is given by 𝒙 = 𝑨 𝐬𝐢𝐧(𝑩 𝒕 + 𝑪) , where 𝑨, 𝑩 and 𝑪 are constants. Find the velocity and the acceleration of this particle at any time.</div></div>
+          <div class="qmeta">Course book · من الكتاب</div>
+          <button class="reveal">تحقق · Check book answer</button>
+          <div class="answer"><b>Book answer / solution · حل الكتاب:</b> 𝒙 = 𝑨 𝐬𝐢𝐧(𝑩 𝒕 + 𝑪) 𝒗 = 𝒅 𝒙 𝒅 𝒕 = 𝑨 𝑩 𝐜𝐨𝐬(𝑩 𝒕 + 𝑪) 𝒂 = 𝒅 𝒗 𝒅 𝒕 = − 𝑨 𝑩𝟐 𝐬𝐢𝐧(𝑩 𝒕 + 𝑪) 𝒂 = 𝒅 𝒗 𝒅 𝒕 = − 𝑩𝟐 𝒙</div>
+        </div>
+        <div class="q book-q">
+          <div class="qhead"><div class="num">6</div><div class="qtext">If the time of a moving particle is given by 𝒕 = 𝑨 𝒙𝟐 + 𝑩 𝒙 + 𝑪 , where 𝑨, 𝑩 and 𝑪 are constants. Find the acceleration of this particle at any time.</div></div>
+          <div class="qmeta">Course book · من الكتاب</div>
+          <button class="reveal">تحقق · Check book answer</button>
+          <div class="answer"><b>Book answer / solution · حل الكتاب:</b> 𝑡 = 𝐴𝑥2 + 𝐵𝑥 + 𝐶 𝑑𝑡 𝑑𝑥 = 2𝐴𝑥 + 𝐵 𝑑2𝑡 𝑑𝑥2 = 2𝐴 From these equations, we have 𝑣 = 1 2𝐴𝑥 + 𝐵 𝑑𝑣 𝑑𝑥 = − 2𝐴 (2𝐴𝑥 + 𝐵)2 𝑑𝑣 𝑑𝑥 = −2𝐴𝑣2 = −𝑣2 𝑑2𝑡 𝑑𝑥2 𝑎 = 𝑣 𝑑𝑣 𝑑𝑥 = −𝑣3 𝑑2𝑡 𝑑𝑥2 = −2𝐴𝑣3 𝑎 ∝ 𝑣3</div>
+        </div>
+        <div class="q book-q">
+          <div class="qhead"><div class="num">7</div><div class="qtext">If the relation between acceleration and velocity of a moving particle is given by 𝒂 = −𝒌 𝒗𝟐, where 𝒌 is constant. Find that, (I) The relations between the velocity and displacement. (II) The relation the velocity and time. (III) The relation the displacement and time.</div></div>
+          <div class="qmeta">Course book · من الكتاب</div>
+          <button class="reveal">تحقق · Check book answer</button>
+          <div class="answer"><b>Book answer / solution · حل الكتاب:</b> where 𝒂 = −𝒌𝒗𝟐 𝒂 = 𝒅𝒗 𝒅𝒕 ⇒ 𝒅𝒗 = 𝒂𝒅𝒕 − ∫ 𝒅𝒗 𝒗𝟐 = 𝒌 ∫ 𝒅𝒕 𝒗 = 𝟏 𝒖 + 𝒌𝒕 𝒗 = 𝒖 𝟏 + 𝒌𝒖𝒕 From the relation 𝒂 = 𝒗 𝒅𝒗 𝒅𝒙 we have ∫ 𝒅𝒗 𝒗 𝒗 𝒖 = −𝒌 ∫ 𝒅𝒙 𝒙 𝒍𝒏 𝒗 𝒖 = −𝒌𝒙 Also, from the relation 𝒗 = 𝒅𝒙 𝒅𝒕 We have ∫ 𝒅𝒙 = ∫ 𝒖𝒅𝒕 𝟏 + 𝒌𝒖𝒕 ⇒ 𝒌𝒙 = 𝒍𝒏( 𝟏 + 𝒌𝒖𝒕)</div>
+        </div>
+        <div class="q book-q">
+          <div class="qhead"><div class="num">8</div><div class="qtext">If the relation between acceleration and velocity of a moving particle is given by 𝒂 = −𝒌 𝒗, where 𝒌 is constant. Find that, (I) The relations between the velocity and displacement. (II) The relation the velocity and time. (III) The relation the displacement and time.</div></div>
+          <div class="qmeta">Course book · من الكتاب</div>
+          <button class="reveal">تحقق · Check book answer</button>
+          <div class="answer"><b>Book answer / solution · حل الكتاب:</b> where 𝒂 = −𝒌𝑣 𝒂 = 𝒅𝒗 𝒅𝒕 ⇒ 𝒅𝒗 = 𝒂𝒅𝒕 ∫ 𝒅𝒗 𝑣 = −𝒌 ∫ 𝒅𝒕 ln 𝑣 = ln 𝐶 − 𝒌𝒕 𝒗 = 𝑢 exp (−𝑘𝑡) From the relation − 𝒌𝒗 = 𝒗 𝒅𝒗 𝒅𝒙 havewe ∫ 𝑑 𝑣 𝒗 𝒖 = −𝒌 ∫ 𝒅𝒙 𝒙 𝑣 = 𝑢 − 𝒌𝒙 Also, from the relation 𝒗 = 𝒅𝒙 𝒅𝒕 We have ∫ 𝒅 𝑡 = ∫ 𝒅 𝒙 𝒖 − 𝒌 𝒙 ⇒ 𝒕 = ln 𝐶 − 𝒍𝒏( 𝒖 − 𝑘𝑥) 𝑡 = ln 𝑢 − 𝒍𝒏( 𝒖 − 𝑘𝑥)</div>
+        </div>
+        <div class="q book-q">
+          <div class="qhead"><div class="num">9</div><div class="qtext">If the relation between acceleration and velocity of a moving particle is given by 𝒂 = −𝒌 𝒗𝟑, where 𝒌 is constant. Find that, (I) The relations between the velocity and displacement. (II) The relation the velocity and time.</div></div>
+          <div class="qmeta">Course book · من الكتاب</div>
+          <button class="reveal">تحقق · Check book answer</button>
+          <div class="answer"><b>Book answer / solution · حل الكتاب:</b> where 𝒂 = −𝒌𝒗𝟑 𝒂 = 𝒅𝒗 𝒅𝒕 ⇒ 𝒅𝒗 = 𝒂𝒅𝒕 − ∫ 𝒅𝒗 𝒗𝟑 = 𝒌 ∫ 𝒅𝒕 𝟐 𝒗𝟐 = 𝟏 𝟐 𝒖𝟐 + 𝒌𝒕 𝒗𝟐 = 𝒖𝟐 𝟏 + 2𝒌𝒖𝟐𝒕 𝒗 = √ 𝟏 𝑨 + 2𝒌𝒕 ; 𝐴 = 1 𝒖𝟐 From the relation − 𝒌 𝒗𝟑 = 𝒗 𝒅𝒗 𝒅𝒙 we have ∫ 𝒅𝒗 𝒗𝟐 𝒗 𝒖 = −𝒌 ∫ 𝒅𝒙 𝒙 𝒗 = 𝟏 𝒖 + 𝒌𝒙</div>
+        </div>
+        <div class="q book-q">
+          <div class="qhead"><div class="num">10</div><div class="qtext">The position of a particle moving along straight line is defined by 𝒙 = 𝒕𝟑 − 𝟔𝒕𝟐 − 𝟏𝟓 𝒕 + 𝟒𝟎, where 𝒙 is expressed in feet and the time in seconds. Determine: (a) The time at which the velocity is zero. (b) The position and distance traveled by a particle at that time. (c) The acceleration of the particle at that time. (d) The distance traveled by the particle from 𝑡 = 5 𝑠 to 𝑡 = 6 𝑠.</div></div>
+          <div class="qmeta">Course book · من الكتاب</div>
+          <button class="reveal">تحقق · Check book answer</button>
+          <div class="answer"><b>Book answer / solution · حل الكتاب:</b> 𝒙 = 𝒕𝟑 − 𝟔𝒕𝟐 − 𝟏𝟓 𝒕 + 𝟒𝟎 (𝟏) 𝒗 = 𝟑𝒕𝟐 − 𝟏𝟐𝒕 − 𝟏𝟓 (𝟐) 𝒂 = 𝟔𝒕 − 𝟏𝟐 (𝟑) The velocity is zero, when 𝟑𝒕𝟐 − 𝟏𝟐𝒕 − 𝟏𝟓 = 𝟎 (𝒕 − 𝟓)(𝒕 + 𝟏) = 𝟎 ∴ 𝒕 = 𝟓 𝒔 The position at 𝑡 = 5 𝑠 : 𝒙(𝒕 = 𝟓) = 𝟓𝟑 − 𝟔(𝟓)𝟐 − 𝟏𝟓 (𝟓) + 𝟒𝟎 = −60 𝑓𝑡 The distance traveled at that time is the difference between its f</div>
+        </div>
+        <div class="q book-q">
+          <div class="qhead"><div class="num">11</div><div class="qtext">A particle of mass 𝑚 moves along straight line starting from rest from a given point in the line. If the force acting at any instant is 𝒎 𝒌 𝐜𝐨𝐬 𝒕, find the position of a particle at any instant.</div></div>
+          <div class="qmeta">Course book · من الكتاب</div>
+          <button class="reveal">تحقق · Check book answer</button>
+          <div class="answer"><b>Book answer · إجابة الكتاب:</b> راجع الإجابة في نهاية الفصل بالكتاب / See the answer in the book's chapter answer key.</div>
+        </div>
+      </div>
+    </section>
+            <div class="pager">
+      <a href="friction.html"><span>← Previous</span><b>Friction</b></a>
+      <a href="plane-motion.html" class="next"><span>Next →</span><b>Plane Motion</b></a>
+    </div>
+</article>
+  <aside class="sidebar">
+    <div class="sidecard">
+      <h4>On this page · في الصفحة</h4>
+      <div class="mini-nav">
+
+      </div>
+    </div>
+    <div class="sidecard">
+      <h4>Quick reminders · تذكير سريع</h4>
+      <p class="muted" style="font-size:13px;margin:0">v = ds/dt · a = v dv/ds · v² = u² + 2as (constant a only).</p>
+    </div>
+  </aside>
+</div>
+<div data-site-footer></div>
+<script src="../assets/site.js"></script>
+</body>
+</html>

@@ -10,34 +10,34 @@
 <link rel="manifest" href="../manifest.webmanifest">
 <script>(function(){try{var t=localStorage.getItem("ml-theme");if(t!=="light"&&t!=="dark"){t=matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";}document.documentElement.dataset.theme=t;}catch(e){}})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Hydrodynamics — Physics FinalAxis</title>
-<meta name="description" content="ديناميكا الموائع: الاستمرارية، برنولي، تورشيللي، فنتوري، وتطبيقات السريان مع أمثلة محلولة وأسئلة.">
+<title>Fluid Dynamics — Physics FinalAxis</title>
+<meta name="description" content="Streamline flow, continuity, Bernoulli&#x27;s equation and Torricelli&#x27;s theorem.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/style.css">
-<link rel="canonical" href="https://dsmans0021.com/FinalAxis/physics/hydrodynamics.html">
+<link rel="canonical" href="https://dsmans0021.com/FinalAxis/physics/fluid-dynamics.html">
 <meta name="robots" content="index,follow">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="FinalAxis">
 <meta property="og:locale" content="ar_AR">
 <meta property="og:locale:alternate" content="en_US">
-<meta property="og:title" content="Hydrodynamics — Physics FinalAxis">
-<meta property="og:description" content="Hydrodynamics: continuity, Bernoulli, Torricelli, Venturi, flow applications, solved examples and practice questions.">
-<meta property="og:url" content="https://dsmans0021.com/FinalAxis/physics/hydrodynamics.html">
+<meta property="og:title" content="Fluid Dynamics — Physics FinalAxis">
+<meta property="og:description" content="Streamline flow, continuity, Bernoulli&#x27;s equation and Torricelli&#x27;s theorem.">
+<meta property="og:url" content="https://dsmans0021.com/FinalAxis/physics/fluid-dynamics.html">
 <meta property="og:image" content="https://dsmans0021.com/FinalAxis/assets/og-image.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Hydrodynamics — Physics FinalAxis">
-<meta name="twitter:description" content="Hydrodynamics: continuity, Bernoulli, Torricelli, Venturi, flow applications, solved examples and practice questions.">
+<meta name="twitter:title" content="Fluid Dynamics — Physics FinalAxis">
+<meta name="twitter:description" content="Streamline flow, continuity, Bernoulli&#x27;s equation and Torricelli&#x27;s theorem.">
 <meta name="twitter:image" content="https://dsmans0021.com/FinalAxis/assets/og-image.jpg">
 </head>
-<body class="lang-both" data-subject="physics" data-page="hydrodynamics">
+<body class="lang-both" data-subject="physics" data-page="fluid-dynamics">
 <a class="skip" href="#main">Skip to content</a>
 <div data-site-header></div>
 
 <header class="page-hero">
   <div class="container">
-    <div class="crumbs"><a href="../index.html">All subjects · كل المواد</a> / <a href="index.html">Physics · الفيزياء</a> / Hydrodynamics</div>    <div class="eyebrow">Topic 04 · Fluids</div>
-    <h1>Hydrodynamics <span style="color:var(--muted);font-weight:700">· ديناميكا الموائع</span></h1>
+    <div class="crumbs"><a href="../index.html">All subjects · كل المواد</a> / <a href="index.html">Physics · الفيزياء</a> / Fluid Dynamics</div>    <div class="eyebrow">Topic 04 · Fluids</div>
+    <h1>Fluid Dynamics <span style="color:var(--muted);font-weight:700">· ديناميكا الموائع</span></h1>
     <p class="lead en">Moving fluids obey two powerful rules: what goes in must come out, and energy along a streamline is conserved. Master these and most flow problems become algebra.</p>
     <p class="lead ar">الموائع المتحركة بتخضع لقاعدتين: اللي يدخل لازم يخرج، والطاقة على خط الانسياب محفوظة. لو فهمتهم معظم مسائل السريان تبقى جبر بسيط.</p>
     <div class="topic-tags"><span class="badge green">Continuity</span><span class="badge gold">Bernoulli</span><span class="badge">Torricelli</span><span class="badge pink">Venturi</span></div>
@@ -50,7 +50,7 @@
         <div class="icon">1</div>
         <div>
           <h4>الفكرة ببساطة · The big idea</h4>
-          <p class="en">Hydrodynamics studies fluids in motion. For an ideal fluid we assume it is incompressible, non-viscous, and flows steadily. Two ideas do most of the work: mass cannot disappear (continuity), and energy is conserved along a streamline (Bernoulli). Together they explain nozzles, Venturi meters, aerofoils, and Torricelli's law.</p>
+          <p class="en">Fluid dynamics studies fluids in motion. For an ideal fluid we assume it is incompressible, non-viscous, and flows steadily. Two ideas do most of the work: mass cannot disappear (continuity), and energy is conserved along a streamline (Bernoulli). Together they explain nozzles, Venturi meters, aerofoils, and Torricelli's law.</p>
           <p class="ar">ديناميكا الموائع بتدرس السوائل وهي متحركة. السائل المثالي: غير قابل للانضغاط، بدون لزوجة، وسريانه مستقر. فكرتان بتحلوا معظم المسائل: الكتلة لا تفنى (الاستمرارية)، والطاقة محفوظة على خط الانسياب (برنولي). بيفسروا الفوهات وفنتوري والأجنحة وقانون تورشيللي.</p>
         </div>
       </div>
@@ -117,97 +117,87 @@
         <div class="card"><h3 class="mt-2">Torricelli assumptions</h3><p class="en">v = √(2gh) assumes a small hole, no viscosity, and a much larger tank surface.</p><p class="ar">v = √(2gh) بافتراض ثقب صغير، بدون لزوجة، وسطح خزان أكبر بكتير.</p></div>
       </div>
     </section>
-    <section class="section" id="quiz">
-      <div class="section-head"><div><div class="kicker">6 · Practice</div><h2>أسئلة تفاعلية · Check yourself</h2></div></div>
-<p class="muted">اختر إجابتك ثم اضغط "تحقق".</p>
-      <div class="quiz">
-        <div class="q">
-          <div class="qhead"><div class="num">1</div><div class="qtext">The equation of continuity for an incompressible fluid is: · معادلة الاستمرارية:</div></div>
-          <div class="opts">
-            <label><input type="radio" name="q1" data-correct="true"> a) A₁v₁ = A₂v₂</label>
-            <label><input type="radio" name="q1"> b) P₁V₁ = P₂V₂</label>
-            <label><input type="radio" name="q1"> c) A₁v₁² = A₂v₂²</label>
-            <label><input type="radio" name="q1"> d) P₁ + v₁ = P₂ + v₂</label>
-          </div>
-          <button class="reveal">تحقق · Check answer</button>
-          <div class="answer"><b>Answer: a.</b> Mass conservation for constant density gives A₁v₁ = A₂v₂.</div>
+            <section class="section" id="quiz">
+      <div class="section-head"><div><div class="kicker">Practice · أسئلة الكتاب</div><h2>أسئلة من الكتاب · Course-book questions</h2><p class="muted">أسئلة من نص الكتاب نفسه، بإجابات/حلول الكتاب. حاول قبل ما تضغط «تحقق».</p></div></div>
+
+      <div class="quiz book-quiz">
+        <div class="q book-q">
+          <div class="qhead"><div class="num">1</div><div class="qtext">Water is flowing steadily along a horizontal pipe of varying cross section. At a place where the pressure of water is 1 cm -Hg., the speed is 35 cm/sec. Find the pressure at another plac e where the speed is 65 cm/sec?</div></div>
+          <div class="qmeta">Course book · من الكتاب</div>
+          <button class="reveal">تحقق · Check book answer</button>
+          <div class="answer"><b>Book answer · إجابة الكتاب:</b> راجع الإجابة في نهاية الفصل بالكتاب / See the answer in the book's chapter answer key.</div>
         </div>
-        <div class="q">
-          <div class="qhead"><div class="num">2</div><div class="qtext">Water flows from a 4 cm pipe into a 2 cm pipe. If v₁ = 1 m/s, v₂ equals: · سرعة الماء في المقطع الأضيق:</div></div>
-          <div class="opts">
-            <label><input type="radio" name="q2"> a) 0.5 m/s</label>
-            <label><input type="radio" name="q2"> b) 1 m/s</label>
-            <label><input type="radio" name="q2"> c) 2 m/s</label>
-            <label><input type="radio" name="q2" data-correct="true"> d) 4 m/s</label>
-          </div>
-          <button class="reveal">تحقق · Check answer</button>
-          <div class="answer"><b>Answer: d.</b> v₂ = v₁(d₁/d₂)² = 1 × 4 = 4 m/s.</div>
+        <div class="q book-q">
+          <div class="qhead"><div class="num">2</div><div class="qtext">A tank has an orifice 13.5 m below the surface of the liquid. The orifice is 10 cm. in diameter and the stream diameter. Some distance from the orifice is 9 cm (a) What is the theoretical discharge from the orifice?; (b) What is the actual discharge of the coefficient of velocity is 0.95?.</div></div>
+          <div class="qmeta">Course book · من الكتاب</div>
+          <button class="reveal">تحقق · Check book answer</button>
+          <div class="answer"><b>Book answer · إجابة الكتاب:</b> راجع الإجابة في نهاية الفصل بالكتاب / See the answer in the book's chapter answer key.</div>
         </div>
-        <div class="q">
-          <div class="qhead"><div class="num">3</div><div class="qtext">Bernoulli's equation expresses conservation of: · معادلة برنولي تعبر عن حفظ:</div></div>
-          <div class="opts">
-            <label><input type="radio" name="q3"> a) Mass</label>
-            <label><input type="radio" name="q3" data-correct="true"> b) Energy</label>
-            <label><input type="radio" name="q3"> c) Momentum</label>
-            <label><input type="radio" name="q3"> d) Charge</label>
-          </div>
-          <button class="reveal">تحقق · Check answer</button>
-          <div class="answer"><b>Answer: b.</b> It is energy per unit volume: pressure + kinetic + potential terms.</div>
+        <div class="q book-q">
+          <div class="qhead"><div class="num">3</div><div class="qtext">The two diameters of a pipe, at the two points of junction of the instrument for measuring the water flow are 10 and 6 cm. Find the volume of the water flowing per second in the pipe i f the difference in pressure at the two points is equal to a column of water of length ‘h’ = 5 cm.</div></div>
+          <div class="qmeta">Course book · من الكتاب</div>
+          <button class="reveal">تحقق · Check book answer</button>
+          <div class="answer"><b>Book answer · إجابة الكتاب:</b> راجع الإجابة في نهاية الفصل بالكتاب / See the answer in the book's chapter answer key.</div>
         </div>
-        <div class="q">
-          <div class="qhead"><div class="num">4</div><div class="qtext">The speed of efflux from a tank of depth h is: · سرعة خروج الماء من ثقب:</div></div>
-          <div class="opts">
-            <label><input type="radio" name="q4"> a) √(gh)</label>
-            <label><input type="radio" name="q4" data-correct="true"> b) √(2gh)</label>
-            <label><input type="radio" name="q4"> c) 2gh</label>
-            <label><input type="radio" name="q4"> d) gh²</label>
-          </div>
-          <button class="reveal">تحقق · Check answer</button>
-          <div class="answer"><b>Answer: b.</b> Torricelli's theorem gives v = √(2gh).</div>
+        <div class="q book-q">
+          <div class="qhead"><div class="num">4</div><div class="qtext">Water flows through a horizontal irregular pipe at the rate of 0.4 m3/sec. What is the velocity of water at a point where the cross - section of the pipe is 0.08 m2 ?.</div></div>
+          <div class="qmeta">Course book · من الكتاب</div>
+          <button class="reveal">تحقق · Check book answer</button>
+          <div class="answer"><b>Book answer · إجابة الكتاب:</b> راجع الإجابة في نهاية الفصل بالكتاب / See the answer in the book's chapter answer key.</div>
         </div>
-        <div class="q">
-          <div class="qhead"><div class="num">5</div><div class="qtext">In a horizontal Venturi tube, where the speed is highest the pressure is: · عند أعلى سرعة الضغط:</div></div>
-          <div class="opts">
-            <label><input type="radio" name="q5"> a) Highest</label>
-            <label><input type="radio" name="q5" data-correct="true"> b) Lowest</label>
-            <label><input type="radio" name="q5"> c) Equal</label>
-            <label><input type="radio" name="q5"> d) Zero always</label>
-          </div>
-          <button class="reveal">تحقق · Check answer</button>
-          <div class="answer"><b>Answer: b.</b> Bernoulli: higher speed means lower pressure at the same height.</div>
+        <div class="q book-q">
+          <div class="qhead"><div class="num">5</div><div class="qtext">Water flows through a horizontal pipe. The pressure is 20 cm of water where the velocity of flow is 40 cm/sec. Find the pressure at a point where the velocity is 50 cm/sec. (ρwater = 1 gm/cm3)</div></div>
+          <div class="qmeta">Course book · من الكتاب</div>
+          <button class="reveal">تحقق · Check book answer</button>
+          <div class="answer"><b>Book answer · إجابة الكتاب:</b> راجع الإجابة في نهاية الفصل بالكتاب / See the answer in the book's chapter answer key.</div>
         </div>
-        <div class="q">
-          <div class="qhead"><div class="num">6</div><div class="qtext">The SI unit of volume flow rate Q is: · وحدة معدل السريان:</div></div>
-          <div class="opts">
-            <label><input type="radio" name="q6"> a) m/s</label>
-            <label><input type="radio" name="q6"> b) m²/s</label>
-            <label><input type="radio" name="q6" data-correct="true"> c) m³/s</label>
-            <label><input type="radio" name="q6"> d) kg/s</label>
-          </div>
-          <button class="reveal">تحقق · Check answer</button>
-          <div class="answer"><b>Answer: c.</b> Q = Av has units m² × m/s = m³/s.</div>
+        <div class="q book-q">
+          <div class="qhead"><div class="num">6</div><div class="qtext">If the velocity head is 50 cm of Hg, Calculate the velocity, where ρHg = 1360 kg/m3=13.6gm/cm3.</div></div>
+          <div class="qmeta">Course book · من الكتاب</div>
+          <button class="reveal">تحقق · Check book answer</button>
+          <div class="answer"><b>Book answer · إجابة الكتاب:</b> راجع الإجابة في نهاية الفصل بالكتاب / See the answer in the book's chapter answer key.</div>
         </div>
-        <div class="q">
-          <div class="qhead"><div class="num">7</div><div class="qtext">If the cross-sectional area is halved, the speed of an incompressible fluid: · لو المساحة اتقسمت لنصف:</div></div>
-          <div class="opts">
-            <label><input type="radio" name="q7"> a) Halves</label>
-            <label><input type="radio" name="q7"> b) Stays the same</label>
-            <label><input type="radio" name="q7" data-correct="true"> c) Doubles</label>
-            <label><input type="radio" name="q7"> d) Quadruples</label>
-          </div>
-          <button class="reveal">تحقق · Check answer</button>
-          <div class="answer"><b>Answer: c.</b> v ∝ 1/A, so halving area doubles speed.</div>
+        <div class="q book-q">
+          <div class="qhead"><div class="num">7</div><div class="qtext">A liquid of density 800 kg/m 3 flows through a horizontal tube of inside cross - sectional area (2 π) cm 2 at absolute pressure 4x10 5 N/m2. The flow velocity at the inlet of the tube is 4 m/sec. The tube is leading a tank 10 m above. Find the flow velocity and pressure at the inlet of the tank of area (π) cm2.</div></div>
+          <div class="qmeta">Course book · من الكتاب</div>
+          <button class="reveal">تحقق · Check book answer</button>
+          <div class="answer"><b>Book answer · إجابة الكتاب:</b> راجع الإجابة في نهاية الفصل بالكتاب / See the answer in the book's chapter answer key.</div>
         </div>
-        <div class="q">
-          <div class="qhead"><div class="num">8</div><div class="qtext">Aerofoil lift is mainly explained by: · قوة رفع الجنح تفسر أساسًا بـ:</div></div>
-          <div class="opts">
-            <label><input type="radio" name="q8" data-correct="true"> a) Pressure difference due to speed difference</label>
-            <label><input type="radio" name="q8"> b) Weight of the wing</label>
-            <label><input type="radio" name="q8"> c) Temperature of air</label>
-            <label><input type="radio" name="q8"> d) Colour of the wing</label>
-          </div>
-          <button class="reveal">تحقق · Check answer</button>
-          <div class="answer"><b>Answer: a.</b> Faster air over the top gives lower pressure, producing a net upward force.</div>
+        <div class="q book-q">
+          <div class="qhead"><div class="num">8</div><div class="qtext">A tank containing a liquid has a small hole of area 20 mm 2 at its side. The tank is open to the atmosphere. Determine the rate of flow of the liquid through the hole when the liquid level is 1 m above the hole. (g=1000 cm/sec2)</div></div>
+          <div class="qmeta">Course book · من الكتاب</div>
+          <button class="reveal">تحقق · Check book answer</button>
+          <div class="answer"><b>Book answer · إجابة الكتاب:</b> راجع الإجابة في نهاية الفصل بالكتاب / See the answer in the book's chapter answer key.</div>
+        </div>
+        <div class="q book-q">
+          <div class="qhead"><div class="num">9</div><div class="qtext">A venturimeter has a pipe diameter of 0.4 m and a throat diameter 0.2 m. The levels of water column in the two limbs differ by 0.1 m. Find the rate of discharge of water. Ρwater = 1000 kg/m3.</div></div>
+          <div class="qmeta">Course book · من الكتاب</div>
+          <button class="reveal">تحقق · Check book answer</button>
+          <div class="answer"><b>Book answer · إجابة الكتاب:</b> راجع الإجابة في نهاية الفصل بالكتاب / See the answer in the book's chapter answer key.</div>
+        </div>
+        <div class="q book-q">
+          <div class="qhead"><div class="num">10</div><div class="qtext">Water is flowing steadily along a horizontal pipe of varying cross section. At a place where the pressure is 20 cm of water, the speed is 10 cm/sec. Find the pressure at another place where the speed is 50 cm/sec. (g=10 m/sec2).</div></div>
+          <div class="qmeta">Course book · من الكتاب</div>
+          <button class="reveal">تحقق · Check book answer</button>
+          <div class="answer"><b>Book answer / solution · حل الكتاب:</b> 1880 N/m2</div>
+        </div>
+        <div class="q book-q">
+          <div class="qhead"><div class="num">11</div><div class="qtext">2 - A tank containing water has an orifice in one vertica l side. If the centre of the orifice is 9 ft below the free surface level in the tank, Find the velocity of the discharge, assuming that there is no wasted energy.</div></div>
+          <div class="qmeta">Course book · من الكتاب</div>
+          <button class="reveal">تحقق · Check book answer</button>
+          <div class="answer"><b>Book answer / solution · حل الكتاب:</b> 24.07 ft/sec</div>
+        </div>
+        <div class="q book-q">
+          <div class="qhead"><div class="num">12</div><div class="qtext">3 - A horizontal pipe of diameter 10 cm has a constriction of diameter 6 cm. The velocity of the water in the pipe is 60 cm/sec and the pressure is 10 5 dyne/cm2. Calculate the velocity and pressure in the constriction.</div></div>
+          <div class="qmeta">Course book · من الكتاب</div>
+          <button class="reveal">تحقق · Check book answer</button>
+          <div class="answer"><b>Book answer / solution · حل الكتاب:</b> 166.67 m/sec and 8.8x104 dyne/cm2) 4 – A tank containing water has a hole in one vertical side. If the centre of the hole is 1.6 m below the free surface level in the tank. If the rate of flow of the water through the hole is 2.5 x 10-3m3/min. (a) Determine the speed at which the water leaves the hole. ( Ans. 5.66 m/s) (b) Calculate the diameter of the hole.</div>
+        </div>
+        <div class="q book-q">
+          <div class="qhead"><div class="num">13</div><div class="qtext">A tank containing water has an orifice in one vertical side. If the centre of the orifice is 2.7m below the free surface level in the tank, find the velocity of the discharge, assuming that there is no wasted energy. ( g = 10 m/sec2) .</div></div>
+          <div class="qmeta">Course book · من الكتاب</div>
+          <button class="reveal">تحقق · Check book answer</button>
+          <div class="answer"><b>Book answer / solution · حل الكتاب:</b> 7.35 m / sec</div>
         </div>
       </div>
     </section>
@@ -215,11 +205,11 @@
       <div class="section-head"><div><div class="kicker">7 · Summary</div><h2>قبل ما تسيب الصفحة · Before you leave</h2></div></div>
 <div class="callout tip mb-0"><div class="icon">✓</div><div><p class="en">You should be able to use continuity, apply Bernoulli between two points, derive Torricelli, and explain a Venturi meter and aerofoil lift.</p><p class="ar">لازم تكون قادر تستخدم الاستمرارية، تطبق برنولي بين نقطتين، تستنتج تورشيللي، وتفسر فنتوري ورفع الجنح.</p></div></div>
     </section>
-    <div class="pager">
-      <a href="surface-tension.html"><span>← Previous</span><b>Surface Tension</b></a>
+        <div class="pager">
+      <a href="fluids.html"><span>← Previous</span><b>Fluid Statics</b></a>
       <a href="viscosity.html" class="next"><span>Next →</span><b>Viscosity</b></a>
     </div>
-  </article>
+</article>
   <aside class="sidebar">
     <div class="sidecard">
       <h4>On this page · في الصفحة</h4>

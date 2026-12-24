@@ -173,84 +173,78 @@
         </div>
       </section>
 
-      <section class="section" id="quiz">
-        <div class="kicker">6 · Test yourself</div>
-        <h2>أسئلة تفاعلية · Interactive quiz</h2>
-        <div class="quiz">
-          <div class="q"><div class="qhead"><div class="num">1</div><div class="qtext">Bisection requires: · التنصيف يحتاج:</div></div>
-            <div class="opts">
-              <label><input type="radio" name="na1" data-correct="true"> a) f(a)·f(b) &lt; 0</label>
-              <label><input type="radio" name="na1" data-correct="false"> b) f′(x) = 0</label>
-              <label><input type="radio" name="na1" data-correct="false"> c) |g′| &gt; 1</label>
-              <label><input type="radio" name="na1" data-correct="false"> d) a = b</label>
-            </div>
-            <button class="reveal" type="button">تحقق · Check answer</button>
-            <div class="answer"><b>a)</b> A sign change guarantees a root in the interval by the intermediate value theorem.</div>
-          </div>
+              <section class="section" id="quiz">
+      <div class="section-head"><div><div class="kicker">Practice · أسئلة الكتاب</div><h2>أسئلة من الكتاب · Course-book questions</h2><p class="muted">أسئلة من نص الكتاب نفسه، بإجابات/حلول الكتاب. حاول قبل ما تضغط «تحقق».</p></div></div>
 
-          <div class="q"><div class="qhead"><div class="num">2</div><div class="qtext">The bisection midpoint is: · نقطة منتصف التنصيف:</div></div>
-            <div class="opts">
-              <label><input type="radio" name="na2" data-correct="true"> a) (x<sub>l</sub>+x<sub>u</sub>)/2</label>
-              <label><input type="radio" name="na2" data-correct="false"> b) x<sub>l</sub>·x<sub>u</sub></label>
-              <label><input type="radio" name="na2" data-correct="false"> c) f(x<sub>l</sub>)/f(x<sub>u</sub>)</label>
-              <label><input type="radio" name="na2" data-correct="false"> d) x<sub>l</sub>−x<sub>u</sub></label>
-            </div>
-            <button class="reveal" type="button">تحقق · Check answer</button>
-            <div class="answer"><b>a)</b> The midpoint is the average of the lower and upper bounds.</div>
-          </div>
-
-          <div class="q"><div class="qhead"><div class="num">3</div><div class="qtext">Fixed-point iteration uses: · النقطة الثابتة تستخدم:</div></div>
-            <div class="opts">
-              <label><input type="radio" name="na3" data-correct="false"> a) x<sub>n+1</sub> = f′(x<sub>n</sub>)</label>
-              <label><input type="radio" name="na3" data-correct="true"> b) x<sub>n+1</sub> = g(x<sub>n</sub>)</label>
-              <label><input type="radio" name="na3" data-correct="false"> c) x<sub>n+1</sub> = (x<sub>l</sub>+x<sub>u</sub>)/2</label>
-              <label><input type="radio" name="na3" data-correct="false"> d) x<sub>n+1</sub> = x<sub>n</sub> + f(x<sub>n</sub>)</label>
-            </div>
-            <button class="reveal" type="button">تحقق · Check answer</button>
-            <div class="answer"><b>b)</b> Rewrite f(x)=0 as x=g(x), then iterate.</div>
-          </div>
-
-          <div class="q"><div class="qhead"><div class="num">4</div><div class="qtext">Fixed-point iteration converges near the root if: · بتتقارب لو:</div></div>
-            <div class="opts">
-              <label><input type="radio" name="na4" data-correct="true"> a) |g′(x)| &lt; 1</label>
-              <label><input type="radio" name="na4" data-correct="false"> b) |g′(x)| &gt; 1</label>
-              <label><input type="radio" name="na4" data-correct="false"> c) g′(x) = 0 always</label>
-              <label><input type="radio" name="na4" data-correct="false"> d) f′(x) = 0</label>
-            </div>
-            <button class="reveal" type="button">تحقق · Check answer</button>
-            <div class="answer"><b>a)</b> The contraction condition |g′| &lt; 1 ensures convergence.</div>
-          </div>
-
-          <div class="q"><div class="qhead"><div class="num">5</div><div class="qtext">Newton–Raphson formula is: · صيغة نيوتن–رافسون:</div></div>
-            <div class="opts">
-              <label><input type="radio" name="na5" data-correct="true"> a) x<sub>n+1</sub> = x<sub>n</sub> − f/f′</label>
-              <label><input type="radio" name="na5" data-correct="false"> b) x<sub>n+1</sub> = x<sub>n</sub> + f/f′</label>
-              <label><input type="radio" name="na5" data-correct="false"> c) x<sub>n+1</sub> = f′/f</label>
-              <label><input type="radio" name="na5" data-correct="false"> d) x<sub>n+1</sub> = (x<sub>l</sub>+x<sub>u</sub>)/2</label>
-            </div>
-            <button class="reveal" type="button">تحقق · Check answer</button>
-            <div class="answer"><b>a)</b> The tangent line gives x<sub>n+1</sub> = x<sub>n</sub> − f(x<sub>n</sub>)/f′(x<sub>n</sub>).</div>
-          </div>
-
-          <div class="q"><div class="qhead"><div class="num">6</div><div class="qtext">Which method is usually fastest near the root? · أسرع طريقة قرب الجذر:</div></div>
-            <div class="opts">
-              <label><input type="radio" name="na6" data-correct="false"> a) Bisection</label>
-              <label><input type="radio" name="na6" data-correct="false"> b) Fixed point</label>
-              <label><input type="radio" name="na6" data-correct="true"> c) Newton–Raphson</label>
-              <label><input type="radio" name="na6" data-correct="false"> d) Guessing</label>
-            </div>
-            <button class="reveal" type="button">تحقق · Check answer</button>
-            <div class="answer"><b>c)</b> Newton–Raphson has quadratic convergence near a simple root.</div>
-          </div>
+      <div class="quiz book-quiz">
+        <div class="q book-q">
+          <div class="qhead"><div class="num">1</div><div class="qtext">𝑥 𝑓(𝑥) = 2𝑥3 − 𝑥2 + 2𝑥 − 1 0 −1 0.2 −0.624 0.4 −0.232 0.6 0.272 0.8 0.984 1 2 ∴ The root is 0.5 Find the root of 𝑥 − 𝑒−𝑥 = 0 0 .0 0 .2 0 .4 0 .6 0 .8 1 .0 1 .0 0 .5 0 .0 0 .5 1 .0 1 .5 2 .0 Solution</div></div>
+          <div class="qmeta">Course book · من الكتاب</div>
+          <button class="reveal">تحقق · Check book answer</button>
+          <div class="answer"><b>Book answer · إجابة الكتاب:</b> راجع الإجابة في نهاية الفصل بالكتاب / See the answer in the book's chapter answer key.</div>
         </div>
-        <div class="mt-2"><button class="btn" type="button" data-answers="show">أظهر كل الإجابات · Show all answers</button> <button class="btn ghost" type="button" data-answers="hide">إخفاء · Hide</button></div>
-      </section>
-
-      <div class="pager">
-        <a href="theory-of-equations.html"><span>← Previous</span><b>Theory of Equations</b></a>
-        <a href="gauss-method.html" class="next"><span>Next →</span><b>Gauss's Method</b></a>
+        <div class="q book-q">
+          <div class="qhead"><div class="num">2</div><div class="qtext">0.5 Exact = 0.5671432904 ∵ 𝑓(0) = 0 − 1 = −1 &lt; 0 𝑓(1) = 1 − 𝑒−1 = 0.63212 &gt; 0 ∴ The root is between [0,1] 𝑥 𝑓(𝑥) = 𝑥 − 𝑒−𝑥 0 −1 0.2 −0.61873 0.4 −0.27032 0.6 0.05119 0.8 0.35067 1 0.63212 ∴ 𝑥 = 0.56 Find the root of 𝑓(𝑥) = 3𝑥 + sin 𝑥 − 𝑒𝑥 = 0 Exact = 0.360421703 ∵ 𝑓(0) = 0 − 1 = −1 &lt; 0 𝑓(1) = 1.1232 &gt; 0 ∴ The root is between [0,1] 𝑥 𝑓(𝑥) = 𝑥 − 𝑒−𝑥 0 −1 0 .0 0 .2 0 .4 0 .6 0 .8 1 .0 1 .0 0 .5 0 .0 0 .5 Solution</div></div>
+          <div class="qmeta">Course book · من الكتاب</div>
+          <button class="reveal">تحقق · Check book answer</button>
+          <div class="answer"><b>Book answer · إجابة الكتاب:</b> راجع الإجابة في نهاية الفصل بالكتاب / See the answer in the book's chapter answer key.</div>
+        </div>
+        <div class="q book-q">
+          <div class="qhead"><div class="num">3</div><div class="qtext">0.56 0.2 −0.4227 0.4 −0.0976 0.6 0.5425 0.8 0.8918 1 1.1232 ∴ 𝑥 = 0.36 0.0 0.2 0.4 0.6 0.8 1.0 1.0 0.5 0.0 0.5 1.0 0.36 2- Two-Curve Graphical Methods Another alternative is to devide the function into parts, e.g. 𝑓(𝑥) = 𝑒𝑥 − 𝑥 − 5 𝑓1(𝑥) = 𝑒𝑥, 𝑓2(𝑥) = 𝑥 + 5 𝑓1(𝑥) = 𝑓2(𝑥) Find approximations to the real roots of the polynomial 2𝑥3 − 𝑥2 + 2𝑥 − 1 = 0. ∵ 𝑓(𝑥) = 2𝑥3 − 𝑥2 + 2𝑥 − 1 ∴ 𝑓1(𝑥) = 2𝑥3 − 𝑥2 , 𝑓2(𝑥) = 1 − 2𝑥 𝑥 𝑓1(𝑥) = 2𝑥3 − 𝑥2 𝑓2(𝑥) = 1 − 2𝑥 0 0 0 0.2 −0.024 0.6 0.4 −0.032 0.2 0.6 0.072 −0.2 Solution</div></div>
+          <div class="qmeta">Course book · من الكتاب</div>
+          <button class="reveal">تحقق · Check book answer</button>
+          <div class="answer"><b>Book answer · إجابة الكتاب:</b> راجع الإجابة في نهاية الفصل بالكتاب / See the answer in the book's chapter answer key.</div>
+        </div>
+        <div class="q book-q">
+          <div class="qhead"><div class="num">4</div><div class="qtext">0.8 0.384 −0.6 1 1 −1 Find the root of 𝑥 − 𝑒−𝑥 = 0 ∵ 𝑓(𝑥) = 𝑥 − 𝑒−𝑥 ∴ 𝑓1(𝑥) = 𝑒−𝑥 , 𝑓2(𝑥) = 𝑥 𝑥 𝑓1(𝑥) = 𝑒−𝑥 𝑓2(𝑥) = 𝑥 0 1 0 0 .0 0 .2 0 .4 0 .6 0 .8 1 .0 1 .0 0 .5 0 .0 0 .5 1 .0 Solution</div></div>
+          <div class="qmeta">Course book · من الكتاب</div>
+          <button class="reveal">تحقق · Check book answer</button>
+          <div class="answer"><b>Book answer · إجابة الكتاب:</b> راجع الإجابة في نهاية الفصل بالكتاب / See the answer in the book's chapter answer key.</div>
+        </div>
+        <div class="q book-q">
+          <div class="qhead"><div class="num">5</div><div class="qtext">0.5 0.2 0.8197 0.2 0.4 0.6703 0.4 0.6 0.5488 0.6 0.8 0.4493 0.8 1 0.3679 1 Find the root of 𝑓(𝑥) = 3𝑥 + sin 𝑥 − 𝑒𝑥 = 0 ∵ 𝑓(𝑥) = 3𝑥 + sin 𝑥 − 𝑒𝑥 ∴ 𝑓1(𝑥) = sin 𝑥 , 𝑓2(𝑥) = 𝑒𝑥 − 3𝑥 0.0 0.2 0.4 0.6 0.8 1.0 0.0 0.2 0.4 0.6 0.8 1.0</div></div>
+          <div class="qmeta">Course book · من الكتاب</div>
+          <button class="reveal">تحقق · Check book answer</button>
+          <div class="answer"><b>Book answer · إجابة الكتاب:</b> راجع الإجابة في نهاية الفصل بالكتاب / See the answer in the book's chapter answer key.</div>
+        </div>
+        <div class="q book-q">
+          <div class="qhead"><div class="num">6</div><div class="qtext">Use bisection to solve 2𝑥3 − 𝑥2 + 2𝑥 − 1 = 0. ∵ 𝑓(0) = 0 − 1 = −1 &lt; 0 𝑓(1) = 2 − 1 + 2 − 1 = 2 &gt; 0 ∴ The root is between [0,1] Iteration 1 Let 𝑥𝑙 = 0 𝑥𝑢 = 1 𝑓(𝑥𝑙) = −1 𝑓(𝑥𝑢) = 2 ∴ 𝑥𝑟 = 𝑥𝑙+𝑥𝑢 2 = 0+1 2 = 0.5 ∵ 𝑓(𝑥𝑟) = 2(0.5)3 − (0.5)2 + 2(0.5) − 1 = 0 ∵ 𝑓(𝑥𝑙) 𝑓(𝑥𝑟) = (−1)(0) = 0 ∴ The root is 𝑥𝑟 = 0.5 Use bisection to solve 𝑥 − 𝑒−𝑥 = 0. ∵ 𝑓(0) = 0 − 1 = −1 &lt; 0 𝑓(1) = 1 − 𝑒−1 = 0.63212 &gt; 0 Solution Solution</div></div>
+          <div class="qmeta">Course book · من الكتاب</div>
+          <button class="reveal">تحقق · Check book answer</button>
+          <div class="answer"><b>Book answer · إجابة الكتاب:</b> راجع الإجابة في نهاية الفصل بالكتاب / See the answer in the book's chapter answer key.</div>
+        </div>
+        <div class="q book-q">
+          <div class="qhead"><div class="num">7</div><div class="qtext">4- Simple Fixed Point Iteration Step 1: Rearrange the function 𝑓(𝑥) = 0 so that 𝑥 is on the left-hand side of the equation: 𝑥 = 𝑔(𝑥). Step 2: Use the new function 𝑔(𝑥) to predict a new value of 𝑥 - that is 𝑥𝑖+1 = 𝑔(𝑥𝑖) Step 3: The approximate error is given by: 𝜀𝑎 = | 𝑥𝑟𝑛𝑒𝑤−𝑥𝑟𝑜𝑙𝑑 𝑥𝑟𝑛𝑒𝑤 | × 100 Or 𝜀𝑎 = | 𝑥𝑖+1−𝑥𝑖 𝑥𝑖+1 | × 100 Use simple fixed -point iteration to locate the root of 𝑓(𝑥) = 2𝑥3 − 𝑥2 + 2𝑥 − 1. ∵ 2𝑥3 − 𝑥2 + 2𝑥 − 1 = 0 𝑥 = −2𝑥3+𝑥2+1 Solution</div></div>
+          <div class="qmeta">Course book · من الكتاب</div>
+          <button class="reveal">تحقق · Check book answer</button>
+          <div class="answer"><b>Book answer · إجابة الكتاب:</b> راجع الإجابة في نهاية الفصل بالكتاب / See the answer in the book's chapter answer key.</div>
+        </div>
+        <div class="q book-q">
+          <div class="qhead"><div class="num">8</div><div class="qtext">∴ 𝑥𝑖 = −2𝑥𝑖3+𝑥𝑖2+1 𝑖 𝑥𝑖 0 0 1 0.5 Use simple fixed -point iteration to locate the root of 𝑓(𝑥) = 𝑥 − 𝑒−𝑥. ∵ 𝑥 − 𝑒−𝑥 = 0 𝑥 = 𝑒−𝑥 ∴ 𝑥𝑖+1 = 𝑒−𝑥𝑖 Starting with an initial guess of 𝑥0 = 0 𝑖 𝑥𝑖 0 0 1 1 2 0.36788 Solution</div></div>
+          <div class="qmeta">Course book · من الكتاب</div>
+          <button class="reveal">تحقق · Check book answer</button>
+          <div class="answer"><b>Book answer · إجابة الكتاب:</b> راجع الإجابة في نهاية الفصل بالكتاب / See the answer in the book's chapter answer key.</div>
+        </div>
+        <div class="q book-q">
+          <div class="qhead"><div class="num">9</div><div class="qtext">3 0.69220 4 0.50047 5 0.60624 6 0.54540 7 0.57961 8 0.56012 9 0.57114 10 0.56488 ∴ 𝑥 = 0.56488 Use simple fixed -point iteration to locate the root of 𝑓(𝑥) = 3𝑥 + sin 𝑥 − 𝑒𝑥. ∵ 3𝑥 + sin 𝑥 − 𝑒𝑥 = 0 𝑥 = 𝑒𝑥−sin 𝑥 ∴ 𝑥𝑖+1 = 𝑒𝑥𝑖−sin 𝑥𝑖 Starting with an initial guess of 𝑥0 = 0 Solution</div></div>
+          <div class="qmeta">Course book · من الكتاب</div>
+          <button class="reveal">تحقق · Check book answer</button>
+          <div class="answer"><b>Book answer · إجابة الكتاب:</b> راجع الإجابة في نهاية الفصل بالكتاب / See the answer in the book's chapter answer key.</div>
+        </div>
+        <div class="q book-q">
+          <div class="qhead"><div class="num">10</div><div class="qtext">∵ 𝑓(𝑥) = 𝑥 − 𝑒−𝑥 ∴ 𝑓′(𝑥) = 1 + 𝑒−𝑥 ∵ 𝑥𝑖+1 = 𝑥𝑖 − 𝑓(𝑥𝑖) 𝑓′(𝑥𝑖) = 𝑥𝑖 − 𝑥𝑖− 𝑒−𝑥𝑖 1+𝑒−𝑥𝑖 Starting with an initial guess of 𝑥0 = 0, this iterative equation can be applied to compute Where, Thus, the approach rapidly converges on the true root. Notice that the true percent relative error at each iteration decreases much faster than it does in simple fixed-point iteration. Use the Newton-Raphson method to estimate the root of 𝑓(𝑥) = 3𝑥 + sin 𝑥 − 𝑒𝑥 = 0, employing an initial guess of 𝑥0 = 0. ∵ 𝑓(𝑥) = 3𝑥 + sin 𝑥 − 𝑒𝑥 ∴ 𝑓′(𝑥) = 3 + cos 𝑥 − 𝑒𝑥 ∵ 𝑥𝑖+1 = 𝑥𝑖 − 𝑓(𝑥𝑖) 𝑓′(𝑥𝑖) = 𝑥𝑖 − 3𝑥𝑖+sin 𝑥𝑖− 𝑒𝑥𝑖 3+cos 𝑥𝑖−𝑒𝑥𝑖 Starting with an initial guess of 𝑥0 = 0, this iterative equation can be applied to compute 𝑖 𝑥𝑖 0 0 1 0.3333333333 2 0.3601707136 3 0.3604216805 4 0.360421703 Solution</div></div>
+          <div class="qmeta">Course book · من الكتاب</div>
+          <button class="reveal">تحقق · Check book answer</button>
+          <div class="answer"><b>Book answer · إجابة الكتاب:</b> راجع الإجابة في نهاية الفصل بالكتاب / See the answer in the book's chapter answer key.</div>
+        </div>
       </div>
-    </article>
+    </section>
+
+          <div class="pager">
+      <a href="theory-of-equations.html"><span>← Previous</span><b>Theory of Equations</b></a>
+      <a href="gauss-method.html" class="next"><span>Next →</span><b>Gauss's Elimination Method</b></a>
+    </div>
+</article>
 
     <aside class="sidebar">
       <div class="sidecard">

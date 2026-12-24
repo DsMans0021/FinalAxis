@@ -17,24 +17,24 @@
       category: "sciences",
       pages: [
         { file: "index.html", en: "Overview", ar: "نظرة عامة", id: "home" },
-        { file: "units.html", en: "Units & Dimensions", ar: "الوحدات والأبعاد", id: "units", topic: true },
-        { file: "fluids.html", en: "Fluid Statics", ar: "الموائع الساكنة", id: "fluids", topic: true },
-        { file: "surface-tension.html", en: "Surface Tension", ar: "التوتر السطحي", id: "surface", topic: true },
-        { file: "hydrodynamics.html", en: "Hydrodynamics", ar: "ديناميكا الموائع", id: "hydro", topic: true },
-        { file: "viscosity.html", en: "Viscosity", ar: "اللزوجة", id: "viscosity", topic: true },
-        { file: "deformation.html", en: "Deformation", ar: "التشوه والمرونة", id: "deformation", topic: true },
+        { file: "units.html", en: "Units &amp; Dimensions", ar: "الوحدات والأبعاد", id: "units", topic: true },
+        { file: "deformation.html", en: "Deformation of Solids", ar: "تشوه الأجسام الصلبة", id: "deformation", topic: true },
         { file: "gravitation.html", en: "Gravitation", ar: "الجاذبية", id: "gravitation", topic: true },
-        { file: "oscillations.html", en: "Oscillations", ar: "الاهتزازات", id: "oscillations", topic: true },
-        { file: "waves.html", en: "Waves", ar: "الموجات", id: "waves", topic: true },
-        { file: "temperature.html", en: "Temperature", ar: "الحرارة", id: "temperature", topic: true },
-        { file: "thermal-energy.html", en: "Thermal Energy", ar: "الطاقة الحرارية", id: "thermal", topic: true },
-        { file: "expansion.html", en: "Thermal Expansion", ar: "التمدد الحراري", id: "expansion", topic: true },
-        { file: "ideal-gas.html", en: "Ideal Gas", ar: "الغاز المثالي", id: "gas", topic: true },
-        { file: "thermodynamics.html", en: "First Law", ar: "القانون الأول", id: "thermo", topic: true },
+        { file: "fluids.html", en: "Fluid Statics", ar: "الموائع الساكنة", id: "fluids", topic: true },
+        { file: "fluid-dynamics.html", en: "Fluid Dynamics", ar: "ديناميكا الموائع", id: "fluid-dynamics", topic: true },
+        { file: "viscosity.html", en: "Viscosity", ar: "اللزوجة", id: "viscosity", topic: true },
+        { file: "ideal-gas.html", en: "Ideal Gas", ar: "الغاز المثالي", id: "ideal-gas", topic: true },
+        { file: "zeroth-law.html", en: "Zeroth Law &amp; Thermometry", ar: "القانون الصفري والقياس الحراري", id: "zeroth-law", topic: true },
+        { file: "first-law.html", en: "First Law of Thermodynamics", ar: "القانون الأول للديناميكا الحرارية", id: "first-law", topic: true },
+        { file: "second-law.html", en: "Second Law of Thermodynamics", ar: "القانون الثاني للديناميكا الحرارية", id: "second-law", topic: true },
+        { file: "energy-transfer.html", en: "Energy Transfer", ar: "انتقال الطاقة", id: "energy-transfer", topic: true },
         { file: "formulas.html", en: "Formula Vault", ar: "بنك القوانين", id: "formulas" },
-        { file: "final-exam.html", en: "Final Exam 1", ar: "نموذج 1", id: "exam" },
+        { file: "revision.html", en: "Exam Revision", ar: "مراجعة الامتحان", id: "revision" },
+        { file: "final-exam.html", en: "Final Exam 1", ar: "نموذج 1", id: "exam1" },
         { file: "final-exam-2.html", en: "Final Exam 2", ar: "نموذج 2", id: "exam2" },
-        { file: "final-exam-3.html", en: "Final Exam 3", ar: "نموذج 3", id: "exam3" }
+        { file: "final-exam-3.html", en: "Final Exam 3", ar: "نموذج 3", id: "exam3" },
+        { file: "final-exam-4.html", en: "Final Exam 4", ar: "نموذج 4", id: "exam4" },
+        { file: "final-exam-5.html", en: "Final Exam 5", ar: "نموذج 5", id: "exam5" }
       ]
     },
     chemistry: {
@@ -47,19 +47,22 @@
       category: "sciences",
       pages: [
         { file: "index.html", en: "Overview", ar: "نظرة عامة", id: "home" },
-        { file: "intro.html", en: "Intro & Units", ar: "المقدمة والوحدات", id: "intro", topic: true },
+        { file: "units.html", en: "Units &amp; Dimensions", ar: "الوحدات والأبعاد", id: "units", topic: true },
+        { file: "material-balance.html", en: "Material Balance", ar: "الموازنة المادية", id: "material-balance", topic: true },
         { file: "gases.html", en: "Gases", ar: "الغازات", id: "gases", topic: true },
-        { file: "material-balance.html", en: "Material Balance", ar: "الموازنة المادية", id: "balance", topic: true },
+        { file: "fertilizer-cement.html", en: "Fertilizers &amp; Cement", ar: "الأسمدة والأسمنت", id: "fertilizer-cement", topic: true },
         { file: "solutions.html", en: "Solutions", ar: "المحاليل", id: "solutions", topic: true },
-        { file: "electrochemistry.html", en: "Electrochemistry & Corrosion", ar: "الكيمياء الكهربية والتآكل", id: "electro", topic: true },
-        { file: "industries.html", en: "Chemical Industries", ar: "الصناعات الكيميائية", id: "industries", topic: true },
+        { file: "electrochemistry.html", en: "Electrochemistry", ar: "الكيمياء الكهربية", id: "electrochemistry", topic: true },
+        { file: "corrosion.html", en: "Corrosion", ar: "التآكل", id: "corrosion", topic: true },
+        { file: "water-treatment.html", en: "Water Treatment", ar: "معالجة المياه", id: "water-treatment", topic: true },
         { file: "pollution.html", en: "Pollution", ar: "التلوث", id: "pollution", topic: true },
-        { file: "water-treatment.html", en: "Water Treatment", ar: "معالجة المياه", id: "water", topic: true },
-        { file: "fertilizers.html", en: "Fertilizers", ar: "الأسمدة", id: "fertilizers", topic: true },
         { file: "formulas.html", en: "Formula Vault", ar: "بنك القوانين", id: "formulas" },
-        { file: "final-exam.html", en: "Final Exam 1", ar: "نموذج 1", id: "exam" },
+        { file: "revision.html", en: "Exam Revision", ar: "مراجعة الامتحان", id: "revision" },
+        { file: "final-exam.html", en: "Final Exam 1", ar: "نموذج 1", id: "exam1" },
         { file: "final-exam-2.html", en: "Final Exam 2", ar: "نموذج 2", id: "exam2" },
-        { file: "final-exam-3.html", en: "Final Exam 3", ar: "نموذج 3", id: "exam3" }
+        { file: "final-exam-3.html", en: "Final Exam 3", ar: "نموذج 3", id: "exam3" },
+        { file: "final-exam-4.html", en: "Final Exam 4", ar: "نموذج 4", id: "exam4" },
+        { file: "final-exam-5.html", en: "Final Exam 5", ar: "نموذج 5", id: "exam5" }
       ]
     },
     algebra: {
@@ -72,15 +75,18 @@
       category: "math",
       pages: [
         { file: "index.html", en: "Overview", ar: "نظرة عامة", id: "home" },
-        { file: "complex-numbers.html", en: "Complex Numbers", ar: "الأعداد المركبة", id: "complex", topic: true },
-        { file: "theory-of-equations.html", en: "Theory of Equations", ar: "نظرية المعادلات", id: "equations", topic: true },
-        { file: "numerical-analysis.html", en: "Numerical Analysis", ar: "التحليل العددي", id: "numerical", topic: true },
-        { file: "gauss-method.html", en: "Linear Algebra & Gauss", ar: "الجبر الخطي وجاوس", id: "gauss", topic: true },
-        { file: "conic-sections.html", en: "Conic Sections", ar: "القطاعات المخروطية", id: "conic", topic: true },
+        { file: "complex-numbers.html", en: "Complex Numbers", ar: "الأعداد المركبة", id: "complex-numbers", topic: true },
+        { file: "theory-of-equations.html", en: "Theory of Equations", ar: "نظرية المعادلات", id: "theory-of-equations", topic: true },
+        { file: "numerical-analysis.html", en: "Numerical Analysis", ar: "التحليل العددي", id: "numerical-analysis", topic: true },
+        { file: "gauss-method.html", en: "Gauss&#x27;s Elimination Method", ar: "طريقة جاوس للحذف", id: "gauss-method", topic: true },
+        { file: "conic-sections.html", en: "Conic Sections", ar: "القطاعات المخروطية", id: "conic-sections", topic: true },
         { file: "formulas.html", en: "Formula Vault", ar: "بنك القوانين", id: "formulas" },
-        { file: "final-exam.html", en: "Final Exam 1", ar: "نموذج 1", id: "exam" },
+        { file: "revision.html", en: "Exam Revision", ar: "مراجعة الامتحان", id: "revision" },
+        { file: "final-exam.html", en: "Final Exam 1", ar: "نموذج 1", id: "exam1" },
         { file: "final-exam-2.html", en: "Final Exam 2", ar: "نموذج 2", id: "exam2" },
-        { file: "final-exam-3.html", en: "Final Exam 3", ar: "نموذج 3", id: "exam3" }
+        { file: "final-exam-3.html", en: "Final Exam 3", ar: "نموذج 3", id: "exam3" },
+        { file: "final-exam-4.html", en: "Final Exam 4", ar: "نموذج 4", id: "exam4" },
+        { file: "final-exam-5.html", en: "Final Exam 5", ar: "نموذج 5", id: "exam5" }
       ]
     },
     mechanics: {
@@ -94,23 +100,23 @@
       pages: [
         { file: "index.html", en: "Overview", ar: "نظرة عامة", id: "home" },
         { file: "vectors.html", en: "Vectors", ar: "المتجهات", id: "vectors", topic: true },
-        { file: "forces.html", en: "Forces & Resultants", ar: "القوى والمحصلة", id: "forces", topic: true },
-        { file: "moments.html", en: "Moments & Couples", ar: "العزوم والأزواج", id: "moments", topic: true },
+        { file: "forces.html", en: "Forces &amp; Resultants", ar: "القوى والمحصلة", id: "forces", topic: true },
+        { file: "moments.html", en: "Moments &amp; Couples", ar: "العزوم والأزواج", id: "moments", topic: true },
         { file: "equilibrium.html", en: "Equilibrium", ar: "الاتزان", id: "equilibrium", topic: true },
-        { file: "wrench.html", en: "Wrench & Resultant Systems", ar: "المفتاح وأنظمة المحصلة", id: "wrench", topic: true },
+        { file: "wrench.html", en: "Wrench &amp; Force Systems", ar: "المفتاح وأنظمة القوى", id: "wrench", topic: true },
         { file: "friction.html", en: "Friction", ar: "الاحتكاك", id: "friction", topic: true },
-        { file: "centroids.html", en: "Centroids & Centers", ar: "مراكز الثقل", id: "centroids", topic: true },
-        { file: "moment-of-inertia.html", en: "Moment of Inertia", ar: "عزم القصور الذاتي", id: "inertia", topic: true },
-        { file: "structures.html", en: "Trusses & Structures", ar: "الهياكل والفرمالات", id: "structures", topic: true },
-        { file: "kinematics.html", en: "Kinematics", ar: "الكينماتيكا", id: "kinematics", topic: true },
+        { file: "linear-motion.html", en: "Linear Motion", ar: "الحركة الخطية", id: "linear-motion", topic: true },
+        { file: "plane-motion.html", en: "Plane Motion", ar: "الحركة في مستوى", id: "plane-motion", topic: true },
+        { file: "relative-motion.html", en: "Relative Motion", ar: "الحركة النسبية", id: "relative-motion", topic: true },
         { file: "projectiles.html", en: "Projectiles", ar: "المقذوفات", id: "projectiles", topic: true },
-        { file: "relative-motion.html", en: "Relative Motion", ar: "الحركة النسبية", id: "relative", topic: true },
-        { file: "impulse-momentum.html", en: "Impulse & Momentum", ar: "الدفع وكمية الحركة", id: "impulse", topic: true },
-        { file: "work-energy.html", en: "Work & Energy", ar: "الشغل والطاقة", id: "energy", topic: true },
+        { file: "impulsive-motion.html", en: "Impulsive Motion", ar: "الحركة الدفعية", id: "impulsive-motion", topic: true },
         { file: "formulas.html", en: "Formula Vault", ar: "بنك القوانين", id: "formulas" },
-        { file: "final-exam.html", en: "Final Exam 1", ar: "نموذج 1", id: "exam" },
+        { file: "revision.html", en: "Exam Revision", ar: "مراجعة الامتحان", id: "revision" },
+        { file: "final-exam.html", en: "Final Exam 1", ar: "نموذج 1", id: "exam1" },
         { file: "final-exam-2.html", en: "Final Exam 2", ar: "نموذج 2", id: "exam2" },
-        { file: "final-exam-3.html", en: "Final Exam 3", ar: "نموذج 3", id: "exam3" }
+        { file: "final-exam-3.html", en: "Final Exam 3", ar: "نموذج 3", id: "exam3" },
+        { file: "final-exam-4.html", en: "Final Exam 4", ar: "نموذج 4", id: "exam4" },
+        { file: "final-exam-5.html", en: "Final Exam 5", ar: "نموذج 5", id: "exam5" }
       ]
     }
   };
@@ -118,7 +124,7 @@
   const CATEGORIES = {
     sciences: { en: "Sciences", ar: "العلوم", desc: "Physics and chemistry — the core science subjects." },
     math: { en: "Mathematics", ar: "الرياضيات", desc: "Algebra, complex numbers, equations, numerical methods and Gauss." },
-    engineering: { en: "Engineering", ar: "الهندسة", desc: "Statics and dynamics — vectors, forces, moments, equilibrium, friction, trusses, motion and energy." }
+    engineering: { en: "Engineering", ar: "الهندسة", desc: "Statics and dynamics — vectors, forces, moments, equilibrium, wrench, friction, linear and plane motion, relative motion, projectiles and impulsive motion." }
   };
 
   const current = (location.pathname.split("/").pop() || "index.html").toLowerCase();
@@ -230,7 +236,7 @@
     ).join("");
 
     const localLinks = subject ? subject.pages
-      .filter(p => ["formulas.html", "reference.html", "final-exam.html"].includes(p.file))
+      .filter(p => ["formulas.html", "revision.html", "final-exam.html", "final-exam-2.html", "final-exam-3.html", "final-exam-4.html", "final-exam-5.html"].includes(p.file))
       .map(p => `<a href="${p.file}">${p.en} · ${p.ar}</a>`).join("") : "";
 
     el.innerHTML = `
@@ -456,7 +462,10 @@
       const questions = [...quiz.querySelectorAll(".q")];
       const score = document.createElement("div");
       score.className = "scorebar";
-      score.innerHTML = `<span>Quiz score · نتيجة الاختبار:</span><b class="scoreval">0 / ${questions.length}</b><span class="muted">— اضغط "تحقق" بعد اختيار إجابتك</span>`;
+      const isBook = quiz.classList.contains("book-quiz");
+      score.innerHTML = isBook
+        ? `<span>أسئلة الكتاب · Course-book practice:</span><b class="scoreval">${questions.length} questions</b><span class="muted">— اكتب الحل ثم اضغط «تحقق» لرؤية إجابة الكتاب</span>`
+        : `<span>Quiz score · نتيجة الاختبار:</span><b class="scoreval">0 / ${questions.length}</b><span class="muted">— اضغط "تحقق" بعد اختيار إجابتك</span>`;
       quiz.prepend(score);
       const state = { answered: new Set(), correct: new Set(), score, total: questions.length };
       questions.forEach((q, index) => setupQuestion(q, index, state));
@@ -582,7 +591,7 @@
   function initRoadmap() {
     if (!document.getElementById("roadmap") || !subject) return;
     const done = getDone(subject.id);
-    const items = subject.pages.filter(p => p.topic || ["formulas.html", "reference.html", "final-exam.html"].includes(p.file));
+    const items = subject.pages.filter(p => p.topic || ["formulas.html", "revision.html", "final-exam.html", "final-exam-2.html", "final-exam-3.html", "final-exam-4.html", "final-exam-5.html"].includes(p.file));
     const mount = document.getElementById("roadmap");
     mount.innerHTML = items.map((p, i) => {
       const isResource = !p.topic;
@@ -590,7 +599,7 @@
       return `
       <div class="step-card ${isDone ? "done" : ""} ${isResource ? "resource" : ""}">
         <div class="n">${isResource ? "★" : isDone ? "✓" : String(i + 1).padStart(2, "0")}</div>
-        <div><h3>${p.en} · ${p.ar}</h3><p>${p.id === "formulas" || p.id === "reference" ? "راجع كل القوانين قبل الامتحان." : p.id === "exam" ? "اختبر نفسك في امتحان شامل بالإجابات." : "شرح + قوانين + أمثلة + أسئلة تفاعلية."}</p></div>
+        <div><h3>${p.en} · ${p.ar}</h3><p>${p.id === "formulas" ? "راجع كل القوانين قبل الامتحان." : p.id === "revision" ? "مراجعة مركزة من REVESIONS مفلترة على المنهج." : p.id.startsWith("exam") ? "اختبر نفسك بأسئلة الكتاب وإجاباتها." : "شرح + قوانين + أمثلة + أسئلة الكتاب."}</p></div>
         <a class="btn ${isDone || isResource ? "primary" : ""}" href="${p.file}">${isResource || isDone ? "راجع" : "ابدأ"} →</a>
       </div>`;
     }).join("");
@@ -790,7 +799,7 @@
         const subj=detectSubj(nq);
         if(subj){
           const base=subj+'/';
-          add(`نماذج امتحان ${SUBJECTS[subj].ar}:<br>• <a href="${link(base+'final-exam.html')}">نموذج 1</a><br>• <a href="${link(base+'final-exam-2.html')}">نموذج 2</a><br>• <a href="${link(base+'final-exam-3.html')}">نموذج 3</a>`);
+          add(`نماذج امتحان ${SUBJECTS[subj].ar} (٥ نماذج بأسئلة الكتاب):<br>• <a href="${link(base+'final-exam.html')}">نموذج 1</a><br>• <a href="${link(base+'final-exam-2.html')}">نموذج 2</a><br>• <a href="${link(base+'final-exam-3.html')}">نموذج 3</a><br>• <a href="${link(base+'final-exam-4.html')}">نموذج 4</a><br>• <a href="${link(base+'final-exam-5.html')}">نموذج 5</a><br>• <a href="${link(base+'revision.html')}">مراجعة الامتحان · Exam revision</a>`);
           return;
         }
         add('حدد المادة اللي عايز امتحانها: فيزياء، كيمياء، جبر، أو ميكانيكا؟');
