@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8"><meta name="color-scheme" content="dark light"><meta name="theme-color" content="#0f766e">
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml"><link rel="manifest" href="manifest.webmanifest">
-<script>(function(){try{var t=localStorage.getItem("ml-theme");if(t!=="light"&&t!=="dark"){t=matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";}document.documentElement.dataset.theme=t;}catch(e){}})();</script>
+<script>(function(){try{var v=localStorage.getItem("ml-theme-v");var t=v==="9"?(localStorage.getItem("ml-theme")==="dark"?"dark":"light"):"light";if(v!=="9"){localStorage.setItem("ml-theme-v","9");localStorage.setItem("ml-theme","light");}document.documentElement.dataset.theme=t;}catch(e){document.documentElement.dataset.theme="light";}})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Formula Hub — بنك القوانين السريع | FinalAxis</title>
 <meta name="description" content="وصول سريع لكل بنوك القوانين في مواد الترم الأول: فيزياء، كيمياء، جبر، وميكانيكا.">
