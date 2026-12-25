@@ -912,25 +912,24 @@ html[data-theme="light"] .search-hit-sub{color:#854d0e}
 }
 
 /* Minimal retro: warm paper, ink, and muted olive; flat surfaces, no glow. */
-:root{
-  /* default = dark retro */
-  --retro-bg:#1a1c18;--retro-panel:#232621;--retro-text:#ece9dd;
-  --retro-muted:#b5b8ac;--retro-line:#4a4e45;--retro-accent:#c7cfb5;
-  --bg:#1a1c18;--bg2:#1f221d;--card:#232621;--card2:#262925;
-  --line:rgba(236,233,221,.18);--text:#ece9dd;--muted:#b5b8ac;
-  --brand:#c7cfb5;--brand2:#c7cfb5;--gold:#d2c08a;--pink:#d0b2b2;
-  --red:#d59a96;--green:#b8c7a5;--accent:#c7cfb5;
-  --shadow:none;--radius:10px;
-}
-html,html[data-theme="dark"]{color-scheme:dark}
-html[data-theme="light"]{
+:root,html[data-theme="light"]{
+  /* default = warm-paper retro */
   --retro-bg:#f2eee2;--retro-panel:#faf8f1;--retro-text:#24261f;
   --retro-muted:#5f6559;--retro-line:#b8b4a4;--retro-accent:#4f5d43;
   --bg:#f2eee2;--bg2:#ece7d8;--card:#faf8f1;--card2:#f5f2e8;
   --line:rgba(36,38,31,.2);--text:#24261f;--muted:#5f6559;
   --brand:#4f5d43;--brand2:#4f5d43;--gold:#7a5a2a;--pink:#6a4a4a;
   --red:#8a3f3a;--green:#4f5d43;--accent:#4f5d43;
-  color-scheme:light;
+  --shadow:none;--radius:10px;color-scheme:light;
+}
+html[data-theme="dark"]{
+  --retro-bg:#1a1c18;--retro-panel:#232621;--retro-text:#ece9dd;
+  --retro-muted:#b5b8ac;--retro-line:#4a4e45;--retro-accent:#c7cfb5;
+  --bg:#1a1c18;--bg2:#1f221d;--card:#232621;--card2:#262925;
+  --line:rgba(236,233,221,.18);--text:#ece9dd;--muted:#b5b8ac;
+  --brand:#c7cfb5;--brand2:#c7cfb5;--gold:#d2c08a;--pink:#d0b2b2;
+  --red:#d59a96;--green:#b8c7a5;--accent:#c7cfb5;
+  color-scheme:dark;
 }
 body,html[data-theme="light"] body,html[data-theme="dark"] body{
   background:var(--retro-bg)!important;color:var(--retro-text)!important;

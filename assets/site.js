@@ -293,7 +293,7 @@
         btn.title = theme === "light" ? "الوضع الداكن" : "الوضع الفاتح";
       }
     };
-    apply(stored === "light" || stored === "dark" ? stored : (mq.matches ? "light" : "dark"), false);
+    apply(stored === "light" || stored === "dark" ? stored : "light", false);
     if (!stored) mq.addEventListener("change", e => apply(e.matches ? "light" : "dark", false));
     const btn = document.getElementById("themeToggle");
     if (btn) btn.addEventListener("click", () => {
