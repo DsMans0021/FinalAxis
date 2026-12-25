@@ -58,6 +58,34 @@
 <main class="container" id="main">
   <div class="layout">
     <article>
+<section id="from-zero" class="section from-zero">
+  <div class="section-head"><div><div class="kicker">0 · ابدأ من الصفر · Start from zero</div><h2>المفتاح واختزال أنظمة القوى · ابدأ من الصفر · The Wrench · Start from zero</h2><p class="muted">شرح سلس من أول حاجة لحد السؤال في الامتحان · Smooth walkthrough from the very first idea to the exam question.</p></div></div>
+  <div class="fz-grid">
+    <div class="fz-card">
+      <h3>الفكرة ببساطة · The idea in plain words</h3>
+      <p class="ar">أي نظام قوى في الفراغ يختزل عند نقطة O لمحصلة قوة R وزوج M_O. ولو نقلنا خط عمل R لأفضل مكان، يفضل أصغر عزم موازٍ لـ R؛ ده اسمه المفتاح.</p>
+      <p class="en">Any 3D force system reduces at a point O to a resultant force R plus a couple M_O. Shifting the line of R to its best position leaves the smallest moment parallel to R — that is the wrench.</p>
+      <div class="fz-analogy"><b>تخيل كده · Think of it like this</b><p class="ar">زي مفك براغي: الدوران والتقدّم ماشيين على نفس المحور، فالقوة والزوج متوازيان وما بيفصلوش.</p><p class="en">Like a screwdriver: the twist and the advance happen along the same axis, so the force and the couple stay together.</p></div>
+    </div>
+    <div class="fz-card">
+      <h3>خطوة بخطوة · Step by step</h3>
+      <div class="fz-lang"><b>عربي</b><ol class="fz-steps"><li class="fz-step"><span class="fz-num">1</span><span>اجمع كل القوى R = ∑F، واجمع عزومها حوالين O مع أي أزواج حرة: M_O = ∑(r × F) + ∑M.</span></li><li class="fz-step"><span class="fz-num">2</span><span>افصل جزء العزم الموازي: M∥ = [(R·M_O)/R²] R، والجزء العمودي M⊥ = M_O − M∥.</span></li><li class="fz-step"><span class="fz-num">3</span><span>انقل خط عمل R لنقطة أقرب ما تكون لـ O تُبطل M⊥: r₀ = (R × M_O)/R²، وهذه هي نقطة المحور المركزي الأقرب للأصل.</span></li><li class="fz-step"><span class="fz-num">4</span><span>احسب الخطوة (pitch) p = (R·M_O)/R² بالمتر؛ المفتاح = قوة R على المحور المركزي + زوج M∥ = pR.</span></li><li class="fz-step"><span class="fz-num">5</span><span>لو R·M_O = 0 فالخطوة صفر والنظام قوة واحدة، ولو R = 0 فالنظام زوج خالص.</span></li></ol></div>
+      <div class="fz-lang"><b>English</b><ol class="fz-steps"><li class="fz-step"><span class="fz-num">1</span><span>Sum all forces R = ∑F, and sum their moments about O plus any free couples: M_O = ∑(r × F) + ∑M.</span></li><li class="fz-step"><span class="fz-num">2</span><span>Split the moment into a parallel part M∥ = [(R·M_O)/R²] R and a perpendicular part M⊥ = M_O − M∥.</span></li><li class="fz-step"><span class="fz-num">3</span><span>Shift the line of R to the point r₀ = (R × M_O)/R², which cancels M⊥; this is the point of the central axis closest to O.</span></li><li class="fz-step"><span class="fz-num">4</span><span>Compute the pitch p = (R·M_O)/R² in metres; the wrench is force R on the central axis plus couple M∥ = pR.</span></li><li class="fz-step"><span class="fz-num">5</span><span>If R·M_O = 0 the pitch is zero and the system is a single force; if R = 0 it is a pure couple.</span></li></ol></div>
+    </div>
+    <div class="fz-card">
+      <h3>مثال صغير يتحل في دقيقة · One-minute example</h3>
+      <div class="fz-example"><p class="ar">R = 8k N و M_O = −9i + 7.2k N·m.
+R·M_O = 8(7.2) = 57.6 و R² = 64 ⟹ p = 57.6/64 = 0.9 m.
+r₀ = (8k × −9i)/64 = −1.125j m، والزوج المتبقي M∥ = 7.2k N·m.</p><p class="en">R = 8k N and M_O = −9i + 7.2k N·m.
+R·M_O = 8(7.2) = 57.6 and R² = 64 ⟹ p = 57.6/64 = 0.9 m.
+r₀ = (8k × −9i)/64 = −1.125j m, and the remaining couple is M∥ = 7.2k N·m.</p></div>
+      <h3 class="fz-sub">ملخص في لمحة · In one look</h3>
+      <ul class="fz-look ar"><li>R ≠ 0 و R·M_O ≠ 0 ⟹ مفتاح؛ R·M_O = 0 ⟹ قوة واحدة؛ R = 0 ⟹ زوج خالص.</li><li>الخطوة p = (R·M_O)/R² بوحدة الطول، والمحور المركزي يمر بنقطة r₀ = (R × M_O)/R².</li><li>العزم عند أي نقطة على المحور المركزي هو نفسه أقل عزم ممكن: M_min = pR.</li></ul>
+      <ul class="fz-look en"><li>R ≠ 0 and R·M_O ≠ 0 ⟹ wrench; R·M_O = 0 ⟹ single force; R = 0 ⟹ pure couple.</li><li>Pitch p = (R·M_O)/R² has units of length; the central axis passes through r₀ = (R × M_O)/R².</li><li>The moment at every point on the central axis is the same minimum moment M_min = pR.</li></ul>
+      <div class="fz-trap"><b>أكتر غلط شائع · Top trap</b><p class="ar">الظن إن أي نظام فيه قوة وزوج بيبقى مفتاح؛ لازم الزوج يكون له مركبة موازية للقوة (R·M_O ≠ 0)، وإلا نقدر نلغيه بنقل خط الفعل.</p><p class="en">Assuming any force-plus-couple system is a wrench; the couple must have a component parallel to R (R·M_O ≠ 0), otherwise it can be removed by shifting the line of action.</p></div>
+    </div>
+  </div>
+</section>
       <section class="section" id="reduction">
         <div class="kicker">1 · Reduction</div>
         <h2>Force–couple system at a point</h2>

@@ -57,6 +57,34 @@
 
 <div class="container layout" id="main">
   <article>
+<section id="from-zero" class="section from-zero">
+  <div class="section-head"><div><div class="kicker">0 · ابدأ من الصفر · Start from zero</div><h2>ميكانيكا الموائع (السكون) · Fluid Mechanics (Hydrostatics)</h2><p class="muted">شرح سلس من أول حاجة لحد السؤال في الامتحان · Smooth walkthrough from the very first idea to the exam question.</p></div></div>
+  <div class="fz-grid">
+    <div class="fz-card">
+      <h3>الفكرة ببساطة · The idea in plain words</h3>
+      <p class="ar">المائع (سائل أو غاز) بياخد شكل الإناء وبيضغط على كل جهة؛ الضغط = القوة ÷ المساحة وبيزيد مع العمق، وأي جسم مغمور بياخد دفعة لأعلى اسمها قوة الطفو.</p>
+      <p class="en">A fluid (liquid or gas) takes the shape of its container and exerts pressure in all directions. Pressure is force per area, rises with depth, and gives an immersed body an upward buoyant force.</p>
+      <div class="fz-analogy"><b>تخيل كده · Think of it like this</b><p class="ar">زي ما تحس بضغط الماية على إذنيك وأنت نازل في البحر، كل ما نزلت أعمق زاد الضغط لأن عمود الماية فوقك أطول.</p><p class="en">Like the pressure on your ears as you dive deeper: a taller column of water above you means higher pressure.</p></div>
+    </div>
+    <div class="fz-card">
+      <h3>خطوة بخطوة · Step by step</h3>
+      <div class="fz-lang"><b>عربي</b><ol class="fz-steps"><li class="fz-step"><span class="fz-num">1</span><span>الكثافة ρ = m/V (للماية 1000 kg/m³)، والضغط المقاس عند عمق h: P_g = ρgh، والمطلق: P = P₀ + ρgh.</span></li><li class="fz-step"><span class="fz-num">2</span><span>قاعدة باسكال: أي ضغط يتطبّق على مائع محبوس بيوصل لكل نقطة بنفس القيمة ⇒ F₁/A₁ = F₂/A₂.</span></li><li class="fz-step"><span class="fz-num">3</span><span>قاعدة أرخميدس: قوة الطفو F_B = ρ_fluid V_sub g = وزن المائع المزاح.</span></li><li class="fz-step"><span class="fz-num">4</span><span>الجسم الطافي: F_B = وزنه ⇒ V_sub/V_obj = ρ_obj/ρ_fluid، والمغمور بالكامل V_sub = V_obj.</span></li><li class="fz-step"><span class="fz-num">5</span><span>البارومتر بيقيس الضغط الجوي، والمانومتر المفتوح بيقيس الفرق عن الجوي، والمغلق بيقيس ضغط غاز معزول.</span></li></ol></div>
+      <div class="fz-lang"><b>English</b><ol class="fz-steps"><li class="fz-step"><span class="fz-num">1</span><span>Density ρ = m/V (water = 1000 kg/m³); gauge pressure P_g = ρgh and absolute pressure P = P₀ + ρgh.</span></li><li class="fz-step"><span class="fz-num">2</span><span>Pascal&#x27;s principle: pressure applied to an enclosed fluid is transmitted undiminished ⇒ F₁/A₁ = F₂/A₂.</span></li><li class="fz-step"><span class="fz-num">3</span><span>Archimedes&#x27; principle: buoyant force F_B = ρ_fluid V_sub g = weight of the displaced fluid.</span></li><li class="fz-step"><span class="fz-num">4</span><span>For a floating body F_B = weight ⇒ V_sub/V_obj = ρ_obj/ρ_fluid; if fully submerged, V_sub = V_obj.</span></li><li class="fz-step"><span class="fz-num">5</span><span>A barometer measures atmospheric pressure; an open manometer measures pressure relative to atmosphere, a closed one measures an isolated gas.</span></li></ol></div>
+    </div>
+    <div class="fz-card">
+      <h3>مثال صغير يتحل في دقيقة · One-minute example</h3>
+      <div class="fz-example"><p class="ar">مكعب حجمه 0.020 m³ وكتلته 12 kg في ماء (ρ = 1000 kg/m³):
+لو مغمور كله: F_B = 1000 × 0.020 × 9.8 = 196 N، والوزن = 12 × 9.8 = 117.6 N ⇒ يطفو.
+عند الطفو: V_sub = 12 ÷ 1000 = 0.012 m³، يعني 60% من حجمه تحت الماية.</p><p class="en">A 0.020 m³ block of mass 12 kg in water (ρ = 1000 kg/m³):
+Fully submerged: F_B = 1000 × 0.020 × 9.8 = 196 N; weight = 12 × 9.8 = 117.6 N ⇒ it floats.
+Floating: V_sub = 12 ÷ 1000 = 0.012 m³, so 60% of its volume is under water.</p></div>
+      <h3 class="fz-sub">ملخص في لمحة · In one look</h3>
+      <ul class="fz-look ar"><li>P_gauge = ρgh، وP_abs = P_atm + ρgh (و1 atm ≈ 1.013×10⁵ Pa).</li><li>F_B = ρ_fluid V_sub g = وزن المائع المزاح، وبتعتمد على حجم المزاح مش وزن الجسم.</li><li>الضغط عند نفس المستوى الأفقي واحد مهما اختلف شكل الإناء.</li></ul>
+      <ul class="fz-look en"><li>P_gauge = ρgh and P_abs = P_atm + ρgh (1 atm ≈ 1.013×10⁵ Pa).</li><li>F_B = ρ_fluid V_sub g = weight of displaced fluid; it depends on submerged volume, not body weight.</li><li>Pressure at the same horizontal level is equal regardless of vessel shape.</li></ul>
+      <div class="fz-trap"><b>أكتر غلط شائع · Top trap</b><p class="ar">لو الجسم مغمور بالكامل، حجم المزاح يساوي حجم الجسم نفسه ومش محتاج كثافة السائل عشان تحسب الحجم؛ الكثافة بتدخل بس في قوة الطفو.</p><p class="en">If a body is fully submerged, the displaced volume equals the body&#x27;s own volume; fluid density only enters the buoyant force.</p></div>
+    </div>
+  </div>
+</section>
     <section id="idea" class="section">
       <div class="callout tip">
         <div class="icon">1</div>
@@ -85,7 +113,7 @@
     <section id="properties" class="section">
       <div class="section-head"><div><div class="kicker">1 · Fluid properties</div><h2>خواص الموائع · Properties of fluids</h2></div></div>
       <div class="formula-grid">
-        <div class="formula law-card" id="law-p_density" id="law-p_density">
+        <div class="formula law-card" id="law-p_density">
   <div class="fhead">
     <div><span class="flabel">Density · الكثافة</span><span class="flabel-en">Density</span></div>
     <span class="law-id">p_density</span>
@@ -287,7 +315,7 @@
     <section id="pressure" class="section">
       <div class="section-head"><div><div class="kicker">2 · Pressure</div><h2>الضغط · Pressure</h2></div></div>
       <div class="formula-grid">
-        <div class="formula law-card" id="law-p_pressure" id="law-p_pressure">
+        <div class="formula law-card" id="law-p_pressure">
   <div class="fhead">
     <div><span class="flabel">Definition · التعريف</span><span class="flabel-en">Pressure</span></div>
     <span class="law-id">p_pressure</span>
@@ -641,7 +669,7 @@
     <div><strong>غلط شائع يتكرر</strong><span>نسيان إن المكبس الكبير يتحرك مسافة أقل.</span></div>
   </div>
 </div>
-        <div class="formula law-card" id="law-p_pascal" id="law-p_pascal">
+        <div class="formula law-card" id="law-p_pascal">
   <div class="fhead">
     <div><span class="flabel">Work / mechanical advantage</span><span class="flabel-en">Pascal&#x27;s principle &amp; hydraulic press</span></div>
     <span class="law-id">p_pascal</span>

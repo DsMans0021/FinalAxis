@@ -58,6 +58,34 @@
 <main class="container" id="main">
   <div class="layout">
     <article>
+<section id="from-zero" class="section from-zero">
+  <div class="section-head"><div><div class="kicker">0 · ابدأ من الصفر · Start from zero</div><h2>المتجهات · ابدأ من الصفر · Vectors · Start from zero</h2><p class="muted">شرح سلس من أول حاجة لحد السؤال في الامتحان · Smooth walkthrough from the very first idea to the exam question.</p></div></div>
+  <div class="fz-grid">
+    <div class="fz-card">
+      <h3>الفكرة ببساطة · The idea in plain words</h3>
+      <p class="ar">المتجه كمية ليها مقدار واتجاه مع بعض، زي القوة أو السرعة. بنفكّه لمركبات على المحاور عشان نجمعه بالجبر بدل الرسم.</p>
+      <p class="en">A vector is a quantity with both magnitude and direction, like force or velocity. We split it into axis components so we can add it algebraically instead of drawing.</p>
+      <div class="fz-analogy"><b>تخيل كده · Think of it like this</b><p class="ar">زي ما تقول «امشي 3 خطوات شرق و4 شمال» بدل ما تقول «امشي 5 بزاوية معيّنة»، الاتنين بيوصلوك لنفس النقطة.</p><p class="en">Like saying &#x27;walk 3 steps east and 4 north&#x27; instead of &#x27;walk 5 at an angle&#x27;: both describe the same trip.</p></div>
+    </div>
+    <div class="fz-card">
+      <h3>خطوة بخطوة · Step by step</h3>
+      <div class="fz-lang"><b>عربي</b><ol class="fz-steps"><li class="fz-step"><span class="fz-num">1</span><span>اكتب المتجه بمركباته A = Ax i + Ay j + Az k، ومقداره |A| = √(Ax² + Ay² + Az²).</span></li><li class="fz-step"><span class="fz-num">2</span><span>متجه الوحدة في نفس الاتجاه u = A/|A|: بيحافظ على الاتجاه ومقداره 1.</span></li><li class="fz-step"><span class="fz-num">3</span><span>لإيجاد متجه من النقطة A للنقطة B اطرح الإحداثيات: rAB = (xB − xA)i + (yB − yA)j + (zB − zA)k ثم قسّم على مقداره.</span></li><li class="fz-step"><span class="fz-num">4</span><span>الضرب القياسي A·B = AxBx + AyBy + AzBz = |A||B| cos θ، وبيفيد في الزوايا والإسقاط.</span></li><li class="fz-step"><span class="fz-num">5</span><span>الضرب الاتجاهي A×B = (AyBz − AzBy)i + (AzBx − AxBz)j + (AxBy − AyBx)k، واتجاهه عمودي على المتجهين.</span></li></ol></div>
+      <div class="fz-lang"><b>English</b><ol class="fz-steps"><li class="fz-step"><span class="fz-num">1</span><span>Write the vector in components A = Ax i + Ay j + Az k, with magnitude |A| = √(Ax² + Ay² + Az²).</span></li><li class="fz-step"><span class="fz-num">2</span><span>The unit vector along it is u = A/|A|: same direction, magnitude 1.</span></li><li class="fz-step"><span class="fz-num">3</span><span>For a vector from point A to point B subtract coordinates: rAB = (xB − xA)i + (yB − yA)j + (zB − zA)k, then divide by its length.</span></li><li class="fz-step"><span class="fz-num">4</span><span>Dot product A·B = AxBx + AyBy + AzBz = |A||B| cos θ, used for angles and projections.</span></li><li class="fz-step"><span class="fz-num">5</span><span>Cross product A×B = (AyBz − AzBy)i + (AzBx − AxBz)j + (AxBy − AyBx)k, perpendicular to both vectors.</span></li></ol></div>
+    </div>
+    <div class="fz-card">
+      <h3>مثال صغير يتحل في دقيقة · One-minute example</h3>
+      <div class="fz-example"><p class="ar">A = 3i + 4j و B = i − 2j.
+|A| = √(9 + 16) = 5، إذن uA = 0.6i + 0.8j.
+A·B = 3(1) + 4(−2) = −5، و A×B = [3(−2) − 4(1)]k = −10k.</p><p class="en">A = 3i + 4j and B = i − 2j.
+|A| = √(9 + 16) = 5, so uA = 0.6i + 0.8j.
+A·B = 3(1) + 4(−2) = −5, and A×B = [3(−2) − 4(1)]k = −10k.</p></div>
+      <h3 class="fz-sub">ملخص في لمحة · In one look</h3>
+      <ul class="fz-look ar"><li>جيوب تمام الاتجاه: cos α = Ax/|A|، cos β = Ay/|A|، cos γ = Az/|A| ومجموع مربعاتها = 1.</li><li>A·B = 0 ⟹ المتجهان متعامدان؛ A×B = 0 ⟹ متوازيان.</li><li>ترتيب الضرب الاتجاهي مهم: B×A = −(A×B).</li></ul>
+      <ul class="fz-look en"><li>Direction cosines: cos α = Ax/|A|, cos β = Ay/|A|, cos γ = Az/|A|, and their squares sum to 1.</li><li>A·B = 0 ⟹ perpendicular vectors; A×B = 0 ⟹ parallel vectors.</li><li>Order matters in the cross product: B×A = −(A×B).</li></ul>
+      <div class="fz-trap"><b>أكتر غلط شائع · Top trap</b><p class="ar">طرح إحداثيات B من A بالعكس عند إيجاد rAB، أو نسيان الإشارات في تعريف الضرب الاتجاهي فتقلب النتيجة.</p><p class="en">Subtracting A from B instead of B from A when forming rAB, or dropping a minus sign in the cross-product expansion.</p></div>
+    </div>
+  </div>
+</section>
       <section class="section" id="basics">
         <div class="kicker">1 · Scalars and vectors</div>
         <h2>What a vector is</h2>
@@ -519,7 +547,7 @@
     <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
   </div>
 </div>
-          <div class="formula law-card" id="law-m_vectors" id="law-m_vectors">
+          <div class="formula law-card" id="law-m_vectors">
   <div class="fhead">
     <div><span class="flabel">Parallel condition</span><span class="flabel-en">Vectors: components, dot &amp; cross products</span></div>
     <span class="law-id">m_vectors</span>

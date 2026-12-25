@@ -58,6 +58,34 @@
 <main class="container" id="main">
   <div class="layout">
     <article>
+<section id="from-zero" class="section from-zero">
+  <div class="section-head"><div><div class="kicker">0 · ابدأ من الصفر · Start from zero</div><h2>الأعداد المركبة · ابدأ من الصفر · Complex Numbers · Start from zero</h2><p class="muted">شرح سلس من أول حاجة لحد السؤال في الامتحان · Smooth walkthrough from the very first idea to the exam question.</p></div></div>
+  <div class="fz-grid">
+    <div class="fz-card">
+      <h3>الفكرة ببساطة · The idea in plain words</h3>
+      <p class="ar">العدد المركب بيوسّع الخط الحقيقي بالوحدة التخيلية i حيث i² = −1، وبنكتبه x + iy. ليه جزء حقيقي وجزء تخيلي وبنمثّله كنقطة على مستوى.</p>
+      <p class="en">A complex number extends the real line with the imaginary unit i, where i² = −1. We write it as x + iy and plot it as a point in a plane.</p>
+      <div class="fz-analogy"><b>تخيل كده · Think of it like this</b><p class="ar">زي إحداثيات خريطة: x بيقولك قدّيه لليمين وy بيقولك قدّيه لفوق، بس المحور الرأسي اسمه تخيلي.</p><p class="en">Like map coordinates: x tells you how far right and y how far up, except the vertical axis is imaginary.</p></div>
+    </div>
+    <div class="fz-card">
+      <h3>خطوة بخطوة · Step by step</h3>
+      <div class="fz-lang"><b>عربي</b><ol class="fz-steps"><li class="fz-step"><span class="fz-num">1</span><span>اجمع الأجزاء الحقيقية مع بعض والأجزاء التخيلية مع بعض، زي ما بتجمع حدود متشابهة.</span></li><li class="fz-step"><span class="fz-num">2</span><span>عشان تقسم، اضرب البسط والقام في مرافق القام (بدّل إشارة i) عشان القام يبقى حقيقي.</span></li><li class="fz-step"><span class="fz-num">3</span><span>احسب المقياس r = √(x² + y²) والسعة θ من tan θ = y/x مع تحديد الربع اللي النقطة فيه.</span></li><li class="fz-step"><span class="fz-num">4</span><span>اكتب الصورة القطبية r(cos θ + i sin θ)، واستخدم ديموافر لرفعها لقوة n: (cos θ + i sin θ)ⁿ = cos nθ + i sin nθ.</span></li><li class="fz-step"><span class="fz-num">5</span><span>لإيجاد الجذور النونية استخدم wk = r^(1/n)[cos((θ + 2kπ)/n) + i sin((θ + 2kπ)/n)] لـ k = 0، 1، ...، n − 1.</span></li></ol></div>
+      <div class="fz-lang"><b>English</b><ol class="fz-steps"><li class="fz-step"><span class="fz-num">1</span><span>Add real parts together and imaginary parts together, just like collecting like terms.</span></li><li class="fz-step"><span class="fz-num">2</span><span>To divide, multiply top and bottom by the conjugate of the denominator (flip the sign of i) so the bottom becomes real.</span></li><li class="fz-step"><span class="fz-num">3</span><span>Find the modulus r = √(x² + y²) and the argument θ from tan θ = y/x, checking the quadrant of the point.</span></li><li class="fz-step"><span class="fz-num">4</span><span>Write polar form r(cos θ + i sin θ), then use De Moivre for powers: (cos θ + i sin θ)ⁿ = cos nθ + i sin nθ.</span></li><li class="fz-step"><span class="fz-num">5</span><span>For nth roots use wk = r^(1/n)[cos((θ + 2kπ)/n) + i sin((θ + 2kπ)/n)] for k = 0, 1, ..., n − 1.</span></li></ol></div>
+    </div>
+    <div class="fz-card">
+      <h3>مثال صغير يتحل في دقيقة · One-minute example</h3>
+      <div class="fz-example"><p class="ar">z = (1 + i)² = 1 + 2i + i² = 1 + 2i − 1 = 2i
+المقياس |z| = 2 والسعة θ = 90° = π/2.
+كمان: 1 + i = √2(cos 45° + i sin 45°).</p><p class="en">z = (1 + i)² = 1 + 2i + i² = 1 + 2i − 1 = 2i
+Modulus |z| = 2, argument θ = 90° = π/2.
+Also: 1 + i = √2(cos 45° + i sin 45°).</p></div>
+      <h3 class="fz-sub">ملخص في لمحة · In one look</h3>
+      <ul class="fz-look ar"><li>i² = −1، ومرافق x + iy هو x − iy، وحاصل ضرب العدد في مرافقه x² + y².</li><li>الصورة القطبية: r = √(x² + y²)، والجذور النونية موزّعة بزاوية 2π/n بين كل جذر والتالي.</li><li>عددان مركبان متساويان لو الجزء الحقيقي يساوي نظيره والجزء التخيلي يساوي نظيره.</li></ul>
+      <ul class="fz-look en"><li>i² = −1; the conjugate of x + iy is x − iy, and their product is x² + y².</li><li>Polar form: r = √(x² + y²); nth roots are spaced by 2π/n around the circle.</li><li>Two complex numbers are equal only when both their real parts and their imaginary parts match.</li></ul>
+      <div class="fz-trap"><b>أكتر غلط شائع · Top trap</b><p class="ar">أشيع غلط هو نسيان i² = −1 عند الضرب، أو أخذ θ من tan θ لوحدها من غير ما نحدد ربع النقطة.</p><p class="en">Forgetting i² = −1 when multiplying, or taking θ from tan θ alone without checking the quadrant.</p></div>
+    </div>
+  </div>
+</section>
       <section class="section" id="definition">
         <div class="kicker">1 · Definition</div>
         <h2>The imaginary unit and the complex plane</h2>

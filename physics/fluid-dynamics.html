@@ -45,6 +45,34 @@
 </header>
 <div class="container layout" id="main">
   <article>
+<section id="from-zero" class="section from-zero">
+  <div class="section-head"><div><div class="kicker">0 · ابدأ من الصفر · Start from zero</div><h2>ديناميكا الموائع · Fluid Dynamics</h2><p class="muted">شرح سلس من أول حاجة لحد السؤال في الامتحان · Smooth walkthrough from the very first idea to the exam question.</p></div></div>
+  <div class="fz-grid">
+    <div class="fz-card">
+      <h3>الفكرة ببساطة · The idea in plain words</h3>
+      <p class="ar">لما المائع يتحرك بنتابع كميته اللي بتمر من مقطع في الثانية (التدفق)، وبنربط السرعة بالضغط والارتفاع بقانوني الاستمرارية وبرنولي.</p>
+      <p class="en">For a moving fluid we track the volume crossing a section per second (flow rate), then relate speed, pressure, and height using continuity and Bernoulli.</p>
+      <div class="fz-analogy"><b>تخيل كده · Think of it like this</b><p class="ar">زي خرطوم الماية لما تضغط على فتحته بإصبعك: المقطع يصغر فتطلع أسرع، والضغط عند الفتحة بيقل.</p><p class="en">Like putting your thumb over a hose: the smaller opening makes the water faster and lowers the pressure there.</p></div>
+    </div>
+    <div class="fz-card">
+      <h3>خطوة بخطوة · Step by step</h3>
+      <div class="fz-lang"><b>عربي</b><ol class="fz-steps"><li class="fz-step"><span class="fz-num">1</span><span>التدفق الحجمي Q = Av (م³/s)، والتدفق الكتلي ṁ = ρAv (kg/s)، وللمائع غير القابل للانضغاط A₁v₁ = A₂v₂.</span></li><li class="fz-step"><span class="fz-num">2</span><span>برنولي لمسار مستقر مثالي: P + ½ρv² + ρgh = ثابت، فزيادة السرعة معناها نقص الضغط عند نفس الارتفاع.</span></li><li class="fz-step"><span class="fz-num">3</span><span>بين سطح خزان وفتحة تحت عمق h: v = √(2gh) (قانون تورشيللي).</span></li><li class="fz-step"><span class="fz-num">4</span><span>في أنبوب أفقي h ثابت: P₁ + ½ρv₁² = P₂ + ½ρv₂²، وده أساس فنتوري ورفع الجناح.</span></li><li class="fz-step"><span class="fz-num">5</span><span>قوة الرفع = ΔP × المساحة الكلية؛ لو الجناحين اتنين، اضرب مساحة الجناح في 2.</span></li></ol></div>
+      <div class="fz-lang"><b>English</b><ol class="fz-steps"><li class="fz-step"><span class="fz-num">1</span><span>Volumetric flow Q = Av (m³/s), mass flow ṁ = ρAv (kg/s); for an incompressible fluid A₁v₁ = A₂v₂.</span></li><li class="fz-step"><span class="fz-num">2</span><span>Bernoulli along a steady ideal streamline: P + ½ρv² + ρgh = constant, so higher speed means lower pressure at the same height.</span></li><li class="fz-step"><span class="fz-num">3</span><span>From a tank surface to an opening at depth h: v = √(2gh) (Torricelli).</span></li><li class="fz-step"><span class="fz-num">4</span><span>In a horizontal pipe h is fixed: P₁ + ½ρv₁² = P₂ + ½ρv₂², the basis of Venturi and lift.</span></li><li class="fz-step"><span class="fz-num">5</span><span>Lift force = ΔP × total area; with two wings, double the area of one wing.</span></li></ol></div>
+    </div>
+    <div class="fz-card">
+      <h3>مثال صغير يتحل في دقيقة · One-minute example</h3>
+      <div class="fz-example"><p class="ar">أنبوب أفقي مقطعه 4.0 cm² بيتدفق فيه ماء بـ 2.0 m/s ثم يضيق لـ 1.0 cm²:
+v₂ = (A₁/A₂) v₁ = (4.0 ÷ 1.0) × 2.0 = 8.0 m/s
+P₁ − P₂ = ½ρ(v₂² − v₁²) = ½ × 1000 × (64 − 4) = 3.0×10⁴ Pa.</p><p class="en">Water flows at 2.0 m/s through a 4.0 cm² horizontal pipe that narrows to 1.0 cm²:
+v₂ = (A₁/A₂) v₁ = (4.0 ÷ 1.0) × 2.0 = 8.0 m/s
+P₁ − P₂ = ½ρ(v₂² − v₁²) = ½ × 1000 × (64 − 4) = 3.0×10⁴ Pa.</p></div>
+      <h3 class="fz-sub">ملخص في لمحة · In one look</h3>
+      <ul class="fz-look ar"><li>A₁v₁ = A₂v₂ = Q، والتدفق الكتلي ṁ = ρQ.</li><li>P + ½ρv² + ρgh = ثابت: المكان اللي السرعة فيه أعلى الضغط فيه أقل.</li><li>سرعة الخروج من ثقب تحت عمق h: v = √(2gh).</li></ul>
+      <ul class="fz-look en"><li>A₁v₁ = A₂v₂ = Q and mass flow ṁ = ρQ.</li><li>P + ½ρv² + ρgh = constant: where speed rises, static pressure falls.</li><li>Efflux speed from a hole at depth h: v = √(2gh).</li></ul>
+      <div class="fz-trap"><b>أكتر غلط شائع · Top trap</b><p class="ar">برنولي بيصح بس للمائع المثالي في سريان مستقر، ولو السؤال قال «الضغط فضل ثابت» استخدم برنولي مش الاستمرارية لوحدها.</p><p class="en">Bernoulli applies only to steady ideal flow; if the question says pressure stays unchanged, use Bernoulli rather than continuity alone.</p></div>
+    </div>
+  </div>
+</section>
     <section class="section" id="idea">
       <div class="callout tip">
         <div class="icon">1</div>
@@ -169,7 +197,7 @@
     <div><strong>غلط شائع يتكرر</strong><span>نسيان تحويل القطر إلى نصف قطر قبل حساب المساحة πr².</span></div>
   </div>
 </div>
-        <div class="formula law-card" id="law-p_continuity" id="law-p_continuity">
+        <div class="formula law-card" id="law-p_continuity">
   <div class="fhead">
     <div><span class="flabel">Mass flow rate</span><span class="flabel-en">Equation of continuity</span></div>
     <span class="law-id">p_continuity</span>
@@ -330,7 +358,7 @@
     <div><strong>غلط شائع يتكرر</strong><span>تطبيق برنولي في أنبوبة فيها لزوجة أو عبر خطوط جريان مختلفة.</span></div>
   </div>
 </div>
-        <div class="formula law-card" id="law-p_torricelli" id="law-p_torricelli">
+        <div class="formula law-card" id="law-p_torricelli">
   <div class="fhead">
     <div><span class="flabel">Torricelli speed</span><span class="flabel-en">Torricelli&#x27;s speed</span></div>
     <span class="law-id">p_torricelli</span>
@@ -480,7 +508,7 @@
     <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
   </div>
 </div>
-        <div class="formula law-card" id="law-p_bernoulli" id="law-p_bernoulli">
+        <div class="formula law-card" id="law-p_bernoulli">
   <div class="fhead">
     <div><span class="flabel">Power of a jet</span><span class="flabel-en">Bernoulli&#x27;s equation</span></div>
     <span class="law-id">p_bernoulli</span>

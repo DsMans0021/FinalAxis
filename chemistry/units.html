@@ -45,6 +45,34 @@
 </header>
 <div class="container layout" id="main">
   <article>
+<section id="from-zero" class="section from-zero">
+  <div class="section-head"><div><div class="kicker">0 · ابدأ من الصفر · Start from zero</div><h2>الوحدات والأبعاد في الهندسة الكيميائية · Units &amp; Dimensions</h2><p class="muted">شرح سلس من أول حاجة لحد السؤال في الامتحان · Smooth walkthrough from the very first idea to the exam question.</p></div></div>
+  <div class="fz-grid">
+    <div class="fz-card">
+      <h3>الفكرة ببساطة · The idea in plain words</h3>
+      <p class="ar">في الهندسة الكيميائية أي رقم من غير وحدة ما معناهوش حاجة؛ بنشتغل بالنظام الدولي SI أو النظام الأمريكي الهندسي AES، وكل تحويل لازم يمر على عامل تحويل صح.</p>
+      <p class="en">In chemical engineering a value without a unit is meaningless. We work in SI or the American Engineering System (AES), and every conversion needs a correct conversion factor.</p>
+      <div class="fz-analogy"><b>تخيل كده · Think of it like this</b><p class="ar">زي وصفة حلويات: لو كتبت «2 دقيق» من غير ما تقول كيلو ولا كوب، هتخرب الوصفة؛ كمان الأرقام في التصميم لازم تتحسب مع وحدتها.</p><p class="en">Like a recipe saying &#x27;2 flour&#x27; without kg or cups: in process design a number must always travel with its unit.</p></div>
+    </div>
+    <div class="fz-card">
+      <h3>خطوة بخطوة · Step by step</h3>
+      <div class="fz-lang"><b>عربي</b><ol class="fz-steps"><li class="fz-step"><span class="fz-num">1</span><span>اكتب المعطى والمطلوب بوضوح، واختر نظام واحد (SI: kg, m, s, mol, K) واستخدم الكتابة العلمية للأرقام الكبيرة.</span></li><li class="fz-step"><span class="fz-num">2</span><span>حوّل بعامل تحويل يساوي 1 بحيث تلغي الوحدة القديمة (1 m = 100 cm، 1 kg = 1000 g).</span></li><li class="fz-step"><span class="fz-num">3</span><span>في النظام الأمريكي فرّق بين الكتلة lbm والقوة lbf، واستخدم g_c = 32.174 lbm·ft/(lbf·s²) في F = ma/g_c.</span></li><li class="fz-step"><span class="fz-num">4</span><span>الوزن قوة مش كتلة: W = mg/g_c، وفي SI g_c = 1 فتكون W = mg بالـ N.</span></li><li class="fz-step"><span class="fz-num">5</span><span>افحص التجانس البُعدي: حدود الجمع والطرح لازم تكون بنفس الوحدة، والطرفين بنفس البُعد.</span></li></ol></div>
+      <div class="fz-lang"><b>English</b><ol class="fz-steps"><li class="fz-step"><span class="fz-num">1</span><span>Write down given and required quantities, pick one system (SI: kg, m, s, mol, K), and use scientific notation for large numbers.</span></li><li class="fz-step"><span class="fz-num">2</span><span>Use a conversion factor equal to 1 so the old unit cancels (1 m = 100 cm, 1 kg = 1000 g).</span></li><li class="fz-step"><span class="fz-num">3</span><span>In AES distinguish mass lbm from force lbf and use g_c = 32.174 lbm·ft/(lbf·s²) in F = ma/g_c.</span></li><li class="fz-step"><span class="fz-num">4</span><span>Weight is a force, not a mass: W = mg/g_c, with g_c = 1 in SI so W = mg in newtons.</span></li><li class="fz-step"><span class="fz-num">5</span><span>Check dimensional homogeneity: added terms must have identical units and both sides identical dimensions.</span></li></ol></div>
+    </div>
+    <div class="fz-card">
+      <h3>مثال صغير يتحل في دقيقة · One-minute example</h3>
+      <div class="fz-example"><p class="ar">حوّل 400 in³/day إلى cm³/min:
+1 in = 2.54 cm ⇒ 1 in³ = 16.387 cm³، و1 day = 1440 min.
+400 × 16.387 ÷ 1440 ≈ 4.55 cm³/min.</p><p class="en">Convert 400 in³/day to cm³/min:
+1 in = 2.54 cm ⇒ 1 in³ = 16.387 cm³, and 1 day = 1440 min.
+400 × 16.387 ÷ 1440 ≈ 4.55 cm³/min.</p></div>
+      <h3 class="fz-sub">ملخص في لمحة · In one look</h3>
+      <ul class="fz-look ar"><li>SI: kg, m, s, K, mol · AES: lbm, ft, s, °R · 1 N = 1 kg·m/s² = 10⁵ dyne.</li><li>W = mg/g_c (وزن قوة مش كتلة)، وg_c = 1 في SI و32.174 في AES.</li><li>درجة الحرارة المطلقة: T(K) = t(°C) + 273.15، وT(°R) = 1.8 T(K).</li></ul>
+      <ul class="fz-look en"><li>SI: kg, m, s, K, mol · AES: lbm, ft, s, °R · 1 N = 1 kg·m/s² = 10⁵ dyne.</li><li>W = mg/g_c (weight is a force), with g_c = 1 in SI and 32.174 in AES.</li><li>Absolute temperature: T(K) = t(°C) + 273.15 and T(°R) = 1.8 T(K).</li></ul>
+      <div class="fz-trap"><b>أكتر غلط شائع · Top trap</b><p class="ar">متجمعش كميتين بوحدات مختلفة قبل التحويل، ومتكتبش 32.174 في معادلة SI؛ g_c عامل تحويل مش تسارع.</p><p class="en">Do not add unlike units before converting, and never insert 32.174 in an SI equation; g_c is a conversion factor, not an acceleration.</p></div>
+    </div>
+  </div>
+</section>
     <section class="section" id="idea">
       <div class="callout tip">
         <div class="icon">1</div>
@@ -394,7 +422,7 @@
     <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
   </div>
 </div>
-        <div class="formula law-card" id="law-c_gas_mixture" id="law-c_gas_mixture">
+        <div class="formula law-card" id="law-c_gas_mixture">
   <div class="fhead">
     <div><span class="flabel">Average molar mass</span><span class="flabel-en">Gas mixtures: Dalton &amp; mole fraction</span></div>
     <span class="law-id">c_gas_mixture</span>

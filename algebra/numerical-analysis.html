@@ -58,6 +58,34 @@
 <main class="container" id="main">
   <div class="layout">
     <article>
+<section id="from-zero" class="section from-zero">
+  <div class="section-head"><div><div class="kicker">0 · ابدأ من الصفر · Start from zero</div><h2>التحليل العددي وإيجاد الجذور · ابدأ من الصفر · Numerical Analysis (Root Finding) · Start from zero</h2><p class="muted">شرح سلس من أول حاجة لحد السؤال في الامتحان · Smooth walkthrough from the very first idea to the exam question.</p></div></div>
+  <div class="fz-grid">
+    <div class="fz-card">
+      <h3>الفكرة ببساطة · The idea in plain words</h3>
+      <p class="ar">بعض المعادلات مش بتتحل بالقوانين المغلقة السهلة، فالطرق العددية بتوصّلنا لجذر تقريبي بخطوات متكررة لحد ما نوصل للدقة المطلوبة.</p>
+      <p class="en">Some equations have no easy exact solution, so numerical methods approach a root by repeating simple steps until the required accuracy is reached.</p>
+      <div class="fz-analogy"><b>تخيل كده · Think of it like this</b><p class="ar">زي ما بتدوّر على مفتاح في أوضة مظلمة: بتضيّق مساحة البحث شوية بشوية لحد ما تلمسه.</p><p class="en">Like finding a key in a dark room: you shrink the search area little by little until you touch it.</p></div>
+    </div>
+    <div class="fz-card">
+      <h3>خطوة بخطوة · Step by step</h3>
+      <div class="fz-lang"><b>عربي</b><ol class="fz-steps"><li class="fz-step"><span class="fz-num">1</span><span>في التنصيف اختار فترة [a, b] بحيث f(a) وf(b) مختلفتان في الإشارة، فالمسار يقطع الصفر بينهم.</span></li><li class="fz-step"><span class="fz-num">2</span><span>احسب المنتصف m = (a + b)/2؛ لو f(a) × f(m) &lt; 0 خُد النصف [a, m] وإلا خُد [m, b]، وكرّر.</span></li><li class="fz-step"><span class="fz-num">3</span><span>في النقطة الثابتة حوّل f(x) = 0 إلى x = g(x)، وابدأ بـ x₀ ثم كرّر xₙ₊₁ = g(xₙ) بشرط |g′(x)| &lt; 1 قرب الجذر.</span></li><li class="fz-step"><span class="fz-num">4</span><span>في نيوتن–رافسون استخدم xₙ₊₁ = xₙ − f(xₙ)/f′(xₙ)، ووقّف لما الجواب يثبت بالدقة المطلوبة.</span></li><li class="fz-step"><span class="fz-num">5</span><span>في الآخر عوّض القيمة في f(x) وتأكد إنها قريبة من صفر.</span></li></ol></div>
+      <div class="fz-lang"><b>English</b><ol class="fz-steps"><li class="fz-step"><span class="fz-num">1</span><span>For bisection choose an interval [a, b] where f(a) and f(b) have opposite signs, so a root lies between them.</span></li><li class="fz-step"><span class="fz-num">2</span><span>Compute the midpoint m = (a + b)/2; keep [a, m] if f(a) × f(m) &lt; 0, otherwise keep [m, b], and repeat.</span></li><li class="fz-step"><span class="fz-num">3</span><span>For fixed-point iteration rewrite f(x) = 0 as x = g(x), start at x₀, and repeat xₙ₊₁ = g(xₙ) with |g′(x)| &lt; 1 near the root.</span></li><li class="fz-step"><span class="fz-num">4</span><span>For Newton–Raphson use xₙ₊₁ = xₙ − f(xₙ)/f′(xₙ) and stop when successive values agree to the required decimals.</span></li><li class="fz-step"><span class="fz-num">5</span><span>Substitute the final value into f(x) to check it is close to zero.</span></li></ol></div>
+    </div>
+    <div class="fz-card">
+      <h3>مثال صغير يتحل في دقيقة · One-minute example</h3>
+      <div class="fz-example"><p class="ar">نحل x² − 2 = 0 بنيوتن بداية من x₀ = 1:
+x₁ = 1 − (1 − 2)/(2×1) = 1.5
+x₂ = 1.5 − (2.25 − 2)/(2×1.5) = 1.4167، والجذر الحقيقي √2 ≈ 1.4142.</p><p class="en">Solve x² − 2 = 0 by Newton starting at x₀ = 1:
+x₁ = 1 − (1 − 2)/(2×1) = 1.5
+x₂ = 1.5 − (2.25 − 2)/(2×1.5) = 1.4167; the true root is √2 ≈ 1.4142.</p></div>
+      <h3 class="fz-sub">ملخص في لمحة · In one look</h3>
+      <ul class="fz-look ar"><li>التنصيف مضمون التقارب بس بطيء، ونيوتن أسرع بكتير بس محتاج f′(x) ≠ 0.</li><li>شرط تقارب النقطة الثابتة: |g′(x)| &lt; 1 حوالين الجذر.</li><li>معيار الوقف المتعارف عليه: |xₙ₊₁ − xₙ| أصغر من الدقة المطلوبة.</li></ul>
+      <ul class="fz-look en"><li>Bisection is guaranteed to converge but is slow; Newton is much faster but needs f′(x) ≠ 0.</li><li>Fixed-point iteration converges when |g′(x)| &lt; 1 near the root.</li><li>A usual stopping test is |xₙ₊₁ − xₙ| smaller than the required tolerance.</li></ul>
+      <div class="fz-trap"><b>أكتر غلط شائع · Top trap</b><p class="ar">الوقوف عند قيمة f′(x) = 0 في نيوتن بيسبّب القسمة على صفر، أو اختيار فترة تنصيف طرفاها نفس الإشارة فمفيش جذر مضمون داخلها.</p><p class="en">Starting Newton at a point where f′(x) = 0 causes division by zero, and choosing a bisection interval with same-sign ends gives no guaranteed root.</p></div>
+    </div>
+  </div>
+</section>
       <section class="section" id="idea">
         <div class="kicker">1 · The idea</div>
         <h2>Bracketing and iteration</h2>

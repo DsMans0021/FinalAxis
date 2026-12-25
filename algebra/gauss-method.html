@@ -58,6 +58,34 @@
 <main class="container" id="main">
   <div class="layout">
     <article>
+<section id="from-zero" class="section from-zero">
+  <div class="section-head"><div><div class="kicker">0 · ابدأ من الصفر · Start from zero</div><h2>حذف جاوس · ابدأ من الصفر · Gauss&#x27;s Elimination Method · Start from zero</h2><p class="muted">شرح سلس من أول حاجة لحد السؤال في الامتحان · Smooth walkthrough from the very first idea to the exam question.</p></div></div>
+  <div class="fz-grid">
+    <div class="fz-card">
+      <h3>الفكرة ببساطة · The idea in plain words</h3>
+      <p class="ar">نظام المعادلات الخطية هو مجموعة معادلات من الدرجة الأولى في مجاهيل مشتركة. حذف جاوس بيحوّله لمصفوفة سلمية نحلها من تحت لفوق بالتعويض العكسي.</p>
+      <p class="en">A linear system is several first-degree equations sharing the same unknowns. Gaussian elimination turns it into a staircase matrix solved from the bottom up by back-substitution.</p>
+      <div class="fz-analogy"><b>تخيل كده · Think of it like this</b><p class="ar">زي ترتيب أدراج دولاب واحد ورا التاني: بتصفّي عمود عمود لحد ما كل صف يطلع فيه مجهول واحد بس.</p><p class="en">Like tidying drawers one at a time: you clear column by column until each row contains just one unknown.</p></div>
+    </div>
+    <div class="fz-card">
+      <h3>خطوة بخطوة · Step by step</h3>
+      <div class="fz-lang"><b>عربي</b><ol class="fz-steps"><li class="fz-step"><span class="fz-num">1</span><span>اكتب المصفوفة الممتدة [A | B]: معاملات المجاهيل على الشمال والطرف الأيمن بعد خط فاصل.</span></li><li class="fz-step"><span class="fz-num">2</span><span>اختار معامل غير صفري في أول عمود كمحور، واستخدم عمليات الصفوف لتصفير كل العناصر اللي تحته.</span></li><li class="fz-step"><span class="fz-num">3</span><span>انتقل للعمود التالي وكرّر لحد ما توصل للصورة السلمية: تحت كل محور أصفار.</span></li><li class="fz-step"><span class="fz-num">4</span><span>لو عدد الصفوف غير الصفرية أقل من عدد المجاهيل، خُد متغير حر t واكتب باقي المجاهيل بدلالته.</span></li><li class="fz-step"><span class="fz-num">5</span><span>عوّض من آخر صف لأول صف، وبعدين جرّب الحل في كل معادلة أصلية.</span></li></ol></div>
+      <div class="fz-lang"><b>English</b><ol class="fz-steps"><li class="fz-step"><span class="fz-num">1</span><span>Write the augmented matrix [A | B]: coefficients on the left, constants on the right of a divider.</span></li><li class="fz-step"><span class="fz-num">2</span><span>Pick a non-zero entry in the first column as pivot and use row operations to make everything below it zero.</span></li><li class="fz-step"><span class="fz-num">3</span><span>Move to the next column and repeat until the matrix is in row-echelon form: zeros below every pivot.</span></li><li class="fz-step"><span class="fz-num">4</span><span>If there are fewer non-zero rows than unknowns, choose a free variable t and express the others in terms of it.</span></li><li class="fz-step"><span class="fz-num">5</span><span>Back-substitute from the bottom row upward, then check the solution in every original equation.</span></li></ol></div>
+    </div>
+    <div class="fz-card">
+      <h3>مثال صغير يتحل في دقيقة · One-minute example</h3>
+      <div class="fz-example"><p class="ar">النظام: x + y = 5 و x − y = 1.
+المصفوفة [1 1 | 5؛ 1 −1 | 1]، وبطرح الصف الأول من الثاني: [1 1 | 5؛ 0 −2 | −4].
+من الصف الثاني y = 2، وبالتعويض x = 5 − 2 = 3، فالحل (3، 2).</p><p class="en">System: x + y = 5 and x − y = 1.
+Augmented matrix [1 1 | 5; 1 −1 | 1]; subtracting row 1 from row 2 gives [1 1 | 5; 0 −2 | −4].
+Row 2 gives y = 2, then x = 5 − 2 = 3, so the solution is (3, 2).</p></div>
+      <h3 class="fz-sub">ملخص في لمحة · In one look</h3>
+      <ul class="fz-look ar"><li>العمليات المسموحة: تبديل صفين، ضرب صف في عدد غير صفر، وإضافة مضاعف صف لصف تاني.</li><li>لو ظهر صف [0 0 ... 0 | c] مع c ≠ 0 فالنظام متناقض ومفيش له حل.</li><li>صفوف غير صفرية = عدد المجاهيل ⟹ حل وحيد؛ أقل منهم ⟹ حلول لا نهائية بمتغير حر.</li></ul>
+      <ul class="fz-look en"><li>Allowed row operations: swap two rows, multiply a row by a non-zero number, add a multiple of one row to another.</li><li>A row [0 0 ... 0 | c] with c ≠ 0 means the system is inconsistent and has no solution.</li><li>Non-zero rows = number of unknowns ⟹ unique solution; fewer rows ⟹ infinitely many solutions with a free variable.</li></ul>
+      <div class="fz-trap"><b>أكتر غلط شائع · Top trap</b><p class="ar">أشيع غلط إنك تعمل العملية على جهة المصفوفة اليسار وتنسى الطرف الأيمن، أو تختار محوره صفر فتخسر معادلة.</p><p class="en">Applying a row operation only to the left side and forgetting the constants, or using a zero pivot and losing an equation.</p></div>
+    </div>
+  </div>
+</section>
       <section class="section" id="system">
         <div class="kicker">1 · Linear systems</div>
         <h2>From equations to an augmented matrix</h2>

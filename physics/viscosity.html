@@ -45,6 +45,34 @@
 </header>
 <div class="container layout" id="main">
   <article>
+<section id="from-zero" class="section from-zero">
+  <div class="section-head"><div><div class="kicker">0 · ابدأ من الصفر · Start from zero</div><h2>اللزوجة · Viscosity</h2><p class="muted">شرح سلس من أول حاجة لحد السؤال في الامتحان · Smooth walkthrough from the very first idea to the exam question.</p></div></div>
+  <div class="fz-grid">
+    <div class="fz-card">
+      <h3>الفكرة ببساطة · The idea in plain words</h3>
+      <p class="ar">اللزوجة هي مقاومة المائع للحركة، أو الاحتكاك الداخلي بين طبقاته؛ العسل لزوجته عالية فبيجري ببطء، والماية لزوجتها صغيرة فبتجري بسهولة.</p>
+      <p class="en">Viscosity is a fluid&#x27;s internal resistance to flow: honey has high viscosity and flows slowly, water has low viscosity and flows easily.</p>
+      <div class="fz-analogy"><b>تخيل كده · Think of it like this</b><p class="ar">تخيل طبقات ورق بتنزلق فوق بعضها: كل ما زاد الاحتكاك بين الطبقات احتجت قوة أكبر تحرّكها، وده بالظبط اللي بتعمله اللزوجة جوه المائع.</p><p class="en">Imagine sheets of paper sliding over each other: the more friction between layers, the more force you need — that is viscosity inside a fluid.</p></div>
+    </div>
+    <div class="fz-card">
+      <h3>خطوة بخطوة · Step by step</h3>
+      <div class="fz-lang"><b>عربي</b><ol class="fz-steps"><li class="fz-step"><span class="fz-num">1</span><span>قانون نيوتن للزوجة: الإجهاد القصي τ = F/A = η (dv/dy)، ووحدة η هي Pa·s (و1 Pa·s = 10 Poise).</span></li><li class="fz-step"><span class="fz-num">2</span><span>اللزوجة الكينماتيكية ν = η/ρ ووحدتها m²/s (و1 Stokes = 10⁻⁴ m²/s).</span></li><li class="fz-step"><span class="fz-num">3</span><span>السريان الطبقي في أنبوب: قانون بوازوي Q = πr⁴ΔP/(8ηL)، فالتدفق حساس جدًا لنصف القطر (Q ∝ r⁴).</span></li><li class="fz-step"><span class="fz-num">4</span><span>لكرة ساقطة في مائع: مقاومة ستوكس F_d = 6πηrv، والسرعة الحدية v_t = 2r²(ρ_s − ρ_f)g/(9η).</span></li><li class="fz-step"><span class="fz-num">5</span><span>رقم رينولدز Re = ρvd/η يحدد النظام: Re &lt; 2000 طبقي، Re &gt; 3000 مضطرب.</span></li></ol></div>
+      <div class="fz-lang"><b>English</b><ol class="fz-steps"><li class="fz-step"><span class="fz-num">1</span><span>Newton&#x27;s law of viscosity: shear stress τ = F/A = η (dv/dy), with η in Pa·s (1 Pa·s = 10 Poise).</span></li><li class="fz-step"><span class="fz-num">2</span><span>Kinematic viscosity ν = η/ρ in m²/s (1 Stokes = 10⁻⁴ m²/s).</span></li><li class="fz-step"><span class="fz-num">3</span><span>Laminar pipe flow obeys Poiseuille&#x27;s law Q = πr⁴ΔP/(8ηL), so flow is very sensitive to radius (Q ∝ r⁴).</span></li><li class="fz-step"><span class="fz-num">4</span><span>For a falling sphere, Stokes drag F_d = 6πηrv and terminal speed v_t = 2r²(ρ_s − ρ_f)g/(9η).</span></li><li class="fz-step"><span class="fz-num">5</span><span>Reynolds number Re = ρvd/η sets the regime: Re &lt; 2000 laminar, Re &gt; 3000 turbulent.</span></li></ol></div>
+    </div>
+    <div class="fz-card">
+      <h3>مثال صغير يتحل في دقيقة · One-minute example</h3>
+      <div class="fz-example"><p class="ar">أنبوب نصف قطره 2.0 mm وطوله 1.0 m، فرق ضغط 400 Pa، ومائع لزوجته 0.010 Pa·s:
+Q = π(2.0×10⁻³)⁴ × 400 ÷ (8 × 0.010 × 1.0)
+= π × 1.6×10⁻¹¹ × 400 ÷ 0.08 ≈ 2.5×10⁻⁷ m³/s.</p><p class="en">A pipe of radius 2.0 mm and length 1.0 m has ΔP = 400 Pa for a fluid with η = 0.010 Pa·s:
+Q = π(2.0×10⁻³)⁴ × 400 ÷ (8 × 0.010 × 1.0)
+= π × 1.6×10⁻¹¹ × 400 ÷ 0.08 ≈ 2.5×10⁻⁷ m³/s.</p></div>
+      <h3 class="fz-sub">ملخص في لمحة · In one look</h3>
+      <ul class="fz-look ar"><li>τ = η(dv/dy)، وν = η/ρ، ووحدة اللزوجة الديناميكية Pa·s.</li><li>بوازوي: Q ∝ r⁴ΔP/(ηL)، فتنصيف r يقلّل التدفق 16 مرة.</li><li>ستوكس: v_t ∝ r²، وRe &lt; 2000 طبقي / Re &gt; 3000 مضطرب.</li></ul>
+      <ul class="fz-look en"><li>τ = η(dv/dy), ν = η/ρ, and dynamic viscosity is measured in Pa·s.</li><li>Poiseuille: Q ∝ r⁴ΔP/(ηL), so halving r cuts flow by 16.</li><li>Stokes: v_t ∝ r²; Re &lt; 2000 laminar and Re &gt; 3000 turbulent.</li></ul>
+      <div class="fz-trap"><b>أكتر غلط شائع · Top trap</b><p class="ar">في بوازوي استخدم نصف القطر r مش القطر d، ولو تضاعف r التدفق بيتضاعف 16 مرة مش مرتين.</p><p class="en">In Poiseuille&#x27;s law use radius r, not diameter d; doubling r increases flow 16-fold, not two-fold.</p></div>
+    </div>
+  </div>
+</section>
     <section class="section" id="idea">
       <div class="callout tip">
         <div class="icon">1</div>
@@ -274,7 +302,7 @@
     <div><strong>غلط شائع يتكرر</strong><span>تطبيقه عند سرعات عالية حيث يظهر اضطراب (Re كبير).</span></div>
   </div>
 </div>
-        <div class="formula law-card" id="law-p_terminal" id="law-p_terminal">
+        <div class="formula law-card" id="law-p_terminal">
   <div class="fhead">
     <div><span class="flabel">Terminal velocity</span><span class="flabel-en">Terminal velocity</span></div>
     <span class="law-id">p_terminal</span>

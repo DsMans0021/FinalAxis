@@ -45,6 +45,34 @@
 </header>
 <div class="container layout" id="main">
   <article>
+<section id="from-zero" class="section from-zero">
+  <div class="section-head"><div><div class="kicker">0 · ابدأ من الصفر · Start from zero</div><h2>القانون الثاني للديناميكا الحرارية · Second Law of Thermodynamics</h2><p class="muted">شرح سلس من أول حاجة لحد السؤال في الامتحان · Smooth walkthrough from the very first idea to the exam question.</p></div></div>
+  <div class="fz-grid">
+    <div class="fz-card">
+      <h3>الفكرة ببساطة · The idea in plain words</h3>
+      <p class="ar">القانون الأول بيقول الطاقة محفوظة، أما القانون الثاني بيحدد اتجاهها: الحرارة بتنتقل من الساخن للبارد لوحدها، ومفيش محرك بيحوّل كل الحرارة لشغل.</p>
+      <p class="en">The first law says energy is conserved; the second law fixes the direction: heat flows spontaneously from hot to cold, and no engine converts all heat into work.</p>
+      <div class="fz-analogy"><b>تخيل كده · Think of it like this</b><p class="ar">زي الماية ما بطلعش من الوادي لفوق لوحدها؛ لازم مضخة (شغل خارجي)، وكمان أي محرك لازم يصرف جزء حرارة للبارد زي ما بيرمي عادم.</p><p class="en">Water does not flow uphill by itself — it needs a pump — and every engine must dump some heat to a cold sink just like exhaust.</p></div>
+    </div>
+    <div class="fz-card">
+      <h3>خطوة بخطوة · Step by step</h3>
+      <div class="fz-lang"><b>عربي</b><ol class="fz-steps"><li class="fz-step"><span class="fz-num">1</span><span>صيغة كلفن-بلانك: مفيش محرك في دورة يحوّل كل Q_h لشغل؛ لازم يرمي Q_c للمصدر البارد فـ e &lt; 1 دايمًا.</span></li><li class="fz-step"><span class="fz-num">2</span><span>احسب الشغل الناتج W_eng = Q_h − Q_c، والكفاءة e = W_eng/Q_h = 1 − Q_c/Q_h.</span></li><li class="fz-step"><span class="fz-num">3</span><span>أعلى كفاءة (محرك كارنو) بين مصدرين T_h وT_c بالكلفن: e_C = 1 − T_c/T_h.</span></li><li class="fz-step"><span class="fz-num">4</span><span>الإنتروبيا مقياس لعدم النظام، وتغيرها في عملية عكوسة ΔS = Q_rev/T بوحدة J/K، وهي خاصية حالة.</span></li><li class="fz-step"><span class="fz-num">5</span><span>القانون الثاني: ΔS_total = ΔS_sys + ΔS_env ≥ 0، ويساوي صفر بس في العملية العكوسة المثالية.</span></li></ol></div>
+      <div class="fz-lang"><b>English</b><ol class="fz-steps"><li class="fz-step"><span class="fz-num">1</span><span>Kelvin-Planck statement: no cyclic engine turns all Q_h into work; it must reject Q_c to a cold sink, so e &lt; 1.</span></li><li class="fz-step"><span class="fz-num">2</span><span>Compute net work W_eng = Q_h − Q_c and efficiency e = W_eng/Q_h = 1 − Q_c/Q_h.</span></li><li class="fz-step"><span class="fz-num">3</span><span>Maximum (Carnot) efficiency between reservoirs T_h and T_c in kelvin: e_C = 1 − T_c/T_h.</span></li><li class="fz-step"><span class="fz-num">4</span><span>Entropy measures disorder; for a reversible step ΔS = Q_rev/T in J/K, and S is a state function.</span></li><li class="fz-step"><span class="fz-num">5</span><span>Second law: ΔS_total = ΔS_sys + ΔS_env ≥ 0, equal to zero only for a perfectly reversible process.</span></li></ol></div>
+    </div>
+    <div class="fz-card">
+      <h3>مثال صغير يتحل في دقيقة · One-minute example</h3>
+      <div class="fz-example"><p class="ar">محرك كارنو بين مصدر 600 K ومصدر 300 K:
+e_C = 1 − 300 ÷ 600 = 0.50 = 50%.
+لو امتص 1000 J: الشغل = 0.50 × 1000 = 500 J، والحرارة المطرودة = 500 J.</p><p class="en">A Carnot engine works between 600 K and 300 K:
+e_C = 1 − 300 ÷ 600 = 0.50 = 50%.
+If it absorbs 1000 J: work = 0.50 × 1000 = 500 J and rejected heat = 500 J.</p></div>
+      <h3 class="fz-sub">ملخص في لمحة · In one look</h3>
+      <ul class="fz-look ar"><li>e = W_eng/Q_h = 1 − Q_c/Q_h، وكارنو e_C = 1 − T_c/T_h بالكلفن.</li><li>ΔS = Q_rev/T بوحدة J/K، وΔS_total ≥ 0 لأي عملية طبيعية.</li><li>لتحسين كفاءة كارنو ارفع T_h أو اخفض T_c، والخفض أقوى بنفس مقدار الكلفن.</li></ul>
+      <ul class="fz-look en"><li>e = W_eng/Q_h = 1 − Q_c/Q_h and Carnot e_C = 1 − T_c/T_h in kelvin.</li><li>ΔS = Q_rev/T in J/K and ΔS_total ≥ 0 for every real process.</li><li>Improve Carnot efficiency by raising T_h or lowering T_c; lowering T_c helps more per kelvin.</li></ul>
+      <div class="fz-trap"><b>أكتر غلط شائع · Top trap</b><p class="ar">متحسبش كفاءة كارنو بـ °C، ومتظنّش إن Q = 0 معناها ΔS = 0؛ في التمدد الحر الكظوم ΔS &gt; 0 لأنه غير عكوس.</p><p class="en">Never use °C in Carnot efficiency, and do not assume Q = 0 implies ΔS = 0; adiabatic free expansion is irreversible with ΔS &gt; 0.</p></div>
+    </div>
+  </div>
+</section>
     <section class="section" id="idea">
       <div class="callout tip">
         <div class="icon">🔁</div>

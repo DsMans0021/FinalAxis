@@ -45,6 +45,32 @@
 </header>
 <div class="container layout" id="main">
   <article>
+<section id="from-zero" class="section from-zero">
+  <div class="section-head"><div><div class="kicker">0 · ابدأ من الصفر · Start from zero</div><h2>الحركة في مستوى · ابدأ من الصفر · Plane Motion · Start from zero</h2><p class="muted">شرح سلس من أول حاجة لحد السؤال في الامتحان · Smooth walkthrough from the very first idea to the exam question.</p></div></div>
+  <div class="fz-grid">
+    <div class="fz-card">
+      <h3>الفكرة ببساطة · The idea in plain words</h3>
+      <p class="ar">الحركة المنحنية في مستوى معناها إن الجسيم بيمشي على مسار غير مستقيم؛ السرعة دايمًا مماسية للمسار، والتسارع يتقسم لجزء يغيّر المقدار وجزء يغيّر الاتجاه.</p>
+      <p class="en">In plane curvilinear motion the particle follows a curved path: velocity is always tangent, and acceleration splits into a part that changes speed and a part that changes direction.</p>
+      <div class="fz-analogy"><b>تخيل كده · Think of it like this</b><p class="ar">زي عربية بتلف في منعطف: دوّاسة البنزين بتغيّر السرعة (مماسي)، والمقود بيغيّر الاتجاه (عمودي).</p><p class="en">Like a car rounding a bend: the pedal changes speed (tangential), the steering wheel changes direction (normal).</p></div>
+    </div>
+    <div class="fz-card">
+      <h3>خطوة بخطوة · Step by step</h3>
+      <div class="fz-lang"><b>عربي</b><ol class="fz-steps"><li class="fz-step"><span class="fz-num">1</span><span>في الإحداثيات الديكارتية اكتب r = x(t)i + y(t)j واشتفّ مرتين: v = ẋi + ẏj، a = ẍi + ẏj.</span></li><li class="fz-step"><span class="fz-num">2</span><span>في الإحداثيات القطبية (r، θ) استخدم vr = ṙ و vθ = rθ̇، و ar = r̈ − rθ̇² و aθ = rθ̈ + 2ṙθ̇.</span></li><li class="fz-step"><span class="fz-num">3</span><span>في الإحداثيات الطبيعية استخدم at = dv/dt و an = v²/ρ، حيث ρ نصف قطر الانحناء.</span></li><li class="fz-step"><span class="fz-num">4</span><span>احسب |v| = √(vr² + vθ²) أو |a| = √(at² + an²)، واستخدم ρ = v²/an لو المطلوب نصف القطر.</span></li><li class="fz-step"><span class="fz-num">5</span><span>حلّل a على المماس والعمودي حسب المطلوب: تغيّر السرعة من at، وتغيّر الاتجاه من an.</span></li></ol></div>
+      <div class="fz-lang"><b>English</b><ol class="fz-steps"><li class="fz-step"><span class="fz-num">1</span><span>In Cartesian coordinates write r = x(t)i + y(t)j and differentiate twice: v = ẋi + ẏj, a = ẍi + ẏj.</span></li><li class="fz-step"><span class="fz-num">2</span><span>In polar coordinates (r, θ) use vr = ṙ, vθ = rθ̇, ar = r̈ − rθ̇², and aθ = rθ̈ + 2ṙθ̇.</span></li><li class="fz-step"><span class="fz-num">3</span><span>In normal–tangential coordinates use at = dv/dt and an = v²/ρ, where ρ is the radius of curvature.</span></li><li class="fz-step"><span class="fz-num">4</span><span>Find |v| = √(vr² + vθ²) or |a| = √(at² + an²), and use ρ = v²/an if the radius is required.</span></li><li class="fz-step"><span class="fz-num">5</span><span>Project acceleration onto the tangent for changes of speed and onto the normal for changes of direction.</span></li></ol></div>
+    </div>
+    <div class="fz-card">
+      <h3>مثال صغير يتحل في دقيقة · One-minute example</h3>
+      <div class="fz-example"><p class="ar">جسيم بيتحرك على دائرة نصف قطرها ρ = 2 m بسرعة ثابتة v = 6 m/s.
+at = dv/dt = 0، و an = v²/ρ = 36/2 = 18 m/s² نحو المركز.</p><p class="en">A particle moves on a circle of radius ρ = 2 m at constant speed v = 6 m/s.
+at = dv/dt = 0, and an = v²/ρ = 36/2 = 18 m/s² towards the centre.</p></div>
+      <h3 class="fz-sub">ملخص في لمحة · In one look</h3>
+      <ul class="fz-look ar"><li>السرعة مماسية دايمًا؛ at = dv/dt مسؤولة عن تغيير المقدار، و an = v²/ρ عن تغيير الاتجاه.</li><li>في القطبية: vr = ṙ، vθ = rθ̇، والحد 2ṙθ̇ في aθ هو حدّ كوريوليس.</li><li>سرعة ثابتة معناها at = 0 بس an مش صفر طول ما المسار منحني.</li></ul>
+      <ul class="fz-look en"><li>Velocity is always tangent; at = dv/dt changes the magnitude, an = v²/ρ changes the direction.</li><li>In polar form: vr = ṙ, vθ = rθ̇, and the 2ṙθ̇ term in aθ is the Coriolis term.</li><li>Constant speed means at = 0, but an is not zero on a curved path.</li></ul>
+      <div class="fz-trap"><b>أكتر غلط شائع · Top trap</b><p class="ar">الظن إن «سرعة ثابتة» معناها تسارع صفر، أو نسيان الحد −rθ̇² في ar والحد 2ṙθ̇ في aθ.</p><p class="en">Thinking constant speed means zero acceleration, or forgetting the −rθ̇² term in ar and the 2ṙθ̇ term in aθ.</p></div>
+    </div>
+  </div>
+</section>
     <section class="section" id="idea">
       <div class="callout tip">
         <div class="icon">🌀</div>

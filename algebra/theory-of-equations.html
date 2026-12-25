@@ -58,6 +58,34 @@
 <main class="container" id="main">
   <div class="layout">
     <article>
+<section id="from-zero" class="section from-zero">
+  <div class="section-head"><div><div class="kicker">0 · ابدأ من الصفر · Start from zero</div><h2>نظرية المعادلات وطريقة هورنر · ابدأ من الصفر · Theory of Equations (Horner&#x27;s Method) · Start from zero</h2><p class="muted">شرح سلس من أول حاجة لحد السؤال في الامتحان · Smooth walkthrough from the very first idea to the exam question.</p></div></div>
+  <div class="fz-grid">
+    <div class="fz-card">
+      <h3>الفكرة ببساطة · The idea in plain words</h3>
+      <p class="ar">المعادلة كثيرة الحدود f(x) = 0 جذورها قيم x اللي بتخليها تساوي صفر. طريقة هورنر بتقسّم كثير الحدود على (x − c) بسرعة في جدول صغير من غير كتابة x.</p>
+      <p class="en">A polynomial equation f(x) = 0 has roots: the values of x that make it zero. Horner&#x27;s method divides a polynomial by (x − c) quickly in a small table without writing x.</p>
+      <div class="fz-analogy"><b>تخيل كده · Think of it like this</b><p class="ar">زي القسمة الطويلة بس مضغوطة في صفّين: بنزل المعاملات ونضرب في c ونجمع، خطوة خطوة.</p><p class="en">Like long division compressed into two lines: bring down coefficients, multiply by c, and add step by step.</p></div>
+    </div>
+    <div class="fz-card">
+      <h3>خطوة بخطوة · Step by step</h3>
+      <div class="fz-lang"><b>عربي</b><ol class="fz-steps"><li class="fz-step"><span class="fz-num">1</span><span>رتّب المعاملات تنازليًا حسب القوى (ما تنساش الصفر لو فيه قوة ناقصة)، واكتب c على الشمال للقسمة على (x − c).</span></li><li class="fz-step"><span class="fz-num">2</span><span>انزل أول معامل كما هو، اضرب آخر ناتج في c، واجمع الناتج مع المعامل اللي بعده، وكرّر لآخر معامل.</span></li><li class="fz-step"><span class="fz-num">3</span><span>آخر رقم هو الباقي R = f(c)، والأرقام اللي قبله هي معاملات الخارج بدرجة أقل واحد.</span></li><li class="fz-step"><span class="fz-num">4</span><span>لو الباقي صفر يبقى c جذر، وكرّر القسمة بنفس c عشان تعرف كم مرة الجذر متكرر.</span></li><li class="fz-step"><span class="fz-num">5</span><span>لتحويل الجذور فرض y = x − h (الجذور تقل بـ h) وشغّل الجدول على h عدة مرات، ثم اقرأ المعاملات من تحت لفوق.</span></li></ol></div>
+      <div class="fz-lang"><b>English</b><ol class="fz-steps"><li class="fz-step"><span class="fz-num">1</span><span>List the coefficients in descending power order (include 0 for a missing power) and put c on the left for division by (x − c).</span></li><li class="fz-step"><span class="fz-num">2</span><span>Bring down the first coefficient; multiply the latest result by c and add it to the next coefficient; repeat to the end.</span></li><li class="fz-step"><span class="fz-num">3</span><span>The final number is the remainder R = f(c); the earlier numbers are the coefficients of the quotient, one degree lower.</span></li><li class="fz-step"><span class="fz-num">4</span><span>If the remainder is 0, c is a root; repeat the division by c to find how many times that root is repeated.</span></li><li class="fz-step"><span class="fz-num">5</span><span>To shift roots put y = x − h (roots decrease by h) and run the table repeatedly with h, reading the new coefficients upwards.</span></li></ol></div>
+    </div>
+    <div class="fz-card">
+      <h3>مثال صغير يتحل في دقيقة · One-minute example</h3>
+      <div class="fz-example"><p class="ar">نقسم f(x) = 2x³ − x² + 2x − 1 على (x − 1)، فـ c = 1 والمعاملات: 2، −1، 2، −1.
+الجدول: انزل 2 ← 2(1) + (−1) = 1 ← 1(1) + 2 = 3 ← 3(1) + (−1) = 2.
+الخارج 2x² + x + 3 والباقي 2 = f(1)، إذن x = 1 مش جذر.</p><p class="en">Divide f(x) = 2x³ − x² + 2x − 1 by (x − 1), so c = 1 and coefficients are 2, −1, 2, −1.
+Table: bring down 2 → 2(1) + (−1) = 1 → 1(1) + 2 = 3 → 3(1) + (−1) = 2.
+Quotient 2x² + x + 3, remainder 2 = f(1), so x = 1 is not a root.</p></div>
+      <h3 class="fz-sub">ملخص في لمحة · In one look</h3>
+      <ul class="fz-look ar"><li>نظرية الباقي: الباقي عند القسمة على (x − c) هو f(c)، ونظرية العامل: لو f(c) = 0 فـ (x − c) عامل.</li><li>تعدد الجذر = عدد مرات القسمة اللي بتعطي باقي صفر قبل أول باقي مختلف عن الصفر.</li><li>لإنقاص الجذور بـ h استخدم h في الجدول، ولزيادتها بـ h استخدم −h.</li></ul>
+      <ul class="fz-look en"><li>Remainder theorem: division by (x − c) leaves f(c); factor theorem: if f(c) = 0 then (x − c) is a factor.</li><li>Multiplicity = how many successive divisions by c give remainder 0 before a non-zero remainder appears.</li><li>To decrease roots by h use h in the table; to increase roots by h use −h.</li></ul>
+      <div class="fz-trap"><b>أكتر غلط شائع · Top trap</b><p class="ar">فخ الإشارة: القسمة على (x + 2) معناها c = −2 مش +2، فلو حطيت +2 هتطلع إجابة غلط من أول خطوة.</p><p class="en">The sign trap: dividing by (x + 2) means c = −2, not +2; using +2 gives a wrong answer from the first step.</p></div>
+    </div>
+  </div>
+</section>
       <section class="section" id="basics">
         <div class="kicker">1 · Polynomials</div>
         <h2>Degree, division, and the remainder theorem</h2>

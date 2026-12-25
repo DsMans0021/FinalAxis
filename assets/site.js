@@ -462,8 +462,11 @@
       const questions = [...quiz.querySelectorAll(".q")];
       const score = document.createElement("div");
       score.className = "scorebar";
+      const isRev = quiz.classList.contains("rev-quiz");
       const isBook = quiz.classList.contains("book-quiz");
-      score.innerHTML = isBook
+      score.innerHTML = isRev
+        ? `<span>أسئلة ملفات المراجعة · REVESIONS exam questions:</span><b class="scoreval">${questions.length} questions</b><span class="muted">— اكتب الحل ثم اضغط «تحقق» لرؤية الحل النموذجي من المصدر</span>`
+        : isBook
         ? `<span>أسئلة الكتاب · Course-book practice:</span><b class="scoreval">${questions.length} questions</b><span class="muted">— اكتب الحل ثم اضغط «تحقق» لرؤية إجابة الكتاب</span>`
         : `<span>Quiz score · نتيجة الاختبار:</span><b class="scoreval">0 / ${questions.length}</b><span class="muted">— اضغط "تحقق" بعد اختيار إجابتك</span>`;
       quiz.prepend(score);
@@ -670,7 +673,7 @@
       <a href="${home}" class="${isHome?'active':''}"><span style="font-size:18px">⌂</span><span>الرئيسية</span></a>
       <a href="${sub}"><span style="font-size:18px">▦</span><span>المواد</span></a>
       <button type="button" id="mobileSearch"><span style="font-size:18px">⌕</span><span>بحث</span></button>
-      <button type="button" id="mobileTimer"><span style="font-size:18px">⏱</span><span>مؤقت</span></button>
+      <a href="${isHome ? '#quick-exams' : '../index.html#quick-exams'}"><span style="font-size:18px">✓</span><span>امتحانات</span></a>
       <a href="${isHome ? 'formulas.html' : '../formulas.html'}"><span style="font-size:18px">∑</span><span>قوانين</span></a>`;
     document.body.appendChild(bar);
     bar.querySelector('#mobileSearch').addEventListener('click', ()=> document.getElementById('searchToggle')?.click());

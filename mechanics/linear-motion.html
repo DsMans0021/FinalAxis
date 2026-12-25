@@ -45,6 +45,34 @@
 </header>
 <div class="container layout" id="main">
   <article>
+<section id="from-zero" class="section from-zero">
+  <div class="section-head"><div><div class="kicker">0 · ابدأ من الصفر · Start from zero</div><h2>الحركة الخطية · ابدأ من الصفر · Linear Motion · Start from zero</h2><p class="muted">شرح سلس من أول حاجة لحد السؤال في الامتحان · Smooth walkthrough from the very first idea to the exam question.</p></div></div>
+  <div class="fz-grid">
+    <div class="fz-card">
+      <h3>الفكرة ببساطة · The idea in plain words</h3>
+      <p class="ar">الحركة الخطية هي حركة جسيم على خط مستقيم، وبنوصفها بالموضع s والسرعة v = ds/dt والتسارع a = dv/dt.</p>
+      <p class="en">Rectilinear motion is a particle moving along a straight line, described by position s, velocity v = ds/dt, and acceleration a = dv/dt.</p>
+      <div class="fz-analogy"><b>تخيل كده · Think of it like this</b><p class="ar">زي رحلة عربية: الموضع بيقولك وصلت فين، والسرعة بيقولك بترك بسرعة إيه دلوقتي، والتسارع بيقولك إزاي السرعة بتتغير.</p><p class="en">Like a car trip: position says where you are, velocity says how fast you move now, and acceleration says how fast that speed changes.</p></div>
+    </div>
+    <div class="fz-card">
+      <h3>خطوة بخطوة · Step by step</h3>
+      <div class="fz-lang"><b>عربي</b><ol class="fz-steps"><li class="fz-step"><span class="fz-num">1</span><span>اختار اتجاهًا موجبًا وثبّت عليه (مثلاً لليمين + ولليسار −)، واكتب كل الكميات بإشارتها.</span></li><li class="fz-step"><span class="fz-num">2</span><span>اشتقّ الموضع مرة لتطلع السرعة v = ds/dt، واشتقّ مرة تانية للتسارع a = dv/dt = v dv/ds.</span></li><li class="fz-step"><span class="fz-num">3</span><span>لو التسارع ثابت استخدم المعادلات الثلاث: v = u + at، s = ut + ½at²، v² = u² + 2as.</span></li><li class="fz-step"><span class="fz-num">4</span><span>لو a دالة في الزمن اندمج: v = u + ∫a dt ثم s = s₀ + ∫v dt.</span></li><li class="fz-step"><span class="fz-num">5</span><span>لو a دالة في الموضع استخدم ½(v² − u²) = ∫a ds، ولو دالة في السرعة استخدم t = ∫dv/a.</span></li></ol></div>
+      <div class="fz-lang"><b>English</b><ol class="fz-steps"><li class="fz-step"><span class="fz-num">1</span><span>Choose one positive direction and stick to it (e.g. right +, left −), giving every quantity its sign.</span></li><li class="fz-step"><span class="fz-num">2</span><span>Differentiate position once for velocity v = ds/dt and again for acceleration a = dv/dt = v dv/ds.</span></li><li class="fz-step"><span class="fz-num">3</span><span>If acceleration is constant use v = u + at, s = ut + ½at², and v² = u² + 2as.</span></li><li class="fz-step"><span class="fz-num">4</span><span>If a is a function of time, integrate: v = u + ∫a dt, then s = s₀ + ∫v dt.</span></li><li class="fz-step"><span class="fz-num">5</span><span>If a is a function of position use ½(v² − u²) = ∫a ds; if it is a function of velocity use t = ∫dv/a.</span></li></ol></div>
+    </div>
+    <div class="fz-card">
+      <h3>مثال صغير يتحل في دقيقة · One-minute example</h3>
+      <div class="fz-example"><p class="ar">جسيم بدأ من السكون (u = 0) بتسارع ثابت a = 4 m/s² لمدة t = 3 s.
+v = u + at = 0 + 4(3) = 12 m/s.
+s = ut + ½at² = 0 + ½(4)(3²) = 18 m.</p><p class="en">A particle starts from rest (u = 0) with constant acceleration a = 4 m/s² for t = 3 s.
+v = u + at = 0 + 4(3) = 12 m/s.
+s = ut + ½at² = 0 + ½(4)(3²) = 18 m.</p></div>
+      <h3 class="fz-sub">ملخص في لمحة · In one look</h3>
+      <ul class="fz-look ar"><li>v = ds/dt و a = dv/dt = v dv/ds؛ والمسافة المقطوعة تختلف عن الإزاحة لو الجسم غيّر اتجاهه.</li><li>معادلات التسارع الثابت تنفع بس لو a ثابتة؛ لو متغيرة لازم التكامل.</li><li>عند أقصى أو أصغر موضع بتكون v = 0، والوقوف اللحظي معناه v = 0 مش بالضرورة a = 0.</li></ul>
+      <ul class="fz-look en"><li>v = ds/dt and a = dv/dt = v dv/ds; distance travelled differs from displacement if the direction reverses.</li><li>The constant-acceleration formulas only apply when a is constant; variable acceleration needs integration.</li><li>At maximum or minimum position v = 0; a momentary stop means v = 0, not necessarily a = 0.</li></ul>
+      <div class="fz-trap"><b>أكتر غلط شائع · Top trap</b><p class="ar">تطبيق s = ut + ½at² على تسارع بيتغيّر مع الزمن، أو نسيان إشارة السالب لما الجسم يبطّئ أو يرجع لورا.</p><p class="en">Applying s = ut + ½at² when acceleration varies with time, or dropping the minus sign when the body slows down or reverses.</p></div>
+    </div>
+  </div>
+</section>
     <section class="section" id="idea">
       <div class="callout tip">
         <div class="icon">📏</div>

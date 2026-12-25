@@ -45,6 +45,34 @@
 </header>
 <div class="container layout" id="main">
   <article>
+<section id="from-zero" class="section from-zero">
+  <div class="section-head"><div><div class="kicker">0 · ابدأ من الصفر · Start from zero</div><h2>القانون الأول للديناميكا الحرارية · First Law of Thermodynamics</h2><p class="muted">شرح سلس من أول حاجة لحد السؤال في الامتحان · Smooth walkthrough from the very first idea to the exam question.</p></div></div>
+  <div class="fz-grid">
+    <div class="fz-card">
+      <h3>الفكرة ببساطة · The idea in plain words</h3>
+      <p class="ar">القانون الأول هو حفظ الطاقة للنظام الحراري: الحرارة اللي بتدخل النظام والشغل المبذول عليه بيغيّروا طاقته الداخلية، يعني ΔE = Q + W.</p>
+      <p class="en">The first law is energy conservation for a thermal system: heat entering the system plus work done on it changes its internal energy, ΔE = Q + W.</p>
+      <div class="fz-analogy"><b>تخيل كده · Think of it like this</b><p class="ar">زي حساب البنك: رصيدك (الطاقة الداخلية) بيتغير بإيداع (حرارة داخلة) أو سحب (شغل بيبذله النظام)، والفرق بين الداخل والخارج هو التغير.</p><p class="en">Like a bank balance: internal energy changes by deposits (heat in) and withdrawals (work done by the system).</p></div>
+    </div>
+    <div class="fz-card">
+      <h3>خطوة بخطوة · Step by step</h3>
+      <div class="fz-lang"><b>عربي</b><ol class="fz-steps"><li class="fz-step"><span class="fz-num">1</span><span>ثبّت الإشارة حسب الكتاب: Q موجب للحرارة الداخلة، وW موجب للشغل المبذول ON النظام (يعني التمدد بيعطي W سالب).</span></li><li class="fz-step"><span class="fz-num">2</span><span>اكتب ΔE = Q + W، حيث W = −∫P dV، وللضغط الثابت W = −PΔV.</span></li><li class="fz-step"><span class="fz-num">3</span><span>عند ثبات الحجم ΔV = 0 ⇒ W = 0 ⇒ ΔE = Q.</span></li><li class="fz-step"><span class="fz-num">4</span><span>عند ثبات الضغط W = −PΔV، وعند ثبات الحرارة لغاز مثالي ΔE = 0 ⇒ Q = −W.</span></li><li class="fz-step"><span class="fz-num">5</span><span>في العملية الكظومة Q = 0 ⇒ ΔE = W، فتمدد الغاز بيبرّده لأنه بيبذل شغل على حساب طاقته.</span></li></ol></div>
+      <div class="fz-lang"><b>English</b><ol class="fz-steps"><li class="fz-step"><span class="fz-num">1</span><span>Fix signs: Q is positive for heat added, and W is positive for work done ON the system (expansion gives W &lt; 0).</span></li><li class="fz-step"><span class="fz-num">2</span><span>Write ΔE = Q + W with W = −∫P dV; at constant pressure W = −PΔV.</span></li><li class="fz-step"><span class="fz-num">3</span><span>At constant volume ΔV = 0 ⇒ W = 0 ⇒ ΔE = Q.</span></li><li class="fz-step"><span class="fz-num">4</span><span>At constant pressure W = −PΔV; for an isothermal ideal gas ΔE = 0 ⇒ Q = −W.</span></li><li class="fz-step"><span class="fz-num">5</span><span>In an adiabatic process Q = 0 ⇒ ΔE = W, so expansion cools the gas as it spends internal energy on work.</span></li></ol></div>
+    </div>
+    <div class="fz-card">
+      <h3>مثال صغير يتحل في دقيقة · One-minute example</h3>
+      <div class="fz-example"><p class="ar">غاز استقبل Q = +500 J وتمدد فبذل 200 J شغل على المحيط (W_on = −200 J):
+ΔE = Q + W = 500 − 200 = +300 J.
+لو نفس التمدد في وعاء معزول (Q = 0): ΔE = −200 J.</p><p class="en">A gas absorbs Q = +500 J and expands, doing 200 J of work on the surroundings (W_on = −200 J):
+ΔE = Q + W = 500 − 200 = +300 J.
+For the same expansion in an insulated vessel (Q = 0): ΔE = −200 J.</p></div>
+      <h3 class="fz-sub">ملخص في لمحة · In one look</h3>
+      <ul class="fz-look ar"><li>ΔE = Q + W مع W = −PΔV عند ثبات الضغط (شغل مبذول ON النظام).</li><li>Q وW طرق لانتقال الطاقة مش خصائص حالة، أما E خاصية حالة (state variable).</li><li>W = 0 عند ثبات الحجم · Q = 0 في الكظوم · ΔE = 0 في المتساوية الحرارة لغاز مثالي.</li></ul>
+      <ul class="fz-look en"><li>ΔE = Q + W with W = −PΔV at constant pressure (work done ON the system).</li><li>Q and W are energy-transfer paths, not state variables; E is a state variable.</li><li>W = 0 at constant volume, Q = 0 for adiabatic, and ΔE = 0 for an isothermal ideal gas.</li></ul>
+      <div class="fz-trap"><b>أكتر غلط شائع · Top trap</b><p class="ar">أخطر فخ: «الغاز بذل 20 J شغل على المحيط» معناها W_on = −20 J مش +20 J، فاقرأ صياغة السؤال قبل الإشارة.</p><p class="en">Top trap: &#x27;the gas does 20 J of work on the environment&#x27; means W_on = −20 J, not +20 J; read the wording before choosing the sign.</p></div>
+    </div>
+  </div>
+</section>
     <section class="section" id="idea">
       <div class="callout tip">
         <div class="icon">⚡</div>
@@ -218,7 +246,7 @@
     <div><strong>غلط شائع يتكرر</strong><span>توقع إن C_P = C_V، أو استعمال γ = C_V/C_P مقلوبة.</span></div>
   </div>
 </div>
-        <div class="formula law-card" id="law-p_cp_cv" id="law-p_cp_cv">
+        <div class="formula law-card" id="law-p_cp_cv">
   <div class="fhead">
     <div><span class="flabel">Internal energy of ideal gas</span><span class="flabel-en">Molar heat capacities &amp; gamma</span></div>
     <span class="law-id">p_cp_cv</span>
