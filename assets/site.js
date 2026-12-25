@@ -183,13 +183,13 @@
     if (isHome) {
       links = Object.values(SUBJECTS).map(s =>
         `<a href="${s.id}/index.html" data-en="${s.name}" data-ar="${s.ar}">${s.name} · ${s.ar}</a>`
-      ).join("") + `<a href="#credits" data-en="Credits" data-ar="المطور">Credits · المطور</a>`;
+      ).join("") + `<a href="#quick-exams" class="exam-nav-link" data-en="Exam models" data-ar="امتحانات">امتحانات · Exams</a>` + `<a href="#credits" data-en="Credits" data-ar="المطور">Credits · المطور</a>`;
     } else {
       links = `<a href="../index.html" class="home-link" data-en="All subjects" data-ar="كل المواد">All subjects · كل المواد</a>` +
         subject.pages.map(p => {
           const active = current === p.file.toLowerCase() ? " active" : "";
           return `<a href="${p.file}" class="${active.trim()}" data-en="${p.en}" data-ar="${p.ar}">${p.en} · ${p.ar}</a>`;
-        }).join("");
+        }).join("") + `<a href="final-exam.html" class="exam-nav-link" data-en="Exam models" data-ar="امتحانات">امتحانات · Exams</a>`;
     }
 
     el.innerHTML = `
@@ -201,6 +201,7 @@
           </a>
           <nav class="navlinks" aria-label="Main navigation">${links}</nav>
           <div class="tools">
+            <a class="btn exam-toolbar-btn" href="${isHome ? '#quick-exams' : 'final-exam.html'}" title="نماذج الامتحانات">📝 امتحانات</a>
             <a class="btn ghost" href="${isHome ? 'formulas.html' : '../formulas.html'}" title="بنك القوانين السريع">∑ قوانين</a>
             <button class="btn themebtn" id="themeToggle" type="button" aria-label="تبديل الوضع الفاتح والداكن" title="تبديل الوضع الفاتح والداكن">◐</button>
             <button class="btn themebtn" id="searchToggle" type="button" aria-label="بحث سريع" title="بحث سريع">⌕</button>
@@ -673,7 +674,7 @@
       <a href="${home}" class="${isHome?'active':''}"><span style="font-size:18px">⌂</span><span>الرئيسية</span></a>
       <a href="${sub}"><span style="font-size:18px">▦</span><span>المواد</span></a>
       <button type="button" id="mobileSearch"><span style="font-size:18px">⌕</span><span>بحث</span></button>
-      <a href="${isHome ? '#quick-exams' : '../index.html#quick-exams'}"><span style="font-size:18px">✓</span><span>امتحانات</span></a>
+      <a href="${isHome ? '#quick-exams' : '../index.html#quick-exams'}" class="exam-mobile-link"><span style="font-size:18px">✓</span><span>امتحانات</span></a>
       <a href="${isHome ? 'formulas.html' : '../formulas.html'}"><span style="font-size:18px">∑</span><span>قوانين</span></a>`;
     document.body.appendChild(bar);
     bar.querySelector('#mobileSearch').addEventListener('click', ()=> document.getElementById('searchToggle')?.click());
@@ -731,7 +732,7 @@
     const body=panel.querySelector('#sansBody'); const input=panel.querySelector('#sansInput');
     const add=(html,who='bot')=>{const d=document.createElement('div'); d.className='sans-msg '+who; d.innerHTML=html; body.appendChild(d); body.scrollTop=body.scrollHeight; return d;};
     add('أهلاً! أنا <b>Sans</b> 👋 مساعدك الذكي داخل FinalAxis. أقدر أدورلك على قوانين، مواضيع، امتحانات، وأقولك تذاكر إيه بعد كده. اكتب سؤالك أو اختار اقتراح.');
-    const quicks=['إيه اللي تقدر تعمله؟','بنك القوانين','أذاكر إيه دلوقتي؟','تقدمي','الخصوصية'];
+    const quicks=['إيه اللي تقدر تعمله؟','نماذج الامتحانات','بنك القوانين','أذاكر إيه دلوقتي؟','تقدمي','الخصوصية'];
     const qwrap=panel.querySelector('#sansQuick');
     let index=null;
     async function ensureIndex(){ if(index) return index; try{ const r=await fetch(isHome?'assets/search-index.json':'../assets/search-index.json'); index=await r.json(); }catch(e){ index=[]; } return index; }
@@ -762,6 +763,17 @@
 
       if(nq.includes('تقدر تعمل')||nq.includes('قدرات')||nq.includes('help')||nq.includes('ازاي تستخدم')){
         aboutAssistant();
+        return;
+      }
+
+      if(nq==='نماذج الامتحانات'||nq.includes('نماذج الامتحانات')){
+        const map={physics:'physics',chemistry:'chemistry',algebra:'algebra',mechanics:'mechanics'};
+        add('<b>اختار مادة الامتحان:</b><br>'+
+          '• <a href="'+link(map.physics+'/final-exam.html')+'">فيزياء · Physics</a><br>'+
+          '• <a href="'+link(map.chemistry+'/final-exam.html')+'">كيمياء · Chemistry</a><br>'+
+          '• <a href="'+link(map.algebra+'/final-exam.html')+'">جبر · Algebra</a><br>'+
+          '• <a href="'+link(map.mechanics+'/final-exam.html')+'">ميكانيكا · Mechanics</a><br>'+
+          '<span style="color:var(--muted)">كل مادة فيها ٥ نماذج: الكتاب + REVESIONS.</span>');
         return;
       }
 
