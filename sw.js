@@ -1,4 +1,4 @@
-const CACHE = "final-lab-v6";
+﻿const CACHE = "final-lab-v7";
 const CORE = [
   "./",
   "./index.html",
