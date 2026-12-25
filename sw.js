@@ -1,4 +1,4 @@
-﻿const CACHE = "final-lab-v8";
+﻿const CACHE = "final-lab-v9";
 const CORE = [
   "./",
   "./index.html",
@@ -115,6 +115,18 @@ self.addEventListener("fetch", event => {
           return res;
         })
         .catch(() => caches.match(req).then(hit => hit || caches.match("./offline.html")))
+    );
+    return;
+  }
+
+  // CSS/JS: network-first so a deployment is visible immediately, with cache fallback for offline
+  if (url.pathname.endsWith(".css") || url.pathname.endsWith(".js")) {
+    event.respondWith(
+      fetch(req).then(res => {
+        const copy = res.clone();
+        caches.open(CACHE).then(cache => cache.put(req, copy));
+        return res;
+      }).catch(() => caches.match(req, { ignoreSearch: true }))
     );
     return;
   }
