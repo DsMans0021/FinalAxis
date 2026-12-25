@@ -183,13 +183,13 @@
     if (isHome) {
       links = Object.values(SUBJECTS).map(s =>
         `<a href="${s.id}/index.html" data-en="${s.name}" data-ar="${s.ar}">${s.name} · ${s.ar}</a>`
-      ).join("") + `<a href="#quick-exams" class="exam-nav-link" data-en="Exam models" data-ar="امتحانات">امتحانات · Exams</a>` + `<a href="#credits" data-en="Credits" data-ar="المطور">Credits · المطور</a>`;
+      ).join("") + `<a href="#credits" data-en="Credits" data-ar="المطور">Credits · المطور</a>`;
     } else {
       links = `<a href="../index.html" class="home-link" data-en="All subjects" data-ar="كل المواد">All subjects · كل المواد</a>` +
         subject.pages.map(p => {
           const active = current === p.file.toLowerCase() ? " active" : "";
           return `<a href="${p.file}" class="${active.trim()}" data-en="${p.en}" data-ar="${p.ar}">${p.en} · ${p.ar}</a>`;
-        }).join("") + `<a href="final-exam.html" class="exam-nav-link" data-en="Exam models" data-ar="امتحانات">امتحانات · Exams</a>`;
+        }).join("");
     }
 
     el.innerHTML = `
@@ -201,7 +201,6 @@
           </a>
           <nav class="navlinks" aria-label="Main navigation">${links}</nav>
           <div class="tools">
-            <a class="btn exam-toolbar-btn" href="${isHome ? '#quick-exams' : 'final-exam.html'}" title="نماذج الامتحانات">📝 امتحانات</a>
             <a class="btn ghost" href="${isHome ? 'formulas.html' : '../formulas.html'}" title="بنك القوانين السريع">∑ قوانين</a>
             <button class="btn themebtn" id="themeToggle" type="button" aria-label="تبديل الوضع الفاتح والداكن" title="تبديل الوضع الفاتح والداكن">◐</button>
             <button class="btn themebtn" id="searchToggle" type="button" aria-label="بحث سريع" title="بحث سريع">⌕</button>
@@ -674,7 +673,7 @@
       <a href="${home}" class="${isHome?'active':''}"><span style="font-size:18px">⌂</span><span>الرئيسية</span></a>
       <a href="${sub}"><span style="font-size:18px">▦</span><span>المواد</span></a>
       <button type="button" id="mobileSearch"><span style="font-size:18px">⌕</span><span>بحث</span></button>
-      <a href="${isHome ? '#quick-exams' : '../index.html#quick-exams'}" class="exam-mobile-link"><span style="font-size:18px">✓</span><span>امتحانات</span></a>
+      <a href="${isHome ? '#quick-exams' : 'final-exam.html'}"><span style="font-size:18px">✓</span><span>امتحانات</span></a>
       <a href="${isHome ? 'formulas.html' : '../formulas.html'}"><span style="font-size:18px">∑</span><span>قوانين</span></a>`;
     document.body.appendChild(bar);
     bar.querySelector('#mobileSearch').addEventListener('click', ()=> document.getElementById('searchToggle')?.click());
