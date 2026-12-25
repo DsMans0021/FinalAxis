@@ -67,18 +67,538 @@
     <section class="section" id="laws">
       <div class="section-head"><div><div class="kicker">2 · Laws</div><h2>القوانين · Core formulas</h2></div></div>
       <div class="formula-grid">
-        <div class="formula"><div class="flabel">Horizontal position</div><div class="fbody">x = u cos α · t</div><div class="fnote">Constant velocity</div></div>
-        <div class="formula"><div class="flabel">Vertical position</div><div class="fbody">y = u sin α · t − ½ g t²</div><div class="fnote">Upward positive</div></div>
-        <div class="formula"><div class="flabel">Horizontal velocity</div><div class="fbody">v_x = u cos α</div><div class="fnote">Constant</div></div>
-        <div class="formula"><div class="flabel">Vertical velocity</div><div class="fbody">v_y = u sin α − g t</div><div class="fnote">Changes with time</div></div>
-        <div class="formula"><div class="flabel">Speed at time t</div><div class="fbody">v = √(v_x² + v_y²)</div><div class="fnote">Vector magnitude</div></div>
-        <div class="formula"><div class="flabel">Direction at time t</div><div class="fbody">tan θ = v_y / v_x</div><div class="fnote">Angle to horizontal</div></div>
-        <div class="formula"><div class="flabel">Trajectory</div><div class="fbody">y = x tan α − g x²/(2u² cos²α)</div><div class="fnote">Parabola</div></div>
-        <div class="formula"><div class="flabel">Time of flight</div><div class="fbody">T = 2u sin α / g</div><div class="fnote">Return to same height</div></div>
-        <div class="formula"><div class="flabel">Maximum height</div><div class="fbody">H = u² sin²α / (2g)</div><div class="fnote">At v_y = 0</div></div>
-        <div class="formula"><div class="flabel">Range</div><div class="fbody">R = u² sin 2α / g</div><div class="fnote">Same-level landing</div></div>
-        <div class="formula"><div class="flabel">Maximum range</div><div class="fbody">R_max = u² / g</div><div class="fnote">α = 45°</div></div>
-        <div class="formula"><div class="flabel">Range relation</div><div class="fbody">R = 4H / tan α</div><div class="fnote">Useful check</div></div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Horizontal position</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">x = u cos α · t</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Constant velocity</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Horizontal position» ثم اقرأ العلاقة نفسها: x = u cos α · t. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: cos يعني جيب تمام الزاوية = الضلع المجاور ÷ الوتر ووحدته بلا وحدة؛ x يعني الإحداثي الأفقي أو الإزاحة الأفقية ووحدته m؛ u يعني سرعة الإطلاق الابتدائية ووحدته m/s؛ α يعني زاوية الإطلاق فوق الأفق ووحدته rad أو °؛ t يعني زمن الطيران الكلي من الإطلاق حتى السقوط ووحدته s.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>cos</dt>
+      <dd><strong>جيب تمام الزاوية = الضلع المجاور ÷ الوتر</strong><span>cosine = adjacent / hypotenuse — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>x</dt>
+      <dd><strong>الإحداثي الأفقي أو الإزاحة الأفقية</strong><span>horizontal coordinate / displacement — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>u</dt>
+      <dd><strong>سرعة الإطلاق الابتدائية</strong><span>initial launch speed — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>α</dt>
+      <dd><strong>زاوية الإطلاق فوق الأفق</strong><span>launch angle above horizontal — الوحدة: rad أو °</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>t</dt>
+      <dd><strong>زمن الطيران الكلي من الإطلاق حتى السقوط</strong><span>total time of flight — الوحدة: s</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">x = u cos α · t</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Horizontal position». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Vertical position</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">y = u sin α · t − ½ g t²</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Upward positive</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Vertical position» ثم اقرأ العلاقة نفسها: y = u sin α · t − ½ g t². هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: sin يعني جيب الزاوية = الضلع المقابل ÷ الوتر ووحدته بلا وحدة؛ y يعني الإحداثي الرأسي أو الإزاحة الرأسية ووحدته m؛ u يعني سرعة الإطلاق الابتدائية ووحدته m/s؛ α يعني زاوية الإطلاق فوق الأفق ووحدته rad أو °؛ t يعني زمن الطيران الكلي من الإطلاق حتى السقوط ووحدته s؛ g يعني عجلة الجاذبية ≈ 9.81 m/s² إلى أسفل ووحدته m/s².</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>sin</dt>
+      <dd><strong>جيب الزاوية = الضلع المقابل ÷ الوتر</strong><span>sine = opposite / hypotenuse — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>y</dt>
+      <dd><strong>الإحداثي الرأسي أو الإزاحة الرأسية</strong><span>vertical coordinate / displacement — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>u</dt>
+      <dd><strong>سرعة الإطلاق الابتدائية</strong><span>initial launch speed — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>α</dt>
+      <dd><strong>زاوية الإطلاق فوق الأفق</strong><span>launch angle above horizontal — الوحدة: rad أو °</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>t</dt>
+      <dd><strong>زمن الطيران الكلي من الإطلاق حتى السقوط</strong><span>total time of flight — الوحدة: s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>g</dt>
+      <dd><strong>عجلة الجاذبية ≈ 9.81 m/s² إلى أسفل</strong><span>gravitational acceleration — الوحدة: m/s²</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">y = u sin α · t − ½ g t²</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Vertical position». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Horizontal velocity</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">v<sub>x</sub> = u cos α</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Constant</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Horizontal velocity» ثم اقرأ العلاقة نفسها: v_x = u cos α. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: cos يعني جيب تمام الزاوية = الضلع المجاور ÷ الوتر ووحدته بلا وحدة؛ v_x يعني السرعة = معدّل تغيّر الموضع مع الزمن (المركّبة على محور x) ووحدته m/s؛ u يعني سرعة الإطلاق الابتدائية ووحدته m/s؛ α يعني زاوية الإطلاق فوق الأفق ووحدته rad أو °.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>cos</dt>
+      <dd><strong>جيب تمام الزاوية = الضلع المجاور ÷ الوتر</strong><span>cosine = adjacent / hypotenuse — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>v<sub>x</sub></dt>
+      <dd><strong>السرعة = معدّل تغيّر الموضع مع الزمن (المركّبة على محور x)</strong><span>velocity (x-component) — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>u</dt>
+      <dd><strong>سرعة الإطلاق الابتدائية</strong><span>initial launch speed — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>α</dt>
+      <dd><strong>زاوية الإطلاق فوق الأفق</strong><span>launch angle above horizontal — الوحدة: rad أو °</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">v_x = u cos α</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Horizontal velocity». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Vertical velocity</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">v<sub>y</sub> = u sin α − g t</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Changes with time</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Vertical velocity» ثم اقرأ العلاقة نفسها: v_y = u sin α − g t. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: sin يعني جيب الزاوية = الضلع المقابل ÷ الوتر ووحدته بلا وحدة؛ v_y يعني السرعة = معدّل تغيّر الموضع مع الزمن (المركّبة على محور y) ووحدته m/s؛ u يعني سرعة الإطلاق الابتدائية ووحدته m/s؛ α يعني زاوية الإطلاق فوق الأفق ووحدته rad أو °؛ g يعني عجلة الجاذبية ≈ 9.81 m/s² إلى أسفل ووحدته m/s²؛ t يعني زمن الطيران الكلي من الإطلاق حتى السقوط ووحدته s.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>sin</dt>
+      <dd><strong>جيب الزاوية = الضلع المقابل ÷ الوتر</strong><span>sine = opposite / hypotenuse — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>v<sub>y</sub></dt>
+      <dd><strong>السرعة = معدّل تغيّر الموضع مع الزمن (المركّبة على محور y)</strong><span>velocity (y-component) — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>u</dt>
+      <dd><strong>سرعة الإطلاق الابتدائية</strong><span>initial launch speed — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>α</dt>
+      <dd><strong>زاوية الإطلاق فوق الأفق</strong><span>launch angle above horizontal — الوحدة: rad أو °</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>g</dt>
+      <dd><strong>عجلة الجاذبية ≈ 9.81 m/s² إلى أسفل</strong><span>gravitational acceleration — الوحدة: m/s²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>t</dt>
+      <dd><strong>زمن الطيران الكلي من الإطلاق حتى السقوط</strong><span>total time of flight — الوحدة: s</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">v_y = u sin α − g t</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Vertical velocity». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Speed at time t</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">v = √(v<sub>x</sub>² + v<sub>y</sub>²)</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Vector magnitude</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Speed at time t» ثم اقرأ العلاقة نفسها: v = √(v_x² + v_y²). هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: v يعني السرعة = معدّل تغيّر الموضع مع الزمن ووحدته m/s؛ v_x يعني السرعة = معدّل تغيّر الموضع مع الزمن (المركّبة على محور x) ووحدته m/s؛ v_y يعني السرعة = معدّل تغيّر الموضع مع الزمن (المركّبة على محور y) ووحدته m/s.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>v</dt>
+      <dd><strong>السرعة = معدّل تغيّر الموضع مع الزمن</strong><span>velocity — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>v<sub>x</sub></dt>
+      <dd><strong>السرعة = معدّل تغيّر الموضع مع الزمن (المركّبة على محور x)</strong><span>velocity (x-component) — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>v<sub>y</sub></dt>
+      <dd><strong>السرعة = معدّل تغيّر الموضع مع الزمن (المركّبة على محور y)</strong><span>velocity (y-component) — الوحدة: m/s</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">v = √(v_x² + v_y²)</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Speed at time t». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Direction at time t</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">tan θ = v<sub>y</sub> / v<sub>x</sub></div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Angle to horizontal</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Direction at time t» ثم اقرأ العلاقة نفسها: tan θ = v_y / v_x. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: tan يعني ظل الزاوية = الضلع المقابل ÷ الضلع المجاور ووحدته بلا وحدة؛ θ يعني الزاوية المقاسة من المحور الأفقي ووحدته rad أو °؛ v_y يعني السرعة = معدّل تغيّر الموضع مع الزمن (المركّبة على محور y) ووحدته m/s؛ v_x يعني السرعة = معدّل تغيّر الموضع مع الزمن (المركّبة على محور x) ووحدته m/s.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>tan</dt>
+      <dd><strong>ظل الزاوية = الضلع المقابل ÷ الضلع المجاور</strong><span>tangent = opposite / adjacent — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>θ</dt>
+      <dd><strong>الزاوية المقاسة من المحور الأفقي</strong><span>angle from horizontal — الوحدة: rad أو °</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>v<sub>y</sub></dt>
+      <dd><strong>السرعة = معدّل تغيّر الموضع مع الزمن (المركّبة على محور y)</strong><span>velocity (y-component) — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>v<sub>x</sub></dt>
+      <dd><strong>السرعة = معدّل تغيّر الموضع مع الزمن (المركّبة على محور x)</strong><span>velocity (x-component) — الوحدة: m/s</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">tan θ = v_y / v_x</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Direction at time t». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Trajectory</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">y = x tan α − g x²/(2u² cos²α)</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Parabola</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Trajectory» ثم اقرأ العلاقة نفسها: y = x tan α − g x²/(2u² cos²α). هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: tan يعني ظل الزاوية = الضلع المقابل ÷ الضلع المجاور ووحدته بلا وحدة؛ cos يعني جيب تمام الزاوية = الضلع المجاور ÷ الوتر ووحدته بلا وحدة؛ y يعني الإحداثي الرأسي أو الإزاحة الرأسية ووحدته m؛ x يعني الإحداثي الأفقي أو الإزاحة الأفقية ووحدته m؛ α يعني زاوية الإطلاق فوق الأفق ووحدته rad أو °؛ g يعني عجلة الجاذبية ≈ 9.81 m/s² إلى أسفل ووحدته m/s²؛ u يعني سرعة الإطلاق الابتدائية ووحدته m/s.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>tan</dt>
+      <dd><strong>ظل الزاوية = الضلع المقابل ÷ الضلع المجاور</strong><span>tangent = opposite / adjacent — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>cos</dt>
+      <dd><strong>جيب تمام الزاوية = الضلع المجاور ÷ الوتر</strong><span>cosine = adjacent / hypotenuse — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>y</dt>
+      <dd><strong>الإحداثي الرأسي أو الإزاحة الرأسية</strong><span>vertical coordinate / displacement — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>x</dt>
+      <dd><strong>الإحداثي الأفقي أو الإزاحة الأفقية</strong><span>horizontal coordinate / displacement — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>α</dt>
+      <dd><strong>زاوية الإطلاق فوق الأفق</strong><span>launch angle above horizontal — الوحدة: rad أو °</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>g</dt>
+      <dd><strong>عجلة الجاذبية ≈ 9.81 m/s² إلى أسفل</strong><span>gravitational acceleration — الوحدة: m/s²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>u</dt>
+      <dd><strong>سرعة الإطلاق الابتدائية</strong><span>initial launch speed — الوحدة: m/s</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">y = x tan α − g x²/(2u² cos²α)</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Trajectory». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Time of flight</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">T = 2u sin α / g</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Return to same height</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Time of flight» ثم اقرأ العلاقة نفسها: T = 2u sin α / g. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: sin يعني جيب الزاوية = الضلع المقابل ÷ الوتر ووحدته بلا وحدة؛ T يعني زمن الطيران الكلي من الإطلاق حتى السقوط ووحدته s؛ u يعني سرعة الإطلاق الابتدائية ووحدته m/s؛ α يعني زاوية الإطلاق فوق الأفق ووحدته rad أو °؛ g يعني عجلة الجاذبية ≈ 9.81 m/s² إلى أسفل ووحدته m/s².</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>sin</dt>
+      <dd><strong>جيب الزاوية = الضلع المقابل ÷ الوتر</strong><span>sine = opposite / hypotenuse — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>T</dt>
+      <dd><strong>زمن الطيران الكلي من الإطلاق حتى السقوط</strong><span>total time of flight — الوحدة: s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>u</dt>
+      <dd><strong>سرعة الإطلاق الابتدائية</strong><span>initial launch speed — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>α</dt>
+      <dd><strong>زاوية الإطلاق فوق الأفق</strong><span>launch angle above horizontal — الوحدة: rad أو °</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>g</dt>
+      <dd><strong>عجلة الجاذبية ≈ 9.81 m/s² إلى أسفل</strong><span>gravitational acceleration — الوحدة: m/s²</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">T = 2u sin α / g</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Time of flight». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Maximum height</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">H = u² sin²α / (2g)</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> At v_y = 0</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Maximum height» ثم اقرأ العلاقة نفسها: H = u² sin²α / (2g). هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: sin يعني جيب الزاوية = الضلع المقابل ÷ الوتر ووحدته بلا وحدة؛ H يعني أقصى ارتفاع يصله المقذوف ووحدته m؛ u يعني سرعة الإطلاق الابتدائية ووحدته m/s؛ α يعني زاوية الإطلاق فوق الأفق ووحدته rad أو °؛ g يعني عجلة الجاذبية ≈ 9.81 m/s² إلى أسفل ووحدته m/s².</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>sin</dt>
+      <dd><strong>جيب الزاوية = الضلع المقابل ÷ الوتر</strong><span>sine = opposite / hypotenuse — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>H</dt>
+      <dd><strong>أقصى ارتفاع يصله المقذوف</strong><span>maximum height reached — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>u</dt>
+      <dd><strong>سرعة الإطلاق الابتدائية</strong><span>initial launch speed — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>α</dt>
+      <dd><strong>زاوية الإطلاق فوق الأفق</strong><span>launch angle above horizontal — الوحدة: rad أو °</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>g</dt>
+      <dd><strong>عجلة الجاذبية ≈ 9.81 m/s² إلى أسفل</strong><span>gravitational acceleration — الوحدة: m/s²</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">H = u² sin²α / (2g)</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Maximum height». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Range</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">R = u² sin 2α / g</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Same-level landing</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Range» ثم اقرأ العلاقة نفسها: R = u² sin 2α / g. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: sin يعني جيب الزاوية = الضلع المقابل ÷ الوتر ووحدته بلا وحدة؛ R يعني المدى الأفقي من الإطلاق حتى السقوط ووحدته m؛ u يعني سرعة الإطلاق الابتدائية ووحدته m/s؛ α يعني زاوية الإطلاق فوق الأفق ووحدته rad أو °؛ g يعني عجلة الجاذبية ≈ 9.81 m/s² إلى أسفل ووحدته m/s².</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>sin</dt>
+      <dd><strong>جيب الزاوية = الضلع المقابل ÷ الوتر</strong><span>sine = opposite / hypotenuse — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>R</dt>
+      <dd><strong>المدى الأفقي من الإطلاق حتى السقوط</strong><span>horizontal range — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>u</dt>
+      <dd><strong>سرعة الإطلاق الابتدائية</strong><span>initial launch speed — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>α</dt>
+      <dd><strong>زاوية الإطلاق فوق الأفق</strong><span>launch angle above horizontal — الوحدة: rad أو °</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>g</dt>
+      <dd><strong>عجلة الجاذبية ≈ 9.81 m/s² إلى أسفل</strong><span>gravitational acceleration — الوحدة: m/s²</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">R = u² sin 2α / g</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Range». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Maximum range</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">R<sub>max</sub> = u² / g</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> α = 45°</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Maximum range» ثم اقرأ العلاقة نفسها: R_max = u² / g. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: max يعني أكبر قيمة ممكنة ووحدته نفس وحدة الكمية؛ R يعني المدى الأفقي من الإطلاق حتى السقوط ووحدته m؛ u يعني سرعة الإطلاق الابتدائية ووحدته m/s؛ g يعني عجلة الجاذبية ≈ 9.81 m/s² إلى أسفل ووحدته m/s².</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>max</dt>
+      <dd><strong>أكبر قيمة ممكنة</strong><span>maximum value — الوحدة: نفس وحدة الكمية</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>R</dt>
+      <dd><strong>المدى الأفقي من الإطلاق حتى السقوط</strong><span>horizontal range — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>u</dt>
+      <dd><strong>سرعة الإطلاق الابتدائية</strong><span>initial launch speed — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>g</dt>
+      <dd><strong>عجلة الجاذبية ≈ 9.81 m/s² إلى أسفل</strong><span>gravitational acceleration — الوحدة: m/s²</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">R_max = u² / g</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Maximum range». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Range relation</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">R = 4H / tan α</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Useful check</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Range relation» ثم اقرأ العلاقة نفسها: R = 4H / tan α. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: tan يعني ظل الزاوية = الضلع المقابل ÷ الضلع المجاور ووحدته بلا وحدة؛ R يعني المدى الأفقي من الإطلاق حتى السقوط ووحدته m؛ H يعني أقصى ارتفاع يصله المقذوف ووحدته m؛ α يعني زاوية الإطلاق فوق الأفق ووحدته rad أو °.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>tan</dt>
+      <dd><strong>ظل الزاوية = الضلع المقابل ÷ الضلع المجاور</strong><span>tangent = opposite / adjacent — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>R</dt>
+      <dd><strong>المدى الأفقي من الإطلاق حتى السقوط</strong><span>horizontal range — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>H</dt>
+      <dd><strong>أقصى ارتفاع يصله المقذوف</strong><span>maximum height reached — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>α</dt>
+      <dd><strong>زاوية الإطلاق فوق الأفق</strong><span>launch angle above horizontal — الوحدة: rad أو °</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">R = 4H / tan α</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Range relation». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
       </div>
       <div class="callout tip mt-2">
         <div class="icon">↗</div>

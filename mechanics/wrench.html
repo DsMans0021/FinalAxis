@@ -64,10 +64,137 @@
         <p class="en">Choose a reference point O. The resultant force is the vector sum of all forces. The resultant moment is the sum of the moments of all forces about O. This pair (R, M<sub>O</sub>) is equivalent to the original system.</p>
         <p class="ar">اختار نقطة مرجعية O. المحصلة هي مجموع القوى المتجه. والعزم المحصل هو مجموع عزوم كل القوى حول O. الزوج (R, M<sub>O</sub>) مكافئ للنظام الأصلي.</p>
         <div class="formula-grid">
-          <div class="formula"><div class="flabel">Resultant force</div><div class="fbody">R = ΣF</div></div>
-          <div class="formula"><div class="flabel">Resultant moment</div><div class="fbody">M<sub>O</sub> = Σ(r × F)</div></div>
-          <div class="formula"><div class="flabel">Equilibrium</div><div class="fbody">R = 0 and M<sub>O</sub> = 0</div></div>
-          <div class="formula"><div class="flabel">Single force</div><div class="fbody">R ≠ 0 and R·M<sub>O</sub> = 0</div><div class="fnote">Moment perpendicular to R</div></div>
+          <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Resultant force</span><span class="flabel-en">Forces, components &amp; resultant</span></div>
+    <span class="law-id">m_forces</span>
+  </div>
+  <div class="fbody" aria-label="formula">R = ΣF</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>القوة متجه، فالتأثير يعرّف بمقدار واتجاه ونقطة تطبيق.</li>
+    <li>لو اتجاه القوة معطى بمتجه الوحدة û، فالـ F=F û؛ وإذا كان r_AB فـ û=r_AB/|r_AB|.</li>
+    <li>المركبة على المحور هي F cosθ والانسان عمودي هي F sinθ بشرط θ من المحور الموجب.</li>
+    <li>المحصل R=ΣF، ونحلّلها إلى Rx=ΣFx وRy=ΣFy وRz=ΣFz.</li>
+    <li>مقدار المحصلة R=√(Rx²+Ry²+Rz²) واتجاهها tanθ=Ry/Rx مع تصحيح الربع.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>F</dt>
+      <dd><strong>القوة المؤثرة على الجسم</strong><span>applied force — الوحدة: N</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ΣF</dt>
+      <dd><strong>مجموع كل قيم F</strong><span>sum of all F — الوحدة: نفس وحدة F</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>R</dt>
+      <dd><strong>المحصلة الكلية للقوى = مجموع كل القوى</strong><span>resultant force — الوحدة: N</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="vectors.html#law-m_vectors">m_vectors</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">F=Fû</div>
+      <div class="proof-step">نضرب المقدار في متجه الاتجاه للوحدة.</div>
+    </li>
+    <li>
+      <div class="proof-equation">Rx=ΣFx, Ry=ΣFy</div>
+      <div class="proof-step">نجمّع المركبات لكل محور.</div>
+    </li>
+    <li>
+      <div class="proof-equation">R=√(Rx²+Ry²)</div>
+      <div class="proof-step">المحصل هو متجه ناتج جمع مركباته المتعامدة.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>القوى بوحدة N، والزوايا بالراديان أو الدرجات مع اتساقها</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>جمع القوى كالقمم غير الموجهة أو نسيان سهم الإشارة السلبية.</span></div>
+  </div>
+</div>
+          <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Resultant moment</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">MO</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>عنوان البطاقة هو «Resultant moment». اقرأ العبارة كما هي، ثم حدّد الكمية أو الفكرة التي تصفها بدل التعامل معها كمعادلة للحساب.</li>
+    <li>اربط العبارة بمعناها الفيزيائي أو الرياضي: MO. لا تستخدمها إلا عندما تنطبق الشروط المذكورة في الدرس أو السؤال.</li>
+    <li>إن احتوت البطاقة على رموز، فمعانيها هنا: لا توجد متغيرات مستقلة في هذه العبارة..</li>
+    <li>اكتب المعطيات بجانب الكمية المقابلة، ثم اشرح بجملة لماذا تنطبق العلاقة قبل اختيارها للإجابة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar"><dt>—</dt><dd><strong>لا توجد رموز رياضية مستقلة في هذه البطاقة المفاهيمية.</strong><span>Conceptual card — no independent variable symbols</span></dd></div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">MO</div>
+      <div class="proof-step">هذه علاقة وصفية بعنوان «Resultant moment»، وليست خطوة جبرية مشتقة هنا. ابدأ من معناها، وطبّقها فقط عند تحقق شروطها.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+          <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Equilibrium</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">R = 0 and MO</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Equilibrium» ثم اقرأ العلاقة نفسها: R = 0 and MO. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: R يعني المحصلة الكلية للقوى = مجموع كل القوى ووحدته N.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>R</dt>
+      <dd><strong>المحصلة الكلية للقوى = مجموع كل القوى</strong><span>resultant force — الوحدة: N</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">R = 0 and MO</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Equilibrium». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+          <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Single force</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">R ≠ 0 and R·MO</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Moment perpendicular to R</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Single force» ثم اقرأ العلاقة نفسها: R ≠ 0 and R·MO. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: R يعني المحصلة الكلية للقوى = مجموع كل القوى ووحدته N.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>R</dt>
+      <dd><strong>المحصلة الكلية للقوى = مجموع كل القوى</strong><span>resultant force — الوحدة: N</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">R ≠ 0 and R·MO</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Single force». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
         </div>
         <div class="callout tip">
           <div class="icon">→</div>
@@ -85,10 +212,119 @@
         <p class="en">The component of M parallel to R cannot be removed by moving the line of action. It becomes the wrench couple pR. The scalar p is the pitch: the advance per full turn, in units of length.</p>
         <p class="ar">المركبة الموازية لـR من M مينفعش تتشال بنقل خط العمل. بتبقى زوج المفتاح pR. القيمة p هي الخطوة: المسافة لكل لفة كاملة، بوحدات الطول.</p>
         <div class="formula-grid">
-          <div class="formula"><div class="flabel">Pitch</div><div class="fbody">p = (R·M<sub>O</sub>) / R²</div></div>
-          <div class="formula"><div class="flabel">Wrench couple</div><div class="fbody">M<sub>w</sub> = pR</div></div>
-          <div class="formula"><div class="flabel">Parallel part</div><div class="fbody">M<sub>∥</sub> = (R·M<sub>O</sub>/R²) R</div></div>
-          <div class="formula"><div class="flabel">Perpendicular part</div><div class="fbody">M<sub>⊥</sub> = M<sub>O</sub> − M<sub>∥</sub></div></div>
+          <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Pitch</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">p = (R·MO</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Pitch» ثم اقرأ العلاقة نفسها: p = (R·MO. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: p يعني كمية الحركة = كتلة × سرعة، أو خطوة المفتاح (Pitch) ووحدته kg·m/s أو m؛ R يعني المحصلة الكلية للقوى = مجموع كل القوى ووحدته N.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>p</dt>
+      <dd><strong>كمية الحركة = كتلة × سرعة، أو خطوة المفتاح (Pitch)</strong><span>momentum, or wrench pitch — الوحدة: kg·m/s أو m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>R</dt>
+      <dd><strong>المحصلة الكلية للقوى = مجموع كل القوى</strong><span>resultant force — الوحدة: N</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">p = (R·MO</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Pitch». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+          <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Wrench couple</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">Mw</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>عنوان البطاقة هو «Wrench couple». اقرأ العبارة كما هي، ثم حدّد الكمية أو الفكرة التي تصفها بدل التعامل معها كمعادلة للحساب.</li>
+    <li>اربط العبارة بمعناها الفيزيائي أو الرياضي: Mw. لا تستخدمها إلا عندما تنطبق الشروط المذكورة في الدرس أو السؤال.</li>
+    <li>إن احتوت البطاقة على رموز، فمعانيها هنا: لا توجد متغيرات مستقلة في هذه العبارة..</li>
+    <li>اكتب المعطيات بجانب الكمية المقابلة، ثم اشرح بجملة لماذا تنطبق العلاقة قبل اختيارها للإجابة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar"><dt>—</dt><dd><strong>لا توجد رموز رياضية مستقلة في هذه البطاقة المفاهيمية.</strong><span>Conceptual card — no independent variable symbols</span></dd></div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">Mw</div>
+      <div class="proof-step">هذه علاقة وصفية بعنوان «Wrench couple»، وليست خطوة جبرية مشتقة هنا. ابدأ من معناها، وطبّقها فقط عند تحقق شروطها.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+          <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Parallel part</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">M∥</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>عنوان البطاقة هو «Parallel part». اقرأ العبارة كما هي، ثم حدّد الكمية أو الفكرة التي تصفها بدل التعامل معها كمعادلة للحساب.</li>
+    <li>اربط العبارة بمعناها الفيزيائي أو الرياضي: M∥. لا تستخدمها إلا عندما تنطبق الشروط المذكورة في الدرس أو السؤال.</li>
+    <li>إن احتوت البطاقة على رموز، فمعانيها هنا: M يعني العزم = ميل القوة لتدوير الجسم حول نقطة أو محور ووحدته N·m.</li>
+    <li>اكتب المعطيات بجانب الكمية المقابلة، ثم اشرح بجملة لماذا تنطبق العلاقة قبل اختيارها للإجابة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>M</dt>
+      <dd><strong>العزم = ميل القوة لتدوير الجسم حول نقطة أو محور</strong><span>moment of a force — الوحدة: N·m</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">M∥</div>
+      <div class="proof-step">هذه علاقة وصفية بعنوان «Parallel part»، وليست خطوة جبرية مشتقة هنا. ابدأ من معناها، وطبّقها فقط عند تحقق شروطها.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+          <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Perpendicular part</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">M⊥</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>عنوان البطاقة هو «Perpendicular part». اقرأ العبارة كما هي، ثم حدّد الكمية أو الفكرة التي تصفها بدل التعامل معها كمعادلة للحساب.</li>
+    <li>اربط العبارة بمعناها الفيزيائي أو الرياضي: M⊥. لا تستخدمها إلا عندما تنطبق الشروط المذكورة في الدرس أو السؤال.</li>
+    <li>إن احتوت البطاقة على رموز، فمعانيها هنا: M يعني العزم = ميل القوة لتدوير الجسم حول نقطة أو محور ووحدته N·m.</li>
+    <li>اكتب المعطيات بجانب الكمية المقابلة، ثم اشرح بجملة لماذا تنطبق العلاقة قبل اختيارها للإجابة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>M</dt>
+      <dd><strong>العزم = ميل القوة لتدوير الجسم حول نقطة أو محور</strong><span>moment of a force — الوحدة: N·m</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">M⊥</div>
+      <div class="proof-step">هذه علاقة وصفية بعنوان «Perpendicular part»، وليست خطوة جبرية مشتقة هنا. ابدأ من معناها، وطبّقها فقط عند تحقق شروطها.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
         </div>
         <p class="en">If p = 0, the wrench reduces to a single force. If R·M<sub>O</sub> = 0, the force and couple are perpendicular, so the system is a single force whose line of action is offset from O.</p>
         <p class="ar">لو p = 0، المفتاح يختزل لقوة واحدة. لو R·M<sub>O</sub> = 0، القوة والزوج متعامدين، فالنظام قوة واحدة خط عملها بعيد عن O.</p>
@@ -99,16 +335,68 @@
         <h2>Where the wrench acts</h2>
         <p class="en">The central axis is the line along which the wrench force acts. Every point on it gives the same minimum moment parallel to R. The point closest to the origin is r₀ = (R × M<sub>O</sub>)/R².</p>
         <p class="ar">المحور المركزي هو الخط اللي قوة المفتاح بتأثر عليه. كل نقطة عليه بتعطي نفس العزم الموازي لـR. أقرب نقطة للأصل هي r₀ = (R × M<sub>O</sub>)/R².</p>
-        <div class="formula">
-          <div class="flabel">Central axis</div>
-          <div class="fbody">r = (R × M<sub>O</sub>)/R² + λR</div>
-          <div class="fnote">λ is a scalar parameter; the line direction is R</div>
-        </div>
-        <div class="formula">
-          <div class="flabel">Symmetric equations</div>
-          <div class="fbody">(x−x₀)/R<sub>x</sub> = (y−y₀)/R<sub>y</sub> = (z−z₀)/R<sub>z</sub></div>
-          <div class="fnote">Use only for nonzero components</div>
-        </div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Central axis</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">r = (R × MO</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> λ is a scalar parameter; the line direction is R</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Central axis» ثم اقرأ العلاقة نفسها: r = (R × MO. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: r يعني متجه الموضع من النقطة المرجعية إلى نقطة تأثير القوة ووحدته m.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>r</dt>
+      <dd><strong>متجه الموضع من النقطة المرجعية إلى نقطة تأثير القوة</strong><span>position vector — الوحدة: m</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">r = (R × MO</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Central axis». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Symmetric equations</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">(x−x₀)/Rx</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Use only for nonzero components</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>عنوان البطاقة هو «Symmetric equations». اقرأ العبارة كما هي، ثم حدّد الكمية أو الفكرة التي تصفها بدل التعامل معها كمعادلة للحساب.</li>
+    <li>اربط العبارة بمعناها الفيزيائي أو الرياضي: (x−x₀)/Rx. لا تستخدمها إلا عندما تنطبق الشروط المذكورة في الدرس أو السؤال.</li>
+    <li>إن احتوت البطاقة على رموز، فمعانيها هنا: x يعني الإحداثي الأفقي أو الإزاحة الأفقية ووحدته m؛ x_0 يعني الإحداثي الأفقي أو الإزاحة الأفقية (الابتدائي / الأصلي قبل التغيّر) ووحدته m.</li>
+    <li>اكتب المعطيات بجانب الكمية المقابلة، ثم اشرح بجملة لماذا تنطبق العلاقة قبل اختيارها للإجابة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>x</dt>
+      <dd><strong>الإحداثي الأفقي أو الإزاحة الأفقية</strong><span>horizontal coordinate / displacement — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>x<sub>0</sub></dt>
+      <dd><strong>الإحداثي الأفقي أو الإزاحة الأفقية (الابتدائي / الأصلي قبل التغيّر)</strong><span>horizontal coordinate / displacement (initial / original) — الوحدة: m</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">(x−x₀)/Rx</div>
+      <div class="proof-step">هذه علاقة وصفية بعنوان «Symmetric equations»، وليست خطوة جبرية مشتقة هنا. ابدأ من معناها، وطبّقها فقط عند تحقق شروطها.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
         <div class="callout warn">
           <div class="icon">!</div>
           <div>

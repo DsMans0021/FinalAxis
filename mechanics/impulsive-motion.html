@@ -67,17 +67,482 @@
     <section class="section" id="laws">
       <div class="section-head"><div><div class="kicker">2 · Laws</div><h2>القوانين · Core formulas</h2></div></div>
       <div class="formula-grid">
-        <div class="formula"><div class="flabel">Momentum</div><div class="fbody">p = m v</div><div class="fnote">kg·m/s</div></div>
-        <div class="formula"><div class="flabel">Impulse</div><div class="fbody">J = ∫F dt = m v − m u</div><div class="fnote">N·s = kg·m/s</div></div>
-        <div class="formula"><div class="flabel">Average force</div><div class="fbody">F_avg = Δp / Δt</div><div class="fnote">Short impact</div></div>
-        <div class="formula"><div class="flabel">Conservation (1D)</div><div class="fbody">m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂</div><div class="fnote">No external impulse</div></div>
-        <div class="formula"><div class="flabel">Restitution</div><div class="fbody">e = (v₂ − v₁)/(u₁ − u₂)</div><div class="fnote">Separation / approach</div></div>
-        <div class="formula"><div class="flabel">Direct impact: v₁</div><div class="fbody">v₁ = [m₁u₁ + m₂u₂ − e m₂(u₁ − u₂)]/(m₁ + m₂)</div><div class="fnote">Line of centres</div></div>
-        <div class="formula"><div class="flabel">Direct impact: v₂</div><div class="fbody">v₂ = [m₁u₁ + m₂u₂ + e m₁(u₁ − u₂)]/(m₁ + m₂)</div><div class="fnote">Line of centres</div></div>
-        <div class="formula"><div class="flabel">Perfectly inelastic</div><div class="fbody">v = (m₁u₁ + m₂u₂)/(m₁ + m₂)</div><div class="fnote">e = 0, stick together</div></div>
-        <div class="formula"><div class="flabel">Oblique impact</div><div class="fbody">Tangential velocity unchanged</div><div class="fnote">Smooth spheres</div></div>
-        <div class="formula"><div class="flabel">Energy loss</div><div class="fbody">ΔKE = ½·m₁m₂/(m₁+m₂)·(1 − e²)(u₁ − u₂)²</div><div class="fnote">Direct impact</div></div>
-        <div class="formula"><div class="flabel">Rebound height</div><div class="fbody">h' = e² h</div><div class="fnote">Drop and bounce</div></div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Momentum</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">p = m v</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> kg·m/s</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Momentum» ثم اقرأ العلاقة نفسها: p = m v. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: p يعني كمية الحركة = كتلة × سرعة، أو خطوة المفتاح (Pitch) ووحدته kg·m/s أو m؛ m يعني كتلة الجسم ووحدته kg؛ v يعني سرعة الجسم بعد التصادم ووحدته m/s.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>p</dt>
+      <dd><strong>كمية الحركة = كتلة × سرعة، أو خطوة المفتاح (Pitch)</strong><span>momentum, or wrench pitch — الوحدة: kg·m/s أو m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>m</dt>
+      <dd><strong>كتلة الجسم</strong><span>mass of the body — الوحدة: kg</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>v</dt>
+      <dd><strong>سرعة الجسم بعد التصادم</strong><span>velocity after impact — الوحدة: m/s</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">p = m v</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Momentum». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Impulse</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">J = ∫F dt = m v − m u</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> N·s = kg·m/s</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Impulse» ثم اقرأ العلاقة نفسها: J = ∫F dt = m v − m u. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: J يعني الدفع = ∫قوة × زمن = التغيّر في كمية الحركة ووحدته N·s؛ F يعني القوة المؤثرة على الجسم ووحدته N؛ m يعني كتلة الجسم ووحدته kg؛ v يعني سرعة الجسم بعد التصادم ووحدته m/s؛ u يعني سرعة الجسم قبل التصادم ووحدته m/s.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>J</dt>
+      <dd><strong>الدفع = ∫قوة × زمن = التغيّر في كمية الحركة</strong><span>impulse = change in momentum — الوحدة: N·s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>F</dt>
+      <dd><strong>القوة المؤثرة على الجسم</strong><span>applied force — الوحدة: N</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>m</dt>
+      <dd><strong>كتلة الجسم</strong><span>mass of the body — الوحدة: kg</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>v</dt>
+      <dd><strong>سرعة الجسم بعد التصادم</strong><span>velocity after impact — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>u</dt>
+      <dd><strong>سرعة الجسم قبل التصادم</strong><span>velocity before impact — الوحدة: m/s</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">J = ∫F dt = m v − m u</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Impulse». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Average force</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">F<sub>avg</sub> = Δp / Δt</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Short impact</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Average force» ثم اقرأ العلاقة نفسها: F_avg = Δp / Δt. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: p يعني كمية الحركة = كتلة × سرعة، أو خطوة المفتاح (Pitch) ووحدته kg·m/s أو m؛ Δp يعني تغيّر p = القيمة النهائية − الابتدائية ووحدته نفس وحدة p؛ t يعني الزمن المنقضي ووحدته s؛ Δt يعني تغيّر t = القيمة النهائية − الابتدائية ووحدته نفس وحدة t؛ F يعني القوة المؤثرة على الجسم ووحدته N.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>p</dt>
+      <dd><strong>كمية الحركة = كتلة × سرعة، أو خطوة المفتاح (Pitch)</strong><span>momentum, or wrench pitch — الوحدة: kg·m/s أو m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>Δp</dt>
+      <dd><strong>تغيّر p = القيمة النهائية − الابتدائية</strong><span>change in p = final minus initial — الوحدة: نفس وحدة p</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>t</dt>
+      <dd><strong>الزمن المنقضي</strong><span>elapsed time — الوحدة: s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>Δt</dt>
+      <dd><strong>تغيّر t = القيمة النهائية − الابتدائية</strong><span>change in t = final minus initial — الوحدة: نفس وحدة t</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>F</dt>
+      <dd><strong>القوة المؤثرة على الجسم</strong><span>applied force — الوحدة: N</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">F_avg = Δp / Δt</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Average force». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Conservation (1D)</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> No external impulse</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Conservation (1D)» ثم اقرأ العلاقة نفسها: m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: m_1 يعني كتلة الجسم (الحالة الأولى أو الجسم الأول) ووحدته kg؛ u_1 يعني سرعة الجسم قبل التصادم ووحدته m/s؛ m_2 يعني كتلة الجسم (الحالة الثانية أو الجسم الثاني) ووحدته kg؛ u_2 يعني سرعة الجسم قبل التصادم ووحدته m/s؛ v_1 يعني سرعة الجسم بعد التصادم ووحدته m/s؛ v_2 يعني سرعة الجسم بعد التصادم ووحدته m/s.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>m<sub>1</sub></dt>
+      <dd><strong>كتلة الجسم (الحالة الأولى أو الجسم الأول)</strong><span>mass of the body (state 1 / body 1) — الوحدة: kg</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>u<sub>1</sub></dt>
+      <dd><strong>سرعة الجسم قبل التصادم</strong><span>velocity before impact — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>m<sub>2</sub></dt>
+      <dd><strong>كتلة الجسم (الحالة الثانية أو الجسم الثاني)</strong><span>mass of the body (state 2 / body 2) — الوحدة: kg</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>u<sub>2</sub></dt>
+      <dd><strong>سرعة الجسم قبل التصادم</strong><span>velocity before impact — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>v<sub>1</sub></dt>
+      <dd><strong>سرعة الجسم بعد التصادم</strong><span>velocity after impact — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>v<sub>2</sub></dt>
+      <dd><strong>سرعة الجسم بعد التصادم</strong><span>velocity after impact — الوحدة: m/s</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Conservation (1D)». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Restitution</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">e = (v₂ − v₁)/(u₁ − u₂)</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Separation / approach</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Restitution» ثم اقرأ العلاقة نفسها: e = (v₂ − v₁)/(u₁ − u₂). هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: e يعني معامل الارتداد = سرعة الافتراق ÷ سرعة الاقتراب ووحدته بلا وحدة؛ v_2 يعني سرعة الجسم بعد التصادم ووحدته m/s؛ v_1 يعني سرعة الجسم بعد التصادم ووحدته m/s؛ u_1 يعني سرعة الجسم قبل التصادم ووحدته m/s؛ u_2 يعني سرعة الجسم قبل التصادم ووحدته m/s.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>e</dt>
+      <dd><strong>معامل الارتداد = سرعة الافتراق ÷ سرعة الاقتراب</strong><span>coefficient of restitution — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>v<sub>2</sub></dt>
+      <dd><strong>سرعة الجسم بعد التصادم</strong><span>velocity after impact — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>v<sub>1</sub></dt>
+      <dd><strong>سرعة الجسم بعد التصادم</strong><span>velocity after impact — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>u<sub>1</sub></dt>
+      <dd><strong>سرعة الجسم قبل التصادم</strong><span>velocity before impact — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>u<sub>2</sub></dt>
+      <dd><strong>سرعة الجسم قبل التصادم</strong><span>velocity before impact — الوحدة: m/s</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">e = (v₂ − v₁)/(u₁ − u₂)</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Restitution». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Direct impact: v₁</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">v₁ = [m₁u₁ + m₂u₂ − e m₂(u₁ − u₂)]/(m₁ + m₂)</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Line of centres</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Direct impact: v₁» ثم اقرأ العلاقة نفسها: v₁ = [m₁u₁ + m₂u₂ − e m₂(u₁ − u₂)]/(m₁ + m₂). هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: v_1 يعني سرعة الجسم بعد التصادم ووحدته m/s؛ m_1 يعني كتلة الجسم (الحالة الأولى أو الجسم الأول) ووحدته kg؛ u_1 يعني سرعة الجسم قبل التصادم ووحدته m/s؛ m_2 يعني كتلة الجسم (الحالة الثانية أو الجسم الثاني) ووحدته kg؛ u_2 يعني سرعة الجسم قبل التصادم ووحدته m/s؛ e يعني معامل الارتداد = سرعة الافتراق ÷ سرعة الاقتراب ووحدته بلا وحدة.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>v<sub>1</sub></dt>
+      <dd><strong>سرعة الجسم بعد التصادم</strong><span>velocity after impact — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>m<sub>1</sub></dt>
+      <dd><strong>كتلة الجسم (الحالة الأولى أو الجسم الأول)</strong><span>mass of the body (state 1 / body 1) — الوحدة: kg</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>u<sub>1</sub></dt>
+      <dd><strong>سرعة الجسم قبل التصادم</strong><span>velocity before impact — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>m<sub>2</sub></dt>
+      <dd><strong>كتلة الجسم (الحالة الثانية أو الجسم الثاني)</strong><span>mass of the body (state 2 / body 2) — الوحدة: kg</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>u<sub>2</sub></dt>
+      <dd><strong>سرعة الجسم قبل التصادم</strong><span>velocity before impact — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>e</dt>
+      <dd><strong>معامل الارتداد = سرعة الافتراق ÷ سرعة الاقتراب</strong><span>coefficient of restitution — الوحدة: بلا وحدة</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">v₁ = [m₁u₁ + m₂u₂ − e m₂(u₁ − u₂)]/(m₁ + m₂)</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Direct impact: v₁». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Direct impact: v₂</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">v₂ = [m₁u₁ + m₂u₂ + e m₁(u₁ − u₂)]/(m₁ + m₂)</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Line of centres</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Direct impact: v₂» ثم اقرأ العلاقة نفسها: v₂ = [m₁u₁ + m₂u₂ + e m₁(u₁ − u₂)]/(m₁ + m₂). هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: v_2 يعني سرعة الجسم بعد التصادم ووحدته m/s؛ m_1 يعني كتلة الجسم (الحالة الأولى أو الجسم الأول) ووحدته kg؛ u_1 يعني سرعة الجسم قبل التصادم ووحدته m/s؛ m_2 يعني كتلة الجسم (الحالة الثانية أو الجسم الثاني) ووحدته kg؛ u_2 يعني سرعة الجسم قبل التصادم ووحدته m/s؛ e يعني معامل الارتداد = سرعة الافتراق ÷ سرعة الاقتراب ووحدته بلا وحدة.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>v<sub>2</sub></dt>
+      <dd><strong>سرعة الجسم بعد التصادم</strong><span>velocity after impact — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>m<sub>1</sub></dt>
+      <dd><strong>كتلة الجسم (الحالة الأولى أو الجسم الأول)</strong><span>mass of the body (state 1 / body 1) — الوحدة: kg</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>u<sub>1</sub></dt>
+      <dd><strong>سرعة الجسم قبل التصادم</strong><span>velocity before impact — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>m<sub>2</sub></dt>
+      <dd><strong>كتلة الجسم (الحالة الثانية أو الجسم الثاني)</strong><span>mass of the body (state 2 / body 2) — الوحدة: kg</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>u<sub>2</sub></dt>
+      <dd><strong>سرعة الجسم قبل التصادم</strong><span>velocity before impact — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>e</dt>
+      <dd><strong>معامل الارتداد = سرعة الافتراق ÷ سرعة الاقتراب</strong><span>coefficient of restitution — الوحدة: بلا وحدة</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">v₂ = [m₁u₁ + m₂u₂ + e m₁(u₁ − u₂)]/(m₁ + m₂)</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Direct impact: v₂». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Perfectly inelastic</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">v = (m₁u₁ + m₂u₂)/(m₁ + m₂)</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> e = 0, stick together</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Perfectly inelastic» ثم اقرأ العلاقة نفسها: v = (m₁u₁ + m₂u₂)/(m₁ + m₂). هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: v يعني سرعة الجسم بعد التصادم ووحدته m/s؛ m_1 يعني كتلة الجسم (الحالة الأولى أو الجسم الأول) ووحدته kg؛ u_1 يعني سرعة الجسم قبل التصادم ووحدته m/s؛ m_2 يعني كتلة الجسم (الحالة الثانية أو الجسم الثاني) ووحدته kg؛ u_2 يعني سرعة الجسم قبل التصادم ووحدته m/s.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>v</dt>
+      <dd><strong>سرعة الجسم بعد التصادم</strong><span>velocity after impact — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>m<sub>1</sub></dt>
+      <dd><strong>كتلة الجسم (الحالة الأولى أو الجسم الأول)</strong><span>mass of the body (state 1 / body 1) — الوحدة: kg</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>u<sub>1</sub></dt>
+      <dd><strong>سرعة الجسم قبل التصادم</strong><span>velocity before impact — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>m<sub>2</sub></dt>
+      <dd><strong>كتلة الجسم (الحالة الثانية أو الجسم الثاني)</strong><span>mass of the body (state 2 / body 2) — الوحدة: kg</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>u<sub>2</sub></dt>
+      <dd><strong>سرعة الجسم قبل التصادم</strong><span>velocity before impact — الوحدة: m/s</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">v = (m₁u₁ + m₂u₂)/(m₁ + m₂)</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Perfectly inelastic». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Oblique impact</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">Tangential velocity unchanged</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Smooth spheres</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>عنوان البطاقة هو «Oblique impact». اقرأ العبارة كما هي، ثم حدّد الكمية أو الفكرة التي تصفها بدل التعامل معها كمعادلة للحساب.</li>
+    <li>اربط العبارة بمعناها الفيزيائي أو الرياضي: Tangential velocity unchanged. لا تستخدمها إلا عندما تنطبق الشروط المذكورة في الدرس أو السؤال.</li>
+    <li>إن احتوت البطاقة على رموز، فمعانيها هنا: لا توجد متغيرات مستقلة في هذه العبارة..</li>
+    <li>اكتب المعطيات بجانب الكمية المقابلة، ثم اشرح بجملة لماذا تنطبق العلاقة قبل اختيارها للإجابة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar"><dt>—</dt><dd><strong>لا توجد رموز رياضية مستقلة في هذه البطاقة المفاهيمية.</strong><span>Conceptual card — no independent variable symbols</span></dd></div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">Tangential velocity unchanged</div>
+      <div class="proof-step">هذه علاقة وصفية بعنوان «Oblique impact»، وليست خطوة جبرية مشتقة هنا. ابدأ من معناها، وطبّقها فقط عند تحقق شروطها.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Energy loss</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">ΔKE = ½·m₁m₂/(m₁+m₂)·(1 − e²)(u₁ − u₂)²</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Direct impact</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Energy loss» ثم اقرأ العلاقة نفسها: ΔKE = ½·m₁m₂/(m₁+m₂)·(1 − e²)(u₁ − u₂)². هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: K يعني معامل أو ثابت ووحدته بلا وحدة؛ ΔK يعني تغيّر K = القيمة النهائية − الابتدائية ووحدته نفس وحدة K؛ E يعني معامل الارتداد = سرعة الافتراق ÷ سرعة الاقتراب ووحدته بلا وحدة؛ m_1 يعني كتلة الجسم (الحالة الأولى أو الجسم الأول) ووحدته kg؛ m_2 يعني كتلة الجسم (الحالة الثانية أو الجسم الثاني) ووحدته kg؛ u_1 يعني سرعة الجسم قبل التصادم ووحدته m/s؛ u_2 يعني سرعة الجسم قبل التصادم ووحدته m/s.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>K</dt>
+      <dd><strong>معامل أو ثابت</strong><span>coefficient / constant — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ΔK</dt>
+      <dd><strong>تغيّر K = القيمة النهائية − الابتدائية</strong><span>change in K = final minus initial — الوحدة: نفس وحدة K</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>E</dt>
+      <dd><strong>معامل الارتداد = سرعة الافتراق ÷ سرعة الاقتراب</strong><span>coefficient of restitution — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>m<sub>1</sub></dt>
+      <dd><strong>كتلة الجسم (الحالة الأولى أو الجسم الأول)</strong><span>mass of the body (state 1 / body 1) — الوحدة: kg</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>m<sub>2</sub></dt>
+      <dd><strong>كتلة الجسم (الحالة الثانية أو الجسم الثاني)</strong><span>mass of the body (state 2 / body 2) — الوحدة: kg</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>u<sub>1</sub></dt>
+      <dd><strong>سرعة الجسم قبل التصادم</strong><span>velocity before impact — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>u<sub>2</sub></dt>
+      <dd><strong>سرعة الجسم قبل التصادم</strong><span>velocity before impact — الوحدة: m/s</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">ΔKE = ½·m₁m₂/(m₁+m₂)·(1 − e²)(u₁ − u₂)²</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Energy loss». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Rebound height</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">h&#x27; = e² h</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Drop and bounce</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Rebound height» ثم اقرأ العلاقة نفسها: h&#x27; = e² h. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: h يعني الارتفاع أو المسافة العمودية ووحدته m؛ e يعني معامل الارتداد = سرعة الافتراق ÷ سرعة الاقتراب ووحدته بلا وحدة.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>h</dt>
+      <dd><strong>الارتفاع أو المسافة العمودية</strong><span>height / perpendicular distance — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>e</dt>
+      <dd><strong>معامل الارتداد = سرعة الافتراق ÷ سرعة الاقتراب</strong><span>coefficient of restitution — الوحدة: بلا وحدة</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">h&#x27; = e² h</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Rebound height». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
       </div>
       <div class="table-wrap">
         <table><thead><tr><th>Collision type</th><th>e</th><th>Behaviour</th></tr></thead><tbody><tr><td>Perfectly elastic · مرن تمامًا</td><td>1</td><td>Kinetic energy conserved; equal masses exchange velocities</td></tr><tr><td>Partially elastic · جزئي</td><td>0 < e < 1</td><td>Some kinetic energy lost to heat and sound</td></tr><tr><td>Perfectly inelastic · غير مرن</td><td>0</td><td>Bodies stick together and move with a common velocity</td></tr></tbody></table>

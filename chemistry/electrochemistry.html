@@ -67,15 +67,407 @@
     <section class="section" id="laws">
       <div class="section-head"><div><div class="kicker">2 · Laws</div><h2>القوانين · Core formulas</h2></div></div>
       <div class="formula-grid">
-        <div class="formula"><div class="flabel">Cell potential</div><div class="fbody">E°_cell = E°_cathode − E°_anode</div><div class="fnote">Standard conditions</div></div>
-        <div class="formula"><div class="flabel">Free energy</div><div class="fbody">ΔG° = −n F E°_cell</div><div class="fnote">F = 96 485 C/mol</div></div>
-        <div class="formula"><div class="flabel">Nernst equation</div><div class="fbody">E = E° − (0.0592/n) log Q</div><div class="fnote">At 25 °C</div></div>
-        <div class="formula"><div class="flabel">Nernst (general)</div><div class="fbody">E = E° − (RT/nF) ln Q</div><div class="fnote">Any temperature</div></div>
-        <div class="formula"><div class="flabel">Charge</div><div class="fbody">Q = I t</div><div class="fnote">Coulombs</div></div>
-        <div class="formula"><div class="flabel">Faraday's first law</div><div class="fbody">m = (Q M)/(n F)</div><div class="fnote">Mass deposited</div></div>
-        <div class="formula"><div class="flabel">Faraday's second law</div><div class="fbody">m ∝ equivalent weight</div><div class="fnote">Same charge</div></div>
-        <div class="formula"><div class="flabel">Equivalent weight</div><div class="fbody">E_w = M/n</div><div class="fnote">n = electrons per ion</div></div>
-        <div class="formula"><div class="flabel">Corrosion potential</div><div class="fbody">E_cell > 0 → spontaneous</div><div class="fnote">Galvanic series</div></div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Cell potential</span><span class="flabel-en">Electrochemistry: cells, Nernst &amp; Faraday</span></div>
+    <span class="law-id">c_electrochem</span>
+  </div>
+  <div class="fbody" aria-label="formula">E°<sub>cell</sub> = E°<sub>cathode</sub> − E°<sub>anode</sub></div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Standard conditions</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>الخلية الجلفانية بتحوّل الطاقة الكيميائية لكهرباء: الأكسدة بالمصعد (Anode) والاختزال بالمهبط (Cathode).</li>
+    <li>الجهد القياسي للخلية = جهد المهبط − جهد المصعد: E°_cell = E°_cathode − E°_anode. لو E_cell &gt; 0 التفاعل تلقائي (ΔG° = −nFE°_cell &lt; 0).</li>
+    <li>بعيدًا عن الظروف القياسية يدخل حاصل التفاعل Q في معادلة نرنست: E = E° − (RT/nF)ln Q، وعند 25°C تختصر لـ E = E° − (0.0592/n)log Q. وعند الاتزان E = 0 فـ log K = nFE°/(2.303RT).</li>
+    <li>قانون فاراداي: الشحنة Q = I·t (كولوم)، ومولات الإلكترونات n_e = Q/F (F = 96485 C/mol)، فكتلة المادة المترسّبة أو المتآكلة m = (M·I·t)/(n·F).</li>
+    <li>وقانون فاراداي الثاني: كتل المواد المتأثرة بنفس الشحنة تتناسب مع أوزانها المكافئة: m₁/m₂ = E₁/E₂.</li>
+    <li>للمحاليل الأيونية: التوصيلية الكهربائية G = 1/R، والـ κ = G·(L/A) (لأن المقاومة تزيد مع الطول وتقل مع المساحة)، والموصلية المولية Λ_m = κ/c.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>E</dt>
+      <dd><strong>الجهد الكهربائي للخلية أو الكتلة المكافئة</strong><span>cell potential / equivalent mass — الوحدة: V أو g/eq</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="formulas.html#law-c_conc">c_conc</a></li>
+    <li><a href="gases.html#law-c_units">c_units</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">E°_cell = E°_cathode − E°_anode</div>
+      <div class="proof-step">نطرح جهد الأكسدة من جهد الاختزال لنحصل على دافع الخلية.</div>
+    </li>
+    <li>
+      <div class="proof-equation">ΔG° = −nFE°_cell</div>
+      <div class="proof-step">الشغل الكهربائي الأقصى = شحنة الإلكترونات × الجهد، وبإشارة سالبة لأنه شغل مبذول من النظام.</div>
+    </li>
+    <li>
+      <div class="proof-equation">E = E° − (RT/nF) ln Q</div>
+      <div class="proof-step">من ΔG = ΔG° + RT ln Q بالتعويض من ΔG = −nFE.</div>
+    </li>
+    <li>
+      <div class="proof-equation">m = (M I t)/(n F)</div>
+      <div class="proof-step">Q = It ⇒ مولات الإلكترون = It/F ⇒ مولات المادة = It/(nF) ⇒ الكتلة × M.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>E بـ V، وQ بـ C، وm بـ g، وF = 96485 C/mol</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>استعمال log بدل ln مع (RT/nF)، أو نسيان n (عدد الإلكترونات في المعادلة الموزونة).</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Free energy</span><span class="flabel-en">Electrochemistry: cells, Nernst &amp; Faraday</span></div>
+    <span class="law-id">c_electrochem</span>
+  </div>
+  <div class="fbody" aria-label="formula">ΔG° = −n F E°<sub>cell</sub></div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> F = 96 485 C/mol</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>الخلية الجلفانية بتحوّل الطاقة الكيميائية لكهرباء: الأكسدة بالمصعد (Anode) والاختزال بالمهبط (Cathode).</li>
+    <li>الجهد القياسي للخلية = جهد المهبط − جهد المصعد: E°_cell = E°_cathode − E°_anode. لو E_cell &gt; 0 التفاعل تلقائي (ΔG° = −nFE°_cell &lt; 0).</li>
+    <li>بعيدًا عن الظروف القياسية يدخل حاصل التفاعل Q في معادلة نرنست: E = E° − (RT/nF)ln Q، وعند 25°C تختصر لـ E = E° − (0.0592/n)log Q. وعند الاتزان E = 0 فـ log K = nFE°/(2.303RT).</li>
+    <li>قانون فاراداي: الشحنة Q = I·t (كولوم)، ومولات الإلكترونات n_e = Q/F (F = 96485 C/mol)، فكتلة المادة المترسّبة أو المتآكلة m = (M·I·t)/(n·F).</li>
+    <li>وقانون فاراداي الثاني: كتل المواد المتأثرة بنفس الشحنة تتناسب مع أوزانها المكافئة: m₁/m₂ = E₁/E₂.</li>
+    <li>للمحاليل الأيونية: التوصيلية الكهربائية G = 1/R، والـ κ = G·(L/A) (لأن المقاومة تزيد مع الطول وتقل مع المساحة)، والموصلية المولية Λ_m = κ/c.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>G</dt>
+      <dd><strong>التوصيلية الكهربائية = سهولة مرور التيار</strong><span>conductance — الوحدة: S</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ΔG</dt>
+      <dd><strong>تغيّر G = القيمة النهائية − الابتدائية</strong><span>change in G = final minus initial — الوحدة: نفس وحدة G</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>n</dt>
+      <dd><strong>عدد مولات الإلكترونات المنقولة في التفاعل</strong><span>moles of electrons transferred — الوحدة: mol</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>F</dt>
+      <dd><strong>ثابت فاراداي = 96485 كولوم لكل مول إلكترون</strong><span>Faraday constant — الوحدة: C/mol</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>E</dt>
+      <dd><strong>الجهد الكهربائي للخلية أو الكتلة المكافئة</strong><span>cell potential / equivalent mass — الوحدة: V أو g/eq</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="formulas.html#law-c_conc">c_conc</a></li>
+    <li><a href="gases.html#law-c_units">c_units</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">E°_cell = E°_cathode − E°_anode</div>
+      <div class="proof-step">نطرح جهد الأكسدة من جهد الاختزال لنحصل على دافع الخلية.</div>
+    </li>
+    <li>
+      <div class="proof-equation">ΔG° = −nFE°_cell</div>
+      <div class="proof-step">الشغل الكهربائي الأقصى = شحنة الإلكترونات × الجهد، وبإشارة سالبة لأنه شغل مبذول من النظام.</div>
+    </li>
+    <li>
+      <div class="proof-equation">E = E° − (RT/nF) ln Q</div>
+      <div class="proof-step">من ΔG = ΔG° + RT ln Q بالتعويض من ΔG = −nFE.</div>
+    </li>
+    <li>
+      <div class="proof-equation">m = (M I t)/(n F)</div>
+      <div class="proof-step">Q = It ⇒ مولات الإلكترون = It/F ⇒ مولات المادة = It/(nF) ⇒ الكتلة × M.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>E بـ V، وQ بـ C، وm بـ g، وF = 96485 C/mol</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>استعمال log بدل ln مع (RT/nF)، أو نسيان n (عدد الإلكترونات في المعادلة الموزونة).</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Nernst equation</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">E = E° − (0.0592/n) log Q</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> At 25 °C</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Nernst equation» ثم اقرأ العلاقة نفسها: E = E° − (0.0592/n) log Q. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: log يعني اللوغاريتم العشري: السؤال «ما الأساس الذي نرفع 10 إليه؟» ووحدته بلا وحدة؛ E يعني الجهد الكهربائي للخلية أو الكتلة المكافئة ووحدته V أو g/eq؛ n يعني عدد مولات الإلكترونات المنقولة في التفاعل ووحدته mol؛ Q يعني حاصل التفاعل = نسبة تركيز النواتج إلى المتفاعلات في اللحظة الحالية ووحدته بلا وحدة.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>log</dt>
+      <dd><strong>اللوغاريتم العشري: السؤال «ما الأساس الذي نرفع 10 إليه؟»</strong><span>base-10 logarithm — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>E</dt>
+      <dd><strong>الجهد الكهربائي للخلية أو الكتلة المكافئة</strong><span>cell potential / equivalent mass — الوحدة: V أو g/eq</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>n</dt>
+      <dd><strong>عدد مولات الإلكترونات المنقولة في التفاعل</strong><span>moles of electrons transferred — الوحدة: mol</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>Q</dt>
+      <dd><strong>حاصل التفاعل = نسبة تركيز النواتج إلى المتفاعلات في اللحظة الحالية</strong><span>reaction quotient — الوحدة: بلا وحدة</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">E = E° − (0.0592/n) log Q</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Nernst equation». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Nernst (general)</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">E = E° − (RT/nF) ln Q</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Any temperature</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Nernst (general)» ثم اقرأ العلاقة نفسها: E = E° − (RT/nF) ln Q. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: ln يعني اللوغاريتم الطبيعي: السؤال «ما الأساس الذي نرفع e إليه؟» ووحدته بلا وحدة؛ E يعني الجهد الكهربائي للخلية أو الكتلة المكافئة ووحدته V أو g/eq؛ Q يعني حاصل التفاعل = نسبة تركيز النواتج إلى المتفاعلات في اللحظة الحالية ووحدته بلا وحدة.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>ln</dt>
+      <dd><strong>اللوغاريتم الطبيعي: السؤال «ما الأساس الذي نرفع e إليه؟»</strong><span>natural logarithm (power of e) — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>E</dt>
+      <dd><strong>الجهد الكهربائي للخلية أو الكتلة المكافئة</strong><span>cell potential / equivalent mass — الوحدة: V أو g/eq</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>Q</dt>
+      <dd><strong>حاصل التفاعل = نسبة تركيز النواتج إلى المتفاعلات في اللحظة الحالية</strong><span>reaction quotient — الوحدة: بلا وحدة</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">E = E° − (RT/nF) ln Q</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Nernst (general)». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Charge</span><span class="flabel-en">Electrochemistry: cells, Nernst &amp; Faraday</span></div>
+    <span class="law-id">c_electrochem</span>
+  </div>
+  <div class="fbody" aria-label="formula">Q = I t</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Coulombs</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>الخلية الجلفانية بتحوّل الطاقة الكيميائية لكهرباء: الأكسدة بالمصعد (Anode) والاختزال بالمهبط (Cathode).</li>
+    <li>الجهد القياسي للخلية = جهد المهبط − جهد المصعد: E°_cell = E°_cathode − E°_anode. لو E_cell &gt; 0 التفاعل تلقائي (ΔG° = −nFE°_cell &lt; 0).</li>
+    <li>بعيدًا عن الظروف القياسية يدخل حاصل التفاعل Q في معادلة نرنست: E = E° − (RT/nF)ln Q، وعند 25°C تختصر لـ E = E° − (0.0592/n)log Q. وعند الاتزان E = 0 فـ log K = nFE°/(2.303RT).</li>
+    <li>قانون فاراداي: الشحنة Q = I·t (كولوم)، ومولات الإلكترونات n_e = Q/F (F = 96485 C/mol)، فكتلة المادة المترسّبة أو المتآكلة m = (M·I·t)/(n·F).</li>
+    <li>وقانون فاراداي الثاني: كتل المواد المتأثرة بنفس الشحنة تتناسب مع أوزانها المكافئة: m₁/m₂ = E₁/E₂.</li>
+    <li>للمحاليل الأيونية: التوصيلية الكهربائية G = 1/R، والـ κ = G·(L/A) (لأن المقاومة تزيد مع الطول وتقل مع المساحة)، والموصلية المولية Λ_m = κ/c.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>Q</dt>
+      <dd><strong>الشحنة الكهربائية = تيار × زمن</strong><span>electric charge — الوحدة: C</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>I</dt>
+      <dd><strong>شدة التيار الكهربائي المار في الخلية</strong><span>electric current — الوحدة: A</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>t</dt>
+      <dd><strong>الزمن بالثواني أو درجة الحرارة المئوية</strong><span>time / Celsius temperature — الوحدة: s أو °C</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="formulas.html#law-c_conc">c_conc</a></li>
+    <li><a href="gases.html#law-c_units">c_units</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">E°_cell = E°_cathode − E°_anode</div>
+      <div class="proof-step">نطرح جهد الأكسدة من جهد الاختزال لنحصل على دافع الخلية.</div>
+    </li>
+    <li>
+      <div class="proof-equation">ΔG° = −nFE°_cell</div>
+      <div class="proof-step">الشغل الكهربائي الأقصى = شحنة الإلكترونات × الجهد، وبإشارة سالبة لأنه شغل مبذول من النظام.</div>
+    </li>
+    <li>
+      <div class="proof-equation">E = E° − (RT/nF) ln Q</div>
+      <div class="proof-step">من ΔG = ΔG° + RT ln Q بالتعويض من ΔG = −nFE.</div>
+    </li>
+    <li>
+      <div class="proof-equation">m = (M I t)/(n F)</div>
+      <div class="proof-step">Q = It ⇒ مولات الإلكترون = It/F ⇒ مولات المادة = It/(nF) ⇒ الكتلة × M.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>E بـ V، وQ بـ C، وm بـ g، وF = 96485 C/mol</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>استعمال log بدل ln مع (RT/nF)، أو نسيان n (عدد الإلكترونات في المعادلة الموزونة).</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Faraday&#x27;s first law</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">m = (Q M)/(n F)</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Mass deposited</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Faraday&#x27;s first law» ثم اقرأ العلاقة نفسها: m = (Q M)/(n F). هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: m يعني كتلة المادة المترسّبة أو المتآكلة ووحدته g؛ Q يعني الشحنة الكهربائية = تيار × زمن ووحدته C؛ n يعني عدد مولات الإلكترونات المنقولة في التفاعل ووحدته mol؛ F يعني ثابت فاراداي = 96485 كولوم لكل مول إلكترون ووحدته C/mol.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>m</dt>
+      <dd><strong>كتلة المادة المترسّبة أو المتآكلة</strong><span>mass deposited or corroded — الوحدة: g</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>Q</dt>
+      <dd><strong>الشحنة الكهربائية = تيار × زمن</strong><span>electric charge — الوحدة: C</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>n</dt>
+      <dd><strong>عدد مولات الإلكترونات المنقولة في التفاعل</strong><span>moles of electrons transferred — الوحدة: mol</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>F</dt>
+      <dd><strong>ثابت فاراداي = 96485 كولوم لكل مول إلكترون</strong><span>Faraday constant — الوحدة: C/mol</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">m = (Q M)/(n F)</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Faraday&#x27;s first law». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Faraday&#x27;s second law</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">m ∝ equivalent weight</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Same charge</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Faraday&#x27;s second law» ثم اقرأ العلاقة نفسها: m ∝ equivalent weight. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: m يعني كتلة المادة المترسّبة أو المتآكلة ووحدته g.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>m</dt>
+      <dd><strong>كتلة المادة المترسّبة أو المتآكلة</strong><span>mass deposited or corroded — الوحدة: g</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">m ∝ equivalent weight</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Faraday&#x27;s second law». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Equivalent weight</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">E<sub>w</sub> = M/n</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> n = electrons per ion</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Equivalent weight» ثم اقرأ العلاقة نفسها: E_w = M/n. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: E_w يعني الكتلة المكافئة = الكتلة المولية ÷ التكافؤ ووحدته g/eq؛ M يعني كتلة المادة المترسّبة أو المتآكلة ووحدته g؛ n يعني عدد مولات الإلكترونات المنقولة في التفاعل ووحدته mol.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>E<sub>w</sub></dt>
+      <dd><strong>الكتلة المكافئة = الكتلة المولية ÷ التكافؤ</strong><span>equivalent weight — الوحدة: g/eq</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>M</dt>
+      <dd><strong>كتلة المادة المترسّبة أو المتآكلة</strong><span>mass deposited or corroded — الوحدة: g</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>n</dt>
+      <dd><strong>عدد مولات الإلكترونات المنقولة في التفاعل</strong><span>moles of electrons transferred — الوحدة: mol</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">E_w = M/n</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Equivalent weight». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Corrosion potential</span><span class="flabel-en">Electrochemistry: cells, Nernst &amp; Faraday</span></div>
+    <span class="law-id">c_electrochem</span>
+  </div>
+  <div class="fbody" aria-label="formula">E<sub>cell</sub> &gt; 0 → spontaneous</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Galvanic series</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>الخلية الجلفانية بتحوّل الطاقة الكيميائية لكهرباء: الأكسدة بالمصعد (Anode) والاختزال بالمهبط (Cathode).</li>
+    <li>الجهد القياسي للخلية = جهد المهبط − جهد المصعد: E°_cell = E°_cathode − E°_anode. لو E_cell &gt; 0 التفاعل تلقائي (ΔG° = −nFE°_cell &lt; 0).</li>
+    <li>بعيدًا عن الظروف القياسية يدخل حاصل التفاعل Q في معادلة نرنست: E = E° − (RT/nF)ln Q، وعند 25°C تختصر لـ E = E° − (0.0592/n)log Q. وعند الاتزان E = 0 فـ log K = nFE°/(2.303RT).</li>
+    <li>قانون فاراداي: الشحنة Q = I·t (كولوم)، ومولات الإلكترونات n_e = Q/F (F = 96485 C/mol)، فكتلة المادة المترسّبة أو المتآكلة m = (M·I·t)/(n·F).</li>
+    <li>وقانون فاراداي الثاني: كتل المواد المتأثرة بنفس الشحنة تتناسب مع أوزانها المكافئة: m₁/m₂ = E₁/E₂.</li>
+    <li>للمحاليل الأيونية: التوصيلية الكهربائية G = 1/R، والـ κ = G·(L/A) (لأن المقاومة تزيد مع الطول وتقل مع المساحة)، والموصلية المولية Λ_m = κ/c.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>E</dt>
+      <dd><strong>الجهد الكهربائي للخلية أو الكتلة المكافئة</strong><span>cell potential / equivalent mass — الوحدة: V أو g/eq</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="formulas.html#law-c_conc">c_conc</a></li>
+    <li><a href="gases.html#law-c_units">c_units</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">E°_cell = E°_cathode − E°_anode</div>
+      <div class="proof-step">نطرح جهد الأكسدة من جهد الاختزال لنحصل على دافع الخلية.</div>
+    </li>
+    <li>
+      <div class="proof-equation">ΔG° = −nFE°_cell</div>
+      <div class="proof-step">الشغل الكهربائي الأقصى = شحنة الإلكترونات × الجهد، وبإشارة سالبة لأنه شغل مبذول من النظام.</div>
+    </li>
+    <li>
+      <div class="proof-equation">E = E° − (RT/nF) ln Q</div>
+      <div class="proof-step">من ΔG = ΔG° + RT ln Q بالتعويض من ΔG = −nFE.</div>
+    </li>
+    <li>
+      <div class="proof-equation">m = (M I t)/(n F)</div>
+      <div class="proof-step">Q = It ⇒ مولات الإلكترون = It/F ⇒ مولات المادة = It/(nF) ⇒ الكتلة × M.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>E بـ V، وQ بـ C، وm بـ g، وF = 96485 C/mol</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>استعمال log بدل ln مع (RT/nF)، أو نسيان n (عدد الإلكترونات في المعادلة الموزونة).</span></div>
+  </div>
+</div>
       </div>
     </section>
     <section class="section" id="examples">

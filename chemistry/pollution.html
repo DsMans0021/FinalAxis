@@ -70,12 +70,234 @@
     <section class="section" id="laws">
       <div class="section-head"><div><div class="kicker">2 · Measures</div><h2>مؤشرات ومقاييس · Key measures</h2></div></div>
       <div class="formula-grid">
-        <div class="formula"><div class="flabel">BOD</div><div class="fbody">BOD = (D₁ − D₂) × dilution factor</div><div class="fnote">mg/L O₂</div></div>
-        <div class="formula"><div class="flabel">COD</div><div class="fbody">COD = (V₀ − V₁) × N × 8000 / V_sample</div><div class="fnote">mg/L O₂</div></div>
-        <div class="formula"><div class="flabel">Concentration ppm</div><div class="fbody">ppm = (mass solute / mass solution) × 10⁶</div><div class="fnote">≈ mg/L in water</div></div>
-        <div class="formula"><div class="flabel">Air excess</div><div class="fbody">Excess air = (actual − theoretical)/theoretical × 100</div><div class="fnote">%</div></div>
-        <div class="formula"><div class="flabel">Noise level</div><div class="fbody">L = 10 log(I/I₀)</div><div class="fnote">dB, I₀ = 10⁻¹² W/m²</div></div>
-        <div class="formula"><div class="flabel">Dispersion (dilution)</div><div class="fbody">C ∝ 1/Q or 1/u</div><div class="fnote">Higher stack, better dispersion</div></div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">BOD</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">BOD = (D₁ − D₂) × dilution factor</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> mg/L O₂</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «BOD» ثم اقرأ العلاقة نفسها: BOD = (D₁ − D₂) × dilution factor. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: B يعني مكوّن كيميائي B أو قاعدة ووحدته حسب السياق؛ O يعني الأكسجين الذرّي أو نقطة الأصل ووحدته —؛ D يعني معدل التدفق الخارج (التقطير) أو معامل الانتشار ووحدته kg/s أو kgmol/h؛ D_1 يعني الأكسجين المذاب بعد 5 أيام من الحضانة ووحدته mg/L؛ D_2 يعني الأكسجين المذاب عند بداية الحضانة ووحدته mg/L.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>B</dt>
+      <dd><strong>مكوّن كيميائي B أو قاعدة</strong><span>chemical species B / base — الوحدة: حسب السياق</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>O</dt>
+      <dd><strong>الأكسجين الذرّي أو نقطة الأصل</strong><span>atomic oxygen / origin — الوحدة: —</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>D</dt>
+      <dd><strong>معدل التدفق الخارج (التقطير) أو معامل الانتشار</strong><span>distillate flow / diffusivity — الوحدة: kg/s أو kgmol/h</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>D<sub>1</sub></dt>
+      <dd><strong>الأكسجين المذاب بعد 5 أيام من الحضانة</strong><span>dissolved oxygen after 5 days — الوحدة: mg/L</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>D<sub>2</sub></dt>
+      <dd><strong>الأكسجين المذاب عند بداية الحضانة</strong><span>dissolved oxygen at the start — الوحدة: mg/L</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">BOD = (D₁ − D₂) × dilution factor</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «BOD». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">COD</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">COD = (V₀ − V₁) × N × 8000 / V<sub>sample</sub></div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> mg/L O₂</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «COD» ثم اقرأ العلاقة نفسها: COD = (V₀ − V₁) × N × 8000 / V_sample. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: C يعني التركيز = عدد المولات ÷ حجم المحلول ووحدته mol/L؛ O يعني الأكسجين الذرّي أو نقطة الأصل ووحدته —؛ D يعني معدل التدفق الخارج (التقطير) أو معامل الانتشار ووحدته kg/s أو kgmol/h؛ V_0 يعني الحجم باللتر أو بالـ m³ حسب القانون (الابتدائي / الأصلي قبل التغيّر) ووحدته L أو m³؛ V_1 يعني الحجم باللتر أو بالـ m³ حسب القانون (الحالة الأولى أو الجسم الأول) ووحدته L أو m³؛ N يعني النورمالية = عدد المكافئات لكل لتر ووحدته eq/L؛ V يعني الحجم باللتر أو بالـ m³ حسب القانون ووحدته L أو m³.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>C</dt>
+      <dd><strong>التركيز = عدد المولات ÷ حجم المحلول</strong><span>concentration — الوحدة: mol/L</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>O</dt>
+      <dd><strong>الأكسجين الذرّي أو نقطة الأصل</strong><span>atomic oxygen / origin — الوحدة: —</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>D</dt>
+      <dd><strong>معدل التدفق الخارج (التقطير) أو معامل الانتشار</strong><span>distillate flow / diffusivity — الوحدة: kg/s أو kgmol/h</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>V<sub>0</sub></dt>
+      <dd><strong>الحجم باللتر أو بالـ m³ حسب القانون (الابتدائي / الأصلي قبل التغيّر)</strong><span>volume (initial / original) — الوحدة: L أو m³</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>V<sub>1</sub></dt>
+      <dd><strong>الحجم باللتر أو بالـ m³ حسب القانون (الحالة الأولى أو الجسم الأول)</strong><span>volume (state 1 / body 1) — الوحدة: L أو m³</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>N</dt>
+      <dd><strong>النورمالية = عدد المكافئات لكل لتر</strong><span>normality — الوحدة: eq/L</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>V</dt>
+      <dd><strong>الحجم باللتر أو بالـ m³ حسب القانون</strong><span>volume — الوحدة: L أو m³</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">COD = (V₀ − V₁) × N × 8000 / V_sample</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «COD». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Concentration ppm</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">ppm = (mass solute / mass solution) × 10⁶</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> ≈ mg/L in water</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Concentration ppm» ثم اقرأ العلاقة نفسها: ppm = (mass solute / mass solution) × 10⁶. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: ارجع لمعاني الرموز الظاهرة في المعادلة..</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar"><dt>الرموز</dt><dd><strong>يجب تعريف الرموز حسب السياق المكتوب في المعادلة.</strong><span>All symbols follow the surrounding context</span></dd></div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">ppm = (mass solute / mass solution) × 10⁶</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Concentration ppm». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Air excess</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">Excess air = (actual − theoretical)/theoretical × 100</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> %</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Air excess» ثم اقرأ العلاقة نفسها: Excess air = (actual − theoretical)/theoretical × 100. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: ارجع لمعاني الرموز الظاهرة في المعادلة..</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar"><dt>الرموز</dt><dd><strong>يجب تعريف الرموز حسب السياق المكتوب في المعادلة.</strong><span>All symbols follow the surrounding context</span></dd></div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">Excess air = (actual − theoretical)/theoretical × 100</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Air excess». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Noise level</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">L = 10 log(I/I₀)</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> dB, I₀ = 10⁻¹² W/m²</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Noise level» ثم اقرأ العلاقة نفسها: L = 10 log(I/I₀). هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: log يعني اللوغاريتم العشري: السؤال «ما الأساس الذي نرفع 10 إليه؟» ووحدته بلا وحدة؛ L يعني طول الخلية أو مسافة القطبين ووحدته m؛ I يعني شدة الصوت المُقاسة ووحدته W/m²؛ I_0 يعني شدة الصوت المُقاسة ووحدته W/m².</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>log</dt>
+      <dd><strong>اللوغاريتم العشري: السؤال «ما الأساس الذي نرفع 10 إليه؟»</strong><span>base-10 logarithm — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>L</dt>
+      <dd><strong>طول الخلية أو مسافة القطبين</strong><span>length between electrodes — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>I</dt>
+      <dd><strong>شدة الصوت المُقاسة</strong><span>measured sound intensity — الوحدة: W/m²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>I<sub>0</sub></dt>
+      <dd><strong>شدة الصوت المُقاسة</strong><span>measured sound intensity — الوحدة: W/m²</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">L = 10 log(I/I₀)</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Noise level». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Dispersion (dilution)</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">C ∝ 1/Q or 1/u</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Higher stack, better dispersion</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Dispersion (dilution)» ثم اقرأ العلاقة نفسها: C ∝ 1/Q or 1/u. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: C يعني التركيز = عدد المولات ÷ حجم المحلول ووحدته mol/L؛ Q يعني الكمية / الشحنة الكهربائية = تيار × زمن ووحدته C أو J؛ u يعني متغيّر وسيط ووحدته حسب السياق.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>C</dt>
+      <dd><strong>التركيز = عدد المولات ÷ حجم المحلول</strong><span>concentration — الوحدة: mol/L</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>Q</dt>
+      <dd><strong>الكمية / الشحنة الكهربائية = تيار × زمن</strong><span>electric charge / heat quantity — الوحدة: C أو J</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>u</dt>
+      <dd><strong>متغيّر وسيط</strong><span>intermediate variable — الوحدة: حسب السياق</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">C ∝ 1/Q or 1/u</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Dispersion (dilution)». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
       </div>
     </section>
     <section class="section" id="examples">

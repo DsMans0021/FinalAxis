@@ -76,11 +76,44 @@
       <section class="section" id="bisection">
         <div class="kicker">2 · Bisection</div>
         <h2>Halve the interval every time</h2>
-        <div class="formula">
-          <div class="flabel">Bisection formula</div>
-          <div class="fbody">x<sub>r</sub> = (x<sub>l</sub> + x<sub>u</sub>) / 2</div>
-          <div class="fnote">Replace the half where the sign does not change.</div>
-        </div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Bisection formula</span><span class="flabel-en">Parabola</span></div>
+    <span class="law-id">a_parabola</span>
+  </div>
+  <div class="fbody" aria-label="formula">xr</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Replace the half where the sign does not change.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>القطع المكافئ مجموعة نقاط مسافتها إلى بؤرة تساوي مسافتها إلى دليلة ثابتة.</li>
+    <li>للمكافئ y²=4ax: الرأس (0,0)، البؤرة (a,0)، والدليلة x=−a.</li>
+    <li>المستقيم العرضي خلال البؤرة عمودي المحور طوله |4a| ويسمى الوتر الجانبي.</li>
+    <li>للصورة المنقولة (y−k)²=4a(x−h)، نُزح رأس النظام إلى (h,k)، ونبقى نفس العلاقة بين البؤرة والدليلة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar"><dt>—</dt><dd><strong>لا توجد رموز رياضية مستقلة في هذه البطاقة المفاهيمية.</strong><span>Conceptual card — no independent variable symbols</span></dd></div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li>a_conic_general</li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">PF=distance from P to directrix</div>
+      <div class="proof-step">تعريف القطع المكافئ.</div>
+    </li>
+    <li>
+      <div class="proof-equation">y²=4ax</div>
+      <div class="proof-step">النتيجة القياسية ببدء مسطرة x ودليلة x=−a.</div>
+    </li>
+    <li>
+      <div class="proof-equation">L_lr=|4a|</div>
+      <div class="proof-step">الوتر الجانبي ثلاثة محددات هندسية في نقطة البؤرة.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>x وy وa بوحدة طول</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>إدخال e في المكافئ أو نسيان أن البؤرة تقع على محور التماثل.</span></div>
+  </div>
+</div>
         <p class="en">Choose x<sub>l</sub> and x<sub>u</sub> with opposite signs. Compute the midpoint x<sub>r</sub>. If f(x<sub>l</sub>)·f(x<sub>r</sub>) &lt; 0, the root is in the lower half; set x<sub>u</sub> = x<sub>r</sub>. Otherwise set x<sub>l</sub> = x<sub>r</sub>. Repeat.</p>
         <p class="ar">اختار x<sub>l</sub> وx<sub>u</sub> بإشارتين مختلفتين. احسب نقطة المنتصف x<sub>r</sub>. لو f(x<sub>l</sub>)·f(x<sub>r</sub>) &lt; 0، الجذر في النصف السفلي؛ خلي x<sub>u</sub> = x<sub>r</sub>. غير كده خلي x<sub>l</sub> = x<sub>r</sub>. وكرر.</p>
         <div class="example">
@@ -106,11 +139,44 @@
       <section class="section" id="fixed-point">
         <div class="kicker">3 · Fixed-point iteration</div>
         <h2>Rewrite f(x) = 0 as x = g(x)</h2>
-        <div class="formula">
-          <div class="flabel">Fixed-point iteration</div>
-          <div class="fbody">x<sub>n+1</sub> = g(x<sub>n</sub>)</div>
-          <div class="fnote">Converges if |g′(x)| &lt; 1 near the root.</div>
-        </div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Fixed-point iteration</span><span class="flabel-en">Parabola</span></div>
+    <span class="law-id">a_parabola</span>
+  </div>
+  <div class="fbody" aria-label="formula">xn+1</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Converges if |g′(x)| &amp;lt; 1 near the root.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>القطع المكافئ مجموعة نقاط مسافتها إلى بؤرة تساوي مسافتها إلى دليلة ثابتة.</li>
+    <li>للمكافئ y²=4ax: الرأس (0,0)، البؤرة (a,0)، والدليلة x=−a.</li>
+    <li>المستقيم العرضي خلال البؤرة عمودي المحور طوله |4a| ويسمى الوتر الجانبي.</li>
+    <li>للصورة المنقولة (y−k)²=4a(x−h)، نُزح رأس النظام إلى (h,k)، ونبقى نفس العلاقة بين البؤرة والدليلة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar"><dt>الرموز</dt><dd><strong>يجب تعريف الرموز حسب السياق المكتوب في المعادلة.</strong><span>All symbols follow the surrounding context</span></dd></div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li>a_conic_general</li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">PF=distance from P to directrix</div>
+      <div class="proof-step">تعريف القطع المكافئ.</div>
+    </li>
+    <li>
+      <div class="proof-equation">y²=4ax</div>
+      <div class="proof-step">النتيجة القياسية ببدء مسطرة x ودليلة x=−a.</div>
+    </li>
+    <li>
+      <div class="proof-equation">L_lr=|4a|</div>
+      <div class="proof-step">الوتر الجانبي ثلاثة محددات هندسية في نقطة البؤرة.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>x وy وa بوحدة طول</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>إدخال e في المكافئ أو نسيان أن البؤرة تقع على محور التماثل.</span></div>
+  </div>
+</div>
         <p class="en">Rearrange the equation so x appears alone. Start with x₀, then iterate. The method converges when the derivative of g near the root is less than 1 in magnitude. If |g′| &gt; 1, it diverges — choose a different rearrangement.</p>
         <p class="ar">رتّب المعادلة بحيث x تبقى لوحدها. ابدأ بـx₀ وكرر. الطريقة بتتقارب لما |مشتقة g| قرب الجذر أقل من 1. لو |g′| &gt; 1، بتتباعد — اختار ترتيب تاني.</p>
         <div class="example">
@@ -130,11 +196,44 @@
       <section class="section" id="newton">
         <div class="kicker">4 · Newton–Raphson</div>
         <h2>Use the tangent line</h2>
-        <div class="formula">
-          <div class="flabel">Newton–Raphson formula</div>
-          <div class="fbody">x<sub>n+1</sub> = x<sub>n</sub> − f(x<sub>n</sub>) / f′(x<sub>n</sub>)</div>
-          <div class="fnote">Requires f′(x) ≠ 0 and a good initial guess.</div>
-        </div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Newton–Raphson formula</span><span class="flabel-en">Parabola</span></div>
+    <span class="law-id">a_parabola</span>
+  </div>
+  <div class="fbody" aria-label="formula">xn+1</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Requires f′(x) ≠ 0 and a good initial guess.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>القطع المكافئ مجموعة نقاط مسافتها إلى بؤرة تساوي مسافتها إلى دليلة ثابتة.</li>
+    <li>للمكافئ y²=4ax: الرأس (0,0)، البؤرة (a,0)، والدليلة x=−a.</li>
+    <li>المستقيم العرضي خلال البؤرة عمودي المحور طوله |4a| ويسمى الوتر الجانبي.</li>
+    <li>للصورة المنقولة (y−k)²=4a(x−h)، نُزح رأس النظام إلى (h,k)، ونبقى نفس العلاقة بين البؤرة والدليلة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar"><dt>الرموز</dt><dd><strong>يجب تعريف الرموز حسب السياق المكتوب في المعادلة.</strong><span>All symbols follow the surrounding context</span></dd></div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li>a_conic_general</li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">PF=distance from P to directrix</div>
+      <div class="proof-step">تعريف القطع المكافئ.</div>
+    </li>
+    <li>
+      <div class="proof-equation">y²=4ax</div>
+      <div class="proof-step">النتيجة القياسية ببدء مسطرة x ودليلة x=−a.</div>
+    </li>
+    <li>
+      <div class="proof-equation">L_lr=|4a|</div>
+      <div class="proof-step">الوتر الجانبي ثلاثة محددات هندسية في نقطة البؤرة.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>x وy وa بوحدة طول</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>إدخال e في المكافئ أو نسيان أن البؤرة تقع على محور التماثل.</span></div>
+  </div>
+</div>
         <p class="en">Newton–Raphson is usually the fastest method (quadratic convergence near the root). It needs the derivative and a starting point close to the root. A bad guess or a zero derivative can make it fail.</p>
         <p class="ar">نيوتن–رافسون عادةً أسرع طريقة (تقارب تربيعي قرب الجذر). محتاج المشتقة ونقطة بداية قريبة من الجذر. تخمين وحش أو مشتقة صفر ممكن يخليها تفشل.</p>
         <div class="example">
@@ -260,9 +359,120 @@
       </div>
       <div class="sidecard">
         <h4>Quick formulas</h4>
-        <div class="formula" style="margin:0"><div class="fbody" style="font-size:16px">x<sub>r</sub> = (x<sub>l</sub>+x<sub>u</sub>)/2</div><div class="fnote">bisection</div></div>
-        <div class="formula" style="margin:10px 0 0"><div class="fbody" style="font-size:16px">x<sub>n+1</sub> = g(x<sub>n</sub>)</div><div class="fnote">fixed point</div></div>
-        <div class="formula" style="margin:10px 0 0"><div class="fbody" style="font-size:16px">x<sub>n+1</sub> = x<sub>n</sub> − f/f′</div><div class="fnote">Newton–Raphson</div></div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel"></span><span class="flabel-en">Parabola</span></div>
+    <span class="law-id">a_parabola</span>
+  </div>
+  <div class="fbody" aria-label="formula">xr</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> bisection</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>القطع المكافئ مجموعة نقاط مسافتها إلى بؤرة تساوي مسافتها إلى دليلة ثابتة.</li>
+    <li>للمكافئ y²=4ax: الرأس (0,0)، البؤرة (a,0)، والدليلة x=−a.</li>
+    <li>المستقيم العرضي خلال البؤرة عمودي المحور طوله |4a| ويسمى الوتر الجانبي.</li>
+    <li>للصورة المنقولة (y−k)²=4a(x−h)، نُزح رأس النظام إلى (h,k)، ونبقى نفس العلاقة بين البؤرة والدليلة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar"><dt>—</dt><dd><strong>لا توجد رموز رياضية مستقلة في هذه البطاقة المفاهيمية.</strong><span>Conceptual card — no independent variable symbols</span></dd></div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li>a_conic_general</li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">PF=distance from P to directrix</div>
+      <div class="proof-step">تعريف القطع المكافئ.</div>
+    </li>
+    <li>
+      <div class="proof-equation">y²=4ax</div>
+      <div class="proof-step">النتيجة القياسية ببدء مسطرة x ودليلة x=−a.</div>
+    </li>
+    <li>
+      <div class="proof-equation">L_lr=|4a|</div>
+      <div class="proof-step">الوتر الجانبي ثلاثة محددات هندسية في نقطة البؤرة.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>x وy وa بوحدة طول</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>إدخال e في المكافئ أو نسيان أن البؤرة تقع على محور التماثل.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel"></span><span class="flabel-en">Parabola</span></div>
+    <span class="law-id">a_parabola</span>
+  </div>
+  <div class="fbody" aria-label="formula">xn+1</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> fixed point</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>القطع المكافئ مجموعة نقاط مسافتها إلى بؤرة تساوي مسافتها إلى دليلة ثابتة.</li>
+    <li>للمكافئ y²=4ax: الرأس (0,0)، البؤرة (a,0)، والدليلة x=−a.</li>
+    <li>المستقيم العرضي خلال البؤرة عمودي المحور طوله |4a| ويسمى الوتر الجانبي.</li>
+    <li>للصورة المنقولة (y−k)²=4a(x−h)، نُزح رأس النظام إلى (h,k)، ونبقى نفس العلاقة بين البؤرة والدليلة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar"><dt>الرموز</dt><dd><strong>يجب تعريف الرموز حسب السياق المكتوب في المعادلة.</strong><span>All symbols follow the surrounding context</span></dd></div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li>a_conic_general</li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">PF=distance from P to directrix</div>
+      <div class="proof-step">تعريف القطع المكافئ.</div>
+    </li>
+    <li>
+      <div class="proof-equation">y²=4ax</div>
+      <div class="proof-step">النتيجة القياسية ببدء مسطرة x ودليلة x=−a.</div>
+    </li>
+    <li>
+      <div class="proof-equation">L_lr=|4a|</div>
+      <div class="proof-step">الوتر الجانبي ثلاثة محددات هندسية في نقطة البؤرة.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>x وy وa بوحدة طول</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>إدخال e في المكافئ أو نسيان أن البؤرة تقع على محور التماثل.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel"></span><span class="flabel-en">Parabola</span></div>
+    <span class="law-id">a_parabola</span>
+  </div>
+  <div class="fbody" aria-label="formula">xn+1</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Newton–Raphson</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>القطع المكافئ مجموعة نقاط مسافتها إلى بؤرة تساوي مسافتها إلى دليلة ثابتة.</li>
+    <li>للمكافئ y²=4ax: الرأس (0,0)، البؤرة (a,0)، والدليلة x=−a.</li>
+    <li>المستقيم العرضي خلال البؤرة عمودي المحور طوله |4a| ويسمى الوتر الجانبي.</li>
+    <li>للصورة المنقولة (y−k)²=4a(x−h)، نُزح رأس النظام إلى (h,k)، ونبقى نفس العلاقة بين البؤرة والدليلة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar"><dt>الرموز</dt><dd><strong>يجب تعريف الرموز حسب السياق المكتوب في المعادلة.</strong><span>All symbols follow the surrounding context</span></dd></div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li>a_conic_general</li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">PF=distance from P to directrix</div>
+      <div class="proof-step">تعريف القطع المكافئ.</div>
+    </li>
+    <li>
+      <div class="proof-equation">y²=4ax</div>
+      <div class="proof-step">النتيجة القياسية ببدء مسطرة x ودليلة x=−a.</div>
+    </li>
+    <li>
+      <div class="proof-equation">L_lr=|4a|</div>
+      <div class="proof-step">الوتر الجانبي ثلاثة محددات هندسية في نقطة البؤرة.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>x وy وa بوحدة طول</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>إدخال e في المكافئ أو نسيان أن البؤرة تقع على محور التماثل.</span></div>
+  </div>
+</div>
       </div>
     </aside>
   </div>

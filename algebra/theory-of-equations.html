@@ -64,10 +64,222 @@
         <p class="en">A polynomial of degree n is <b>f(x) = a₀xⁿ + a₁xⁿ⁻¹ + … + aₙ</b>, with a₀ ≠ 0. Dividing f(x) by (x − c) gives a quotient and a remainder. The remainder theorem says the remainder equals f(c).</p>
         <p class="ar">كثيرة حدود من الدرجة n هي <b>f(x) = a₀xⁿ + a₁xⁿ⁻¹ + … + aₙ</b>، بشرط a₀ ≠ 0. قسمة f(x) على (x − c) بتعطي خارج قسمة وباقي. نظرية الباقي بتقول إن الباقي = f(c).</p>
         <div class="formula-grid">
-          <div class="formula"><div class="flabel">Remainder theorem</div><div class="fbody">f(x) = (x − c)Q(x) + f(c)</div><div class="fnote">Remainder when dividing by (x − c)</div></div>
-          <div class="formula"><div class="flabel">Factor theorem</div><div class="fbody">f(c) = 0 ⇔ (x − c) is a factor</div><div class="fnote">Equivalent statements</div></div>
-          <div class="formula"><div class="flabel">Division algorithm</div><div class="fbody">f(x) = d(x)Q(x) + R(x)</div><div class="fnote">deg R &lt; deg d</div></div>
-          <div class="formula"><div class="flabel">Multiplicity</div><div class="fbody">f(x) = (x − c)<sup>m</sup>g(x), g(c) ≠ 0</div><div class="fnote">m = multiplicity of root c</div></div>
+          <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Remainder theorem</span><span class="flabel-en">Parabola</span></div>
+    <span class="law-id">a_parabola</span>
+  </div>
+  <div class="fbody" aria-label="formula">f(x) = (x − c)Q(x) + f(c)</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Remainder when dividing by (x − c)</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>القطع المكافئ مجموعة نقاط مسافتها إلى بؤرة تساوي مسافتها إلى دليلة ثابتة.</li>
+    <li>للمكافئ y²=4ax: الرأس (0,0)، البؤرة (a,0)، والدليلة x=−a.</li>
+    <li>المستقيم العرضي خلال البؤرة عمودي المحور طوله |4a| ويسمى الوتر الجانبي.</li>
+    <li>للصورة المنقولة (y−k)²=4a(x−h)، نُزح رأس النظام إلى (h,k)، ونبقى نفس العلاقة بين البؤرة والدليلة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>f</dt>
+      <dd><strong>الدالة: آلة تأخذ x وتُخرج قيمة</strong><span>function — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>x</dt>
+      <dd><strong>المتغيّر المجهول الذي نبحث عن قيمته</strong><span>unknown variable — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>c</dt>
+      <dd><strong>الحد الثابت في المعادلة أو المسافة من المركز للبؤرة</strong><span>constant term / centre-to-focus distance — الوحدة: بلا وحدة أو وحدة إحداثيات</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>Q</dt>
+      <dd><strong>خارج القسمة (ناتجها دون الباقي)</strong><span>quotient of polynomial division — الوحدة: بلا وحدة</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li>a_conic_general</li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">PF=distance from P to directrix</div>
+      <div class="proof-step">تعريف القطع المكافئ.</div>
+    </li>
+    <li>
+      <div class="proof-equation">y²=4ax</div>
+      <div class="proof-step">النتيجة القياسية ببدء مسطرة x ودليلة x=−a.</div>
+    </li>
+    <li>
+      <div class="proof-equation">L_lr=|4a|</div>
+      <div class="proof-step">الوتر الجانبي ثلاثة محددات هندسية في نقطة البؤرة.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>x وy وa بوحدة طول</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>إدخال e في المكافئ أو نسيان أن البؤرة تقع على محور التماثل.</span></div>
+  </div>
+</div>
+          <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Factor theorem</span><span class="flabel-en">Parabola</span></div>
+    <span class="law-id">a_parabola</span>
+  </div>
+  <div class="fbody" aria-label="formula">f(c) = 0 ⇔ (x − c) is a factor</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Equivalent statements</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>القطع المكافئ مجموعة نقاط مسافتها إلى بؤرة تساوي مسافتها إلى دليلة ثابتة.</li>
+    <li>للمكافئ y²=4ax: الرأس (0,0)، البؤرة (a,0)، والدليلة x=−a.</li>
+    <li>المستقيم العرضي خلال البؤرة عمودي المحور طوله |4a| ويسمى الوتر الجانبي.</li>
+    <li>للصورة المنقولة (y−k)²=4a(x−h)، نُزح رأس النظام إلى (h,k)، ونبقى نفس العلاقة بين البؤرة والدليلة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>f</dt>
+      <dd><strong>الدالة: آلة تأخذ x وتُخرج قيمة</strong><span>function — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>c</dt>
+      <dd><strong>الحد الثابت في المعادلة أو المسافة من المركز للبؤرة</strong><span>constant term / centre-to-focus distance — الوحدة: بلا وحدة أو وحدة إحداثيات</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>x</dt>
+      <dd><strong>المتغيّر المجهول الذي نبحث عن قيمته</strong><span>unknown variable — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>a</dt>
+      <dd><strong>الجزء الحقيقي للعدد المركّب أو نصف المحور أو معامل</strong><span>real part / semi-axis / coefficient — الوحدة: بلا وحدة أو وحدة إحداثيات</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li>a_conic_general</li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">PF=distance from P to directrix</div>
+      <div class="proof-step">تعريف القطع المكافئ.</div>
+    </li>
+    <li>
+      <div class="proof-equation">y²=4ax</div>
+      <div class="proof-step">النتيجة القياسية ببدء مسطرة x ودليلة x=−a.</div>
+    </li>
+    <li>
+      <div class="proof-equation">L_lr=|4a|</div>
+      <div class="proof-step">الوتر الجانبي ثلاثة محددات هندسية في نقطة البؤرة.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>x وy وa بوحدة طول</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>إدخال e في المكافئ أو نسيان أن البؤرة تقع على محور التماثل.</span></div>
+  </div>
+</div>
+          <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Division algorithm</span><span class="flabel-en">Parabola</span></div>
+    <span class="law-id">a_parabola</span>
+  </div>
+  <div class="fbody" aria-label="formula">f(x) = d(x)Q(x) + R(x)</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> deg R &amp;lt; deg d</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>القطع المكافئ مجموعة نقاط مسافتها إلى بؤرة تساوي مسافتها إلى دليلة ثابتة.</li>
+    <li>للمكافئ y²=4ax: الرأس (0,0)، البؤرة (a,0)، والدليلة x=−a.</li>
+    <li>المستقيم العرضي خلال البؤرة عمودي المحور طوله |4a| ويسمى الوتر الجانبي.</li>
+    <li>للصورة المنقولة (y−k)²=4a(x−h)، نُزح رأس النظام إلى (h,k)، ونبقى نفس العلاقة بين البؤرة والدليلة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>f</dt>
+      <dd><strong>الدالة: آلة تأخذ x وتُخرج قيمة</strong><span>function — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>x</dt>
+      <dd><strong>المتغيّر المجهول الذي نبحث عن قيمته</strong><span>unknown variable — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>d</dt>
+      <dd><strong>معامل الحد من الدرجة الأولى أو المسافة</strong><span>linear coefficient / distance — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>Q</dt>
+      <dd><strong>خارج القسمة (ناتجها دون الباقي)</strong><span>quotient of polynomial division — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>R</dt>
+      <dd><strong>الباقي عند قسمة كثير الحدود</strong><span>remainder of polynomial division — الوحدة: بلا وحدة</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li>a_conic_general</li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">PF=distance from P to directrix</div>
+      <div class="proof-step">تعريف القطع المكافئ.</div>
+    </li>
+    <li>
+      <div class="proof-equation">y²=4ax</div>
+      <div class="proof-step">النتيجة القياسية ببدء مسطرة x ودليلة x=−a.</div>
+    </li>
+    <li>
+      <div class="proof-equation">L_lr=|4a|</div>
+      <div class="proof-step">الوتر الجانبي ثلاثة محددات هندسية في نقطة البؤرة.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>x وy وa بوحدة طول</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>إدخال e في المكافئ أو نسيان أن البؤرة تقع على محور التماثل.</span></div>
+  </div>
+</div>
+          <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Multiplicity</span><span class="flabel-en">Parabola</span></div>
+    <span class="law-id">a_parabola</span>
+  </div>
+  <div class="fbody" aria-label="formula">f(x) = (x − c)m</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> m = multiplicity of root c</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>القطع المكافئ مجموعة نقاط مسافتها إلى بؤرة تساوي مسافتها إلى دليلة ثابتة.</li>
+    <li>للمكافئ y²=4ax: الرأس (0,0)، البؤرة (a,0)، والدليلة x=−a.</li>
+    <li>المستقيم العرضي خلال البؤرة عمودي المحور طوله |4a| ويسمى الوتر الجانبي.</li>
+    <li>للصورة المنقولة (y−k)²=4a(x−h)، نُزح رأس النظام إلى (h,k)، ونبقى نفس العلاقة بين البؤرة والدليلة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>f</dt>
+      <dd><strong>الدالة: آلة تأخذ x وتُخرج قيمة</strong><span>function — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>x</dt>
+      <dd><strong>المتغيّر المجهول الذي نبحث عن قيمته</strong><span>unknown variable — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>c</dt>
+      <dd><strong>الحد الثابت في المعادلة أو المسافة من المركز للبؤرة</strong><span>constant term / centre-to-focus distance — الوحدة: بلا وحدة أو وحدة إحداثيات</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>m</dt>
+      <dd><strong>الميل أو عدد الخطوات</strong><span>slope / iteration index — الوحدة: بلا وحدة</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li>a_conic_general</li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">PF=distance from P to directrix</div>
+      <div class="proof-step">تعريف القطع المكافئ.</div>
+    </li>
+    <li>
+      <div class="proof-equation">y²=4ax</div>
+      <div class="proof-step">النتيجة القياسية ببدء مسطرة x ودليلة x=−a.</div>
+    </li>
+    <li>
+      <div class="proof-equation">L_lr=|4a|</div>
+      <div class="proof-step">الوتر الجانبي ثلاثة محددات هندسية في نقطة البؤرة.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>x وy وa بوحدة طول</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>إدخال e في المكافئ أو نسيان أن البؤرة تقع على محور التماثل.</span></div>
+  </div>
+</div>
         </div>
       </section>
 
@@ -105,18 +317,409 @@
         <p class="en">For a quadratic ax² + bx + c = 0 with roots α, β:</p>
         <p class="ar">للمعادلة التربيعية ax² + bx + c = 0 بجذور α وβ:</p>
         <div class="formula-grid">
-          <div class="formula"><div class="flabel">Quadratic · sum</div><div class="fbody">α + β = −b/a</div></div>
-          <div class="formula"><div class="flabel">Quadratic · product</div><div class="fbody">αβ = c/a</div></div>
-          <div class="formula"><div class="flabel">Equation from roots</div><div class="fbody">x² − (α+β)x + αβ = 0</div></div>
-          <div class="formula"><div class="flabel">Sum of squares</div><div class="fbody">α² + β² = (α+β)² − 2αβ</div></div>
+          <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Quadratic · sum</span><span class="flabel-en">Parabola</span></div>
+    <span class="law-id">a_parabola</span>
+  </div>
+  <div class="fbody" aria-label="formula">α + β = −b/a</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>القطع المكافئ مجموعة نقاط مسافتها إلى بؤرة تساوي مسافتها إلى دليلة ثابتة.</li>
+    <li>للمكافئ y²=4ax: الرأس (0,0)، البؤرة (a,0)، والدليلة x=−a.</li>
+    <li>المستقيم العرضي خلال البؤرة عمودي المحور طوله |4a| ويسمى الوتر الجانبي.</li>
+    <li>للصورة المنقولة (y−k)²=4a(x−h)، نُزح رأس النظام إلى (h,k)، ونبقى نفس العلاقة بين البؤرة والدليلة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>α</dt>
+      <dd><strong>الجذر الأول للمعادلة = القيمة التي تجعلها صفرًا</strong><span>first root of the equation — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>β</dt>
+      <dd><strong>الجذر الثاني للمعادلة</strong><span>second root of the equation — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>b</dt>
+      <dd><strong>الجزء التخيلي للعدد المركّب أو نصف المحور أو معامل</strong><span>imaginary part / semi-minor axis / coefficient — الوحدة: بلا وحدة أو وحدة إحداثيات</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>a</dt>
+      <dd><strong>الجزء الحقيقي للعدد المركّب أو نصف المحور أو معامل</strong><span>real part / semi-axis / coefficient — الوحدة: بلا وحدة أو وحدة إحداثيات</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li>a_conic_general</li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">PF=distance from P to directrix</div>
+      <div class="proof-step">تعريف القطع المكافئ.</div>
+    </li>
+    <li>
+      <div class="proof-equation">y²=4ax</div>
+      <div class="proof-step">النتيجة القياسية ببدء مسطرة x ودليلة x=−a.</div>
+    </li>
+    <li>
+      <div class="proof-equation">L_lr=|4a|</div>
+      <div class="proof-step">الوتر الجانبي ثلاثة محددات هندسية في نقطة البؤرة.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>x وy وa بوحدة طول</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>إدخال e في المكافئ أو نسيان أن البؤرة تقع على محور التماثل.</span></div>
+  </div>
+</div>
+          <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Quadratic · product</span><span class="flabel-en">Roots &amp; coefficients</span></div>
+    <span class="law-id">a_roots</span>
+  </div>
+  <div class="fbody" aria-label="formula">αβ = c/a</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>إذا كانت المعادلة التربيعية ax²+bx+c=0 جذراها α وβ، فصياغتها هي a(x−α)(x−β)=0.</li>
+    <li>بنفتح الأقواس: a[x²−(α+β)x+αβ]=0، فنستنتج α+β=−b/a وαβ=c/a.</li>
+    <li>للمعادلة التكعيبية x³+px²+qx+r=0، نجمع الجذور α+β+γ=−p، ومجموع حاصل الضرب الزوجي αβ+βγ+γα=q، وحاصل الضرب αβγ=−r.</li>
+    <li>قيمة α²+β² تُستخرج بلا معرفة الجذرين منفردين: α²+β²=(α+β)²−2αβ.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>α</dt>
+      <dd><strong>الجذر الأول للمعادلة = القيمة التي تجعلها صفرًا</strong><span>first root of the equation — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>β</dt>
+      <dd><strong>الجذر الثاني للمعادلة</strong><span>second root of the equation — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>c</dt>
+      <dd><strong>الحد الثابت في المعادلة أو المسافة من المركز للبؤرة</strong><span>constant term / centre-to-focus distance — الوحدة: بلا وحدة أو وحدة إحداثيات</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>a</dt>
+      <dd><strong>الجزء الحقيقي للعدد المركّب أو نصف المحور أو معامل</strong><span>real part / semi-axis / coefficient — الوحدة: بلا وحدة أو وحدة إحداثيات</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="formulas.html#law-a_complex_rect">a_complex_rect</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">a(x−α)(x−β)=ax²−a(α+β)x+aαβ</div>
+      <div class="proof-step">نكتب المعادلة من جذورها.</div>
+    </li>
+    <li>
+      <div class="proof-equation">α+β=−b/a, αβ=c/a</div>
+      <div class="proof-step">نساوي معاملات x والثابت بعد القسمة على a.</div>
+    </li>
+    <li>
+      <div class="proof-equation">α²+β²=(α+β)²−2αβ</div>
+      <div class="proof-step">نستخدم مجموع الجذور وحاصل ضربهما.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>الجذر والركّب نفسهم بلا وحدة</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>تخلف الإشارة: مجموع الجذور هو −b/a، وليس b/a.</span></div>
+  </div>
+</div>
+          <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Equation from roots</span><span class="flabel-en">Complex number: rectangular form, conjugate, modulus</span></div>
+    <span class="law-id">a_complex_rect</span>
+  </div>
+  <div class="fbody" aria-label="formula">x² − (α+β)x + αβ = 0</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>العدد المركب z = a + bi بيتكوّن من جزء حقيقي a وجزء تخيلي b، ووحدة التخيل i تحقق i² = −1.</li>
+    <li>المرافق z̄ = a − bi هو نفس a وb بعكس علامة الجزء التخيلي فقط.</li>
+    <li>ضرب z في مرافقه يزيل التخيل: (a+bi)(a−bi)=a²+b² لأن i²=−1.</li>
+    <li>المعامل |z| يساوي المسافة من الأصل للنقطة (a,b): |z|=√(a²+b²).</li>
+    <li>السعة θ=tan⁻¹(b/a)، مع تصحيح الربع بحسب إشارتَي a وb.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>x</dt>
+      <dd><strong>المتغيّر المجهول الذي نبحث عن قيمته</strong><span>unknown variable — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>α</dt>
+      <dd><strong>الجذر الأول للمعادلة = القيمة التي تجعلها صفرًا</strong><span>first root of the equation — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>β</dt>
+      <dd><strong>الجذر الثاني للمعادلة</strong><span>second root of the equation — الوحدة: بلا وحدة</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">z z̄=(a+bi)(a−bi)=a²+b²</div>
+      <div class="proof-step">فرق مربعين مع i²=−1.</div>
+    </li>
+    <li>
+      <div class="proof-equation">|z|=√(z z̄)</div>
+      <div class="proof-step">المعامل هو الجذر الموجب لحاصل الضرب بالمرافق.</div>
+    </li>
+    <li>
+      <div class="proof-equation">tan θ=b/a</div>
+      <div class="proof-step">النقطة (a,b) تكوّن مثلثًا قائمًا زاويته θ.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>|z| بلا وحدة، وθ بالراديان عادةً</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>خذ tan⁻¹(b/a) بلا تصحيح الربع، أو اعتبر i² موجبًا.</span></div>
+  </div>
+</div>
+          <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Sum of squares</span><span class="flabel-en">Complex number: rectangular form, conjugate, modulus</span></div>
+    <span class="law-id">a_complex_rect</span>
+  </div>
+  <div class="fbody" aria-label="formula">α² + β² = (α+β)² − 2αβ</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>العدد المركب z = a + bi بيتكوّن من جزء حقيقي a وجزء تخيلي b، ووحدة التخيل i تحقق i² = −1.</li>
+    <li>المرافق z̄ = a − bi هو نفس a وb بعكس علامة الجزء التخيلي فقط.</li>
+    <li>ضرب z في مرافقه يزيل التخيل: (a+bi)(a−bi)=a²+b² لأن i²=−1.</li>
+    <li>المعامل |z| يساوي المسافة من الأصل للنقطة (a,b): |z|=√(a²+b²).</li>
+    <li>السعة θ=tan⁻¹(b/a)، مع تصحيح الربع بحسب إشارتَي a وb.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>α</dt>
+      <dd><strong>أحد جذور المعادلة أو زاوية</strong><span>a root of the equation / an angle — الوحدة: بلا وحدة أو rad</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>β</dt>
+      <dd><strong>الجذر الثاني للمعادلة أو زاوية</strong><span>second root / an angle — الوحدة: بلا وحدة أو rad</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">z z̄=(a+bi)(a−bi)=a²+b²</div>
+      <div class="proof-step">فرق مربعين مع i²=−1.</div>
+    </li>
+    <li>
+      <div class="proof-equation">|z|=√(z z̄)</div>
+      <div class="proof-step">المعامل هو الجذر الموجب لحاصل الضرب بالمرافق.</div>
+    </li>
+    <li>
+      <div class="proof-equation">tan θ=b/a</div>
+      <div class="proof-step">النقطة (a,b) تكوّن مثلثًا قائمًا زاويته θ.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>|z| بلا وحدة، وθ بالراديان عادةً</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>خذ tan⁻¹(b/a) بلا تصحيح الربع، أو اعتبر i² موجبًا.</span></div>
+  </div>
+</div>
         </div>
         <p class="en">For a cubic x³ + px² + qx + r = 0 with roots α, β, γ:</p>
         <p class="ar">للمعادلة التكعيبية x³ + px² + qx + r = 0 بجذور α وβ وγ:</p>
         <div class="formula-grid">
-          <div class="formula"><div class="flabel">Cubic · sum</div><div class="fbody">α + β + γ = −p</div></div>
-          <div class="formula"><div class="flabel">Cubic · pair sum</div><div class="fbody">αβ + βγ + γα = q</div></div>
-          <div class="formula"><div class="flabel">Cubic · product</div><div class="fbody">αβγ = −r</div></div>
-          <div class="formula"><div class="flabel">Cubic from roots</div><div class="fbody">x³ − S₁x² + S₂x − S₃ = 0</div><div class="fnote">S₁ = sum, S₂ = pair sum, S₃ = product</div></div>
+          <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Cubic · sum</span><span class="flabel-en">Parabola</span></div>
+    <span class="law-id">a_parabola</span>
+  </div>
+  <div class="fbody" aria-label="formula">α + β + γ = −p</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>القطع المكافئ مجموعة نقاط مسافتها إلى بؤرة تساوي مسافتها إلى دليلة ثابتة.</li>
+    <li>للمكافئ y²=4ax: الرأس (0,0)، البؤرة (a,0)، والدليلة x=−a.</li>
+    <li>المستقيم العرضي خلال البؤرة عمودي المحور طوله |4a| ويسمى الوتر الجانبي.</li>
+    <li>للصورة المنقولة (y−k)²=4a(x−h)، نُزح رأس النظام إلى (h,k)، ونبقى نفس العلاقة بين البؤرة والدليلة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>α</dt>
+      <dd><strong>الجذر الأول للمعادلة = القيمة التي تجعلها صفرًا</strong><span>first root of the equation — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>β</dt>
+      <dd><strong>الجذر الثاني للمعادلة</strong><span>second root of the equation — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>γ</dt>
+      <dd><strong>الجذر الثالث للمعادلة التكعيبية</strong><span>third root of the cubic — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>p</dt>
+      <dd><strong>معامل حد x² في المعادلة التكعيبية المقسومة على معامل x³</strong><span>cubic coefficient of x² — الوحدة: بلا وحدة</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li>a_conic_general</li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">PF=distance from P to directrix</div>
+      <div class="proof-step">تعريف القطع المكافئ.</div>
+    </li>
+    <li>
+      <div class="proof-equation">y²=4ax</div>
+      <div class="proof-step">النتيجة القياسية ببدء مسطرة x ودليلة x=−a.</div>
+    </li>
+    <li>
+      <div class="proof-equation">L_lr=|4a|</div>
+      <div class="proof-step">الوتر الجانبي ثلاثة محددات هندسية في نقطة البؤرة.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>x وy وa بوحدة طول</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>إدخال e في المكافئ أو نسيان أن البؤرة تقع على محور التماثل.</span></div>
+  </div>
+</div>
+          <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Cubic · pair sum</span><span class="flabel-en">Parabola</span></div>
+    <span class="law-id">a_parabola</span>
+  </div>
+  <div class="fbody" aria-label="formula">αβ + βγ + γα = q</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>القطع المكافئ مجموعة نقاط مسافتها إلى بؤرة تساوي مسافتها إلى دليلة ثابتة.</li>
+    <li>للمكافئ y²=4ax: الرأس (0,0)، البؤرة (a,0)، والدليلة x=−a.</li>
+    <li>المستقيم العرضي خلال البؤرة عمودي المحور طوله |4a| ويسمى الوتر الجانبي.</li>
+    <li>للصورة المنقولة (y−k)²=4a(x−h)، نُزح رأس النظام إلى (h,k)، ونبقى نفس العلاقة بين البؤرة والدليلة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>α</dt>
+      <dd><strong>الجذر الأول للمعادلة = القيمة التي تجعلها صفرًا</strong><span>first root of the equation — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>β</dt>
+      <dd><strong>الجذر الثاني للمعادلة</strong><span>second root of the equation — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>γ</dt>
+      <dd><strong>الجذر الثالث للمعادلة التكعيبية</strong><span>third root of the cubic — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>q</dt>
+      <dd><strong>معامل حد x في المعادلة التكعيبية المقسومة</strong><span>cubic coefficient of x — الوحدة: بلا وحدة</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li>a_conic_general</li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">PF=distance from P to directrix</div>
+      <div class="proof-step">تعريف القطع المكافئ.</div>
+    </li>
+    <li>
+      <div class="proof-equation">y²=4ax</div>
+      <div class="proof-step">النتيجة القياسية ببدء مسطرة x ودليلة x=−a.</div>
+    </li>
+    <li>
+      <div class="proof-equation">L_lr=|4a|</div>
+      <div class="proof-step">الوتر الجانبي ثلاثة محددات هندسية في نقطة البؤرة.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>x وy وa بوحدة طول</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>إدخال e في المكافئ أو نسيان أن البؤرة تقع على محور التماثل.</span></div>
+  </div>
+</div>
+          <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Cubic · product</span><span class="flabel-en">Roots &amp; coefficients</span></div>
+    <span class="law-id">a_roots</span>
+  </div>
+  <div class="fbody" aria-label="formula">αβγ = −r</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>إذا كانت المعادلة التربيعية ax²+bx+c=0 جذراها α وβ، فصياغتها هي a(x−α)(x−β)=0.</li>
+    <li>بنفتح الأقواس: a[x²−(α+β)x+αβ]=0، فنستنتج α+β=−b/a وαβ=c/a.</li>
+    <li>للمعادلة التكعيبية x³+px²+qx+r=0، نجمع الجذور α+β+γ=−p، ومجموع حاصل الضرب الزوجي αβ+βγ+γα=q، وحاصل الضرب αβγ=−r.</li>
+    <li>قيمة α²+β² تُستخرج بلا معرفة الجذرين منفردين: α²+β²=(α+β)²−2αβ.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>α</dt>
+      <dd><strong>الجذر الأول للمعادلة = القيمة التي تجعلها صفرًا</strong><span>first root of the equation — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>β</dt>
+      <dd><strong>الجذر الثاني للمعادلة</strong><span>second root of the equation — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>γ</dt>
+      <dd><strong>الجذر الثالث للمعادلة التكعيبية</strong><span>third root of the cubic — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>r</dt>
+      <dd><strong>المعامل = المسافة من الأصل إلى العدد المركّب</strong><span>modulus = distance from origin — الوحدة: بلا وحدة</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="formulas.html#law-a_complex_rect">a_complex_rect</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">a(x−α)(x−β)=ax²−a(α+β)x+aαβ</div>
+      <div class="proof-step">نكتب المعادلة من جذورها.</div>
+    </li>
+    <li>
+      <div class="proof-equation">α+β=−b/a, αβ=c/a</div>
+      <div class="proof-step">نساوي معاملات x والثابت بعد القسمة على a.</div>
+    </li>
+    <li>
+      <div class="proof-equation">α²+β²=(α+β)²−2αβ</div>
+      <div class="proof-step">نستخدم مجموع الجذور وحاصل ضربهما.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>الجذر والركّب نفسهم بلا وحدة</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>تخلف الإشارة: مجموع الجذور هو −b/a، وليس b/a.</span></div>
+  </div>
+</div>
+          <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Cubic from roots</span><span class="flabel-en">Complex number: rectangular form, conjugate, modulus</span></div>
+    <span class="law-id">a_complex_rect</span>
+  </div>
+  <div class="fbody" aria-label="formula">x³ − S₁x² + S₂x − S₃ = 0</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> S₁ = sum, S₂ = pair sum, S₃ = product</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>العدد المركب z = a + bi بيتكوّن من جزء حقيقي a وجزء تخيلي b، ووحدة التخيل i تحقق i² = −1.</li>
+    <li>المرافق z̄ = a − bi هو نفس a وb بعكس علامة الجزء التخيلي فقط.</li>
+    <li>ضرب z في مرافقه يزيل التخيل: (a+bi)(a−bi)=a²+b² لأن i²=−1.</li>
+    <li>المعامل |z| يساوي المسافة من الأصل للنقطة (a,b): |z|=√(a²+b²).</li>
+    <li>السعة θ=tan⁻¹(b/a)، مع تصحيح الربع بحسب إشارتَي a وb.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>x</dt>
+      <dd><strong>المتغيّر المجهول الذي نبحث عن قيمته</strong><span>unknown variable — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>S<sub>1</sub></dt>
+      <dd><strong>مجموع كل الجذور</strong><span>sum of all roots — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>S<sub>2</sub></dt>
+      <dd><strong>مجموع حاصل ضرب الجذور اثنين اثنين</strong><span>sum of pairwise products of roots — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>S<sub>3</sub></dt>
+      <dd><strong>حاصل ضرب كل الجذور معًا</strong><span>product of all roots — الوحدة: بلا وحدة</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">z z̄=(a+bi)(a−bi)=a²+b²</div>
+      <div class="proof-step">فرق مربعين مع i²=−1.</div>
+    </li>
+    <li>
+      <div class="proof-equation">|z|=√(z z̄)</div>
+      <div class="proof-step">المعامل هو الجذر الموجب لحاصل الضرب بالمرافق.</div>
+    </li>
+    <li>
+      <div class="proof-equation">tan θ=b/a</div>
+      <div class="proof-step">النقطة (a,b) تكوّن مثلثًا قائمًا زاويته θ.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>|z| بلا وحدة، وθ بالراديان عادةً</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>خذ tan⁻¹(b/a) بلا تصحيح الربع، أو اعتبر i² موجبًا.</span></div>
+  </div>
+</div>
         </div>
       </section>
 
@@ -307,10 +910,214 @@
       </div>
       <div class="sidecard">
         <h4>Quick formulas</h4>
-        <div class="formula" style="margin:0"><div class="fbody" style="font-size:16px">f(c) = R</div><div class="fnote">remainder theorem</div></div>
-        <div class="formula" style="margin:10px 0 0"><div class="fbody" style="font-size:16px">α+β = −b/a</div><div class="fnote">quadratic sum</div></div>
-        <div class="formula" style="margin:10px 0 0"><div class="fbody" style="font-size:16px">αβ = c/a</div><div class="fnote">quadratic product</div></div>
-        <div class="formula" style="margin:10px 0 0"><div class="fbody" style="font-size:16px">αβγ = −r</div><div class="fnote">cubic product</div></div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel"></span><span class="flabel-en">Parabola</span></div>
+    <span class="law-id">a_parabola</span>
+  </div>
+  <div class="fbody" aria-label="formula">f(c) = R</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> remainder theorem</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>القطع المكافئ مجموعة نقاط مسافتها إلى بؤرة تساوي مسافتها إلى دليلة ثابتة.</li>
+    <li>للمكافئ y²=4ax: الرأس (0,0)، البؤرة (a,0)، والدليلة x=−a.</li>
+    <li>المستقيم العرضي خلال البؤرة عمودي المحور طوله |4a| ويسمى الوتر الجانبي.</li>
+    <li>للصورة المنقولة (y−k)²=4a(x−h)، نُزح رأس النظام إلى (h,k)، ونبقى نفس العلاقة بين البؤرة والدليلة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>f</dt>
+      <dd><strong>الدالة: آلة تأخذ x وتُخرج قيمة</strong><span>function — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>c</dt>
+      <dd><strong>الحد الثابت في المعادلة أو المسافة من المركز للبؤرة</strong><span>constant term / centre-to-focus distance — الوحدة: بلا وحدة أو وحدة إحداثيات</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>R</dt>
+      <dd><strong>الباقي عند قسمة كثير الحدود</strong><span>remainder of polynomial division — الوحدة: بلا وحدة</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li>a_conic_general</li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">PF=distance from P to directrix</div>
+      <div class="proof-step">تعريف القطع المكافئ.</div>
+    </li>
+    <li>
+      <div class="proof-equation">y²=4ax</div>
+      <div class="proof-step">النتيجة القياسية ببدء مسطرة x ودليلة x=−a.</div>
+    </li>
+    <li>
+      <div class="proof-equation">L_lr=|4a|</div>
+      <div class="proof-step">الوتر الجانبي ثلاثة محددات هندسية في نقطة البؤرة.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>x وy وa بوحدة طول</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>إدخال e في المكافئ أو نسيان أن البؤرة تقع على محور التماثل.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel"></span><span class="flabel-en">Roots &amp; coefficients</span></div>
+    <span class="law-id">a_roots</span>
+  </div>
+  <div class="fbody" aria-label="formula">α+β = −b/a</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> quadratic sum</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>إذا كانت المعادلة التربيعية ax²+bx+c=0 جذراها α وβ، فصياغتها هي a(x−α)(x−β)=0.</li>
+    <li>بنفتح الأقواس: a[x²−(α+β)x+αβ]=0، فنستنتج α+β=−b/a وαβ=c/a.</li>
+    <li>للمعادلة التكعيبية x³+px²+qx+r=0، نجمع الجذور α+β+γ=−p، ومجموع حاصل الضرب الزوجي αβ+βγ+γα=q، وحاصل الضرب αβγ=−r.</li>
+    <li>قيمة α²+β² تُستخرج بلا معرفة الجذرين منفردين: α²+β²=(α+β)²−2αβ.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>α</dt>
+      <dd><strong>أحد جذور المعادلة أو زاوية</strong><span>a root of the equation / an angle — الوحدة: بلا وحدة أو rad</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>β</dt>
+      <dd><strong>الجذر الثاني للمعادلة أو زاوية</strong><span>second root / an angle — الوحدة: بلا وحدة أو rad</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>b</dt>
+      <dd><strong>الجزء التخيلي للعدد المركّب أو نصف المحور أو معامل</strong><span>imaginary part / semi-minor axis / coefficient — الوحدة: بلا وحدة أو وحدة إحداثيات</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>a</dt>
+      <dd><strong>الجزء الحقيقي للعدد المركّب أو نصف المحور أو معامل</strong><span>real part / semi-axis / coefficient — الوحدة: بلا وحدة أو وحدة إحداثيات</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="formulas.html#law-a_complex_rect">a_complex_rect</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">a(x−α)(x−β)=ax²−a(α+β)x+aαβ</div>
+      <div class="proof-step">نكتب المعادلة من جذورها.</div>
+    </li>
+    <li>
+      <div class="proof-equation">α+β=−b/a, αβ=c/a</div>
+      <div class="proof-step">نساوي معاملات x والثابت بعد القسمة على a.</div>
+    </li>
+    <li>
+      <div class="proof-equation">α²+β²=(α+β)²−2αβ</div>
+      <div class="proof-step">نستخدم مجموع الجذور وحاصل ضربهما.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>الجذر والركّب نفسهم بلا وحدة</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>تخلف الإشارة: مجموع الجذور هو −b/a، وليس b/a.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel"></span><span class="flabel-en">Roots &amp; coefficients</span></div>
+    <span class="law-id">a_roots</span>
+  </div>
+  <div class="fbody" aria-label="formula">αβ = c/a</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> quadratic product</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>إذا كانت المعادلة التربيعية ax²+bx+c=0 جذراها α وβ، فصياغتها هي a(x−α)(x−β)=0.</li>
+    <li>بنفتح الأقواس: a[x²−(α+β)x+αβ]=0، فنستنتج α+β=−b/a وαβ=c/a.</li>
+    <li>للمعادلة التكعيبية x³+px²+qx+r=0، نجمع الجذور α+β+γ=−p، ومجموع حاصل الضرب الزوجي αβ+βγ+γα=q، وحاصل الضرب αβγ=−r.</li>
+    <li>قيمة α²+β² تُستخرج بلا معرفة الجذرين منفردين: α²+β²=(α+β)²−2αβ.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>α</dt>
+      <dd><strong>أحد جذور المعادلة أو زاوية</strong><span>a root of the equation / an angle — الوحدة: بلا وحدة أو rad</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>β</dt>
+      <dd><strong>الجذر الثاني للمعادلة أو زاوية</strong><span>second root / an angle — الوحدة: بلا وحدة أو rad</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>c</dt>
+      <dd><strong>الحد الثابت في المعادلة أو المسافة من المركز للبؤرة</strong><span>constant term / centre-to-focus distance — الوحدة: بلا وحدة أو وحدة إحداثيات</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>a</dt>
+      <dd><strong>الجزء الحقيقي للعدد المركّب أو نصف المحور أو معامل</strong><span>real part / semi-axis / coefficient — الوحدة: بلا وحدة أو وحدة إحداثيات</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="formulas.html#law-a_complex_rect">a_complex_rect</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">a(x−α)(x−β)=ax²−a(α+β)x+aαβ</div>
+      <div class="proof-step">نكتب المعادلة من جذورها.</div>
+    </li>
+    <li>
+      <div class="proof-equation">α+β=−b/a, αβ=c/a</div>
+      <div class="proof-step">نساوي معاملات x والثابت بعد القسمة على a.</div>
+    </li>
+    <li>
+      <div class="proof-equation">α²+β²=(α+β)²−2αβ</div>
+      <div class="proof-step">نستخدم مجموع الجذور وحاصل ضربهما.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>الجذر والركّب نفسهم بلا وحدة</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>تخلف الإشارة: مجموع الجذور هو −b/a، وليس b/a.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel"></span><span class="flabel-en">Roots &amp; coefficients</span></div>
+    <span class="law-id">a_roots</span>
+  </div>
+  <div class="fbody" aria-label="formula">αβγ = −r</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> cubic product</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>إذا كانت المعادلة التربيعية ax²+bx+c=0 جذراها α وβ، فصياغتها هي a(x−α)(x−β)=0.</li>
+    <li>بنفتح الأقواس: a[x²−(α+β)x+αβ]=0، فنستنتج α+β=−b/a وαβ=c/a.</li>
+    <li>للمعادلة التكعيبية x³+px²+qx+r=0، نجمع الجذور α+β+γ=−p، ومجموع حاصل الضرب الزوجي αβ+βγ+γα=q، وحاصل الضرب αβγ=−r.</li>
+    <li>قيمة α²+β² تُستخرج بلا معرفة الجذرين منفردين: α²+β²=(α+β)²−2αβ.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>α</dt>
+      <dd><strong>أحد جذور المعادلة أو زاوية</strong><span>a root of the equation / an angle — الوحدة: بلا وحدة أو rad</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>β</dt>
+      <dd><strong>الجذر الثاني للمعادلة أو زاوية</strong><span>second root / an angle — الوحدة: بلا وحدة أو rad</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>γ</dt>
+      <dd><strong>الجذر الثالث للمعادلة أو زاوية</strong><span>third root / an angle — الوحدة: بلا وحدة أو rad</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>r</dt>
+      <dd><strong>المعامل = المسافة من الأصل إلى العدد المركّب</strong><span>modulus = distance from origin — الوحدة: بلا وحدة</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="formulas.html#law-a_complex_rect">a_complex_rect</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">a(x−α)(x−β)=ax²−a(α+β)x+aαβ</div>
+      <div class="proof-step">نكتب المعادلة من جذورها.</div>
+    </li>
+    <li>
+      <div class="proof-equation">α+β=−b/a, αβ=c/a</div>
+      <div class="proof-step">نساوي معاملات x والثابت بعد القسمة على a.</div>
+    </li>
+    <li>
+      <div class="proof-equation">α²+β²=(α+β)²−2αβ</div>
+      <div class="proof-step">نستخدم مجموع الجذور وحاصل ضربهما.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>الجذر والركّب نفسهم بلا وحدة</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>تخلف الإشارة: مجموع الجذور هو −b/a، وليس b/a.</span></div>
+  </div>
+</div>
       </div>
     </aside>
   </div>

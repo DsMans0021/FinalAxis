@@ -74,10 +74,216 @@
     <section class="section" id="heatcap">
       <div class="section-head"><div><div class="kicker">3 · Molar specific heats</div><h2>السعات الحرارية المولية</h2></div></div>
       <div class="formula-grid">
-        <div class="formula"><div class="flabel">At constant volume</div><div class="fbody">C_V = (1/n)(∂Q/∂T)_V = (1/n)(∂E_int/∂T)_V</div><div class="fnote">For a monatomic ideal gas: C_V = (3/2)R.</div></div>
-        <div class="formula"><div class="flabel">At constant pressure</div><div class="fbody">C_P = (1/n)(∂Q/∂T)_P</div><div class="fnote">C_P = C_V + R for an ideal gas.</div></div>
-        <div class="formula"><div class="flabel">Ratio of specific heats</div><div class="fbody">γ = C_P / C_V</div><div class="fnote">γ = 5/3 monatomic, 7/5 diatomic; appears in adiabatic relations.</div></div>
-        <div class="formula"><div class="flabel">Internal energy of ideal gas</div><div class="fbody">ΔE_int = n C_V ΔT</div><div class="fnote">Depends on temperature only — independent of path.</div></div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">At constant volume</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">C<sub>V</sub> = (1/n)(∂Q/∂T)<sub>V</sub> = (1/n)(∂E<sub>int</sub>/∂T)<sub>V</sub></div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> For a monatomic ideal gas: C_V = (3/2)R.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «At constant volume» ثم اقرأ العلاقة نفسها: C_V = (1/n)(∂Q/∂T)_V = (1/n)(∂E_int/∂T)_V. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: C_V يعني السعة الحرارية المولية عند ثبات الحجم ووحدته J/(mol·K)؛ n يعني عدد المولات = كتلة المادة ÷ كتلتها المولية ووحدته mol؛ Q يعني التدفق الحجمي أو كمية الحرارة المنتقلة حسب القانون ووحدته m³/s أو J؛ T يعني درجة الحرارة المطلقة بالكلفن (لا تستخدم °C في قوانين الغازات) ووحدته K؛ V يعني الحجم = المساحة التي يشغلها الجسم أو الغاز ووحدته m³؛ E يعني الطاقة أو معامل المرونة حسب القانون ووحدته J أو Pa.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>C<sub>V</sub></dt>
+      <dd><strong>السعة الحرارية المولية عند ثبات الحجم</strong><span>molar heat capacity at constant volume — الوحدة: J/(mol·K)</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>n</dt>
+      <dd><strong>عدد المولات = كتلة المادة ÷ كتلتها المولية</strong><span>number of moles — الوحدة: mol</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>Q</dt>
+      <dd><strong>التدفق الحجمي أو كمية الحرارة المنتقلة حسب القانون</strong><span>volumetric flow / heat transferred — الوحدة: m³/s أو J</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>T</dt>
+      <dd><strong>درجة الحرارة المطلقة بالكلفن (لا تستخدم °C في قوانين الغازات)</strong><span>absolute temperature in kelvin — الوحدة: K</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>V</dt>
+      <dd><strong>الحجم = المساحة التي يشغلها الجسم أو الغاز</strong><span>volume — الوحدة: m³</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>E</dt>
+      <dd><strong>الطاقة أو معامل المرونة حسب القانون</strong><span>energy / elastic modulus — الوحدة: J أو Pa</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">C_V = (1/n)(∂Q/∂T)_V = (1/n)(∂E_int/∂T)_V</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «At constant volume». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">At constant pressure</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">C<sub>P</sub> = (1/n)(∂Q/∂T)<sub>P</sub></div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> C_P = C_V + R for an ideal gas.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «At constant pressure» ثم اقرأ العلاقة نفسها: C_P = (1/n)(∂Q/∂T)_P. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: C_P يعني السعة حرارية مولية عند ثبات الضغط ووحدته J/(mol·K)؛ n يعني عدد المولات = كتلة المادة ÷ كتلتها المولية ووحدته mol؛ Q يعني التدفق الحجمي أو كمية الحرارة المنتقلة حسب القانون ووحدته m³/s أو J؛ T يعني درجة الحرارة المطلقة بالكلفن (لا تستخدم °C في قوانين الغازات) ووحدته K؛ P يعني الضغط = القوة الموزّعة على وحدة المساحة ووحدته Pa = N/m².</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>C<sub>P</sub></dt>
+      <dd><strong>السعة حرارية مولية عند ثبات الضغط</strong><span>molar heat capacity at constant pressure — الوحدة: J/(mol·K)</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>n</dt>
+      <dd><strong>عدد المولات = كتلة المادة ÷ كتلتها المولية</strong><span>number of moles — الوحدة: mol</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>Q</dt>
+      <dd><strong>التدفق الحجمي أو كمية الحرارة المنتقلة حسب القانون</strong><span>volumetric flow / heat transferred — الوحدة: m³/s أو J</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>T</dt>
+      <dd><strong>درجة الحرارة المطلقة بالكلفن (لا تستخدم °C في قوانين الغازات)</strong><span>absolute temperature in kelvin — الوحدة: K</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>P</dt>
+      <dd><strong>الضغط = القوة الموزّعة على وحدة المساحة</strong><span>pressure — الوحدة: Pa = N/m²</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">C_P = (1/n)(∂Q/∂T)_P</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «At constant pressure». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Ratio of specific heats</span><span class="flabel-en">Molar heat capacities &amp; gamma</span></div>
+    <span class="law-id">p_cp_cv</span>
+  </div>
+  <div class="fbody" aria-label="formula">γ = C<sub>P</sub> / C<sub>V</sub></div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> γ = 5/3 monatomic, 7/5 diatomic; appears in adiabatic relations.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>السعة الحرارية بتقول لك: «قد إيه حرارة محتاجها عشان ترفع درجة حرارة المادة 1 كلفن؟» ولو قسمنا على عدد المولات نطلع السعة المولية.</li>
+    <li>عند ثبات الحجم C_V = (1/n)(∂Q/∂T)_V = (1/n)(∂E_int/∂T)_V، لأن مفيش شغل تمدد فكل الحرارة بتخزن جوه الغاز.</li>
+    <li>عند ثبات الضغط C_P = (1/n)(∂Q/∂T)_P، ولازم تكون أكبر لأن الغاز بيتمدد وبيبذل شغل كمان.</li>
+    <li>الفرق ثابت دايمًا للغاز المثالي: C_P − C_V = R (علاقة ماير)، ونسبة γ = C_P/C_V (لغاز أحادي الذرة γ = 5/3).</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>γ</dt>
+      <dd><strong>نسبة C_P إلى C_V للغاز</strong><span>ratio of specific heats — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>C<sub>P</sub></dt>
+      <dd><strong>السعة الحرارية للجسم كله</strong><span>heat capacity of the whole body — الوحدة: J/K</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>C<sub>V</sub></dt>
+      <dd><strong>السعة الحرارية للجسم كله</strong><span>heat capacity of the whole body — الوحدة: J/K</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="formulas.html#law-p_first_special">p_first_special</a></li>
+    <li><a href="formulas.html#law-p_first_law_sign">p_first_law_sign</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">C_V = (1/n)(∂E_int/∂T)_V</div>
+      <div class="proof-step">من ΔE_int = Q عند ثبات الحجم.</div>
+    </li>
+    <li>
+      <div class="proof-equation">C_P = C_V + R</div>
+      <div class="proof-step">عند ثبات الضغط Q = ΔE_int + PΔV، وبـ PV = nRT نطلع PΔV = nRΔT.</div>
+    </li>
+    <li>
+      <div class="proof-equation">γ = C_P/C_V</div>
+      <div class="proof-step">تعريف نسبة السعتين الحراريتين، وتظهر في قوانين العملية الأداباتيكية.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>J/(mol·K)، وγ بلا وحدة</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>توقع إن C_P = C_V، أو استعمال γ = C_V/C_P مقلوبة.</span></div>
+  </div>
+</div>
+        <div class="formula law-card" id="law-p_cp_cv" id="law-p_cp_cv">
+  <div class="fhead">
+    <div><span class="flabel">Internal energy of ideal gas</span><span class="flabel-en">Molar heat capacities &amp; gamma</span></div>
+    <span class="law-id">p_cp_cv</span>
+  </div>
+  <div class="fbody" aria-label="formula">ΔE<sub>int</sub> = n C<sub>V</sub> ΔT</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Depends on temperature only — independent of path.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>السعة الحرارية بتقول لك: «قد إيه حرارة محتاجها عشان ترفع درجة حرارة المادة 1 كلفن؟» ولو قسمنا على عدد المولات نطلع السعة المولية.</li>
+    <li>عند ثبات الحجم C_V = (1/n)(∂Q/∂T)_V = (1/n)(∂E_int/∂T)_V، لأن مفيش شغل تمدد فكل الحرارة بتخزن جوه الغاز.</li>
+    <li>عند ثبات الضغط C_P = (1/n)(∂Q/∂T)_P، ولازم تكون أكبر لأن الغاز بيتمدد وبيبذل شغل كمان.</li>
+    <li>الفرق ثابت دايمًا للغاز المثالي: C_P − C_V = R (علاقة ماير)، ونسبة γ = C_P/C_V (لغاز أحادي الذرة γ = 5/3).</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>E<sub>int</sub></dt>
+      <dd><strong>الطاقة أو معامل المرونة حسب القانون (داخلي (للنظام))</strong><span>energy / elastic modulus (internal (of the system)) — الوحدة: J أو Pa</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ΔE<sub>int</sub></dt>
+      <dd><strong>تغيّر E_int = القيمة النهائية − الابتدائية</strong><span>change in E_int = final minus initial — الوحدة: نفس وحدة E_int</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>T</dt>
+      <dd><strong>درجة الحرارة المطلقة بالكلفن (لا تستخدم °C في قوانين الغازات)</strong><span>absolute temperature in kelvin — الوحدة: K</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ΔT</dt>
+      <dd><strong>تغيّر T = القيمة النهائية − الابتدائية</strong><span>change in T = final minus initial — الوحدة: نفس وحدة T</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>E</dt>
+      <dd><strong>الطاقة أو معامل المرونة حسب القانون</strong><span>energy / elastic modulus — الوحدة: J أو Pa</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>n</dt>
+      <dd><strong>عدد المولات = كتلة المادة ÷ كتلتها المولية</strong><span>number of moles — الوحدة: mol</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>C<sub>V</sub></dt>
+      <dd><strong>السعة الحرارية المولية عند ثبات الحجم</strong><span>molar heat capacity at constant volume — الوحدة: J/(mol·K)</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="formulas.html#law-p_first_special">p_first_special</a></li>
+    <li><a href="formulas.html#law-p_first_law_sign">p_first_law_sign</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">C_V = (1/n)(∂E_int/∂T)_V</div>
+      <div class="proof-step">من ΔE_int = Q عند ثبات الحجم.</div>
+    </li>
+    <li>
+      <div class="proof-equation">C_P = C_V + R</div>
+      <div class="proof-step">عند ثبات الضغط Q = ΔE_int + PΔV، وبـ PV = nRT نطلع PΔV = nRΔT.</div>
+    </li>
+    <li>
+      <div class="proof-equation">γ = C_P/C_V</div>
+      <div class="proof-step">تعريف نسبة السعتين الحراريتين، وتظهر في قوانين العملية الأداباتيكية.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>J/(mol·K)، وγ بلا وحدة</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>توقع إن C_P = C_V، أو استعمال γ = C_V/C_P مقلوبة.</span></div>
+  </div>
+</div>
       </div>
     </section>
     <section class="section" id="examples">

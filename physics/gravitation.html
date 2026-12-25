@@ -67,16 +67,523 @@
     <section class="section" id="laws">
       <div class="section-head"><div><div class="kicker">2 · Laws</div><h2>القوانين · Core formulas</h2></div></div>
       <div class="formula-grid">
-        <div class="formula"><div class="flabel">Newton's law</div><div class="fbody">F = G m₁m₂ / r²</div><div class="fnote">G = 6.67×10⁻¹¹ N·m²/kg²</div></div>
-        <div class="formula"><div class="flabel">Field strength</div><div class="fbody">g = G M / r²</div><div class="fnote">N/kg</div></div>
-        <div class="formula"><div class="flabel">Field at height h</div><div class="fbody">g_h = g (1 + h/R)⁻²</div><div class="fnote">Above the surface</div></div>
-        <div class="formula"><div class="flabel">Approx. at small h</div><div class="fbody">g_h ≈ g (1 − 2h/R)</div><div class="fnote">h ≪ R</div></div>
-        <div class="formula"><div class="flabel">Field at depth d</div><div class="fbody">g_d = g (1 − d/R)</div><div class="fnote">Inside a uniform Earth</div></div>
-        <div class="formula"><div class="flabel">Potential energy</div><div class="fbody">U = −G M m / r</div><div class="fnote">Zero at infinity</div></div>
-        <div class="formula"><div class="flabel">Potential</div><div class="fbody">V = −G M / r</div><div class="fnote">J/kg</div></div>
-        <div class="formula"><div class="flabel">Orbital speed</div><div class="fbody">v = √(G M / r)</div><div class="fnote">Circular orbit</div></div>
-        <div class="formula"><div class="flabel">Escape speed</div><div class="fbody">v_e = √(2GM/R) = √(2gR)</div><div class="fnote">≈ 11.2 km/s</div></div>
-        <div class="formula"><div class="flabel">Kepler third law</div><div class="fbody">T² = 4π² r³ / (GM)</div><div class="fnote">T in seconds</div></div>
+        <div class="formula law-card" id="law-p_newton_grav" id="law-p_newton_grav">
+  <div class="fhead">
+    <div><span class="flabel">Newton&#x27;s law</span><span class="flabel-en">Newton&#x27;s law of gravitation</span></div>
+    <span class="law-id">p_newton_grav</span>
+  </div>
+  <div class="fbody" aria-label="formula">F = G m₁m₂ / r²</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> G = 6.67×10⁻¹¹ N·m²/kg²</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>كل جسم له كتلة بيجذب أي جسم تاني له كتلة. حتى أنت بتجذب الكرسي اللي قاعد عليه، بس القوة صغيرة جدًا ما تحسّهاش.</li>
+    <li>القوة تكبر لو الكتل أكبر (ضرب m₁ في m₂)، وتقل بسرعة لو بُعدت المسافة (نقسم على مربع المسافة r²).</li>
+    <li>ليه r² مش r؟ تخيّل «تأثير الجاذبية» بيتوزّع على سطح كرة نصف قطرها r، ومساحة سطح الكرة = 4πr². فكل ما تبتعد، التأثير يتوزّع على مساحة أكبر بنسبة r².</li>
+    <li>G هو ثابت الجاذبية العام (6.67×10⁻¹¹)، رقم صغير جدًا عشان الجاذبية قوية بس لما الكتل تكون ضخمة زي الأرض.</li>
+    <li>انتبه: r هي المسافة بين «مركزي» الكتلتين، مش بين السطحين.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>F</dt>
+      <dd><strong>القوة = ما يغيّر حركة الجسم</strong><span>force — الوحدة: N</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>G</dt>
+      <dd><strong>ثابت الجاذبية العام = 6.67×10⁻¹¹ N·m²/kg²</strong><span>universal gravitational constant — الوحدة: N·m²/kg²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>m<sub>1</sub></dt>
+      <dd><strong>كتلة الجسم المركزي (مثل الأرض)</strong><span>mass of central body — الوحدة: kg</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>m<sub>2</sub></dt>
+      <dd><strong>كتلة الجسم المركزي (مثل الأرض)</strong><span>mass of central body — الوحدة: kg</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>r</dt>
+      <dd><strong>المسافة بين مركزَي الكتلتين (ليس بين السطوح)</strong><span>distance between centres of mass — الوحدة: m</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">F ∝ m₁ m₂</div>
+      <div class="proof-step">الجاذبية تزيد بزيادة أي كتلة.</div>
+    </li>
+    <li>
+      <div class="proof-equation">F ∝ 1/r²</div>
+      <div class="proof-step">التأثير ينتشر على مساحة كروية تتناسب مع r².</div>
+    </li>
+    <li>
+      <div class="proof-equation">F = G m₁m₂/r²</div>
+      <div class="proof-step">نجمع التناسبين في معادلة واحدة وثابت التناسب G.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>G بوحدة N·m²/kg²، وF بوحدة N</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>استعمال المسافة بين السطوح بدل المسافة بين المركزين، أو نسيان تربيع r.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Field strength</span><span class="flabel-en">Gravitational field strength</span></div>
+    <span class="law-id">p_grav_field</span>
+  </div>
+  <div class="fbody" aria-label="formula">g = G M / r²</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> N/kg</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>شدة المجال g معناها: «كم قوة جاذبية بتؤثر على كل 1 كجم»؟ يعني ببساطة القوة ÷ الكتلة.</li>
+    <li>نبدأ من قانون نيوتن F = G M m / r²، ونقسم على كتلة الجسم الصغير m: فتلاقي g = GM/r². لاحظ إن m اختفت! الجاذبية لا تعتمد على كتلة الجسم الساقط.</li>
+    <li>عشان كده أي حجر وريشة (لو مفيش هواء) بيقعوا بنفس العجلة g ≈ 9.81 m/s².</li>
+    <li>فوق سطح الأرض بارتفاع h، المسافة من المركز بقت R+h، فـ g_h = GM/(R+h)² = g(1+h/R)⁻².</li>
+    <li>جوه الأرض بعمق d، الكتلة اللي فوقك بس هي اللي بتجذبك (الكتلة جوه القشرة بتلغي بعضها)، وطلع g_d = g(1 − d/R)، يعني بتقل خطيًا لحد ما بتوصل صفر في المركز.</li>
+    <li>جوه كرة أرض كثافتها منتظمة: g(r) = g·r/R، بتزيد خطيًا من الصفر في المركز لـ g على السطح.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>g</dt>
+      <dd><strong>عجلة الجاذبية الأرضية ≈ 9.81 m/s²</strong><span>gravitational acceleration — الوحدة: m/s²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>M</dt>
+      <dd><strong>كتلة الجسم المركزي (مثل الأرض)</strong><span>mass of central body — الوحدة: kg</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>r</dt>
+      <dd><strong>المسافة بين مركزَي الكتلتين (ليس بين السطوح)</strong><span>distance between centres of mass — الوحدة: m</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="gravitation.html#law-p_newton_grav">p_newton_grav</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">F = G M m/r²</div>
+      <div class="proof-step">قانون نيوتن، وM كتلة الأرض وm كتلة الجسم.</div>
+    </li>
+    <li>
+      <div class="proof-equation">g = F/m = GM/r²</div>
+      <div class="proof-step">نقسم على m: شدة المجال = القوة لكل كجم.</div>
+    </li>
+    <li>
+      <div class="proof-equation">g_h = GM/(R+h)² = [GM/R²]/(1+h/R)² = g(1+h/R)⁻²</div>
+      <div class="proof-step">نعوّض r = R+h ونستخرج g السطح.</div>
+    </li>
+    <li>
+      <div class="proof-equation">g_d = g(1 − d/R)</div>
+      <div class="proof-step">للكرة المنتظمة الكتلة الفعّالة تتناسب مع R³ − d³، وبعد التبسيط تطلع خطية في d.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>g بوحدة m/s² أو N/kg (وما يُنفعش تكتب g = 9.81 N!)</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>الخلط بين G (ثابت عام) و g (عجلة محلية)، أو استعمال h بدل R+h.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Field at height h</span><span class="flabel-en">Gravitational field strength</span></div>
+    <span class="law-id">p_grav_field</span>
+  </div>
+  <div class="fbody" aria-label="formula">g<sub>h</sub> = g (1 + h/R)⁻²</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Above the surface</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>شدة المجال g معناها: «كم قوة جاذبية بتؤثر على كل 1 كجم»؟ يعني ببساطة القوة ÷ الكتلة.</li>
+    <li>نبدأ من قانون نيوتن F = G M m / r²، ونقسم على كتلة الجسم الصغير m: فتلاقي g = GM/r². لاحظ إن m اختفت! الجاذبية لا تعتمد على كتلة الجسم الساقط.</li>
+    <li>عشان كده أي حجر وريشة (لو مفيش هواء) بيقعوا بنفس العجلة g ≈ 9.81 m/s².</li>
+    <li>فوق سطح الأرض بارتفاع h، المسافة من المركز بقت R+h، فـ g_h = GM/(R+h)² = g(1+h/R)⁻².</li>
+    <li>جوه الأرض بعمق d، الكتلة اللي فوقك بس هي اللي بتجذبك (الكتلة جوه القشرة بتلغي بعضها)، وطلع g_d = g(1 − d/R)، يعني بتقل خطيًا لحد ما بتوصل صفر في المركز.</li>
+    <li>جوه كرة أرض كثافتها منتظمة: g(r) = g·r/R، بتزيد خطيًا من الصفر في المركز لـ g على السطح.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>g<sub>h</sub></dt>
+      <dd><strong>شدة الجاذبية على ارتفاع h فوق سطح الأرض</strong><span>gravity at height h — الوحدة: m/s²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>g</dt>
+      <dd><strong>عجلة الجاذبية الأرضية ≈ 9.81 m/s²</strong><span>gravitational acceleration — الوحدة: m/s²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>h</dt>
+      <dd><strong>الارتفاع أو العمق تحت السطح</strong><span>height / depth — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>R</dt>
+      <dd><strong>المسافة بين مركزَي الكتلتين (ليس بين السطوح)</strong><span>distance between centres of mass — الوحدة: m</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="gravitation.html#law-p_newton_grav">p_newton_grav</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">F = G M m/r²</div>
+      <div class="proof-step">قانون نيوتن، وM كتلة الأرض وm كتلة الجسم.</div>
+    </li>
+    <li>
+      <div class="proof-equation">g = F/m = GM/r²</div>
+      <div class="proof-step">نقسم على m: شدة المجال = القوة لكل كجم.</div>
+    </li>
+    <li>
+      <div class="proof-equation">g_h = GM/(R+h)² = [GM/R²]/(1+h/R)² = g(1+h/R)⁻²</div>
+      <div class="proof-step">نعوّض r = R+h ونستخرج g السطح.</div>
+    </li>
+    <li>
+      <div class="proof-equation">g_d = g(1 − d/R)</div>
+      <div class="proof-step">للكرة المنتظمة الكتلة الفعّالة تتناسب مع R³ − d³، وبعد التبسيط تطلع خطية في d.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>g بوحدة m/s² أو N/kg (وما يُنفعش تكتب g = 9.81 N!)</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>الخلط بين G (ثابت عام) و g (عجلة محلية)، أو استعمال h بدل R+h.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Approx. at small h</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">g<sub>h</sub> ≈ g (1 − 2h/R)</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> h ≪ R</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Approx. at small h» ثم اقرأ العلاقة نفسها: g_h ≈ g (1 − 2h/R). هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: g_h يعني شدة الجاذبية على ارتفاع h فوق سطح الأرض ووحدته m/s²؛ g يعني عجلة الجاذبية الأرضية ≈ 9.81 m/s² ووحدته m/s²؛ h يعني الارتفاع أو العمق تحت السطح ووحدته m؛ R يعني المسافة بين مركزَي الكتلتين (ليس بين السطوح) ووحدته m.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>g<sub>h</sub></dt>
+      <dd><strong>شدة الجاذبية على ارتفاع h فوق سطح الأرض</strong><span>gravity at height h — الوحدة: m/s²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>g</dt>
+      <dd><strong>عجلة الجاذبية الأرضية ≈ 9.81 m/s²</strong><span>gravitational acceleration — الوحدة: m/s²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>h</dt>
+      <dd><strong>الارتفاع أو العمق تحت السطح</strong><span>height / depth — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>R</dt>
+      <dd><strong>المسافة بين مركزَي الكتلتين (ليس بين السطوح)</strong><span>distance between centres of mass — الوحدة: m</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">g_h ≈ g (1 − 2h/R)</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Approx. at small h». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Field at depth d</span><span class="flabel-en">Gravitational field strength</span></div>
+    <span class="law-id">p_grav_field</span>
+  </div>
+  <div class="fbody" aria-label="formula">g<sub>d</sub> = g (1 − d/R)</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Inside a uniform Earth</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>شدة المجال g معناها: «كم قوة جاذبية بتؤثر على كل 1 كجم»؟ يعني ببساطة القوة ÷ الكتلة.</li>
+    <li>نبدأ من قانون نيوتن F = G M m / r²، ونقسم على كتلة الجسم الصغير m: فتلاقي g = GM/r². لاحظ إن m اختفت! الجاذبية لا تعتمد على كتلة الجسم الساقط.</li>
+    <li>عشان كده أي حجر وريشة (لو مفيش هواء) بيقعوا بنفس العجلة g ≈ 9.81 m/s².</li>
+    <li>فوق سطح الأرض بارتفاع h، المسافة من المركز بقت R+h، فـ g_h = GM/(R+h)² = g(1+h/R)⁻².</li>
+    <li>جوه الأرض بعمق d، الكتلة اللي فوقك بس هي اللي بتجذبك (الكتلة جوه القشرة بتلغي بعضها)، وطلع g_d = g(1 − d/R)، يعني بتقل خطيًا لحد ما بتوصل صفر في المركز.</li>
+    <li>جوه كرة أرض كثافتها منتظمة: g(r) = g·r/R، بتزيد خطيًا من الصفر في المركز لـ g على السطح.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>g<sub>d</sub></dt>
+      <dd><strong>شدة الجاذبية على عمق d تحت سطح الأرض</strong><span>gravity at depth d — الوحدة: m/s²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>g</dt>
+      <dd><strong>عجلة الجاذبية الأرضية ≈ 9.81 m/s²</strong><span>gravitational acceleration — الوحدة: m/s²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>d</dt>
+      <dd><strong>المسافة أو سماكة صغيرة أو تفاضل</strong><span>distance / tiny differential — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>R</dt>
+      <dd><strong>المسافة بين مركزَي الكتلتين (ليس بين السطوح)</strong><span>distance between centres of mass — الوحدة: m</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="gravitation.html#law-p_newton_grav">p_newton_grav</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">F = G M m/r²</div>
+      <div class="proof-step">قانون نيوتن، وM كتلة الأرض وm كتلة الجسم.</div>
+    </li>
+    <li>
+      <div class="proof-equation">g = F/m = GM/r²</div>
+      <div class="proof-step">نقسم على m: شدة المجال = القوة لكل كجم.</div>
+    </li>
+    <li>
+      <div class="proof-equation">g_h = GM/(R+h)² = [GM/R²]/(1+h/R)² = g(1+h/R)⁻²</div>
+      <div class="proof-step">نعوّض r = R+h ونستخرج g السطح.</div>
+    </li>
+    <li>
+      <div class="proof-equation">g_d = g(1 − d/R)</div>
+      <div class="proof-step">للكرة المنتظمة الكتلة الفعّالة تتناسب مع R³ − d³، وبعد التبسيط تطلع خطية في d.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>g بوحدة m/s² أو N/kg (وما يُنفعش تكتب g = 9.81 N!)</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>الخلط بين G (ثابت عام) و g (عجلة محلية)، أو استعمال h بدل R+h.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Potential energy</span><span class="flabel-en">Gravitational potential &amp; energy</span></div>
+    <span class="law-id">p_grav_potential</span>
+  </div>
+  <div class="fbody" aria-label="formula">U = −G M m / r</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Zero at infinity</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>عشان نحسب الشغل عشان نرفع جسم بعيد عن الأرض، بنختار «الصفر» عند اللانهاية (بعيد جدًا لدرجة الجاذبية تنعدم).</li>
+    <li>لما الجسم يكون قريب من الأرض، طاقته الكامنة «أقل من الصفر»، فبنكتبها بعلامة سالبة: U = −GMm/r، والجهد لكل كجم V = −GM/r.</li>
+    <li>ليه سالبة؟ لأن الجاذبية قوة جاذبة: لما الجسم يقترب، الشغل بيطلع منه (موجب)، فالطاقة الكامنة بتنزل لأسفل الصفر.</li>
+    <li>لو رفعنا القمر الصناعي من r₁ إلى r₂، التغيّر ΔU = GMm(1/r₁ − 1/r₂) موجب، يعني محتاجين نضخ طاقة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>U</dt>
+      <dd><strong>الطاقة الكامنة الجاذبية (سالبة لأن الصفر عند اللانهاية)</strong><span>gravitational potential energy — الوحدة: J</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>G</dt>
+      <dd><strong>ثابت الجاذبية العام = 6.67×10⁻¹¹ N·m²/kg²</strong><span>universal gravitational constant — الوحدة: N·m²/kg²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>M</dt>
+      <dd><strong>كتلة الجسم المركزي (مثل الأرض)</strong><span>mass of central body — الوحدة: kg</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>r</dt>
+      <dd><strong>المسافة بين مركزَي الكتلتين (ليس بين السطوح)</strong><span>distance between centres of mass — الوحدة: m</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="gravitation.html#law-p_newton_grav">p_newton_grav</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">F = −GMm/r²  (باتجاه المركز)</div>
+      <div class="proof-step">القوة عكس اتجاه زيادة r، ففيها إشارة سالبة.</div>
+    </li>
+    <li>
+      <div class="proof-equation">V(r) − V(∞) = −∫∞^r (F/m) dr = −GM/r</div>
+      <div class="proof-step">نكامل شدة المجال من اللانهاية (حيث V=0) إلى المسافة r.</div>
+    </li>
+    <li>
+      <div class="proof-equation">U = m V = −GMm/r</div>
+      <div class="proof-step">الطاقة الكامنة = الجهد × الكتلة.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>V بوحدة J/kg، وU بوحدة J</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>نسيان الإشارة السالبة أو اختيار صفر الطاقة عند السطح بدل اللانهاية.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Potential</span><span class="flabel-en">Gravitational potential &amp; energy</span></div>
+    <span class="law-id">p_grav_potential</span>
+  </div>
+  <div class="fbody" aria-label="formula">V = −G M / r</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> J/kg</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>عشان نحسب الشغل عشان نرفع جسم بعيد عن الأرض، بنختار «الصفر» عند اللانهاية (بعيد جدًا لدرجة الجاذبية تنعدم).</li>
+    <li>لما الجسم يكون قريب من الأرض، طاقته الكامنة «أقل من الصفر»، فبنكتبها بعلامة سالبة: U = −GMm/r، والجهد لكل كجم V = −GM/r.</li>
+    <li>ليه سالبة؟ لأن الجاذبية قوة جاذبة: لما الجسم يقترب، الشغل بيطلع منه (موجب)، فالطاقة الكامنة بتنزل لأسفل الصفر.</li>
+    <li>لو رفعنا القمر الصناعي من r₁ إلى r₂، التغيّر ΔU = GMm(1/r₁ − 1/r₂) موجب، يعني محتاجين نضخ طاقة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>V</dt>
+      <dd><strong>الجهد الجاذبي = الطاقة الكامنة لكل كجم</strong><span>gravitational potential per unit mass — الوحدة: J/kg</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>G</dt>
+      <dd><strong>ثابت الجاذبية العام = 6.67×10⁻¹¹ N·m²/kg²</strong><span>universal gravitational constant — الوحدة: N·m²/kg²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>M</dt>
+      <dd><strong>كتلة الجسم المركزي (مثل الأرض)</strong><span>mass of central body — الوحدة: kg</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>r</dt>
+      <dd><strong>المسافة بين مركزَي الكتلتين (ليس بين السطوح)</strong><span>distance between centres of mass — الوحدة: m</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="gravitation.html#law-p_newton_grav">p_newton_grav</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">F = −GMm/r²  (باتجاه المركز)</div>
+      <div class="proof-step">القوة عكس اتجاه زيادة r، ففيها إشارة سالبة.</div>
+    </li>
+    <li>
+      <div class="proof-equation">V(r) − V(∞) = −∫∞^r (F/m) dr = −GM/r</div>
+      <div class="proof-step">نكامل شدة المجال من اللانهاية (حيث V=0) إلى المسافة r.</div>
+    </li>
+    <li>
+      <div class="proof-equation">U = m V = −GMm/r</div>
+      <div class="proof-step">الطاقة الكامنة = الجهد × الكتلة.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>V بوحدة J/kg، وU بوحدة J</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>نسيان الإشارة السالبة أو اختيار صفر الطاقة عند السطح بدل اللانهاية.</span></div>
+  </div>
+</div>
+        <div class="formula law-card" id="law-p_orbital" id="law-p_orbital">
+  <div class="fhead">
+    <div><span class="flabel">Orbital speed</span><span class="flabel-en">Orbital speed &amp; Kepler&#x27;s third law</span></div>
+    <span class="law-id">p_orbital</span>
+  </div>
+  <div class="fbody" aria-label="formula">v = √(G M / r)</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Circular orbit</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>القمر الصناعي ما بيقعش على الأرض لأنه بيتحرك جانبيًا بسرعة كافية: بيقع «حوالين» الأرض طول الوقت.</li>
+    <li>القوة الوحيدة اللي بتوجّهه هي الجاذبية، وهي بتعمل بالظبط دور «القوة المركزية» اللي محتاجها الحركة الدائرية: GMm/r² = mv²/r.</li>
+    <li>نلغي m من الطرفين ونضرب في r: v² = GM/r، فـ v = √(GM/r). لاحظ إن سرعة المدار ما تعتمدش على كتلة القمر الصناعي!</li>
+    <li>عشان نطلع زمن الدورة T: المسافة في دورة واحدة = 2πr، فـ T = 2πr/v = 2πr√(r/GM) = 2π√(r³/GM).</li>
+    <li>برفع الطرفين للتربيع: T² = 4π²r³/(GM)، وده قانون كبلر الثالث: مربع زمن الدورة يتناسب مع مكعب نصف قطر المدار.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>v</dt>
+      <dd><strong>سرعة القمر الصناعي في مدار دائري</strong><span>circular orbital speed — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>G</dt>
+      <dd><strong>ثابت الجاذبية العام = 6.67×10⁻¹¹ N·m²/kg²</strong><span>universal gravitational constant — الوحدة: N·m²/kg²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>M</dt>
+      <dd><strong>كتلة الجسم المركزي (مثل الأرض)</strong><span>mass of central body — الوحدة: kg</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>r</dt>
+      <dd><strong>المسافة بين مركزَي الكتلتين (ليس بين السطوح)</strong><span>distance between centres of mass — الوحدة: m</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="gravitation.html#law-p_newton_grav">p_newton_grav</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">GMm/r² = mv²/r</div>
+      <div class="proof-step">الجاذبية = القوة المركزية اللازمة للدوران.</div>
+    </li>
+    <li>
+      <div class="proof-equation">v² = GM/r  ⇒  v = √(GM/r)</div>
+      <div class="proof-step">نحذف m ونبسّط.</div>
+    </li>
+    <li>
+      <div class="proof-equation">T = 2πr/v  ⇒  T² = 4π²r³/(GM)</div>
+      <div class="proof-step">الزمن = محيط المدار ÷ السرعة، ثم نعوّض بـ v.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>v بوحدة m/s وT بوحدة s</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>استعمال نصف قطر الأرض R بدل المسافة من المركز r = R + h.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Escape speed</span><span class="flabel-en">Escape speed</span></div>
+    <span class="law-id">p_escape</span>
+  </div>
+  <div class="fbody" aria-label="formula">v<sub>e</sub> = √(2GM/R) = √(2gR)</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> ≈ 11.2 km/s</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>عايز تطلع مركبة من الأرض و ما ترجعش أبدًا، يعني توصل للانهاية وسرعتها لسه ≥ صفر.</li>
+    <li>أقل شرط: الطاقة الكلية عند السطح = صفر بالظبط (طاقة حركية تكفي تعوّض الطاقة الكامنة السالبة).</li>
+    <li>½ m v_e² + (−GMm/R) = 0  ⇒  ½ m v_e² = GMm/R  ⇒  v_e = √(2GM/R).</li>
+    <li>بما إن g = GM/R²، فـ GM = gR²، وتعويضها يعطي صيغة تانية: v_e = √(2gR) ≈ 11.2 km/s للأرض.</li>
+    <li>لاحظ إن v_e = √2 × السرعة المدارية عند السطح، وإنها ما بتعتمدش على كتلة المركبة ولا اتجاه الإطلاق (لكن الهواء والدوران بيأثّروا عمليًا).</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>v<sub>e</sub></dt>
+      <dd><strong>سرعة الإفلات = أقل سرعة تهرب بها المركبة من الجاذبية بلا عودة</strong><span>escape speed — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>G</dt>
+      <dd><strong>ثابت الجاذبية العام = 6.67×10⁻¹¹ N·m²/kg²</strong><span>universal gravitational constant — الوحدة: N·m²/kg²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>M</dt>
+      <dd><strong>كتلة الجسم المركزي (مثل الأرض)</strong><span>mass of central body — الوحدة: kg</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>R</dt>
+      <dd><strong>المسافة بين مركزَي الكتلتين (ليس بين السطوح)</strong><span>distance between centres of mass — الوحدة: m</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="formulas.html#law-p_grav_potential">p_grav_potential</a></li>
+    <li><a href="gravitation.html#law-p_orbital">p_orbital</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">½ m v_e² − GMm/R = 0</div>
+      <div class="proof-step">شرط الإفلات: الطاقة الكلية لا تقل عن الصفر عند اللانهاية.</div>
+    </li>
+    <li>
+      <div class="proof-equation">v_e² = 2GM/R  ⇒  v_e = √(2GM/R)</div>
+      <div class="proof-step">نرتب المعادلة.</div>
+    </li>
+    <li>
+      <div class="proof-equation">GM = gR²  ⇒  v_e = √(2gR)</div>
+      <div class="proof-step">نعوّض من g = GM/R².</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>m/s</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>نسيان عامل 2 أو الخلط بين سرعة الإفلات وسرعة المدار.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Kepler third law</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">T² = 4π² r³ / (GM)</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> T in seconds</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Kepler third law» ثم اقرأ العلاقة نفسها: T² = 4π² r³ / (GM). هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: T يعني زمن الدورة الواحدة حول الكوكب ووحدته s؛ r يعني المسافة بين مركزَي الكتلتين (ليس بين السطوح) ووحدته m.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>T</dt>
+      <dd><strong>زمن الدورة الواحدة حول الكوكب</strong><span>orbital period — الوحدة: s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>r</dt>
+      <dd><strong>المسافة بين مركزَي الكتلتين (ليس بين السطوح)</strong><span>distance between centres of mass — الوحدة: m</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">T² = 4π² r³ / (GM)</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Kepler third law». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
       </div>
     </section>
     <section class="section" id="examples">

@@ -67,15 +67,467 @@
     <section class="section" id="laws">
       <div class="section-head"><div><div class="kicker">2 · Laws</div><h2>قوانين السريان · Flow equations</h2></div></div>
       <div class="formula-grid">
-        <div class="formula"><div class="flabel">Volume flow rate</div><div class="fbody">Q = A v</div><div class="fnote">m³/s</div></div>
-        <div class="formula"><div class="flabel">Equation of continuity</div><div class="fbody">A₁v₁ = A₂v₂</div><div class="fnote">Incompressible fluid</div></div>
-        <div class="formula"><div class="flabel">Mass flow rate</div><div class="fbody">ṁ = ρ A v</div><div class="fnote">kg/s</div></div>
-        <div class="formula"><div class="flabel">Bernoulli equation</div><div class="fbody">P + ½ρv² + ρgh = constant</div><div class="fnote">Along a streamline</div></div>
-        <div class="formula"><div class="flabel">Bernoulli (two points)</div><div class="fbody">P₁ + ½ρv₁² + ρgh₁ = P₂ + ½ρv₂² + ρgh₂</div><div class="fnote">No losses</div></div>
-        <div class="formula"><div class="flabel">Torricelli speed</div><div class="fbody">v = √(2gh)</div><div class="fnote">Tank opening</div></div>
-        <div class="formula"><div class="flabel">Venturi meter</div><div class="fbody">v₂ = √(2ΔP / [ρ(1 − (A₂/A₁)²)])</div><div class="fnote">ΔP = P₁ − P₂</div></div>
-        <div class="formula"><div class="flabel">Pressure head</div><div class="fbody">h = P / (ρg)</div><div class="fnote">Metres of fluid</div></div>
-        <div class="formula"><div class="flabel">Power of a jet</div><div class="fbody">P = ½ρQv²</div><div class="fnote">Kinetic power</div></div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Volume flow rate</span><span class="flabel-en">Equation of continuity</span></div>
+    <span class="law-id">p_continuity</span>
+  </div>
+  <div class="fbody" aria-label="formula">Q = A v</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> m³/s</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>تخيّل خرطوم مية: لو ضغطيت على طرفه فصغّرت مساحته، المية بتخرج أسرع عشان نفس الكمية لازم تعدّ في كل ثانية.</li>
+    <li>التدفق الحجمي Q = المساحة × السرعة (متر² × متر/ثانية = متر³/ثانية).</li>
+    <li>في أنبوبة مغلقة بلا تسريب، الكمية الداخلة في الثانية = الكمية الخارجة: A₁v₁ = A₂v₂.</li>
+    <li>لو المائع قابل للانضغاط (غاز)، بنحفظ «الكتلة» بدل الحجم: ρ₁A₁v₁ = ρ₂A₂v₂، وده اللي بنسمّيه ṁ = ρAv.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>Q</dt>
+      <dd><strong>التدفق الحجمي = حجم المائع الذي يمر في الثانية</strong><span>volumetric flow rate — الوحدة: m³/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>A</dt>
+      <dd><strong>المساحة التي يؤثّر عليها القانون</strong><span>area — الوحدة: m²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>v</dt>
+      <dd><strong>السرعة = المسافة المقطوعة في الثانية</strong><span>speed / velocity — الوحدة: m/s</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="fluids.html#law-p_density">p_density</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">Q = Av</div>
+      <div class="proof-step">الحجم المار في زمن t هو A·(vt)، ففي الثانية Q = Av.</div>
+    </li>
+    <li>
+      <div class="proof-equation">A₁v₁ = A₂v₂</div>
+      <div class="proof-step">حفظ الحجم لمائع غير قابل للانضغاط في أنبوبة بلا تسريب.</div>
+    </li>
+    <li>
+      <div class="proof-equation">ρ₁A₁v₁ = ρ₂A₂v₂</div>
+      <div class="proof-step">حفظ الكتلة للحالة العامة.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>Q بوحدة m³/s، وṁ بوحدة kg/s</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>نسيان تحويل القطر إلى نصف قطر قبل حساب المساحة πr².</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Equation of continuity</span><span class="flabel-en">Equation of continuity</span></div>
+    <span class="law-id">p_continuity</span>
+  </div>
+  <div class="fbody" aria-label="formula">A₁v₁ = A₂v₂</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Incompressible fluid</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>تخيّل خرطوم مية: لو ضغطيت على طرفه فصغّرت مساحته، المية بتخرج أسرع عشان نفس الكمية لازم تعدّ في كل ثانية.</li>
+    <li>التدفق الحجمي Q = المساحة × السرعة (متر² × متر/ثانية = متر³/ثانية).</li>
+    <li>في أنبوبة مغلقة بلا تسريب، الكمية الداخلة في الثانية = الكمية الخارجة: A₁v₁ = A₂v₂.</li>
+    <li>لو المائع قابل للانضغاط (غاز)، بنحفظ «الكتلة» بدل الحجم: ρ₁A₁v₁ = ρ₂A₂v₂، وده اللي بنسمّيه ṁ = ρAv.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>A<sub>1</sub></dt>
+      <dd><strong>المساحة التي يؤثّر عليها القانون (الحالة الأولى أو الجسم الأول)</strong><span>area (state 1 / body 1) — الوحدة: m²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>v<sub>1</sub></dt>
+      <dd><strong>السرعة = المسافة المقطوعة في الثانية (الحالة الأولى أو الجسم الأول)</strong><span>speed / velocity (state 1 / body 1) — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>A<sub>2</sub></dt>
+      <dd><strong>المساحة التي يؤثّر عليها القانون (الحالة الثانية أو الجسم الثاني)</strong><span>area (state 2 / body 2) — الوحدة: m²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>v<sub>2</sub></dt>
+      <dd><strong>السرعة = المسافة المقطوعة في الثانية (الحالة الثانية أو الجسم الثاني)</strong><span>speed / velocity (state 2 / body 2) — الوحدة: m/s</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="fluids.html#law-p_density">p_density</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">Q = Av</div>
+      <div class="proof-step">الحجم المار في زمن t هو A·(vt)، ففي الثانية Q = Av.</div>
+    </li>
+    <li>
+      <div class="proof-equation">A₁v₁ = A₂v₂</div>
+      <div class="proof-step">حفظ الحجم لمائع غير قابل للانضغاط في أنبوبة بلا تسريب.</div>
+    </li>
+    <li>
+      <div class="proof-equation">ρ₁A₁v₁ = ρ₂A₂v₂</div>
+      <div class="proof-step">حفظ الكتلة للحالة العامة.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>Q بوحدة m³/s، وṁ بوحدة kg/s</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>نسيان تحويل القطر إلى نصف قطر قبل حساب المساحة πr².</span></div>
+  </div>
+</div>
+        <div class="formula law-card" id="law-p_continuity" id="law-p_continuity">
+  <div class="fhead">
+    <div><span class="flabel">Mass flow rate</span><span class="flabel-en">Equation of continuity</span></div>
+    <span class="law-id">p_continuity</span>
+  </div>
+  <div class="fbody" aria-label="formula">ṁ = ρ A v</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> kg/s</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>تخيّل خرطوم مية: لو ضغطيت على طرفه فصغّرت مساحته، المية بتخرج أسرع عشان نفس الكمية لازم تعدّ في كل ثانية.</li>
+    <li>التدفق الحجمي Q = المساحة × السرعة (متر² × متر/ثانية = متر³/ثانية).</li>
+    <li>في أنبوبة مغلقة بلا تسريب، الكمية الداخلة في الثانية = الكمية الخارجة: A₁v₁ = A₂v₂.</li>
+    <li>لو المائع قابل للانضغاط (غاز)، بنحفظ «الكتلة» بدل الحجم: ρ₁A₁v₁ = ρ₂A₂v₂، وده اللي بنسمّيه ṁ = ρAv.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>ρ</dt>
+      <dd><strong>الكثافة = الكتلة ÷ الحجم</strong><span>density = mass / volume — الوحدة: kg/m³</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>A</dt>
+      <dd><strong>المساحة التي يؤثّر عليها القانون</strong><span>area — الوحدة: m²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>v</dt>
+      <dd><strong>السرعة = المسافة المقطوعة في الثانية</strong><span>speed / velocity — الوحدة: m/s</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="fluids.html#law-p_density">p_density</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">Q = Av</div>
+      <div class="proof-step">الحجم المار في زمن t هو A·(vt)، ففي الثانية Q = Av.</div>
+    </li>
+    <li>
+      <div class="proof-equation">A₁v₁ = A₂v₂</div>
+      <div class="proof-step">حفظ الحجم لمائع غير قابل للانضغاط في أنبوبة بلا تسريب.</div>
+    </li>
+    <li>
+      <div class="proof-equation">ρ₁A₁v₁ = ρ₂A₂v₂</div>
+      <div class="proof-step">حفظ الكتلة للحالة العامة.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>Q بوحدة m³/s، وṁ بوحدة kg/s</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>نسيان تحويل القطر إلى نصف قطر قبل حساب المساحة πr².</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Bernoulli equation</span><span class="flabel-en">Bernoulli&#x27;s equation</span></div>
+    <span class="law-id">p_bernoulli</span>
+  </div>
+  <div class="fbody" aria-label="formula">P + ½ρv² + ρgh = constant</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Along a streamline</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>برنولي بيقول إن لمائع مثالي بيتحرك بسلاسة (بدون لزوجة) في خط جريان واحد، مجموع ثلاث «طاقات لكل وحدة حجم» ثابت طول الخط.</li>
+    <li>الحد الأول P = ضغط (طاقة كامنة ضغطية)، التاني ½ρv² = طاقة حركية، التالت ρgh = طاقة كامنة جاذبية.</li>
+    <li>يعني لو المائع سرّع (½ρv² زاد)، لازم الضغط يقل عشان المجموع يفضل ثابت! ده سرّ عمل الكربراتير والبخاخ ورفع أجنحة الطيارة.</li>
+    <li>إزاي استنتجناها؟ من «الشغل الكلي = التغيّر في الطاقة الحركية» لمقطع من المائع: شغل الضغط + شغل الجاذبية = Δ(½mv²)، وبعد القسمة على الحجم تطلع المعادلة.</li>
+    <li>شرطها المهم: مائع غير قابل للانضغاط، جريان مستقر، بلا لزوجة، وعلى نفس خط الجريان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>P</dt>
+      <dd><strong>ضغط المائع في النقطة المدروسة</strong><span>fluid pressure — الوحدة: Pa</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ρ</dt>
+      <dd><strong>الكثافة = الكتلة ÷ الحجم</strong><span>density = mass / volume — الوحدة: kg/m³</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>v</dt>
+      <dd><strong>سرعة جريان المائع في النقطة المدروسة</strong><span>fluid speed — الوحدة: m/s</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="fluids.html#law-p_pressure">p_pressure</a></li>
+    <li><a href="formulas.html#law-p_hydrostatic">p_hydrostatic</a></li>
+    <li><a href="fluid-dynamics.html#law-p_continuity">p_continuity</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">W_pressure = (P₁ − P₂)V ,  W_gravity = mg(h₁ − h₂)</div>
+      <div class="proof-step">الشغل المبذول على كتلة Vρ من المائع.</div>
+    </li>
+    <li>
+      <div class="proof-equation">(P₁ − P₂) + ρg(h₁ − h₂) = ½ρ(v₂² − v₁²)</div>
+      <div class="proof-step">نساوي الشغل الكلي بالتغيّر في الطاقة الحركية، ونقسم على V.</div>
+    </li>
+    <li>
+      <div class="proof-equation">P₁ + ½ρv₁² + ρgh₁ = P₂ + ½ρv₂² + ρgh₂ = const</div>
+      <div class="proof-step">نرتب الحدود.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>كل حد بوحدة Pa = J/m³</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>تطبيق برنولي في أنبوبة فيها لزوجة أو عبر خطوط جريان مختلفة.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Bernoulli (two points)</span><span class="flabel-en">Bernoulli&#x27;s equation</span></div>
+    <span class="law-id">p_bernoulli</span>
+  </div>
+  <div class="fbody" aria-label="formula">P₁ + ½ρv₁² + ρgh₁ = P₂ + ½ρv₂² + ρgh₂</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> No losses</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>برنولي بيقول إن لمائع مثالي بيتحرك بسلاسة (بدون لزوجة) في خط جريان واحد، مجموع ثلاث «طاقات لكل وحدة حجم» ثابت طول الخط.</li>
+    <li>الحد الأول P = ضغط (طاقة كامنة ضغطية)، التاني ½ρv² = طاقة حركية، التالت ρgh = طاقة كامنة جاذبية.</li>
+    <li>يعني لو المائع سرّع (½ρv² زاد)، لازم الضغط يقل عشان المجموع يفضل ثابت! ده سرّ عمل الكربراتير والبخاخ ورفع أجنحة الطيارة.</li>
+    <li>إزاي استنتجناها؟ من «الشغل الكلي = التغيّر في الطاقة الحركية» لمقطع من المائع: شغل الضغط + شغل الجاذبية = Δ(½mv²)، وبعد القسمة على الحجم تطلع المعادلة.</li>
+    <li>شرطها المهم: مائع غير قابل للانضغاط، جريان مستقر، بلا لزوجة، وعلى نفس خط الجريان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>P<sub>1</sub></dt>
+      <dd><strong>ضغط المائع في النقطة المدروسة</strong><span>fluid pressure — الوحدة: Pa</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ρ</dt>
+      <dd><strong>الكثافة = الكتلة ÷ الحجم</strong><span>density = mass / volume — الوحدة: kg/m³</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>v<sub>1</sub></dt>
+      <dd><strong>سرعة جريان المائع في النقطة المدروسة</strong><span>fluid speed — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>P<sub>2</sub></dt>
+      <dd><strong>ضغط المائع في النقطة المدروسة</strong><span>fluid pressure — الوحدة: Pa</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>v<sub>2</sub></dt>
+      <dd><strong>سرعة جريان المائع في النقطة المدروسة</strong><span>fluid speed — الوحدة: m/s</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="fluids.html#law-p_pressure">p_pressure</a></li>
+    <li><a href="formulas.html#law-p_hydrostatic">p_hydrostatic</a></li>
+    <li><a href="fluid-dynamics.html#law-p_continuity">p_continuity</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">W_pressure = (P₁ − P₂)V ,  W_gravity = mg(h₁ − h₂)</div>
+      <div class="proof-step">الشغل المبذول على كتلة Vρ من المائع.</div>
+    </li>
+    <li>
+      <div class="proof-equation">(P₁ − P₂) + ρg(h₁ − h₂) = ½ρ(v₂² − v₁²)</div>
+      <div class="proof-step">نساوي الشغل الكلي بالتغيّر في الطاقة الحركية، ونقسم على V.</div>
+    </li>
+    <li>
+      <div class="proof-equation">P₁ + ½ρv₁² + ρgh₁ = P₂ + ½ρv₂² + ρgh₂ = const</div>
+      <div class="proof-step">نرتب الحدود.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>كل حد بوحدة Pa = J/m³</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>تطبيق برنولي في أنبوبة فيها لزوجة أو عبر خطوط جريان مختلفة.</span></div>
+  </div>
+</div>
+        <div class="formula law-card" id="law-p_torricelli" id="law-p_torricelli">
+  <div class="fhead">
+    <div><span class="flabel">Torricelli speed</span><span class="flabel-en">Torricelli&#x27;s speed</span></div>
+    <span class="law-id">p_torricelli</span>
+  </div>
+  <div class="fbody" aria-label="formula">v = √(2gh)</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Tank opening</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>تخيّل خزان مية فيه فتحة صغيرة على عمق h تحت السطح. بسرعة إيه بتخرج المية؟</li>
+    <li>نطبّق برنولي بين السطح (P = P_atm، v ≈ 0 لأن مساحة الخزان كبيرة، ارتفاع h) والفتحة (P = P_atm، السرعة v، ارتفاع 0).</li>
+    <li>الضغطان يلغيا بعضهم، فيفضل: ρgh = ½ρv²  ⇒  v = √(2gh).</li>
+    <li>دي نفس سرعة جسم حرّ ساقط من ارتفاع h! كأن المية «سقطت» من السطح للفتحة.</li>
+    <li>لاحظ إن السرعة تعتمد على العمق بس، مش على كمية المية ولا شكل الخزان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>v</dt>
+      <dd><strong>سرعة جريان المائع في النقطة المدروسة</strong><span>fluid speed — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>g</dt>
+      <dd><strong>عجلة الجاذبية الأرضية ≈ 9.81 m/s²</strong><span>gravitational acceleration — الوحدة: m/s²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>h</dt>
+      <dd><strong>ارتفاع عمود المائع فوق الفتحة</strong><span>height of fluid column — الوحدة: m</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="fluid-dynamics.html#law-p_bernoulli">p_bernoulli</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">P_atm + ρgh + 0 = P_atm + 0 + ½ρv²</div>
+      <div class="proof-step">برنولي بين السطح الحر والفتحة المفتوحة للهواء.</div>
+    </li>
+    <li>
+      <div class="proof-equation">ρgh = ½ρv²  ⇒  v = √(2gh)</div>
+      <div class="proof-step">نحذف ρ ونأخذ الجذر.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>m/s</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>استعمال h = ارتفاع الخزان كله بدل «العمق من السطح للفتحة».</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Venturi meter</span><span class="flabel-en">Venturi meter</span></div>
+    <span class="law-id">p_venturi</span>
+  </div>
+  <div class="fbody" aria-label="formula">v₂ = √(2ΔP / [ρ(1 − (A₂/A₁)²)])</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> ΔP = P₁ − P₂</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>أنبوبة ليها مقطع واسع A₁ ثم مقطع ضيق A₂. لما المية تدخل الضيق، لازم تسرع (الاستمرارية: A₁v₁ = A₂v₂).</li>
+    <li>ولما تسرع، الضغط يقل (برنولي). ففرق الضغط بين المقطعين بيقول لك إيه السرعة!</li>
+    <li>من برنولي عند نفس الارتفاع: ΔP = P₁ − P₂ = ½ρ(v₂² − v₁²).</li>
+    <li>نعوّض v₁ = (A₂/A₁)v₂ فنطلع: v₂ = √[2ΔP / (ρ(1 − (A₂/A₁)²))].</li>
+    <li>دي فكرة عدّاد التدفق في المواسير والكربراتير: نقيس فرق ضغط ونحسب التدفق Q = A₂v₂.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>P</dt>
+      <dd><strong>ضغط المائع في النقطة المدروسة</strong><span>fluid pressure — الوحدة: Pa</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ΔP</dt>
+      <dd><strong>تغيّر P = القيمة النهائية − الابتدائية</strong><span>change in P = final minus initial — الوحدة: نفس وحدة P</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>v<sub>2</sub></dt>
+      <dd><strong>سرعة جريان المائع في النقطة المدروسة</strong><span>fluid speed — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ρ</dt>
+      <dd><strong>الكثافة = الكتلة ÷ الحجم</strong><span>density = mass / volume — الوحدة: kg/m³</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>A<sub>2</sub></dt>
+      <dd><strong>المساحة التي يؤثّر عليها القانون (الحالة الثانية أو الجسم الثاني)</strong><span>area (state 2 / body 2) — الوحدة: m²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>A<sub>1</sub></dt>
+      <dd><strong>المساحة التي يؤثّر عليها القانون (الحالة الأولى أو الجسم الأول)</strong><span>area (state 1 / body 1) — الوحدة: m²</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="fluid-dynamics.html#law-p_continuity">p_continuity</a></li>
+    <li><a href="fluid-dynamics.html#law-p_bernoulli">p_bernoulli</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">A₁v₁ = A₂v₂  ⇒  v₁ = (A₂/A₁)v₂</div>
+      <div class="proof-step">من الاستمرارية.</div>
+    </li>
+    <li>
+      <div class="proof-equation">P₁ + ½ρv₁² = P₂ + ½ρv₂²</div>
+      <div class="proof-step">برنولي عند نفس الارتفاع.</div>
+    </li>
+    <li>
+      <div class="proof-equation">v₂ = √[2ΔP / (ρ(1 − (A₂/A₁)²))]</div>
+      <div class="proof-step">نعوّض بـ v₁ ونحل لـ v₂.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>Pa للضغط، m/s للسرعة</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>قلب الإشارة فجعل ΔP = P₂ − P₁.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Pressure head</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">h = P / (ρg)</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Metres of fluid</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Pressure head» ثم اقرأ العلاقة نفسها: h = P / (ρg). هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: h يعني العمق تحت السطح الحر للمائع ووحدته m؛ P يعني ضغط المائع في النقطة المدروسة ووحدته Pa؛ ρ يعني الكثافة = الكتلة ÷ الحجم ووحدته kg/m³؛ g يعني عجلة الجاذبية الأرضية ≈ 9.81 m/s² ووحدته m/s².</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>h</dt>
+      <dd><strong>العمق تحت السطح الحر للمائع</strong><span>depth below free surface — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>P</dt>
+      <dd><strong>ضغط المائع في النقطة المدروسة</strong><span>fluid pressure — الوحدة: Pa</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ρ</dt>
+      <dd><strong>الكثافة = الكتلة ÷ الحجم</strong><span>density = mass / volume — الوحدة: kg/m³</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>g</dt>
+      <dd><strong>عجلة الجاذبية الأرضية ≈ 9.81 m/s²</strong><span>gravitational acceleration — الوحدة: m/s²</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">h = P / (ρg)</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Pressure head». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card" id="law-p_bernoulli" id="law-p_bernoulli">
+  <div class="fhead">
+    <div><span class="flabel">Power of a jet</span><span class="flabel-en">Bernoulli&#x27;s equation</span></div>
+    <span class="law-id">p_bernoulli</span>
+  </div>
+  <div class="fbody" aria-label="formula">P = ½ρQv²</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Kinetic power</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>برنولي بيقول إن لمائع مثالي بيتحرك بسلاسة (بدون لزوجة) في خط جريان واحد، مجموع ثلاث «طاقات لكل وحدة حجم» ثابت طول الخط.</li>
+    <li>الحد الأول P = ضغط (طاقة كامنة ضغطية)، التاني ½ρv² = طاقة حركية، التالت ρgh = طاقة كامنة جاذبية.</li>
+    <li>يعني لو المائع سرّع (½ρv² زاد)، لازم الضغط يقل عشان المجموع يفضل ثابت! ده سرّ عمل الكربراتير والبخاخ ورفع أجنحة الطيارة.</li>
+    <li>إزاي استنتجناها؟ من «الشغل الكلي = التغيّر في الطاقة الحركية» لمقطع من المائع: شغل الضغط + شغل الجاذبية = Δ(½mv²)، وبعد القسمة على الحجم تطلع المعادلة.</li>
+    <li>شرطها المهم: مائع غير قابل للانضغاط، جريان مستقر، بلا لزوجة، وعلى نفس خط الجريان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>P</dt>
+      <dd><strong>ضغط المائع في النقطة المدروسة</strong><span>fluid pressure — الوحدة: Pa</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ρ</dt>
+      <dd><strong>الكثافة = الكتلة ÷ الحجم</strong><span>density = mass / volume — الوحدة: kg/m³</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="fluids.html#law-p_pressure">p_pressure</a></li>
+    <li><a href="formulas.html#law-p_hydrostatic">p_hydrostatic</a></li>
+    <li><a href="fluid-dynamics.html#law-p_continuity">p_continuity</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">W_pressure = (P₁ − P₂)V ,  W_gravity = mg(h₁ − h₂)</div>
+      <div class="proof-step">الشغل المبذول على كتلة Vρ من المائع.</div>
+    </li>
+    <li>
+      <div class="proof-equation">(P₁ − P₂) + ρg(h₁ − h₂) = ½ρ(v₂² − v₁²)</div>
+      <div class="proof-step">نساوي الشغل الكلي بالتغيّر في الطاقة الحركية، ونقسم على V.</div>
+    </li>
+    <li>
+      <div class="proof-equation">P₁ + ½ρv₁² + ρgh₁ = P₂ + ½ρv₂² + ρgh₂ = const</div>
+      <div class="proof-step">نرتب الحدود.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>كل حد بوحدة Pa = J/m³</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>تطبيق برنولي في أنبوبة فيها لزوجة أو عبر خطوط جريان مختلفة.</span></div>
+  </div>
+</div>
       </div>
     </section>
     <section class="section" id="examples">

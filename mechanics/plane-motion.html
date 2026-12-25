@@ -58,27 +58,476 @@
     <section class="section" id="cartesian">
       <div class="section-head"><div><div class="kicker">1 · Cartesian coordinates</div><h2>الإحداثيات الديكارتية</h2></div></div>
       <div class="formula-grid">
-        <div class="formula"><div class="flabel">Position</div><div class="fbody">r = x i + y j</div><div class="fnote">Path equation relates x and y.</div></div>
-        <div class="formula"><div class="flabel">Velocity</div><div class="fbody">v = ẋ i + ẏ j</div><div class="fnote">Speed = √(ẋ² + ẏ²), direction = atan2(ẏ, ẋ).</div></div>
-        <div class="formula"><div class="flabel">Acceleration</div><div class="fbody">a = ẍ i + ÿ j</div><div class="fnote">Differentiate each component twice.</div></div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Position</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">r = x i + y j</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Path equation relates x and y.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Position» ثم اقرأ العلاقة نفسها: r = x i + y j. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: r يعني متجه الموضع من النقطة المرجعية إلى نقطة تأثير القوة ووحدته m؛ x يعني الإحداثي الأفقي أو الإزاحة الأفقية ووحدته m؛ i يعني متجه وحدة على محور x ووحدته بلا وحدة؛ y يعني الإحداثي الرأسي أو الإزاحة الرأسية ووحدته m؛ j يعني متجه وحدة على محور y ووحدته بلا وحدة.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>r</dt>
+      <dd><strong>متجه الموضع من النقطة المرجعية إلى نقطة تأثير القوة</strong><span>position vector — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>x</dt>
+      <dd><strong>الإحداثي الأفقي أو الإزاحة الأفقية</strong><span>horizontal coordinate / displacement — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>i</dt>
+      <dd><strong>متجه وحدة على محور x</strong><span>unit vector along x — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>y</dt>
+      <dd><strong>الإحداثي الرأسي أو الإزاحة الرأسية</strong><span>vertical coordinate / displacement — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>j</dt>
+      <dd><strong>متجه وحدة على محور y</strong><span>unit vector along y — الوحدة: بلا وحدة</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">r = x i + y j</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Position». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Velocity</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">v = ẋ i + ẏ j</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Speed = √(ẋ² + ẏ²), direction = atan2(ẏ, ẋ).</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Velocity» ثم اقرأ العلاقة نفسها: v = ẋ i + ẏ j. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: v يعني السرعة = معدّل تغيّر الموضع مع الزمن ووحدته m/s؛ i يعني متجه وحدة على محور x ووحدته بلا وحدة؛ j يعني متجه وحدة على محور y ووحدته بلا وحدة.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>v</dt>
+      <dd><strong>السرعة = معدّل تغيّر الموضع مع الزمن</strong><span>velocity — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>i</dt>
+      <dd><strong>متجه وحدة على محور x</strong><span>unit vector along x — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>j</dt>
+      <dd><strong>متجه وحدة على محور y</strong><span>unit vector along y — الوحدة: بلا وحدة</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">v = ẋ i + ẏ j</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Velocity». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Acceleration</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">a = ẍ i + ÿ j</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Differentiate each component twice.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Acceleration» ثم اقرأ العلاقة نفسها: a = ẍ i + ÿ j. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: a يعني العجلة = معدّل تغيّر السرعة مع الزمن ووحدته m/s²؛ i يعني متجه وحدة على محور x ووحدته بلا وحدة؛ j يعني متجه وحدة على محور y ووحدته بلا وحدة.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>a</dt>
+      <dd><strong>العجلة = معدّل تغيّر السرعة مع الزمن</strong><span>acceleration — الوحدة: m/s²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>i</dt>
+      <dd><strong>متجه وحدة على محور x</strong><span>unit vector along x — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>j</dt>
+      <dd><strong>متجه وحدة على محور y</strong><span>unit vector along y — الوحدة: بلا وحدة</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">a = ẍ i + ÿ j</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Acceleration». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
       </div>
     </section>
     <section class="section" id="polar">
       <div class="section-head"><div><div class="kicker">2 · Polar / cylindrical coordinates</div><h2>الإحداثيات القطبية</h2></div></div>
       <div class="formula-grid">
-        <div class="formula"><div class="flabel">Velocity</div><div class="fbody">v = ṙ e_r + r θ̇ e_θ</div><div class="fnote">Transverse velocity grows with radius r.</div></div>
-        <div class="formula"><div class="flabel">Acceleration</div><div class="fbody">a = (r̈ − r θ̇²) e_r + (r θ̈ + 2 ṙ θ̇) e_θ</div><div class="fnote">−rθ̇² = centripetal; 2ṙθ̇ = Coriolis term.</div></div>
-        <div class="formula"><div class="flabel">Circular path (r = const)</div><div class="fbody">v = r θ̇ e_θ,  a = −r θ̇² e_r + r θ̈ e_θ</div><div class="fnote">Radial acceleration is always inward.</div></div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Velocity</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">v = ṙ e<sub>r</sub> + r θ̇ e<sub>θ</sub></div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Transverse velocity grows with radius r.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Velocity» ثم اقرأ العلاقة نفسها: v = ṙ e_r + r θ̇ e_θ. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: v يعني السرعة = معدّل تغيّر الموضع مع الزمن ووحدته m/s؛ e_r يعني معامل الارتداد = سرعة الافتراق ÷ سرعة الاقتراب (الاتجاه القطري radial / رد الفعل) ووحدته بلا وحدة؛ r يعني متجه الموضع من النقطة المرجعية إلى نقطة تأثير القوة ووحدته m؛ θ يعني الزاوية المقاسة من المحور الأفقي ووحدته rad أو °؛ e_θ يعني معامل الارتداد = سرعة الافتراق ÷ سرعة الاقتراب (الاتجاه الزاوي) ووحدته بلا وحدة.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>v</dt>
+      <dd><strong>السرعة = معدّل تغيّر الموضع مع الزمن</strong><span>velocity — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>e<sub>r</sub></dt>
+      <dd><strong>معامل الارتداد = سرعة الافتراق ÷ سرعة الاقتراب (الاتجاه القطري radial / رد الفعل)</strong><span>coefficient of restitution (radial / reaction) — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>r</dt>
+      <dd><strong>متجه الموضع من النقطة المرجعية إلى نقطة تأثير القوة</strong><span>position vector — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>θ</dt>
+      <dd><strong>الزاوية المقاسة من المحور الأفقي</strong><span>angle from horizontal — الوحدة: rad أو °</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>e<sub>θ</sub></dt>
+      <dd><strong>معامل الارتداد = سرعة الافتراق ÷ سرعة الاقتراب (الاتجاه الزاوي)</strong><span>coefficient of restitution (angular (theta)) — الوحدة: بلا وحدة</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">v = ṙ e_r + r θ̇ e_θ</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Velocity». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Acceleration</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">a = (r̈ − r θ̇²) e<sub>r</sub> + (r θ̈ + 2 ṙ θ̇) e<sub>θ</sub></div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> −rθ̇² = centripetal; 2ṙθ̇ = Coriolis term.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Acceleration» ثم اقرأ العلاقة نفسها: a = (r̈ − r θ̇²) e_r + (r θ̈ + 2 ṙ θ̇) e_θ. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: a يعني العجلة = معدّل تغيّر السرعة مع الزمن ووحدته m/s²؛ r يعني متجه الموضع من النقطة المرجعية إلى نقطة تأثير القوة ووحدته m؛ θ يعني الزاوية المقاسة من المحور الأفقي ووحدته rad أو °؛ e_r يعني معامل الارتداد = سرعة الافتراق ÷ سرعة الاقتراب (الاتجاه القطري radial / رد الفعل) ووحدته بلا وحدة؛ e_θ يعني معامل الارتداد = سرعة الافتراق ÷ سرعة الاقتراب (الاتجاه الزاوي) ووحدته بلا وحدة.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>a</dt>
+      <dd><strong>العجلة = معدّل تغيّر السرعة مع الزمن</strong><span>acceleration — الوحدة: m/s²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>r</dt>
+      <dd><strong>متجه الموضع من النقطة المرجعية إلى نقطة تأثير القوة</strong><span>position vector — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>θ</dt>
+      <dd><strong>الزاوية المقاسة من المحور الأفقي</strong><span>angle from horizontal — الوحدة: rad أو °</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>e<sub>r</sub></dt>
+      <dd><strong>معامل الارتداد = سرعة الافتراق ÷ سرعة الاقتراب (الاتجاه القطري radial / رد الفعل)</strong><span>coefficient of restitution (radial / reaction) — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>e<sub>θ</sub></dt>
+      <dd><strong>معامل الارتداد = سرعة الافتراق ÷ سرعة الاقتراب (الاتجاه الزاوي)</strong><span>coefficient of restitution (angular (theta)) — الوحدة: بلا وحدة</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">a = (r̈ − r θ̇²) e_r + (r θ̈ + 2 ṙ θ̇) e_θ</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Acceleration». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Circular path (r = const)</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">v = r θ̇ e<sub>θ</sub>, a = −r θ̇² e<sub>r</sub> + r θ̈ e<sub>θ</sub></div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Radial acceleration is always inward.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Circular path (r = const)» ثم اقرأ العلاقة نفسها: v = r θ̇ e_θ, a = −r θ̇² e_r + r θ̈ e_θ. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: v يعني السرعة = معدّل تغيّر الموضع مع الزمن ووحدته m/s؛ r يعني متجه الموضع من النقطة المرجعية إلى نقطة تأثير القوة ووحدته m؛ θ يعني الزاوية المقاسة من المحور الأفقي ووحدته rad أو °؛ e_θ يعني معامل الارتداد = سرعة الافتراق ÷ سرعة الاقتراب (الاتجاه الزاوي) ووحدته بلا وحدة؛ a يعني العجلة = معدّل تغيّر السرعة مع الزمن ووحدته m/s²؛ e_r يعني معامل الارتداد = سرعة الافتراق ÷ سرعة الاقتراب (الاتجاه القطري radial / رد الفعل) ووحدته بلا وحدة.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>v</dt>
+      <dd><strong>السرعة = معدّل تغيّر الموضع مع الزمن</strong><span>velocity — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>r</dt>
+      <dd><strong>متجه الموضع من النقطة المرجعية إلى نقطة تأثير القوة</strong><span>position vector — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>θ</dt>
+      <dd><strong>الزاوية المقاسة من المحور الأفقي</strong><span>angle from horizontal — الوحدة: rad أو °</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>e<sub>θ</sub></dt>
+      <dd><strong>معامل الارتداد = سرعة الافتراق ÷ سرعة الاقتراب (الاتجاه الزاوي)</strong><span>coefficient of restitution (angular (theta)) — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>a</dt>
+      <dd><strong>العجلة = معدّل تغيّر السرعة مع الزمن</strong><span>acceleration — الوحدة: m/s²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>e<sub>r</sub></dt>
+      <dd><strong>معامل الارتداد = سرعة الافتراق ÷ سرعة الاقتراب (الاتجاه القطري radial / رد الفعل)</strong><span>coefficient of restitution (radial / reaction) — الوحدة: بلا وحدة</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">v = r θ̇ e_θ, a = −r θ̇² e_r + r θ̈ e_θ</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Circular path (r = const)». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
       </div>
     </section>
     <section class="section" id="intrinsic">
       <div class="section-head"><div><div class="kicker">3 · Tangential–normal (intrinsic)</div><h2>الإحداثيات الطبيعية (مماسي–عمودي)</h2></div></div>
       <div class="formula-grid">
-        <div class="formula"><div class="flabel">Acceleration split</div><div class="fbody">a = a_t e_t + a_n e_n</div><div class="fnote">e_t along velocity; e_n towards centre of curvature.</div></div>
-        <div class="formula"><div class="flabel">Tangential component</div><div class="fbody">a_t = dv/dt = v dv/ds</div><div class="fnote">Zero when speed is constant.</div></div>
-        <div class="formula"><div class="flabel">Normal component</div><div class="fbody">a_n = v²/ρ</div><div class="fnote">ρ = radius of curvature.</div></div>
-        <div class="formula"><div class="flabel">Curvature from v and a</div><div class="fbody">ρ = v³ / |v × a|</div><div class="fnote">Useful in 3D and when ρ is not given directly.</div></div>
-        <div class="formula"><div class="flabel">Vector decomposition</div><div class="fbody">a_t = (a·v)/|v|,  a_n = √(|a|² − a_t²)</div><div class="fnote">Project acceleration onto velocity to find a_t.</div></div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Acceleration split</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">a = a<sub>t</sub> e<sub>t</sub> + a<sub>n</sub> e<sub>n</sub></div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> e_t along velocity; e_n towards centre of curvature.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Acceleration split» ثم اقرأ العلاقة نفسها: a = a_t e_t + a_n e_n. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: a يعني العجلة = معدّل تغيّر السرعة مع الزمن ووحدته m/s²؛ a_t يعني العجلة = معدّل تغيّر السرعة مع الزمن (الإجمالي total / عند الزمن t) ووحدته m/s²؛ e_t يعني معامل الارتداد = سرعة الافتراق ÷ سرعة الاقتراب (الإجمالي total / عند الزمن t) ووحدته بلا وحدة؛ a_n يعني العجلة = معدّل تغيّر السرعة مع الزمن (الخطوة رقم n / الطبيعي) ووحدته m/s²؛ e_n يعني معامل الارتداد = سرعة الافتراق ÷ سرعة الاقتراب (الخطوة رقم n / الطبيعي) ووحدته بلا وحدة.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>a</dt>
+      <dd><strong>العجلة = معدّل تغيّر السرعة مع الزمن</strong><span>acceleration — الوحدة: m/s²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>a<sub>t</sub></dt>
+      <dd><strong>العجلة = معدّل تغيّر السرعة مع الزمن (الإجمالي total / عند الزمن t)</strong><span>acceleration (total / at time t) — الوحدة: m/s²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>e<sub>t</sub></dt>
+      <dd><strong>معامل الارتداد = سرعة الافتراق ÷ سرعة الاقتراب (الإجمالي total / عند الزمن t)</strong><span>coefficient of restitution (total / at time t) — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>a<sub>n</sub></dt>
+      <dd><strong>العجلة = معدّل تغيّر السرعة مع الزمن (الخطوة رقم n / الطبيعي)</strong><span>acceleration (iteration n / normal) — الوحدة: m/s²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>e<sub>n</sub></dt>
+      <dd><strong>معامل الارتداد = سرعة الافتراق ÷ سرعة الاقتراب (الخطوة رقم n / الطبيعي)</strong><span>coefficient of restitution (iteration n / normal) — الوحدة: بلا وحدة</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">a = a_t e_t + a_n e_n</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Acceleration split». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Tangential component</span><span class="flabel-en">General motion &amp; integration</span></div>
+    <span class="law-id">m_kinetics_integral</span>
+  </div>
+  <div class="fbody" aria-label="formula">a<sub>t</sub> = dv/dt = v dv/ds</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Zero when speed is constant.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>إذا كانت العجلة دالة في الزمن فإن السرعة تكامُلاً: v=v₀+∫a(t)dt، والموقع s=s₀+∫v(t)dt.</li>
+    <li>إذا كانت العجلة دالة في السرعة فإن dt=dv/a(v)، وبالتكامل نحصل على الزمن المطلوب.</li>
+    <li>وللحركة على مسار حيث العجلة tangential تتبع السرعة، a_t=v dv/ds؛ أي أن dv/dt=(dv/ds)(ds/dt)=v dv/ds.</li>
+    <li>السرعة والمتجهات يجب أن تحفظ اتجاهها، وأحيانًا نعامل الإحداثيات x وy منفردة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>a<sub>t</sub></dt>
+      <dd><strong>العجلة = معدّل تغيّر السرعة مع الزمن (الإجمالي total / عند الزمن t)</strong><span>acceleration (total / at time t) — الوحدة: m/s²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>v</dt>
+      <dd><strong>السرعة = معدّل تغيّر الموضع مع الزمن</strong><span>velocity — الوحدة: m/s</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="formulas.html#law-m_kinetics_linear">m_kinetics_linear</a></li>
+    <li><a href="vectors.html#law-m_vectors">m_vectors</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">dv/dt=a(t)</div>
+      <div class="proof-step">نبدأ بحصل العجلة ونكاملها في الزمن.</div>
+    </li>
+    <li>
+      <div class="proof-equation">a_t=v dv/ds</div>
+      <div class="proof-step">لأن ds/dt=v، نطبق قاعدة السلسلة على dv/dt.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>v وds بوحدة القوانين؛ التكامل بوحدة المنطقة الفيزيائية الصحيحة</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>فقد شروط التكامل أو اعتبار الزمن بدل المسار دون تعويض.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Normal component</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">a<sub>n</sub> = v²/ρ</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> ρ = radius of curvature.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Normal component» ثم اقرأ العلاقة نفسها: a_n = v²/ρ. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: a_n يعني العجلة = معدّل تغيّر السرعة مع الزمن (الخطوة رقم n / الطبيعي) ووحدته m/s²؛ v يعني السرعة = معدّل تغيّر الموضع مع الزمن ووحدته m/s؛ ρ يعني نصف قطر الانحناء للمنحنى ووحدته m.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>a<sub>n</sub></dt>
+      <dd><strong>العجلة = معدّل تغيّر السرعة مع الزمن (الخطوة رقم n / الطبيعي)</strong><span>acceleration (iteration n / normal) — الوحدة: m/s²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>v</dt>
+      <dd><strong>السرعة = معدّل تغيّر الموضع مع الزمن</strong><span>velocity — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ρ</dt>
+      <dd><strong>نصف قطر الانحناء للمنحنى</strong><span>radius of curvature — الوحدة: m</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">a_n = v²/ρ</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Normal component». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Curvature from v and a</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">ρ = v³ / |v × a|</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Useful in 3D and when ρ is not given directly.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Curvature from v and a» ثم اقرأ العلاقة نفسها: ρ = v³ / |v × a|. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: ρ يعني نصف قطر الانحناء للمنحنى ووحدته m؛ v يعني السرعة = معدّل تغيّر الموضع مع الزمن ووحدته m/s؛ a يعني العجلة = معدّل تغيّر السرعة مع الزمن ووحدته m/s².</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>ρ</dt>
+      <dd><strong>نصف قطر الانحناء للمنحنى</strong><span>radius of curvature — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>v</dt>
+      <dd><strong>السرعة = معدّل تغيّر الموضع مع الزمن</strong><span>velocity — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>a</dt>
+      <dd><strong>العجلة = معدّل تغيّر السرعة مع الزمن</strong><span>acceleration — الوحدة: m/s²</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">ρ = v³ / |v × a|</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Curvature from v and a». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Vector decomposition</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">a<sub>t</sub> = (a·v)/|v|, a<sub>n</sub> = √(|a|² − a<sub>t</sub>²)</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Project acceleration onto velocity to find a_t.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Vector decomposition» ثم اقرأ العلاقة نفسها: a_t = (a·v)/|v|, a_n = √(|a|² − a_t²). هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: a_t يعني العجلة = معدّل تغيّر السرعة مع الزمن (الإجمالي total / عند الزمن t) ووحدته m/s²؛ a يعني العجلة = معدّل تغيّر السرعة مع الزمن ووحدته m/s²؛ v يعني السرعة = معدّل تغيّر الموضع مع الزمن ووحدته m/s؛ a_n يعني العجلة = معدّل تغيّر السرعة مع الزمن (الخطوة رقم n / الطبيعي) ووحدته m/s².</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>a<sub>t</sub></dt>
+      <dd><strong>العجلة = معدّل تغيّر السرعة مع الزمن (الإجمالي total / عند الزمن t)</strong><span>acceleration (total / at time t) — الوحدة: m/s²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>a</dt>
+      <dd><strong>العجلة = معدّل تغيّر السرعة مع الزمن</strong><span>acceleration — الوحدة: m/s²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>v</dt>
+      <dd><strong>السرعة = معدّل تغيّر الموضع مع الزمن</strong><span>velocity — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>a<sub>n</sub></dt>
+      <dd><strong>العجلة = معدّل تغيّر السرعة مع الزمن (الخطوة رقم n / الطبيعي)</strong><span>acceleration (iteration n / normal) — الوحدة: m/s²</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">a_t = (a·v)/|v|, a_n = √(|a|² − a_t²)</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Vector decomposition». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
       </div>
     </section>
     <section class="section" id="examples">

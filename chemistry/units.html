@@ -77,17 +77,504 @@
     <section class="section" id="laws">
       <div class="section-head"><div><div class="kicker">3 · Core relations</div><h2>العلاقات الأساسية · Core relations</h2></div></div>
       <div class="formula-grid">
-        <div class="formula"><div class="flabel">Mass and moles</div><div class="fbody">n = m / M</div><div class="fnote">n mol, m g, M g/mol</div></div>
-        <div class="formula"><div class="flabel">Density</div><div class="fbody">ρ = m / V</div><div class="fnote">kg/m³</div></div>
-        <div class="formula"><div class="flabel">Specific gravity</div><div class="fbody">SG = ρ / ρ_water</div><div class="fnote">Dimensionless</div></div>
-        <div class="formula"><div class="flabel">Mass flow rate</div><div class="fbody">ṁ = ρ Q = ρ A v</div><div class="fnote">kg/s</div></div>
-        <div class="formula"><div class="flabel">Molar flow rate</div><div class="fbody">ṅ = ṁ / M</div><div class="fnote">mol/s</div></div>
-        <div class="formula"><div class="flabel">Mass fraction</div><div class="fbody">w_i = m_i / m_total</div><div class="fnote">Σw_i = 1</div></div>
-        <div class="formula"><div class="flabel">Mole fraction</div><div class="fbody">x_i = n_i / n_total</div><div class="fnote">Σx_i = 1</div></div>
-        <div class="formula"><div class="flabel">Average molar mass</div><div class="fbody">M_avg = Σ x_i M_i</div><div class="fnote">g/mol</div></div>
-        <div class="formula"><div class="flabel">Mass % to mole %</div><div class="fbody">x_i = (w_i/M_i) / Σ(w_j/M_j)</div><div class="fnote">Convert basis carefully</div></div>
-        <div class="formula"><div class="flabel">Pressure</div><div class="fbody">P = F / A</div><div class="fnote">1 Pa = 1 N/m²</div></div>
-        <div class="formula"><div class="flabel">Temperature</div><div class="fbody">T(K) = T(°C) + 273.15</div><div class="fnote">Absolute temperature</div></div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Mass and moles</span><span class="flabel-en">Units, moles, flow &amp; pressure</span></div>
+    <span class="law-id">c_units</span>
+  </div>
+  <div class="fbody" aria-label="formula">n = m / M</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> n mol, m g, M g/mol</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>قبل أي حساب في الكيمياء الصناعية لازم نثبّت «الأساس» (Basis): نختار مثلًا 100 kg أو 100 kgmol أو 1 ساعة، ونحسب كل شيء بالنسبة له.</li>
+    <li>المول = حزمة من 6.02×10²³ جزيء، وكتلتها تساوي الكتلة الجزيئية بالجرام: n = m/M.</li>
+    <li>الكثافة ρ = m/V، والكثافة النسبية SG = ρ/ρ_water (بلا وحدة، والماء 1000 kg/m³ أو 1 g/mL).</li>
+    <li>لو مادة بتتحرك في أنبوبة: التدفق الكتلي ṁ = ρ·Q = ρ·A·v (كجم/ثانية)، والتدفق المولي ṅ = ṁ/M (مول/ثانية).</li>
+    <li>الكسر الكتلي w_i = m_i/m_total، والكسر المولي x_i = n_i/n_total. وللتحويل من كتلي لمولي نقسم كل كسر على كتلته المولية ثم نُطبّع المجموع: x_i = (w_i/M_i)/Σ(w_j/M_j).</li>
+    <li>الضغط = القوة العمودية ÷ المساحة، ودرجة الحرارة بالكلفن = المئوية + 273.15.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>n</dt>
+      <dd><strong>عدد المولات = كتلة المادة ÷ كتلتها المولية</strong><span>number of moles — الوحدة: mol</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>m</dt>
+      <dd><strong>الكتلة بالجرام أو المولالية حسب القانون</strong><span>mass in grams / molality — الوحدة: g أو mol/kg</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">n = m/M</div>
+      <div class="proof-step">تعريف المول.</div>
+    </li>
+    <li>
+      <div class="proof-equation">ṁ = ρQ = ρAv</div>
+      <div class="proof-step">الكتلة في الثانية = كتلة وحدة الحجم × الحجم في الثانية.</div>
+    </li>
+    <li>
+      <div class="proof-equation">x_i = (w_i/M_i)/Σ(w_j/M_j)</div>
+      <div class="proof-step">نحوّل كل مكوّن من كسر كتلي إلى مولات لكل 1 kg، ثم نقسم على مجموع المولات.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>M بـ g/mol، وṁ بـ kg/s، وT بالكلفن</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>خلط الكسر الكتلي w مع الكسر المولي x، أو نسيان تحويل M من g/mol إلى kg/mol مع ṁ بالـ kg/s.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Density</span><span class="flabel-en">Units, moles, flow &amp; pressure</span></div>
+    <span class="law-id">c_units</span>
+  </div>
+  <div class="fbody" aria-label="formula">ρ = m / V</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> kg/m³</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>قبل أي حساب في الكيمياء الصناعية لازم نثبّت «الأساس» (Basis): نختار مثلًا 100 kg أو 100 kgmol أو 1 ساعة، ونحسب كل شيء بالنسبة له.</li>
+    <li>المول = حزمة من 6.02×10²³ جزيء، وكتلتها تساوي الكتلة الجزيئية بالجرام: n = m/M.</li>
+    <li>الكثافة ρ = m/V، والكثافة النسبية SG = ρ/ρ_water (بلا وحدة، والماء 1000 kg/m³ أو 1 g/mL).</li>
+    <li>لو مادة بتتحرك في أنبوبة: التدفق الكتلي ṁ = ρ·Q = ρ·A·v (كجم/ثانية)، والتدفق المولي ṅ = ṁ/M (مول/ثانية).</li>
+    <li>الكسر الكتلي w_i = m_i/m_total، والكسر المولي x_i = n_i/n_total. وللتحويل من كتلي لمولي نقسم كل كسر على كتلته المولية ثم نُطبّع المجموع: x_i = (w_i/M_i)/Σ(w_j/M_j).</li>
+    <li>الضغط = القوة العمودية ÷ المساحة، ودرجة الحرارة بالكلفن = المئوية + 273.15.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>ρ</dt>
+      <dd><strong>الكثافة = الكتلة ÷ الحجم</strong><span>density — الوحدة: g/mL أو kg/m³</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>m</dt>
+      <dd><strong>الكتلة بالجرام أو المولالية حسب القانون</strong><span>mass in grams / molality — الوحدة: g أو mol/kg</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>V</dt>
+      <dd><strong>الحجم باللتر أو بالـ m³ حسب القانون</strong><span>volume — الوحدة: L أو m³</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">n = m/M</div>
+      <div class="proof-step">تعريف المول.</div>
+    </li>
+    <li>
+      <div class="proof-equation">ṁ = ρQ = ρAv</div>
+      <div class="proof-step">الكتلة في الثانية = كتلة وحدة الحجم × الحجم في الثانية.</div>
+    </li>
+    <li>
+      <div class="proof-equation">x_i = (w_i/M_i)/Σ(w_j/M_j)</div>
+      <div class="proof-step">نحوّل كل مكوّن من كسر كتلي إلى مولات لكل 1 kg، ثم نقسم على مجموع المولات.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>M بـ g/mol، وṁ بـ kg/s، وT بالكلفن</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>خلط الكسر الكتلي w مع الكسر المولي x، أو نسيان تحويل M من g/mol إلى kg/mol مع ṁ بالـ kg/s.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Specific gravity</span><span class="flabel-en">Units, moles, flow &amp; pressure</span></div>
+    <span class="law-id">c_units</span>
+  </div>
+  <div class="fbody" aria-label="formula">SG = ρ / ρ<sub>water</sub></div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Dimensionless</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>قبل أي حساب في الكيمياء الصناعية لازم نثبّت «الأساس» (Basis): نختار مثلًا 100 kg أو 100 kgmol أو 1 ساعة، ونحسب كل شيء بالنسبة له.</li>
+    <li>المول = حزمة من 6.02×10²³ جزيء، وكتلتها تساوي الكتلة الجزيئية بالجرام: n = m/M.</li>
+    <li>الكثافة ρ = m/V، والكثافة النسبية SG = ρ/ρ_water (بلا وحدة، والماء 1000 kg/m³ أو 1 g/mL).</li>
+    <li>لو مادة بتتحرك في أنبوبة: التدفق الكتلي ṁ = ρ·Q = ρ·A·v (كجم/ثانية)، والتدفق المولي ṅ = ṁ/M (مول/ثانية).</li>
+    <li>الكسر الكتلي w_i = m_i/m_total، والكسر المولي x_i = n_i/n_total. وللتحويل من كتلي لمولي نقسم كل كسر على كتلته المولية ثم نُطبّع المجموع: x_i = (w_i/M_i)/Σ(w_j/M_j).</li>
+    <li>الضغط = القوة العمودية ÷ المساحة، ودرجة الحرارة بالكلفن = المئوية + 273.15.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>S</dt>
+      <dd><strong>مجموع أو كثافة نوعية</strong><span>sum / specific gravity — الوحدة: حسب القانون</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>G</dt>
+      <dd><strong>التوصيلية الكهربائية = سهولة مرور التيار</strong><span>conductance — الوحدة: S</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ρ</dt>
+      <dd><strong>الكثافة = الكتلة ÷ الحجم</strong><span>density — الوحدة: g/mL أو kg/m³</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">n = m/M</div>
+      <div class="proof-step">تعريف المول.</div>
+    </li>
+    <li>
+      <div class="proof-equation">ṁ = ρQ = ρAv</div>
+      <div class="proof-step">الكتلة في الثانية = كتلة وحدة الحجم × الحجم في الثانية.</div>
+    </li>
+    <li>
+      <div class="proof-equation">x_i = (w_i/M_i)/Σ(w_j/M_j)</div>
+      <div class="proof-step">نحوّل كل مكوّن من كسر كتلي إلى مولات لكل 1 kg، ثم نقسم على مجموع المولات.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>M بـ g/mol، وṁ بـ kg/s، وT بالكلفن</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>خلط الكسر الكتلي w مع الكسر المولي x، أو نسيان تحويل M من g/mol إلى kg/mol مع ṁ بالـ kg/s.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Mass flow rate</span><span class="flabel-en">Units, moles, flow &amp; pressure</span></div>
+    <span class="law-id">c_units</span>
+  </div>
+  <div class="fbody" aria-label="formula">ṁ = ρ Q = ρ A v</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> kg/s</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>قبل أي حساب في الكيمياء الصناعية لازم نثبّت «الأساس» (Basis): نختار مثلًا 100 kg أو 100 kgmol أو 1 ساعة، ونحسب كل شيء بالنسبة له.</li>
+    <li>المول = حزمة من 6.02×10²³ جزيء، وكتلتها تساوي الكتلة الجزيئية بالجرام: n = m/M.</li>
+    <li>الكثافة ρ = m/V، والكثافة النسبية SG = ρ/ρ_water (بلا وحدة، والماء 1000 kg/m³ أو 1 g/mL).</li>
+    <li>لو مادة بتتحرك في أنبوبة: التدفق الكتلي ṁ = ρ·Q = ρ·A·v (كجم/ثانية)، والتدفق المولي ṅ = ṁ/M (مول/ثانية).</li>
+    <li>الكسر الكتلي w_i = m_i/m_total، والكسر المولي x_i = n_i/n_total. وللتحويل من كتلي لمولي نقسم كل كسر على كتلته المولية ثم نُطبّع المجموع: x_i = (w_i/M_i)/Σ(w_j/M_j).</li>
+    <li>الضغط = القوة العمودية ÷ المساحة، ودرجة الحرارة بالكلفن = المئوية + 273.15.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>ρ</dt>
+      <dd><strong>الكثافة = الكتلة ÷ الحجم</strong><span>density — الوحدة: g/mL أو kg/m³</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>Q</dt>
+      <dd><strong>الكمية / الشحنة الكهربائية = تيار × زمن</strong><span>electric charge / heat quantity — الوحدة: C أو J</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>A</dt>
+      <dd><strong>مكوّن كيميائي A أو مساحة</strong><span>chemical species A / area — الوحدة: حسب السياق</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>v</dt>
+      <dd><strong>معدل التدفق الحجمي أو الحجم النوعي</strong><span>volumetric flow rate — الوحدة: m³/s أو L/s</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">n = m/M</div>
+      <div class="proof-step">تعريف المول.</div>
+    </li>
+    <li>
+      <div class="proof-equation">ṁ = ρQ = ρAv</div>
+      <div class="proof-step">الكتلة في الثانية = كتلة وحدة الحجم × الحجم في الثانية.</div>
+    </li>
+    <li>
+      <div class="proof-equation">x_i = (w_i/M_i)/Σ(w_j/M_j)</div>
+      <div class="proof-step">نحوّل كل مكوّن من كسر كتلي إلى مولات لكل 1 kg، ثم نقسم على مجموع المولات.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>M بـ g/mol، وṁ بـ kg/s، وT بالكلفن</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>خلط الكسر الكتلي w مع الكسر المولي x، أو نسيان تحويل M من g/mol إلى kg/mol مع ṁ بالـ kg/s.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Molar flow rate</span><span class="flabel-en">Units, moles, flow &amp; pressure</span></div>
+    <span class="law-id">c_units</span>
+  </div>
+  <div class="fbody" aria-label="formula">ṅ = ṁ / M</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> mol/s</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>قبل أي حساب في الكيمياء الصناعية لازم نثبّت «الأساس» (Basis): نختار مثلًا 100 kg أو 100 kgmol أو 1 ساعة، ونحسب كل شيء بالنسبة له.</li>
+    <li>المول = حزمة من 6.02×10²³ جزيء، وكتلتها تساوي الكتلة الجزيئية بالجرام: n = m/M.</li>
+    <li>الكثافة ρ = m/V، والكثافة النسبية SG = ρ/ρ_water (بلا وحدة، والماء 1000 kg/m³ أو 1 g/mL).</li>
+    <li>لو مادة بتتحرك في أنبوبة: التدفق الكتلي ṁ = ρ·Q = ρ·A·v (كجم/ثانية)، والتدفق المولي ṅ = ṁ/M (مول/ثانية).</li>
+    <li>الكسر الكتلي w_i = m_i/m_total، والكسر المولي x_i = n_i/n_total. وللتحويل من كتلي لمولي نقسم كل كسر على كتلته المولية ثم نُطبّع المجموع: x_i = (w_i/M_i)/Σ(w_j/M_j).</li>
+    <li>الضغط = القوة العمودية ÷ المساحة، ودرجة الحرارة بالكلفن = المئوية + 273.15.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>M</dt>
+      <dd><strong>الكتلة المولية = كتلة مول واحد</strong><span>molar mass — الوحدة: g/mol</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">n = m/M</div>
+      <div class="proof-step">تعريف المول.</div>
+    </li>
+    <li>
+      <div class="proof-equation">ṁ = ρQ = ρAv</div>
+      <div class="proof-step">الكتلة في الثانية = كتلة وحدة الحجم × الحجم في الثانية.</div>
+    </li>
+    <li>
+      <div class="proof-equation">x_i = (w_i/M_i)/Σ(w_j/M_j)</div>
+      <div class="proof-step">نحوّل كل مكوّن من كسر كتلي إلى مولات لكل 1 kg، ثم نقسم على مجموع المولات.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>M بـ g/mol، وṁ بـ kg/s، وT بالكلفن</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>خلط الكسر الكتلي w مع الكسر المولي x، أو نسيان تحويل M من g/mol إلى kg/mol مع ṁ بالـ kg/s.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Mass fraction</span><span class="flabel-en">Units, moles, flow &amp; pressure</span></div>
+    <span class="law-id">c_units</span>
+  </div>
+  <div class="fbody" aria-label="formula">w<sub>i</sub> = m<sub>i</sub> / m<sub>total</sub></div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Σw_i = 1</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>قبل أي حساب في الكيمياء الصناعية لازم نثبّت «الأساس» (Basis): نختار مثلًا 100 kg أو 100 kgmol أو 1 ساعة، ونحسب كل شيء بالنسبة له.</li>
+    <li>المول = حزمة من 6.02×10²³ جزيء، وكتلتها تساوي الكتلة الجزيئية بالجرام: n = m/M.</li>
+    <li>الكثافة ρ = m/V، والكثافة النسبية SG = ρ/ρ_water (بلا وحدة، والماء 1000 kg/m³ أو 1 g/mL).</li>
+    <li>لو مادة بتتحرك في أنبوبة: التدفق الكتلي ṁ = ρ·Q = ρ·A·v (كجم/ثانية)، والتدفق المولي ṅ = ṁ/M (مول/ثانية).</li>
+    <li>الكسر الكتلي w_i = m_i/m_total، والكسر المولي x_i = n_i/n_total. وللتحويل من كتلي لمولي نقسم كل كسر على كتلته المولية ثم نُطبّع المجموع: x_i = (w_i/M_i)/Σ(w_j/M_j).</li>
+    <li>الضغط = القوة العمودية ÷ المساحة، ودرجة الحرارة بالكلفن = المئوية + 273.15.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>w<sub>i</sub></dt>
+      <dd><strong>الكسر الكتلي للمكوّن</strong><span>mass fraction — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>m<sub>i</sub></dt>
+      <dd><strong>الكتلة بالجرام أو المولالية حسب القانون</strong><span>mass in grams / molality — الوحدة: g أو mol/kg</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>m</dt>
+      <dd><strong>الكتلة بالجرام أو المولالية حسب القانون</strong><span>mass in grams / molality — الوحدة: g أو mol/kg</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">n = m/M</div>
+      <div class="proof-step">تعريف المول.</div>
+    </li>
+    <li>
+      <div class="proof-equation">ṁ = ρQ = ρAv</div>
+      <div class="proof-step">الكتلة في الثانية = كتلة وحدة الحجم × الحجم في الثانية.</div>
+    </li>
+    <li>
+      <div class="proof-equation">x_i = (w_i/M_i)/Σ(w_j/M_j)</div>
+      <div class="proof-step">نحوّل كل مكوّن من كسر كتلي إلى مولات لكل 1 kg، ثم نقسم على مجموع المولات.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>M بـ g/mol، وṁ بـ kg/s، وT بالكلفن</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>خلط الكسر الكتلي w مع الكسر المولي x، أو نسيان تحويل M من g/mol إلى kg/mol مع ṁ بالـ kg/s.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Mole fraction</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">x<sub>i</sub> = n<sub>i</sub> / n<sub>total</sub></div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Σx_i = 1</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Mole fraction» ثم اقرأ العلاقة نفسها: x_i = n_i / n_total. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: x_i يعني كسر المكوّن في الطور السائل أو الكسر المولي ووحدته بلا وحدة؛ n_i يعني عدد المولات = كتلة المادة ÷ كتلتها المولية ووحدته mol؛ n يعني عدد المولات = كتلة المادة ÷ كتلتها المولية ووحدته mol.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>x<sub>i</sub></dt>
+      <dd><strong>كسر المكوّن في الطور السائل أو الكسر المولي</strong><span>mass / mole fraction in liquid — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>n<sub>i</sub></dt>
+      <dd><strong>عدد المولات = كتلة المادة ÷ كتلتها المولية</strong><span>number of moles — الوحدة: mol</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>n</dt>
+      <dd><strong>عدد المولات = كتلة المادة ÷ كتلتها المولية</strong><span>number of moles — الوحدة: mol</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">x_i = n_i / n_total</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Mole fraction». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card" id="law-c_gas_mixture" id="law-c_gas_mixture">
+  <div class="fhead">
+    <div><span class="flabel">Average molar mass</span><span class="flabel-en">Gas mixtures: Dalton &amp; mole fraction</span></div>
+    <span class="law-id">c_gas_mixture</span>
+  </div>
+  <div class="fbody" aria-label="formula">M<sub>avg</sub> = Σ x<sub>i</sub> M<sub>i</sub></div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> g/mol</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>في خليط غازات، كل غاز بيساهم بضغط جزئي كأنه شاغل الوعاء لوحده، والضغط الكلي مجموعهم: P_t = P_A + P_B + …</li>
+    <li>الكسر المولي y_i = n_i/n_t بيقول لك «نصيب غاز i من إجمالي الجزيئات»، ومجموع كل الكسور المولية = 1.</li>
+    <li>وبما إن الضغط يتناسب مع عدد المولات عند ثبات V وT، فـ P_i = y_i P_t.</li>
+    <li>متوسط الكتلة المولية للخليط M_avg = Σ y_i M_i (متوسط مرجّح بالكسر المولي).</li>
+    <li>مثال: الهواء ~21% أكسجين و79% نيتروجين، فعدد مولات الأكسجين = 0.21 × مولات الهواء، ولحساب الهواء اللازم لتفاعل نحتاج n_air = n_O₂/0.21.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>M</dt>
+      <dd><strong>الكتلة المولية = كتلة مول واحد</strong><span>molar mass — الوحدة: g/mol</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>x<sub>i</sub></dt>
+      <dd><strong>كسر المكوّن في الطور السائل أو الكسر المولي</strong><span>mass / mole fraction in liquid — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>M<sub>i</sub></dt>
+      <dd><strong>الكتلة المولية = كتلة مول واحد</strong><span>molar mass — الوحدة: g/mol</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="formulas.html#law-c_ideal_gas">c_ideal_gas</a></li>
+    <li><a href="gases.html#law-c_units">c_units</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">P_i V = n_i RT</div>
+      <div class="proof-step">قانون الغاز المثالي لكل مكوّن على حدة.</div>
+    </li>
+    <li>
+      <div class="proof-equation">P_t V = (Σ n_i)RT</div>
+      <div class="proof-step">قانون الغاز المثالي للخليط كله.</div>
+    </li>
+    <li>
+      <div class="proof-equation">P_i/P_t = n_i/Σn_i = y_i  ⇒  P_i = y_i P_t</div>
+      <div class="proof-step">نقسم المعادلتين.</div>
+    </li>
+    <li>
+      <div class="proof-equation">M_avg = m_t/n_t = Σ(n_i M_i)/n_t = Σ y_i M_i</div>
+      <div class="proof-step">الكتلة الكلية ÷ المولات الكلية.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>P بوحدة atm أو Pa، وM_avg بـ g/mol</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>استعمال الكسر الكتلي w_i بدل الكسر المولي y_i في P_i = y_i P_t.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Mass % to mole %</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">x<sub>i</sub> = (w<sub>i</sub>/M<sub>i</sub>) / Σ(w<sub>j</sub>/M<sub>j</sub>)</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Convert basis carefully</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Mass % to mole %» ثم اقرأ العلاقة نفسها: x_i = (w_i/M_i) / Σ(w_j/M_j). هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: x_i يعني كسر المكوّن في الطور السائل أو الكسر المولي ووحدته بلا وحدة؛ w_i يعني الكسر الكتلي للمكوّن ووحدته بلا وحدة؛ M_i يعني الكتلة المولية = كتلة مول واحد ووحدته g/mol؛ w_j يعني الكسر الكتلي للمكوّن ووحدته بلا وحدة؛ M_j يعني الكتلة المولية = كتلة مول واحد ووحدته g/mol.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>x<sub>i</sub></dt>
+      <dd><strong>كسر المكوّن في الطور السائل أو الكسر المولي</strong><span>mass / mole fraction in liquid — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>w<sub>i</sub></dt>
+      <dd><strong>الكسر الكتلي للمكوّن</strong><span>mass fraction — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>M<sub>i</sub></dt>
+      <dd><strong>الكتلة المولية = كتلة مول واحد</strong><span>molar mass — الوحدة: g/mol</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>w<sub>j</sub></dt>
+      <dd><strong>الكسر الكتلي للمكوّن</strong><span>mass fraction — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>M<sub>j</sub></dt>
+      <dd><strong>الكتلة المولية = كتلة مول واحد</strong><span>molar mass — الوحدة: g/mol</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">x_i = (w_i/M_i) / Σ(w_j/M_j)</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Mass % to mole %». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Pressure</span><span class="flabel-en">Units, moles, flow &amp; pressure</span></div>
+    <span class="law-id">c_units</span>
+  </div>
+  <div class="fbody" aria-label="formula">P = F / A</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> 1 Pa = 1 N/m²</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>قبل أي حساب في الكيمياء الصناعية لازم نثبّت «الأساس» (Basis): نختار مثلًا 100 kg أو 100 kgmol أو 1 ساعة، ونحسب كل شيء بالنسبة له.</li>
+    <li>المول = حزمة من 6.02×10²³ جزيء، وكتلتها تساوي الكتلة الجزيئية بالجرام: n = m/M.</li>
+    <li>الكثافة ρ = m/V، والكثافة النسبية SG = ρ/ρ_water (بلا وحدة، والماء 1000 kg/m³ أو 1 g/mL).</li>
+    <li>لو مادة بتتحرك في أنبوبة: التدفق الكتلي ṁ = ρ·Q = ρ·A·v (كجم/ثانية)، والتدفق المولي ṅ = ṁ/M (مول/ثانية).</li>
+    <li>الكسر الكتلي w_i = m_i/m_total، والكسر المولي x_i = n_i/n_total. وللتحويل من كتلي لمولي نقسم كل كسر على كتلته المولية ثم نُطبّع المجموع: x_i = (w_i/M_i)/Σ(w_j/M_j).</li>
+    <li>الضغط = القوة العمودية ÷ المساحة، ودرجة الحرارة بالكلفن = المئوية + 273.15.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>P</dt>
+      <dd><strong>الضغط المطلق للغاز أو ضغط البخار</strong><span>absolute pressure / vapour pressure — الوحدة: atm أو Pa</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>F</dt>
+      <dd><strong>معدل التغذية الداخلة للوحدة</strong><span>feed flow rate — الوحدة: kg/s أو kgmol/h</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>A</dt>
+      <dd><strong>مكوّن كيميائي A أو مساحة</strong><span>chemical species A / area — الوحدة: حسب السياق</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">n = m/M</div>
+      <div class="proof-step">تعريف المول.</div>
+    </li>
+    <li>
+      <div class="proof-equation">ṁ = ρQ = ρAv</div>
+      <div class="proof-step">الكتلة في الثانية = كتلة وحدة الحجم × الحجم في الثانية.</div>
+    </li>
+    <li>
+      <div class="proof-equation">x_i = (w_i/M_i)/Σ(w_j/M_j)</div>
+      <div class="proof-step">نحوّل كل مكوّن من كسر كتلي إلى مولات لكل 1 kg، ثم نقسم على مجموع المولات.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>M بـ g/mol، وṁ بـ kg/s، وT بالكلفن</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>خلط الكسر الكتلي w مع الكسر المولي x، أو نسيان تحويل M من g/mol إلى kg/mol مع ṁ بالـ kg/s.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Temperature</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">T(K) = t(°C) + 273.15.15</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Absolute temperature</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Temperature» ثم اقرأ العلاقة نفسها: T(K) = t(°C) + 273.15.15. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: T يعني درجة الحرارة المطلقة بالكلفن ووحدته K؛ C يعني التركيز = عدد المولات ÷ حجم المحلول ووحدته mol/L.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>T</dt>
+      <dd><strong>درجة الحرارة المطلقة بالكلفن</strong><span>absolute temperature — الوحدة: K</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>C</dt>
+      <dd><strong>التركيز = عدد المولات ÷ حجم المحلول</strong><span>concentration — الوحدة: mol/L</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">T(K) = t(°C) + 273.15.15</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Temperature». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
       </div>
     </section>
     <section class="section" id="examples">

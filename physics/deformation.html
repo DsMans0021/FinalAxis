@@ -76,16 +76,52 @@
       <div class="section-head"><div><div class="kicker">1 · Hooke's law</div><h2>قانون هوك · Hooke's law</h2></div></div>
       <p class="en">For small deformations, the restoring force exerted by an elastic material is directly proportional to the displacement from equilibrium. The minus sign means the force is opposite to the displacement: it always tries to pull the object back.</p>
       <p class="ar">في التشوهات الصغيرة، قوة الاسترجاع في المادة المرنة تتناسب طرديًا مع الإزاحة عن وضع الاتزان. الإشارة السالبة معناها إن القوة عكس الإزاحة: بتحاول ترجع الجسم لمكانه.</p>
-      <div class="formula">
-        <div class="flabel">Hooke's law · قانون هوك</div>
-        <div class="fbody">F = −k x</div>
-        <div class="fvars">
-          <div><b>F</b> restoring force · قوة الاسترجاع (N)</div>
-          <div><b>k</b> stiffness / spring constant · ثابت الصلابة (N/m)</div>
-          <div><b>x</b> displacement · الإزاحة (m)</div>
-        </div>
-        <div class="fnote">The law applies only within the elastic limit. Beyond it, the material deforms permanently.</div>
-      </div>
+      <div class="formula law-card" id="law-p_hooke_spring" id="law-p_hooke_spring">
+  <div class="fhead">
+    <div><span class="flabel">Hooke&#x27;s law · قانون هوك</span><span class="flabel-en">Hooke&#x27;s law for a spring</span></div>
+    <span class="law-id">p_hooke_spring</span>
+  </div>
+  <div class="fbody" aria-label="formula">F = −k x</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> The law applies only within the elastic limit. Beyond it, the material deforms permanently.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>تخيّل زنبرك معلّق في الحائط. لو سحبته لليمين، الزنبرك يشدّك لليسار عشان يرجّعه لمكانه. لو دفعته لليسار، يشدّك لليمين.</li>
+    <li>عشان كده في إشارة سالب (−): القوة اللي بيردّ بيها الزنبرك دايمًا عكس اتجاه الإزاحة x. سالب معناها «عكس»، مش «قوة سالبة العدد».</li>
+    <li>ومقدار القوة يكبر linearly مع الإطالة: إطالة ضعف = قوة ضعف (طول ما ما اتعدّاش حد المرونة).</li>
+    <li>الثابت k بيقول لك الزنبرك «قاسي ولا ناعم»: k كبير يعني محتاج قوة كبيرة عشان تطوّله متر واحد (N/m).</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>F</dt>
+      <dd><strong>القوة الشدّية أو الضاغطة المؤثرة على الجسم</strong><span>applied tensile / compressive force — الوحدة: N</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>k</dt>
+      <dd><strong>ثابت الزنبرك = القوة اللازمة لإطالته مترًا واحدًا</strong><span>spring stiffness — الوحدة: N/m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>x</dt>
+      <dd><strong>مقدار الإطالة أو الانضغاط عن الوضع الأصلي</strong><span>extension / compression from natural position — الوحدة: m</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="deformation.html#law-p_stress">p_stress</a></li>
+    <li><a href="deformation.html#law-p_strain">p_strain</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">F ∝ x</div>
+      <div class="proof-step">تجربة هوك: الإطالة تزيد بنفس نسبة زيادة القوة في حدود المرونة.</div>
+    </li>
+    <li>
+      <div class="proof-equation">F = -k x</div>
+      <div class="proof-step">نضيف ثابت التناسب k عشان نحوّل التناسب لمعادلة، ونضيف الإشارة السالبة لأن القوة عكس الإزاحة.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>k بوحدة N/m، وF بوحدة N، وx بوحدة m</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>حذف الإشارة السالبة عند حساب «مقدار» القوة: المقدار |F| = k|x| موجب دايمًا.</span></div>
+  </div>
+</div>
       <div class="callout warn">
         <div class="icon">!</div>
         <div><h4>Important · مهم</h4><p class="en">Hooke's law is linear and applies to perfectly elastic materials only up to the proportional limit. It does not apply after the elastic limit.</p><p class="ar">قانون هوك خطي وبيطبق على المواد المرنة فقط لحد حد التناسب. بعد الحد المرن القانون مايعدش صالح.</p></div>
@@ -97,10 +133,188 @@
       <p class="en">Force alone is not enough to describe deformation: the same force on a thin wire and a thick rod gives different results. That is why we use <b>stress</b> (force per unit area) and <b>strain</b> (fractional change in dimension).</p>
       <p class="ar">القوة لوحدها مش كفاية: نفس القوة على سلك رفيع وقضيب سميك بتدي نتائج مختلفة. عشان كده بنستخدم <b>الإجهاد</b> (قوة على مساحة) و<b>الانفعال</b> (نسبة التغير في الطول أو الحجم).</p>
       <div class="formula-grid">
-        <div class="formula"><div class="flabel">Tensile stress · إجهاد شد</div><div class="fbody">σ = F / A</div><div class="fnote">Unit: N/m² = Pa</div></div>
-        <div class="formula"><div class="flabel">Tensile strain · انفعال طولي</div><div class="fbody">ε = ΔL / L₀</div><div class="fnote">Dimensionless — no unit</div></div>
-        <div class="formula"><div class="flabel">General Hooke's law</div><div class="fbody">Stress = Elastic modulus × Strain</div></div>
-        <div class="formula"><div class="flabel">Young's modulus · معامل يونج</div><div class="fbody">Y = σ / ε = (F/A) / (ΔL/L₀)</div><div class="fnote">Unit: Pa (or N/m²)</div></div>
+        <div class="formula law-card" id="law-p_stress" id="law-p_stress">
+  <div class="fhead">
+    <div><span class="flabel">Tensile stress · إجهاد شد</span><span class="flabel-en">Stress</span></div>
+    <span class="law-id">p_stress</span>
+  </div>
+  <div class="fbody" aria-label="formula">σ = F / A</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Unit: N/m² = Pa</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>لو شدّيت سلك بإيدك، القوة موزّعة على مقطع السلك. لو نفس القوة جرت على سلك أرفع، الإجهاد يكبر لأن المساحة أقل.</li>
+    <li>عشان كده الإجهاد مش بس «القوة»، ده «القوة لكل وحدة مساحة»: σ = F ÷ A.</li>
+    <li>نفس الفكرة بتنطبق على الضغط، بس الفرق إن الإجهاد بيوصف قوة داخلية في مادة صلبة بتقاوم الشد أو الضغط أو القص.</li>
+    <li>الوحدة: نيوتن ÷ متر² = باسكال (Pa). والرمز σ هو حرف سيجما اليوناني، مش «5» ولا «أو».</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>σ</dt>
+      <dd><strong>الإجهاد = القوة ÷ مساحة المقطع</strong><span>stress = force / cross-sectional area — الوحدة: Pa = N/m²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>F</dt>
+      <dd><strong>القوة الشدّية أو الضاغطة المؤثرة على الجسم</strong><span>applied tensile / compressive force — الوحدة: N</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>A</dt>
+      <dd><strong>المساحة التي يؤثّر عليها القانون</strong><span>area — الوحدة: m²</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">σ = F/A</div>
+      <div class="proof-step">تعريف مباشر: نوزّع القوة على المساحة اللي بتحملها.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>N/m² = Pa</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>نسيان تحويل المساحة من cm² إلى m² قبل التعويض.</span></div>
+  </div>
+</div>
+        <div class="formula law-card" id="law-p_strain" id="law-p_strain">
+  <div class="fhead">
+    <div><span class="flabel">Tensile strain · انفعال طولي</span><span class="flabel-en">Strain</span></div>
+    <span class="law-id">p_strain</span>
+  </div>
+  <div class="fbody" aria-label="formula">ε = ΔL / L₀</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Dimensionless — no unit</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>شدّيت سلك طوله 2 متر فزاد 2 سم. النسبة بين الزيادة والطول الأصلي هي «الانفعال».</li>
+    <li>ε = ΔL ÷ L₀، يعني «قد إيه اتطوّل بالنسبة لطوله الأصلي؟»</li>
+    <li>لاحظ إن البسط وال المقام وحدتهم متر، فالناتج بلا وحدة تمامًا (نسبة أو نسبة مئوية لو ضربنا في 100).</li>
+    <li>الرمز L₀ (يلفظ L صفر) هو الطول قبل ما نشدّ، مش الطول بعد ما نشدّ.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>L</dt>
+      <dd><strong>الطول أو السماكة في اتجاه التأثير</strong><span>length / thickness — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ΔL</dt>
+      <dd><strong>تغيّر L = القيمة النهائية − الابتدائية</strong><span>change in L = final minus initial — الوحدة: نفس وحدة L</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ε</dt>
+      <dd><strong>الانفعال = التغيّر في الطول ÷ الطول الأصلي</strong><span>strain = extension / original length — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>L<sub>0</sub></dt>
+      <dd><strong>الطول أو السماكة في اتجاه التأثير (الابتدائي / الأصلي قبل التغيّر)</strong><span>length / thickness (initial / original) — الوحدة: m</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">ε = ΔL/L₀</div>
+      <div class="proof-step">تعريف: التغيّر في الطول مقسومًا على الطول الأصلي.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>بلا وحدة</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>استعمال الطول الجديد L₁ في المقام بدل الطول الأصلي L₀.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">General Hooke&#x27;s law</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">Stress = Elastic modulus × Strain</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «General Hooke&#x27;s law» ثم اقرأ العلاقة نفسها: Stress = Elastic modulus × Strain. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: ارجع لمعاني الرموز الظاهرة في المعادلة..</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar"><dt>الرموز</dt><dd><strong>يجب تعريف الرموز حسب السياق المكتوب في المعادلة.</strong><span>All symbols follow the surrounding context</span></dd></div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">Stress = Elastic modulus × Strain</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «General Hooke&#x27;s law». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Young&#x27;s modulus · معامل يونج</span><span class="flabel-en">Young&#x27;s modulus &amp; general Hooke&#x27;s law</span></div>
+    <span class="law-id">p_young</span>
+  </div>
+  <div class="fbody" aria-label="formula">Y = σ / ε = (F/A) / (ΔL/L₀)</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Unit: Pa (or N/m²)</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>إحنا عارفين الإجهاد σ (قوة على مساحة) والانفعال ε (تمدد على الطول الأصلي). دلوقتي نسأل: لو شدّينا سلكين، مين فيهم «أصلب»؟</li>
+    <li>اللي محتاج إجهاد أكبر عشان يعطي نفس الانفعال. فنقسم الإجهاد على الانفعال ونسمّي النتيجة «معامل يونج» Y.</li>
+    <li>Y = σ ÷ ε = (F/A) ÷ (ΔL/L₀) = (F·L₀)/(A·ΔL).</li>
+    <li>وقانون هوك العام بيقول: σ = Y·ε، يعني الإجهاد يتناسب مع الانفعال والتناسب ثابته Y (في منطقة المرونة بس).</li>
+    <li>مثال تخيلي: لو F = 1000 N، A = 0.001 m²، L₀ = 2 m، ΔL = 0.001 m: الإجهاد = 10⁶ Pa، الانفعال = 0.0005، فـ Y = 2×10⁹ Pa.</li>
+    <li>لاحظ إن Y وحدتها Pa زي الإجهاد، لأننا قسمنا على كمية بلا وحدة (الانفعال).</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>L</dt>
+      <dd><strong>الطول أو السماكة في اتجاه التأثير</strong><span>length / thickness — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ΔL</dt>
+      <dd><strong>تغيّر L = القيمة النهائية − الابتدائية</strong><span>change in L = final minus initial — الوحدة: نفس وحدة L</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>Y</dt>
+      <dd><strong>معامل يونج = مقاومة السلك للتمدد الطولي</strong><span>Young&#x27;s modulus — الوحدة: Pa</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>σ</dt>
+      <dd><strong>الإجهاد = القوة ÷ مساحة المقطع</strong><span>stress = force / cross-sectional area — الوحدة: Pa = N/m²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ε</dt>
+      <dd><strong>الانفعال = التغيّر في الطول ÷ الطول الأصلي</strong><span>strain = extension / original length — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>F</dt>
+      <dd><strong>القوة الشدّية أو الضاغطة المؤثرة على الجسم</strong><span>applied tensile / compressive force — الوحدة: N</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>A</dt>
+      <dd><strong>المساحة التي يؤثّر عليها القانون</strong><span>area — الوحدة: m²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>L<sub>0</sub></dt>
+      <dd><strong>الطول أو السماكة في اتجاه التأثير (الابتدائي / الأصلي قبل التغيّر)</strong><span>length / thickness (initial / original) — الوحدة: m</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="deformation.html#law-p_stress">p_stress</a></li>
+    <li><a href="deformation.html#law-p_strain">p_strain</a></li>
+    <li><a href="deformation.html#law-p_hooke_spring">p_hooke_spring</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">σ = F/A ,  ε = ΔL/L₀</div>
+      <div class="proof-step">نبدأ من تعريفَي الإجهاد والانفعال.</div>
+    </li>
+    <li>
+      <div class="proof-equation">σ ∝ ε  (law of Hooke for a wire)</div>
+      <div class="proof-step">التجربة بتقول إن في حدود المرونة الإجهاد يتناسب طرديًا مع الانفعال.</div>
+    </li>
+    <li>
+      <div class="proof-equation">σ = Y ε  ⇒  Y = σ/ε</div>
+      <div class="proof-step">ثابت التناسب اسمه معامل يونج Y.</div>
+    </li>
+    <li>
+      <div class="proof-equation">Y = (F/A)/(ΔL/L₀) = FL₀/(A ΔL)</div>
+      <div class="proof-step">نعوّض بالتعريفين ونرتب الكسر.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>Y بوحدة Pa (N/m²)، وغالبًا قيمته كبيرة جدًا (حدود 10¹⁰–10¹¹ للصلب).</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>أكتر غلط: قلب الكسر فأخدت ε/σ بدل σ/ε، أو نسيان تحويل cm² إلى m².</span></div>
+  </div>
+</div>
       </div>
 
       <figure class="diagram">
@@ -164,19 +378,195 @@
           <span class="badge green">Stretch</span><h3 class="mt-2">Young's modulus Y</h3>
           <p class="en">Resistance to length change under tension or compression. Steep slope on stress–strain = high stiffness.</p>
           <p class="ar">مقاومة تغير الطول تحت الشد أو الضغط. ميل أكبر = مادة أصلب.</p>
-          <div class="formula"><div class="fbody">Y = (F/A) / (ΔL/L₀)</div></div>
+          <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel"></span><span class="flabel-en">Young&#x27;s modulus &amp; general Hooke&#x27;s law</span></div>
+    <span class="law-id">p_young</span>
+  </div>
+  <div class="fbody" aria-label="formula">Y = (F/A) / (ΔL/L₀)</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>إحنا عارفين الإجهاد σ (قوة على مساحة) والانفعال ε (تمدد على الطول الأصلي). دلوقتي نسأل: لو شدّينا سلكين، مين فيهم «أصلب»؟</li>
+    <li>اللي محتاج إجهاد أكبر عشان يعطي نفس الانفعال. فنقسم الإجهاد على الانفعال ونسمّي النتيجة «معامل يونج» Y.</li>
+    <li>Y = σ ÷ ε = (F/A) ÷ (ΔL/L₀) = (F·L₀)/(A·ΔL).</li>
+    <li>وقانون هوك العام بيقول: σ = Y·ε، يعني الإجهاد يتناسب مع الانفعال والتناسب ثابته Y (في منطقة المرونة بس).</li>
+    <li>مثال تخيلي: لو F = 1000 N، A = 0.001 m²، L₀ = 2 m، ΔL = 0.001 m: الإجهاد = 10⁶ Pa، الانفعال = 0.0005، فـ Y = 2×10⁹ Pa.</li>
+    <li>لاحظ إن Y وحدتها Pa زي الإجهاد، لأننا قسمنا على كمية بلا وحدة (الانفعال).</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>L</dt>
+      <dd><strong>الطول أو السماكة في اتجاه التأثير</strong><span>length / thickness — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ΔL</dt>
+      <dd><strong>تغيّر L = القيمة النهائية − الابتدائية</strong><span>change in L = final minus initial — الوحدة: نفس وحدة L</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>Y</dt>
+      <dd><strong>معامل يونج = مقاومة السلك للتمدد الطولي</strong><span>Young&#x27;s modulus — الوحدة: Pa</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>F</dt>
+      <dd><strong>القوة الشدّية أو الضاغطة المؤثرة على الجسم</strong><span>applied tensile / compressive force — الوحدة: N</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>A</dt>
+      <dd><strong>المساحة التي يؤثّر عليها القانون</strong><span>area — الوحدة: m²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>L<sub>0</sub></dt>
+      <dd><strong>الطول أو السماكة في اتجاه التأثير (الابتدائي / الأصلي قبل التغيّر)</strong><span>length / thickness (initial / original) — الوحدة: m</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="deformation.html#law-p_stress">p_stress</a></li>
+    <li><a href="deformation.html#law-p_strain">p_strain</a></li>
+    <li><a href="deformation.html#law-p_hooke_spring">p_hooke_spring</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">σ = F/A ,  ε = ΔL/L₀</div>
+      <div class="proof-step">نبدأ من تعريفَي الإجهاد والانفعال.</div>
+    </li>
+    <li>
+      <div class="proof-equation">σ ∝ ε  (law of Hooke for a wire)</div>
+      <div class="proof-step">التجربة بتقول إن في حدود المرونة الإجهاد يتناسب طرديًا مع الانفعال.</div>
+    </li>
+    <li>
+      <div class="proof-equation">σ = Y ε  ⇒  Y = σ/ε</div>
+      <div class="proof-step">ثابت التناسب اسمه معامل يونج Y.</div>
+    </li>
+    <li>
+      <div class="proof-equation">Y = (F/A)/(ΔL/L₀) = FL₀/(A ΔL)</div>
+      <div class="proof-step">نعوّض بالتعريفين ونرتب الكسر.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>Y بوحدة Pa (N/m²)، وغالبًا قيمته كبيرة جدًا (حدود 10¹⁰–10¹¹ للصلب).</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>أكتر غلط: قلب الكسر فأخدت ε/σ بدل σ/ε، أو نسيان تحويل cm² إلى m².</span></div>
+  </div>
+</div>
         </div>
         <div class="card">
           <span class="badge gold">Volume</span><h3 class="mt-2">Bulk modulus B</h3>
           <p class="en">Resistance to uniform compression (squeezing from all sides), like a submarine deep underwater.</p>
           <p class="ar">مقاومة الضغط المنتظم من كل الاتجاهات، زي الغواصة تحت الماء.</p>
-          <div class="formula"><div class="fbody">B = −ΔP / (ΔV/V₀)</div></div>
+          <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel"></span><span class="flabel-en">Bulk modulus</span></div>
+    <span class="law-id">p_bulk_modulus</span>
+  </div>
+  <div class="fbody" aria-label="formula">B = −ΔP / (ΔV/V₀)</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>تخيّل كرة غاطسة في أعماق البحر: الماء بيضغط عليها من كل الجهات، فحجمها يقل شوية. إزاي نقيس «كم مقاومة المادة للانضغاط»؟</li>
+    <li>الضغط زاد بمقدار ΔP (موجب)، والحجم قلّ بمقدار ΔV (سالب). عشان الناتج يطلع موجب، نحط إشارة سالب أمام الكسر: B = −ΔP/(ΔV/V₀).</li>
+    <li>يعني B = «التغيّر في الضغط ÷ النسبة اللي حصلت في الحجم»، والإشارة السالبة بس عشان الحجم بيقل لما الضغط يزيد.</li>
+    <li>كل ما B أكبر، المادة أصعب في الانضغاط (الصلب B ضخم، الهواء B صغير).</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>P</dt>
+      <dd><strong>الضغط = القوة الموزّعة على وحدة المساحة</strong><span>pressure — الوحدة: Pa = N/m²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ΔP</dt>
+      <dd><strong>تغيّر P = القيمة النهائية − الابتدائية</strong><span>change in P = final minus initial — الوحدة: نفس وحدة P</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>V</dt>
+      <dd><strong>الحجم = المساحة التي يشغلها الجسم أو الغاز</strong><span>volume — الوحدة: m³</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ΔV</dt>
+      <dd><strong>تغيّر V = القيمة النهائية − الابتدائية</strong><span>change in V = final minus initial — الوحدة: نفس وحدة V</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>B</dt>
+      <dd><strong>معامل الحجم = مقاومة المادة للانضغاط من كل الجهات</strong><span>bulk modulus — الوحدة: Pa</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>V<sub>0</sub></dt>
+      <dd><strong>الحجم = المساحة التي يشغلها الجسم أو الغاز (الابتدائي / الأصلي قبل التغيّر)</strong><span>volume (initial / original) — الوحدة: m³</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="deformation.html#law-p_stress">p_stress</a></li>
+    <li><a href="deformation.html#law-p_strain">p_strain</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">ΔV/V₀ = volumetric strain</div>
+      <div class="proof-step">الانفعال الحجمي = التغيّر في الحجم ÷ الحجم الأصلي.</div>
+    </li>
+    <li>
+      <div class="proof-equation">B = −ΔP / (ΔV/V₀)</div>
+      <div class="proof-step">نسبة الضغط إلى الانفعال الحجمي، بإشارة سالبة لضبط الإشارة.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>Pa</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>نسيان الإشارة السالبة فتطلع B سالبة.</span></div>
+  </div>
+</div>
         </div>
         <div class="card">
           <span class="badge pink">Shape</span><h3 class="mt-2">Shear modulus S (G)</h3>
           <p class="en">Resistance to shape change when a tangential force acts parallel to a surface.</p>
           <p class="ar">مقاومة تغير الشكل لما قوة مماسية تؤثر موازية للسطح.</p>
-          <div class="formula"><div class="fbody">S = (F/A) / (x/h)</div></div>
+          <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel"></span><span class="flabel-en">Shear modulus</span></div>
+    <span class="law-id">p_shear_modulus</span>
+  </div>
+  <div class="fbody" aria-label="formula">S = (F/A) / (x/h)</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>تخيّل كتاب ماسك غلافه السفلي بإيد ودفعت الغلاف العلوي لجانب. الصفحات بتنزلق عن بعض بمقدار x على ارتفاع h.</li>
+    <li>إجهاد القص = القوة الجانبية ÷ المساحة = F/A. وانفعال القص = الانزلاق ÷ الارتفاع = x/h.</li>
+    <li>معامل القص S (أو η في بعض الكتب) = إجهاد القص ÷ انفعال القص = (F/A)/(x/h).</li>
+    <li>دي نفس فكرة معامل يونج، بس بدل ما نمدّ طوليًا بنزلق جانبيًا.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>S</dt>
+      <dd><strong>معامل القص = مقاومة المادة للانزلاق الجانبي</strong><span>shear modulus — الوحدة: Pa</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>F</dt>
+      <dd><strong>القوة الشدّية أو الضاغطة المؤثرة على الجسم</strong><span>applied tensile / compressive force — الوحدة: N</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>A</dt>
+      <dd><strong>المساحة التي يؤثّر عليها القانون</strong><span>area — الوحدة: m²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>x</dt>
+      <dd><strong>مقدار الإطالة أو الانضغاط عن الوضع الأصلي</strong><span>extension / compression from natural position — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>h</dt>
+      <dd><strong>الارتفاع أو العمق تحت السطح</strong><span>height / depth — الوحدة: m</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="deformation.html#law-p_stress">p_stress</a></li>
+    <li><a href="deformation.html#law-p_strain">p_strain</a></li>
+    <li><a href="formulas.html#law-p_young">p_young</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">τ = F_t/A ,  γ = x/h</div>
+      <div class="proof-step">تعريف إجهاد القص وانفعال القص.</div>
+    </li>
+    <li>
+      <div class="proof-equation">S = τ/γ = (F_t/A)/(x/h)</div>
+      <div class="proof-step">قانون هوك في حالة القص.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>Pa</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>الخلط بين x (الانزلاق الجانبي) و h (ارتفاع الجسم).</span></div>
+  </div>
+</div>
         </div>
       </div>
 
@@ -186,7 +576,67 @@
           <h4>Poisson's ratio · نسبة بواسون</h4>
           <p class="en">When a rod is stretched, it becomes thinner. Poisson's ratio compares the lateral (sideways) contraction to the longitudinal extension. It is dimensionless and usually about 0.2–0.4 for metals.</p>
           <p class="ar">لما تشد قضيب، بيبقى أرفع. نسبة بواسون بتقارن الانكماش الجانبي بالتمدد الطولي. كمية بلا أبعاد، وعادة 0.2–0.4 للمعادن.</p>
-          <div class="formula"><div class="fbody">σ = − (Δr/r) / (ΔL/L₀)</div><div class="fnote">The minus sign makes σ positive for normal materials (one dimension increases while the other decreases).</div></div>
+          <div class="formula law-card" id="law-p_poisson" id="law-p_poisson">
+  <div class="fhead">
+    <div><span class="flabel"></span><span class="flabel-en">Poisson&#x27;s ratio</span></div>
+    <span class="law-id">p_poisson</span>
+  </div>
+  <div class="fbody" aria-label="formula">ν = −(Δr/r₀) / (ΔL/L₀)</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> The minus sign makes σ positive for normal materials (one dimension increases while the other decreases).</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>لما تشدّ سلك طوليًا بيطول… وإيه بيحصل لعرضه؟ بيقلّ! المادة بتحافظ على حجمها تقريبًا.</li>
+    <li>نسبة بواسون ν = −(التغيّر في العرض ÷ العرض الأصلي) ÷ (التغيّر في الطول ÷ الطول الأصلي).</li>
+    <li>الإشارة السالبة عشان الطول يزيد (موجب) والعرض يقل (سالب)، فنقسم سالب على موجب وناخد موجب.</li>
+    <li>قيمتها بين 0 و 0.5 لمعظم المواد، وبلا وحدة لأنها نسبة ÷ نسبة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>r</dt>
+      <dd><strong>المسافة من مركز الجاذبية أو نصف قطر الأنبوبة</strong><span>radius / distance from centre — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>Δr</dt>
+      <dd><strong>تغيّر r = القيمة النهائية − الابتدائية</strong><span>change in r = final minus initial — الوحدة: نفس وحدة r</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>L</dt>
+      <dd><strong>الطول أو السماكة في اتجاه التأثير</strong><span>length / thickness — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ΔL</dt>
+      <dd><strong>تغيّر L = القيمة النهائية − الابتدائية</strong><span>change in L = final minus initial — الوحدة: نفس وحدة L</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ν</dt>
+      <dd><strong>نسبة بواسون = انكماش العرض ÷ تمدد الطول</strong><span>Poisson&#x27;s ratio — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>r<sub>0</sub></dt>
+      <dd><strong>المسافة من مركز الجاذبية أو نصف قطر الأنبوبة (الابتدائي / الأصلي قبل التغيّر)</strong><span>radius / distance from centre (initial / original) — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>L<sub>0</sub></dt>
+      <dd><strong>الطول أو السماكة في اتجاه التأثير (الابتدائي / الأصلي قبل التغيّر)</strong><span>length / thickness (initial / original) — الوحدة: m</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="deformation.html#law-p_strain">p_strain</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">ε_long = ΔL/L₀ ,  ε_lat = Δr/r₀</div>
+      <div class="proof-step">الانفعال الطولي والانفعال العرضي.</div>
+    </li>
+    <li>
+      <div class="proof-equation">ν = −ε_lat/ε_long</div>
+      <div class="proof-step">تعريف نسبة بواسون بضبط الإشارة.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>بلا وحدة</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>تجاهل الإشارة السالبة.</span></div>
+  </div>
+</div>
         </div>
       </div>
     </section>
@@ -196,8 +646,126 @@
       <p class="en">Within the elastic limit, the force is proportional to extension, so the work done is the area of the force–extension triangle. That work is stored as elastic potential energy.</p>
       <p class="ar">في الحد المرن، القوة تتناسب مع الاستطالة، فالشغل = مساحة مثلث القوة–الاستطالة. الشغل ده بيتخزن كطاقة مرونة كامنة.</p>
       <div class="formula-grid">
-        <div class="formula"><div class="flabel">Work done · الشغل</div><div class="fbody">W = ½ F ΔL</div><div class="fnote">Joule (J) — or erg in CGS</div></div>
-        <div class="formula"><div class="flabel">Energy density · كثافة الطاقة</div><div class="fbody">W / (A L₀) = ½ (F/A)(ΔL/L₀) = ½ stress × strain</div><div class="fnote">Energy per unit volume · طاقة لكل وحدة حجم</div></div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Work done · الشغل</span><span class="flabel-en">Elastic strain energy</span></div>
+    <span class="law-id">p_elastic_energy</span>
+  </div>
+  <div class="fbody" aria-label="formula">W = ½ F ΔL</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Joule (J) — or erg in CGS</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>لما تمدّ زنبرك، الشغل اللي بذلته ما ضاعش؛ اتخزّن جوه الزنبرك كطاقة مرنة، ولو سيبته يرجع يطلعها.</li>
+    <li>إيه المشكلة؟ القوة مش ثابتة أثناء الشد: من أول لحظة 0 وبتكبر لحد F في الآخر. فمتوسط القوة = ½ F.</li>
+    <li>الشغل = متوسط القوة × الإطالة = ½ F ΔL. وده شكل مثلّث تحت منحنى «القوة ضد الإطالة»، مش مستطيل!</li>
+    <li>لو قسمنا الشغل على حجم السلك (A·L₀) نطلع «كثافة الطاقة» u = ½ σ ε = ½ Y ε².</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>L</dt>
+      <dd><strong>الطول أو السماكة في اتجاه التأثير</strong><span>length / thickness — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ΔL</dt>
+      <dd><strong>تغيّر L = القيمة النهائية − الابتدائية</strong><span>change in L = final minus initial — الوحدة: نفس وحدة L</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>W</dt>
+      <dd><strong>الشغل المبذول لتمديد السلك = المساحة تحت منحنى القوة–الإطالة</strong><span>elastic work done — الوحدة: J</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>F</dt>
+      <dd><strong>القوة الشدّية أو الضاغطة المؤثرة على الجسم</strong><span>applied tensile / compressive force — الوحدة: N</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="deformation.html#law-p_hooke_spring">p_hooke_spring</a></li>
+    <li><a href="deformation.html#law-p_stress">p_stress</a></li>
+    <li><a href="deformation.html#law-p_strain">p_strain</a></li>
+    <li><a href="formulas.html#law-p_young">p_young</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">F = kx</div>
+      <div class="proof-step">قانون هوك: القوة تزداد خطيًا مع الإطالة.</div>
+    </li>
+    <li>
+      <div class="proof-equation">W = ∫₀^{ΔL} kx dx = ½ k(ΔL)² = ½ F ΔL</div>
+      <div class="proof-step">التكامل = مساحة المثلث تحت المنحنى (أو متوسط القوة × الإطالة).</div>
+    </li>
+    <li>
+      <div class="proof-equation">u = W/(A L₀) = ½ (F/A)(ΔL/L₀) = ½ σε</div>
+      <div class="proof-step">نقسم على حجم السلك ونعوّض بتعريفَي الإجهاد والانفعال.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>J للشغل، و J/m³ لكثافة الطاقة</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>استعمال F·ΔL بدون ½ — ده بيصلح بس لو القوة ثابتة، مش في زنبرك.</span></div>
+  </div>
+</div>
+        <div class="formula law-card" id="law-p_elastic_energy" id="law-p_elastic_energy">
+  <div class="fhead">
+    <div><span class="flabel">Energy density · كثافة الطاقة</span><span class="flabel-en">Elastic strain energy</span></div>
+    <span class="law-id">p_elastic_energy</span>
+  </div>
+  <div class="fbody" aria-label="formula">W / (A L₀) = ½ (F/A)(ΔL/L₀) = ½ stress × strain</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Energy per unit volume · طاقة لكل وحدة حجم</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>لما تمدّ زنبرك، الشغل اللي بذلته ما ضاعش؛ اتخزّن جوه الزنبرك كطاقة مرنة، ولو سيبته يرجع يطلعها.</li>
+    <li>إيه المشكلة؟ القوة مش ثابتة أثناء الشد: من أول لحظة 0 وبتكبر لحد F في الآخر. فمتوسط القوة = ½ F.</li>
+    <li>الشغل = متوسط القوة × الإطالة = ½ F ΔL. وده شكل مثلّث تحت منحنى «القوة ضد الإطالة»، مش مستطيل!</li>
+    <li>لو قسمنا الشغل على حجم السلك (A·L₀) نطلع «كثافة الطاقة» u = ½ σ ε = ½ Y ε².</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>L</dt>
+      <dd><strong>الطول أو السماكة في اتجاه التأثير</strong><span>length / thickness — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ΔL</dt>
+      <dd><strong>تغيّر L = القيمة النهائية − الابتدائية</strong><span>change in L = final minus initial — الوحدة: نفس وحدة L</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>W</dt>
+      <dd><strong>الشغل = القوة × الإزاحة في اتجاهها</strong><span>work — الوحدة: J</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>A</dt>
+      <dd><strong>المساحة التي يؤثّر عليها القانون</strong><span>area — الوحدة: m²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>L<sub>0</sub></dt>
+      <dd><strong>الطول أو السماكة في اتجاه التأثير (الابتدائي / الأصلي قبل التغيّر)</strong><span>length / thickness (initial / original) — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>F</dt>
+      <dd><strong>القوة الشدّية أو الضاغطة المؤثرة على الجسم</strong><span>applied tensile / compressive force — الوحدة: N</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="deformation.html#law-p_hooke_spring">p_hooke_spring</a></li>
+    <li><a href="deformation.html#law-p_stress">p_stress</a></li>
+    <li><a href="deformation.html#law-p_strain">p_strain</a></li>
+    <li><a href="formulas.html#law-p_young">p_young</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">F = kx</div>
+      <div class="proof-step">قانون هوك: القوة تزداد خطيًا مع الإطالة.</div>
+    </li>
+    <li>
+      <div class="proof-equation">W = ∫₀^{ΔL} kx dx = ½ k(ΔL)² = ½ F ΔL</div>
+      <div class="proof-step">التكامل = مساحة المثلث تحت المنحنى (أو متوسط القوة × الإطالة).</div>
+    </li>
+    <li>
+      <div class="proof-equation">u = W/(A L₀) = ½ (F/A)(ΔL/L₀) = ½ σε</div>
+      <div class="proof-step">نقسم على حجم السلك ونعوّض بتعريفَي الإجهاد والانفعال.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>J للشغل، و J/m³ لكثافة الطاقة</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>استعمال F·ΔL بدون ½ — ده بيصلح بس لو القوة ثابتة، مش في زنبرك.</span></div>
+  </div>
+</div>
       </div>
       <div class="callout tip">
         <div class="icon">↺</div>

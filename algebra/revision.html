@@ -67,12 +67,310 @@
     <section class="section" id="formulas">
       <div class="section-head"><div><div class="kicker">Exam toolkit · أدوات الحل</div><h2>أهم القوانين والخطوات · Formulas & methods</h2></div></div>
       <div class="formula-grid">
-        <div class="formula"><div class="flabel">De Moivre / roots</div><div class="fbody">z = r(cosθ + i sinθ) ; z^n = r^n(cos nθ + i sin nθ)</div><div class="fnote">nth roots: r^(1/n) with angles (θ + 2kπ)/n, k = 0..n-1.</div></div>
-        <div class="formula"><div class="flabel">Horner / shifting</div><div class="fbody">f(x) = (x - c) q(x) + f(c)</div><div class="fnote">Shift roots smaller by h: f(y + h) = 0; larger by h: f(y - h) = 0.</div></div>
-        <div class="formula"><div class="flabel">Newton–Raphson</div><div class="fbody">x_{n+1} = x_n - f(x_n)/f'(x_n)</div><div class="fnote">Bisection needs a sign change f(a)f(b) < 0.</div></div>
-        <div class="formula"><div class="flabel">Gauss elimination</div><div class="fbody">[A|b] -> row echelon -> back-substitution</div><div class="fnote">Gauss-Jordan continues to reduced row echelon; check free variables.</div></div>
-        <div class="formula"><div class="flabel">Parabola y² = 4ax</div><div class="fbody">Focus (a,0), directrix x = -a</div><div class="fnote">Latus rectum = 4a; e = 1.</div></div>
-        <div class="formula"><div class="flabel">Ellipse / Hyperbola</div><div class="fbody">b² = a²(1 - e²) / b² = a²(e² - 1)</div><div class="fnote">Ellipse 0 < e < 1; hyperbola e > 1, asymptotes y = ±(b/a)x.</div></div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">De Moivre / roots</span><span class="flabel-en">Parabola</span></div>
+    <span class="law-id">a_parabola</span>
+  </div>
+  <div class="fbody" aria-label="formula">z = r(cosθ + i sinθ) ; z<sup>n</sup> = r<sup>n(cos</sup> nθ + i sin nθ)</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> nth roots: r^(1/n) with angles (θ + 2kπ)/n, k = 0..n-1.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>القطع المكافئ مجموعة نقاط مسافتها إلى بؤرة تساوي مسافتها إلى دليلة ثابتة.</li>
+    <li>للمكافئ y²=4ax: الرأس (0,0)، البؤرة (a,0)، والدليلة x=−a.</li>
+    <li>المستقيم العرضي خلال البؤرة عمودي المحور طوله |4a| ويسمى الوتر الجانبي.</li>
+    <li>للصورة المنقولة (y−k)²=4a(x−h)، نُزح رأس النظام إلى (h,k)، ونبقى نفس العلاقة بين البؤرة والدليلة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>cos</dt>
+      <dd><strong>جيب تمام الزاوية = الضلع المجاور ÷ الوتر</strong><span>cosine = adjacent / hypotenuse — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>sin</dt>
+      <dd><strong>جيب الزاوية = الضلع المقابل ÷ الوتر</strong><span>sine = opposite / hypotenuse — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>z</dt>
+      <dd><strong>عدد مركّب = جزء حقيقي + جزء تخيلي</strong><span>complex number — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>r</dt>
+      <dd><strong>المعامل = المسافة من الأصل إلى النقطة = √(a²+b²)</strong><span>modulus = distance from origin — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>θ</dt>
+      <dd><strong>السعة = الزاوية بين متجه العدد ومحور الجزء الحقيقي</strong><span>argument (angle) — الوحدة: rad</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>i</dt>
+      <dd><strong>الوحدة التخيلية = √(−1)، وبها i² = −1</strong><span>imaginary unit, i² = −1 — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>n</dt>
+      <dd><strong>الأس أو عدد جذور العدد المركّب</strong><span>exponent / number of roots — الوحدة: عدد صحيح</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li>a_conic_general</li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">PF=distance from P to directrix</div>
+      <div class="proof-step">تعريف القطع المكافئ.</div>
+    </li>
+    <li>
+      <div class="proof-equation">y²=4ax</div>
+      <div class="proof-step">النتيجة القياسية ببدء مسطرة x ودليلة x=−a.</div>
+    </li>
+    <li>
+      <div class="proof-equation">L_lr=|4a|</div>
+      <div class="proof-step">الوتر الجانبي ثلاثة محددات هندسية في نقطة البؤرة.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>x وy وa بوحدة طول</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>إدخال e في المكافئ أو نسيان أن البؤرة تقع على محور التماثل.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Horner / shifting</span><span class="flabel-en">Parabola</span></div>
+    <span class="law-id">a_parabola</span>
+  </div>
+  <div class="fbody" aria-label="formula">f(x) = (x - c) q(x) + f(c)</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Shift roots smaller by h: f(y + h) = 0; larger by h: f(y - h) = 0.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>القطع المكافئ مجموعة نقاط مسافتها إلى بؤرة تساوي مسافتها إلى دليلة ثابتة.</li>
+    <li>للمكافئ y²=4ax: الرأس (0,0)، البؤرة (a,0)، والدليلة x=−a.</li>
+    <li>المستقيم العرضي خلال البؤرة عمودي المحور طوله |4a| ويسمى الوتر الجانبي.</li>
+    <li>للصورة المنقولة (y−k)²=4a(x−h)، نُزح رأس النظام إلى (h,k)، ونبقى نفس العلاقة بين البؤرة والدليلة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>f</dt>
+      <dd><strong>الدالة: آلة تأخذ x وتُخرج قيمة</strong><span>function — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>x</dt>
+      <dd><strong>المتغيّر المجهول الذي نبحث عن قيمته</strong><span>unknown variable — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>c</dt>
+      <dd><strong>الحد الثابت في المعادلة أو المسافة من المركز للبؤرة</strong><span>constant term / centre-to-focus distance — الوحدة: بلا وحدة أو وحدة إحداثيات</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>q</dt>
+      <dd><strong>معامل حد x في المعادلة التكعيبية المقسومة</strong><span>cubic coefficient of x — الوحدة: بلا وحدة</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li>a_conic_general</li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">PF=distance from P to directrix</div>
+      <div class="proof-step">تعريف القطع المكافئ.</div>
+    </li>
+    <li>
+      <div class="proof-equation">y²=4ax</div>
+      <div class="proof-step">النتيجة القياسية ببدء مسطرة x ودليلة x=−a.</div>
+    </li>
+    <li>
+      <div class="proof-equation">L_lr=|4a|</div>
+      <div class="proof-step">الوتر الجانبي ثلاثة محددات هندسية في نقطة البؤرة.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>x وy وa بوحدة طول</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>إدخال e في المكافئ أو نسيان أن البؤرة تقع على محور التماثل.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Newton–Raphson</span><span class="flabel-en">Parabola</span></div>
+    <span class="law-id">a_parabola</span>
+  </div>
+  <div class="fbody" aria-label="formula">x_{n+1} = x<sub>n</sub> - f(x<sub>n</sub>)/f&#x27;(x<sub>n</sub>)</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Bisection needs a sign change f(a)f(b) &lt; 0.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>القطع المكافئ مجموعة نقاط مسافتها إلى بؤرة تساوي مسافتها إلى دليلة ثابتة.</li>
+    <li>للمكافئ y²=4ax: الرأس (0,0)، البؤرة (a,0)، والدليلة x=−a.</li>
+    <li>المستقيم العرضي خلال البؤرة عمودي المحور طوله |4a| ويسمى الوتر الجانبي.</li>
+    <li>للصورة المنقولة (y−k)²=4a(x−h)، نُزح رأس النظام إلى (h,k)، ونبقى نفس العلاقة بين البؤرة والدليلة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>x<sub>n+1</sub></dt>
+      <dd><strong>المتغيّر المجهول الذي نبحث عن قيمته</strong><span>unknown variable — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>x<sub>n</sub></dt>
+      <dd><strong>التقدير الحالي للجذر في الخطوة رقم n</strong><span>current approximation at step n — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>f</dt>
+      <dd><strong>الدالة: آلة تأخذ x وتُخرج قيمة</strong><span>function — الوحدة: بلا وحدة</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li>a_conic_general</li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">PF=distance from P to directrix</div>
+      <div class="proof-step">تعريف القطع المكافئ.</div>
+    </li>
+    <li>
+      <div class="proof-equation">y²=4ax</div>
+      <div class="proof-step">النتيجة القياسية ببدء مسطرة x ودليلة x=−a.</div>
+    </li>
+    <li>
+      <div class="proof-equation">L_lr=|4a|</div>
+      <div class="proof-step">الوتر الجانبي ثلاثة محددات هندسية في نقطة البؤرة.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>x وy وa بوحدة طول</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>إدخال e في المكافئ أو نسيان أن البؤرة تقع على محور التماثل.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Gauss elimination</span><span class="flabel-en">Gauss elimination &amp; back substitution</span></div>
+    <span class="law-id">a_gauss</span>
+  </div>
+  <div class="fbody" aria-label="formula">[A|b] -&gt; row echelon -&gt; back-substitution</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Gauss-Jordan continues to reduced row echelon; check free variables.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>نضم مصفوفة المعاملات A ومتجه الثوابت b في مصفوفة موسعة [A|b].</li>
+    <li>نستخدم ثلاث عمليات صفية مسموحة: تبديل صفين، ضرب صف بثابت غير صفر، وإضافة مضاعف من صف لصف آخر.</li>
+    <li>نحوّل المصفوفة إلى شكل بيسّط الحل، ونوقف التعويض الخلفي من آخر متغير إلى أول متغير.</li>
+    <li>إذا ظهر صف [0 0 0|0] فاللأنظام عددًا لا نهائيًا من الحلول، وإذا ظهر [0 0 0|غير صفر] فلا حل.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>A</dt>
+      <dd><strong>مصفوفة معاملات المتغيّرات</strong><span>coefficient matrix — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>b</dt>
+      <dd><strong>متجه الأرقام الموجودة في الطرف الأيمن للمعادلات</strong><span>right-hand-side vector — الوحدة: بلا وحدة</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="formulas.html#law-a_roots">a_roots</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">[A|b] → [A′|b′]</div>
+      <div class="proof-step">نطبّق عمليات صفية لا تغيّر حلول النظام.</div>
+    </li>
+    <li>
+      <div class="proof-equation">Rᵢ→Rᵢ+kRⱼ</div>
+      <div class="proof-step">نصنع صفرًا أسفل/فوق المحور (pivot).</div>
+    </li>
+    <li>
+      <div class="proof-equation">x_last → x_previous → …</div>
+      <div class="proof-step">نعوض من معادلة بها أقل متغيرات إلى الأعلى.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>الصفوف بلا وحدة؛ الحلول لها وحدة المتغيرات</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>تطبيق عملية صف غير مسموحة مثل جمع الأعمدة بدلاً من الصفوف.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Parabola y² = 4ax</span><span class="flabel-en">Parabola</span></div>
+    <span class="law-id">a_parabola</span>
+  </div>
+  <div class="fbody" aria-label="formula">Focus (a,0), directrix x = -a</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Latus rectum = 4a; e = 1.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>القطع المكافئ مجموعة نقاط مسافتها إلى بؤرة تساوي مسافتها إلى دليلة ثابتة.</li>
+    <li>للمكافئ y²=4ax: الرأس (0,0)، البؤرة (a,0)، والدليلة x=−a.</li>
+    <li>المستقيم العرضي خلال البؤرة عمودي المحور طوله |4a| ويسمى الوتر الجانبي.</li>
+    <li>للصورة المنقولة (y−k)²=4a(x−h)، نُزح رأس النظام إلى (h,k)، ونبقى نفس العلاقة بين البؤرة والدليلة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>a</dt>
+      <dd><strong>نصف المحور الرئيسي أو المسافة من الرأس إلى البؤرة</strong><span>semi-major axis / vertex-to-focus distance — الوحدة: وحدة إحداثيات</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>x</dt>
+      <dd><strong>المتغيّر المجهول الذي نبحث عن قيمته</strong><span>unknown variable — الوحدة: بلا وحدة</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li>a_conic_general</li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">PF=distance from P to directrix</div>
+      <div class="proof-step">تعريف القطع المكافئ.</div>
+    </li>
+    <li>
+      <div class="proof-equation">y²=4ax</div>
+      <div class="proof-step">النتيجة القياسية ببدء مسطرة x ودليلة x=−a.</div>
+    </li>
+    <li>
+      <div class="proof-equation">L_lr=|4a|</div>
+      <div class="proof-step">الوتر الجانبي ثلاثة محددات هندسية في نقطة البؤرة.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>x وy وa بوحدة طول</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>إدخال e في المكافئ أو نسيان أن البؤرة تقع على محور التماثل.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Ellipse / Hyperbola</span><span class="flabel-en">Complex number: rectangular form, conjugate, modulus</span></div>
+    <span class="law-id">a_complex_rect</span>
+  </div>
+  <div class="fbody" aria-label="formula">b² = a²(1 - e²) / b² = a²(e² - 1)</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Ellipse 0  1, asymptotes y = ±(b/a)x.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>العدد المركب z = a + bi بيتكوّن من جزء حقيقي a وجزء تخيلي b، ووحدة التخيل i تحقق i² = −1.</li>
+    <li>المرافق z̄ = a − bi هو نفس a وb بعكس علامة الجزء التخيلي فقط.</li>
+    <li>ضرب z في مرافقه يزيل التخيل: (a+bi)(a−bi)=a²+b² لأن i²=−1.</li>
+    <li>المعامل |z| يساوي المسافة من الأصل للنقطة (a,b): |z|=√(a²+b²).</li>
+    <li>السعة θ=tan⁻¹(b/a)، مع تصحيح الربع بحسب إشارتَي a وb.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>b</dt>
+      <dd><strong>نصف المحور الصغير للقطع</strong><span>semi-minor axis — الوحدة: وحدة إحداثيات</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>a</dt>
+      <dd><strong>نصف المحور الرئيسي أو المسافة من الرأس إلى البؤرة</strong><span>semi-major axis / vertex-to-focus distance — الوحدة: وحدة إحداثيات</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>e</dt>
+      <dd><strong>اللامركزية = c ÷ a: تحدّد شكل القطع</strong><span>eccentricity = c / a — الوحدة: بلا وحدة</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">z z̄=(a+bi)(a−bi)=a²+b²</div>
+      <div class="proof-step">فرق مربعين مع i²=−1.</div>
+    </li>
+    <li>
+      <div class="proof-equation">|z|=√(z z̄)</div>
+      <div class="proof-step">المعامل هو الجذر الموجب لحاصل الضرب بالمرافق.</div>
+    </li>
+    <li>
+      <div class="proof-equation">tan θ=b/a</div>
+      <div class="proof-step">النقطة (a,b) تكوّن مثلثًا قائمًا زاويته θ.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>|z| بلا وحدة، وθ بالراديان عادةً</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>خذ tan⁻¹(b/a) بلا تصحيح الربع، أو اعتبر i² موجبًا.</span></div>
+  </div>
+</div>
       </div>
     </section>
     <section class="section" id="quick">

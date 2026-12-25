@@ -164,30 +164,329 @@
       <p class="ar">الأبعاد بتتعامل زي الجبر: جمع وطرح وضرب وقسمة. أي معادلة صحيحة لازم يكون الطرفين ليهم نفس الأبعاد. ده بيخليك تتأكد من صحة قانون أو تستنتج شكله. عيبه إنه مايقدرش يحدد الثوابت الرقمية زي ½ أو 2π.</p>
 
       <div class="formula-grid">
-        <div class="formula">
-          <div class="flabel">Speed · السرعة</div>
-          <div class="fbody">[v] = L / T = LT<sup>−1</sup></div>
-        </div>
-        <div class="formula">
-          <div class="flabel">Acceleration · العجلة</div>
-          <div class="fbody">[a] = LT<sup>−1</sup> / T = LT<sup>−2</sup></div>
-        </div>
-        <div class="formula">
-          <div class="flabel">Force · القوة</div>
-          <div class="fbody">[F] = [m][a] = MLT<sup>−2</sup></div>
-        </div>
-        <div class="formula">
-          <div class="flabel">Work / Energy · الشغل والطاقة</div>
-          <div class="fbody">[W] = [F][d] = ML<sup>2</sup>T<sup>−2</sup></div>
-        </div>
-        <div class="formula">
-          <div class="flabel">Pressure · الضغط</div>
-          <div class="fbody">[P] = [F]/[A] = ML<sup>−1</sup>T<sup>−2</sup></div>
-        </div>
-        <div class="formula">
-          <div class="flabel">Density · الكثافة</div>
-          <div class="fbody">[ρ] = M / L<sup>3</sup> = ML<sup>−3</sup></div>
-        </div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Speed · السرعة</span><span class="flabel-en">Dimensions &amp; homogeneity</span></div>
+    <span class="law-id">p_units</span>
+  </div>
+  <div class="fbody" aria-label="formula">[v] = L / T = LT−1</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>تخيّل إن كل كمية في الطبيعة ليها «بطاقة هوية» بتقول لك هي ما تُقاسش بـ متر ولا كيلو ولا ثانية ولا مزيج منهم. البطاقة دي اسمها «البُعد» (Dimension).</li>
+    <li>مثال: المسافة بطاقتها L (طول بس). الزمن بطاقته T (زمن بس). السرعة هي «مسافة ÷ زمن»، فبطاقتها بتقى L ÷ T، وبنكتبها LT⁻¹.</li>
+    <li>العجلة هي «تغيّر السرعة ÷ الزمن»، يعني (LT⁻¹) ÷ T = LT⁻². شُفت إزاي ما حفظناهاش من فراغ؟ استنتجناه خطوة بخطوة من تعريف السرعة!</li>
+    <li>القوة = كتلة × عجلة (من قانون نيوتن التاني)، فبطاقتها M × LT⁻² = MLT⁻². وبعدها الشغل = قوة × مسافة = MLT⁻² × L = ML²T⁻².</li>
+    <li>قاعدة التجانس بتقول: أي معادلة صحيحة لازم الطرف الأيسر والطرف الأيمن يكون ليهم نفس البطاقة بالظبط، زي ما ما ينفعش تجمع 3 تفاحات مع 2 ساعتين وتقول 5!</li>
+    <li>تقدر تستعمل القاعدة دي تختبر بيها أي قانون: لو لقيت الطرفين مختلفين، القانون غلط أكيد. بس انتبه: لو الطرفين متطابقين، القانون مش بالضرورة صح، لأن الأبعاد ما تعرفش تفرّق بين ½ و 2 و π.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>v</dt>
+      <dd><strong>السرعة = المسافة المقطوعة في الثانية</strong><span>speed / velocity — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>L</dt>
+      <dd><strong>البُعد الطولي (الطول)</strong><span>length dimension — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>T</dt>
+      <dd><strong>البُعد الزمني (الزمن)</strong><span>time dimension — الوحدة: s</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li>p_speed_dim</li>
+    <li><a href="units.html#law-p_force_dim">p_force_dim</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">[v] = [s]/[t] = L/T = LT⁻¹</div>
+      <div class="proof-step">نبدأ من تعريف السرعة: مسافة مقسومة على زمن.</div>
+    </li>
+    <li>
+      <div class="proof-equation">[a] = [v]/[t] = (LT⁻¹)/T = LT⁻²</div>
+      <div class="proof-step">العجلة هي تغيّر السرعة في الثانية، فنقسم بُعد السرعة على T.</div>
+    </li>
+    <li>
+      <div class="proof-equation">[F] = [m][a] = M·LT⁻²</div>
+      <div class="proof-step">قانون نيوتن: القوة = كتلة × عجلة، فنضرب البُعدين.</div>
+    </li>
+    <li>
+      <div class="proof-equation">[LHS] = [RHS]</div>
+      <div class="proof-step">أي حدود تُجمع أو تُطرح لازم تشترك في نفس البُعد، وإلا المعادلة مرفوضة.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>فحص سريع: لو قيل لك W = m v²، البُعد يمين = M·(LT⁻¹)² = ML²T⁻²، وده بُعد الشغل/الطاقة فعلاً ✓.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>الغلط الشائع: إنك تظن إن تطابق الأبعاد يثبت القانون. لا — بيثبت بس إنه «ممكن»، مش إنه «صح».</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Acceleration · العجلة</span><span class="flabel-en">Dimensions &amp; homogeneity</span></div>
+    <span class="law-id">p_units</span>
+  </div>
+  <div class="fbody" aria-label="formula">[a] = LT−1</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>تخيّل إن كل كمية في الطبيعة ليها «بطاقة هوية» بتقول لك هي ما تُقاسش بـ متر ولا كيلو ولا ثانية ولا مزيج منهم. البطاقة دي اسمها «البُعد» (Dimension).</li>
+    <li>مثال: المسافة بطاقتها L (طول بس). الزمن بطاقته T (زمن بس). السرعة هي «مسافة ÷ زمن»، فبطاقتها بتقى L ÷ T، وبنكتبها LT⁻¹.</li>
+    <li>العجلة هي «تغيّر السرعة ÷ الزمن»، يعني (LT⁻¹) ÷ T = LT⁻². شُفت إزاي ما حفظناهاش من فراغ؟ استنتجناه خطوة بخطوة من تعريف السرعة!</li>
+    <li>القوة = كتلة × عجلة (من قانون نيوتن التاني)، فبطاقتها M × LT⁻² = MLT⁻². وبعدها الشغل = قوة × مسافة = MLT⁻² × L = ML²T⁻².</li>
+    <li>قاعدة التجانس بتقول: أي معادلة صحيحة لازم الطرف الأيسر والطرف الأيمن يكون ليهم نفس البطاقة بالظبط، زي ما ما ينفعش تجمع 3 تفاحات مع 2 ساعتين وتقول 5!</li>
+    <li>تقدر تستعمل القاعدة دي تختبر بيها أي قانون: لو لقيت الطرفين مختلفين، القانون غلط أكيد. بس انتبه: لو الطرفين متطابقين، القانون مش بالضرورة صح، لأن الأبعاد ما تعرفش تفرّق بين ½ و 2 و π.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>a</dt>
+      <dd><strong>العجلة = معدّل تغيّر السرعة مع الزمن</strong><span>acceleration — الوحدة: m/s²</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li>p_speed_dim</li>
+    <li><a href="units.html#law-p_force_dim">p_force_dim</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">[v] = [s]/[t] = L/T = LT⁻¹</div>
+      <div class="proof-step">نبدأ من تعريف السرعة: مسافة مقسومة على زمن.</div>
+    </li>
+    <li>
+      <div class="proof-equation">[a] = [v]/[t] = (LT⁻¹)/T = LT⁻²</div>
+      <div class="proof-step">العجلة هي تغيّر السرعة في الثانية، فنقسم بُعد السرعة على T.</div>
+    </li>
+    <li>
+      <div class="proof-equation">[F] = [m][a] = M·LT⁻²</div>
+      <div class="proof-step">قانون نيوتن: القوة = كتلة × عجلة، فنضرب البُعدين.</div>
+    </li>
+    <li>
+      <div class="proof-equation">[LHS] = [RHS]</div>
+      <div class="proof-step">أي حدود تُجمع أو تُطرح لازم تشترك في نفس البُعد، وإلا المعادلة مرفوضة.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>فحص سريع: لو قيل لك W = m v²، البُعد يمين = M·(LT⁻¹)² = ML²T⁻²، وده بُعد الشغل/الطاقة فعلاً ✓.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>الغلط الشائع: إنك تظن إن تطابق الأبعاد يثبت القانون. لا — بيثبت بس إنه «ممكن»، مش إنه «صح».</span></div>
+  </div>
+</div>
+        <div class="formula law-card" id="law-p_force_dim" id="law-p_force_dim">
+  <div class="fhead">
+    <div><span class="flabel">Force · القوة</span><span class="flabel-en">Dimensions of force, work &amp; pressure</span></div>
+    <span class="law-id">p_force_dim</span>
+  </div>
+  <div class="fbody" aria-label="formula">[F] = [m][a] = MLT−2</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>القوة = كتلة × عجلة، فـ [F] = M · LT⁻² = MLT⁻².</li>
+    <li>الشغل = قوة × مسافة في نفس اتجاهها، فـ [W] = MLT⁻² · L = ML²T⁻². والطاقة ليها نفس البطاقة، فأي قانون طاقة لازم يوصل للنفس.</li>
+    <li>الضغط = قوة ÷ مساحة، فـ [P] = MLT⁻² ÷ L² = ML⁻¹T⁻².</li>
+    <li>الكثافة = كتلة ÷ حجم، فـ [ρ] = M ÷ L³ = ML⁻³.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>F</dt>
+      <dd><strong>القوة = ما يغيّر حركة الجسم</strong><span>force — الوحدة: N</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>m</dt>
+      <dd><strong>البُعد الكتلي (الكتلة)</strong><span>mass dimension — الوحدة: kg</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>a</dt>
+      <dd><strong>العجلة = معدّل تغيّر السرعة مع الزمن</strong><span>acceleration — الوحدة: m/s²</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li>p_speed_dim</li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">[F] = [m][a] = M·LT⁻²</div>
+      <div class="proof-step">من قانون نيوتن التاني.</div>
+    </li>
+    <li>
+      <div class="proof-equation">[W] = [F][d] = MLT⁻²·L = ML²T⁻²</div>
+      <div class="proof-step">الشغل = قوة × إزاحة.</div>
+    </li>
+    <li>
+      <div class="proof-equation">[P] = [F]/[A] = MLT⁻²/L² = ML⁻¹T⁻²</div>
+      <div class="proof-step">الضغط = قوة موزّعة على مساحة.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>وحدة القوة N = kg·m/s²، ووحدة الشغل J = N·m = kg·m²/s².</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>نسيان أس المتر في المساحة أو الحجم هو أكثر غلط شيوعًا.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Work / Energy · الشغل والطاقة</span><span class="flabel-en">Dimensions &amp; homogeneity</span></div>
+    <span class="law-id">p_units</span>
+  </div>
+  <div class="fbody" aria-label="formula">[W] = [F][d] = ML2</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>تخيّل إن كل كمية في الطبيعة ليها «بطاقة هوية» بتقول لك هي ما تُقاسش بـ متر ولا كيلو ولا ثانية ولا مزيج منهم. البطاقة دي اسمها «البُعد» (Dimension).</li>
+    <li>مثال: المسافة بطاقتها L (طول بس). الزمن بطاقته T (زمن بس). السرعة هي «مسافة ÷ زمن»، فبطاقتها بتقى L ÷ T، وبنكتبها LT⁻¹.</li>
+    <li>العجلة هي «تغيّر السرعة ÷ الزمن»، يعني (LT⁻¹) ÷ T = LT⁻². شُفت إزاي ما حفظناهاش من فراغ؟ استنتجناه خطوة بخطوة من تعريف السرعة!</li>
+    <li>القوة = كتلة × عجلة (من قانون نيوتن التاني)، فبطاقتها M × LT⁻² = MLT⁻². وبعدها الشغل = قوة × مسافة = MLT⁻² × L = ML²T⁻².</li>
+    <li>قاعدة التجانس بتقول: أي معادلة صحيحة لازم الطرف الأيسر والطرف الأيمن يكون ليهم نفس البطاقة بالظبط، زي ما ما ينفعش تجمع 3 تفاحات مع 2 ساعتين وتقول 5!</li>
+    <li>تقدر تستعمل القاعدة دي تختبر بيها أي قانون: لو لقيت الطرفين مختلفين، القانون غلط أكيد. بس انتبه: لو الطرفين متطابقين، القانون مش بالضرورة صح، لأن الأبعاد ما تعرفش تفرّق بين ½ و 2 و π.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>W</dt>
+      <dd><strong>الشغل = القوة × الإزاحة في اتجاهها</strong><span>work — الوحدة: J</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>F</dt>
+      <dd><strong>القوة = ما يغيّر حركة الجسم</strong><span>force — الوحدة: N</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>d</dt>
+      <dd><strong>المسافة أو سماكة صغيرة أو تفاضل</strong><span>distance / tiny differential — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>M</dt>
+      <dd><strong>البُعد الكتلي (الكتلة)</strong><span>mass dimension — الوحدة: kg</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>L</dt>
+      <dd><strong>البُعد الطولي (الطول)</strong><span>length dimension — الوحدة: m</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li>p_speed_dim</li>
+    <li><a href="units.html#law-p_force_dim">p_force_dim</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">[v] = [s]/[t] = L/T = LT⁻¹</div>
+      <div class="proof-step">نبدأ من تعريف السرعة: مسافة مقسومة على زمن.</div>
+    </li>
+    <li>
+      <div class="proof-equation">[a] = [v]/[t] = (LT⁻¹)/T = LT⁻²</div>
+      <div class="proof-step">العجلة هي تغيّر السرعة في الثانية، فنقسم بُعد السرعة على T.</div>
+    </li>
+    <li>
+      <div class="proof-equation">[F] = [m][a] = M·LT⁻²</div>
+      <div class="proof-step">قانون نيوتن: القوة = كتلة × عجلة، فنضرب البُعدين.</div>
+    </li>
+    <li>
+      <div class="proof-equation">[LHS] = [RHS]</div>
+      <div class="proof-step">أي حدود تُجمع أو تُطرح لازم تشترك في نفس البُعد، وإلا المعادلة مرفوضة.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>فحص سريع: لو قيل لك W = m v²، البُعد يمين = M·(LT⁻¹)² = ML²T⁻²، وده بُعد الشغل/الطاقة فعلاً ✓.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>الغلط الشائع: إنك تظن إن تطابق الأبعاد يثبت القانون. لا — بيثبت بس إنه «ممكن»، مش إنه «صح».</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Pressure · الضغط</span><span class="flabel-en">Dimensions &amp; homogeneity</span></div>
+    <span class="law-id">p_units</span>
+  </div>
+  <div class="fbody" aria-label="formula">[P] = [F]/[A] = ML−1</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>تخيّل إن كل كمية في الطبيعة ليها «بطاقة هوية» بتقول لك هي ما تُقاسش بـ متر ولا كيلو ولا ثانية ولا مزيج منهم. البطاقة دي اسمها «البُعد» (Dimension).</li>
+    <li>مثال: المسافة بطاقتها L (طول بس). الزمن بطاقته T (زمن بس). السرعة هي «مسافة ÷ زمن»، فبطاقتها بتقى L ÷ T، وبنكتبها LT⁻¹.</li>
+    <li>العجلة هي «تغيّر السرعة ÷ الزمن»، يعني (LT⁻¹) ÷ T = LT⁻². شُفت إزاي ما حفظناهاش من فراغ؟ استنتجناه خطوة بخطوة من تعريف السرعة!</li>
+    <li>القوة = كتلة × عجلة (من قانون نيوتن التاني)، فبطاقتها M × LT⁻² = MLT⁻². وبعدها الشغل = قوة × مسافة = MLT⁻² × L = ML²T⁻².</li>
+    <li>قاعدة التجانس بتقول: أي معادلة صحيحة لازم الطرف الأيسر والطرف الأيمن يكون ليهم نفس البطاقة بالظبط، زي ما ما ينفعش تجمع 3 تفاحات مع 2 ساعتين وتقول 5!</li>
+    <li>تقدر تستعمل القاعدة دي تختبر بيها أي قانون: لو لقيت الطرفين مختلفين، القانون غلط أكيد. بس انتبه: لو الطرفين متطابقين، القانون مش بالضرورة صح، لأن الأبعاد ما تعرفش تفرّق بين ½ و 2 و π.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>P</dt>
+      <dd><strong>الضغط = القوة الموزّعة على وحدة المساحة</strong><span>pressure — الوحدة: Pa = N/m²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>F</dt>
+      <dd><strong>القوة = ما يغيّر حركة الجسم</strong><span>force — الوحدة: N</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>A</dt>
+      <dd><strong>العجلة = معدّل تغيّر السرعة مع الزمن</strong><span>acceleration — الوحدة: m/s²</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li>p_speed_dim</li>
+    <li><a href="units.html#law-p_force_dim">p_force_dim</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">[v] = [s]/[t] = L/T = LT⁻¹</div>
+      <div class="proof-step">نبدأ من تعريف السرعة: مسافة مقسومة على زمن.</div>
+    </li>
+    <li>
+      <div class="proof-equation">[a] = [v]/[t] = (LT⁻¹)/T = LT⁻²</div>
+      <div class="proof-step">العجلة هي تغيّر السرعة في الثانية، فنقسم بُعد السرعة على T.</div>
+    </li>
+    <li>
+      <div class="proof-equation">[F] = [m][a] = M·LT⁻²</div>
+      <div class="proof-step">قانون نيوتن: القوة = كتلة × عجلة، فنضرب البُعدين.</div>
+    </li>
+    <li>
+      <div class="proof-equation">[LHS] = [RHS]</div>
+      <div class="proof-step">أي حدود تُجمع أو تُطرح لازم تشترك في نفس البُعد، وإلا المعادلة مرفوضة.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>فحص سريع: لو قيل لك W = m v²، البُعد يمين = M·(LT⁻¹)² = ML²T⁻²، وده بُعد الشغل/الطاقة فعلاً ✓.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>الغلط الشائع: إنك تظن إن تطابق الأبعاد يثبت القانون. لا — بيثبت بس إنه «ممكن»، مش إنه «صح».</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Density · الكثافة</span><span class="flabel-en">Dimensions &amp; homogeneity</span></div>
+    <span class="law-id">p_units</span>
+  </div>
+  <div class="fbody" aria-label="formula">[ρ] = M / L3</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>تخيّل إن كل كمية في الطبيعة ليها «بطاقة هوية» بتقول لك هي ما تُقاسش بـ متر ولا كيلو ولا ثانية ولا مزيج منهم. البطاقة دي اسمها «البُعد» (Dimension).</li>
+    <li>مثال: المسافة بطاقتها L (طول بس). الزمن بطاقته T (زمن بس). السرعة هي «مسافة ÷ زمن»، فبطاقتها بتقى L ÷ T، وبنكتبها LT⁻¹.</li>
+    <li>العجلة هي «تغيّر السرعة ÷ الزمن»، يعني (LT⁻¹) ÷ T = LT⁻². شُفت إزاي ما حفظناهاش من فراغ؟ استنتجناه خطوة بخطوة من تعريف السرعة!</li>
+    <li>القوة = كتلة × عجلة (من قانون نيوتن التاني)، فبطاقتها M × LT⁻² = MLT⁻². وبعدها الشغل = قوة × مسافة = MLT⁻² × L = ML²T⁻².</li>
+    <li>قاعدة التجانس بتقول: أي معادلة صحيحة لازم الطرف الأيسر والطرف الأيمن يكون ليهم نفس البطاقة بالظبط، زي ما ما ينفعش تجمع 3 تفاحات مع 2 ساعتين وتقول 5!</li>
+    <li>تقدر تستعمل القاعدة دي تختبر بيها أي قانون: لو لقيت الطرفين مختلفين، القانون غلط أكيد. بس انتبه: لو الطرفين متطابقين، القانون مش بالضرورة صح، لأن الأبعاد ما تعرفش تفرّق بين ½ و 2 و π.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>ρ</dt>
+      <dd><strong>كثافة المادة = كتلتها ÷ حجمها</strong><span>density = mass / volume — الوحدة: kg/m³</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>M</dt>
+      <dd><strong>البُعد الكتلي (الكتلة)</strong><span>mass dimension — الوحدة: kg</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>L</dt>
+      <dd><strong>البُعد الطولي (الطول)</strong><span>length dimension — الوحدة: m</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li>p_speed_dim</li>
+    <li><a href="units.html#law-p_force_dim">p_force_dim</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">[v] = [s]/[t] = L/T = LT⁻¹</div>
+      <div class="proof-step">نبدأ من تعريف السرعة: مسافة مقسومة على زمن.</div>
+    </li>
+    <li>
+      <div class="proof-equation">[a] = [v]/[t] = (LT⁻¹)/T = LT⁻²</div>
+      <div class="proof-step">العجلة هي تغيّر السرعة في الثانية، فنقسم بُعد السرعة على T.</div>
+    </li>
+    <li>
+      <div class="proof-equation">[F] = [m][a] = M·LT⁻²</div>
+      <div class="proof-step">قانون نيوتن: القوة = كتلة × عجلة، فنضرب البُعدين.</div>
+    </li>
+    <li>
+      <div class="proof-equation">[LHS] = [RHS]</div>
+      <div class="proof-step">أي حدود تُجمع أو تُطرح لازم تشترك في نفس البُعد، وإلا المعادلة مرفوضة.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>فحص سريع: لو قيل لك W = m v²، البُعد يمين = M·(LT⁻¹)² = ML²T⁻²، وده بُعد الشغل/الطاقة فعلاً ✓.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>الغلط الشائع: إنك تظن إن تطابق الأبعاد يثبت القانون. لا — بيثبت بس إنه «ممكن»، مش إنه «صح».</span></div>
+  </div>
+</div>
       </div>
 
       <div class="example">

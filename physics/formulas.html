@@ -58,115 +58,3115 @@
     <section class="section" id="units">
       <div class="section-head"><div><div class="kicker">1 · Units & Dimensions · الوحدات والأبعاد</div><h2>1 · Units & Dimensions · الوحدات والأبعاد</h2></div></div>
       <div class="formula-grid">
-        <div class="formula"><div class="flabel">SI base units</div><div class="fbody">m, kg, s, A, K, mol, cd</div><div class="fnote">Seven fundamental dimensions: L, M, T, I, Θ, N, J.</div></div>
-        <div class="formula"><div class="flabel">Dimensional homogeneity</div><div class="fbody">[LHS] = [RHS]</div><div class="fnote">Every term added or subtracted must share the same dimensions.</div></div>
-        <div class="formula"><div class="flabel">Dimensional check</div><div class="fbody">[F] = [M L T⁻²]</div><div class="fnote">Use to test a relation, not to determine dimensionless constants.</div></div>
-        <div class="formula"><div class="flabel">Conversion</div><div class="fbody">value × (new unit / old unit)</div><div class="fnote">Convert every quantity to SI before substituting.</div></div>
-        <div class="formula"><div class="flabel">Density / specific gravity</div><div class="fbody">ρ = m/V ; SG = ρ_substance / ρ_water</div><div class="fnote">ρ_water = 1000 kg/m³.</div></div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">SI base units</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">m, kg, s, A, K, mol, cd</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Seven fundamental dimensions: L, M, T, I, Θ, N, J.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>عنوان البطاقة هو «SI base units». اقرأ العبارة كما هي، ثم حدّد الكمية أو الفكرة التي تصفها بدل التعامل معها كمعادلة للحساب.</li>
+    <li>اربط العبارة بمعناها الفيزيائي أو الرياضي: m, kg, s, A, K, mol, cd. لا تستخدمها إلا عندما تنطبق الشروط المذكورة في الدرس أو السؤال.</li>
+    <li>إن احتوت البطاقة على رموز، فمعانيها هنا: m يعني البُعد الكتلي (الكتلة) ووحدته kg؛ s يعني رمز مستخدم في هذا القانون ويُقرأ كما كُتب ووحدته حسب وحدات القانون؛ A يعني المساحة التي يؤثّر عليها القانون ووحدته m²؛ K يعني طاقة حركية أو معامل تناسب ووحدته J.</li>
+    <li>اكتب المعطيات بجانب الكمية المقابلة، ثم اشرح بجملة لماذا تنطبق العلاقة قبل اختيارها للإجابة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>m</dt>
+      <dd><strong>البُعد الكتلي (الكتلة)</strong><span>mass dimension — الوحدة: kg</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>s</dt>
+      <dd><strong>رمز مستخدم في هذا القانون ويُقرأ كما كُتب</strong><span>symbol appearing in this law — الوحدة: حسب وحدات القانون</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>A</dt>
+      <dd><strong>المساحة التي يؤثّر عليها القانون</strong><span>area — الوحدة: m²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>K</dt>
+      <dd><strong>طاقة حركية أو معامل تناسب</strong><span>kinetic energy / coefficient — الوحدة: J</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">m, kg, s, A, K, mol, cd</div>
+      <div class="proof-step">هذه علاقة وصفية بعنوان «SI base units»، وليست خطوة جبرية مشتقة هنا. ابدأ من معناها، وطبّقها فقط عند تحقق شروطها.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Dimensional homogeneity</span><span class="flabel-en">Dimensions &amp; homogeneity</span></div>
+    <span class="law-id">p_units</span>
+  </div>
+  <div class="fbody" aria-label="formula">[LHS] = [RHS]</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Every term added or subtracted must share the same dimensions.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>تخيّل إن كل كمية في الطبيعة ليها «بطاقة هوية» بتقول لك هي ما تُقاسش بـ متر ولا كيلو ولا ثانية ولا مزيج منهم. البطاقة دي اسمها «البُعد» (Dimension).</li>
+    <li>مثال: المسافة بطاقتها L (طول بس). الزمن بطاقته T (زمن بس). السرعة هي «مسافة ÷ زمن»، فبطاقتها بتقى L ÷ T، وبنكتبها LT⁻¹.</li>
+    <li>العجلة هي «تغيّر السرعة ÷ الزمن»، يعني (LT⁻¹) ÷ T = LT⁻². شُفت إزاي ما حفظناهاش من فراغ؟ استنتجناه خطوة بخطوة من تعريف السرعة!</li>
+    <li>القوة = كتلة × عجلة (من قانون نيوتن التاني)، فبطاقتها M × LT⁻² = MLT⁻². وبعدها الشغل = قوة × مسافة = MLT⁻² × L = ML²T⁻².</li>
+    <li>قاعدة التجانس بتقول: أي معادلة صحيحة لازم الطرف الأيسر والطرف الأيمن يكون ليهم نفس البطاقة بالظبط، زي ما ما ينفعش تجمع 3 تفاحات مع 2 ساعتين وتقول 5!</li>
+    <li>تقدر تستعمل القاعدة دي تختبر بيها أي قانون: لو لقيت الطرفين مختلفين، القانون غلط أكيد. بس انتبه: لو الطرفين متطابقين، القانون مش بالضرورة صح، لأن الأبعاد ما تعرفش تفرّق بين ½ و 2 و π.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>L</dt>
+      <dd><strong>البُعد الطولي (الطول)</strong><span>length dimension — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>H</dt>
+      <dd><strong>الارتفاع أو الإنثالبي</strong><span>height / enthalpy — الوحدة: m أو J</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>S</dt>
+      <dd><strong>معامل القص = مقاومة المادة للانزلاق</strong><span>shear modulus — الوحدة: Pa</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>R</dt>
+      <dd><strong>ثابت الغازات أو المحصلة أو المقاومة الحرارية حسب القانون</strong><span>gas constant / resultant / thermal resistance — الوحدة: حسب القانون</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li>p_speed_dim</li>
+    <li><a href="units.html#law-p_force_dim">p_force_dim</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">[v] = [s]/[t] = L/T = LT⁻¹</div>
+      <div class="proof-step">نبدأ من تعريف السرعة: مسافة مقسومة على زمن.</div>
+    </li>
+    <li>
+      <div class="proof-equation">[a] = [v]/[t] = (LT⁻¹)/T = LT⁻²</div>
+      <div class="proof-step">العجلة هي تغيّر السرعة في الثانية، فنقسم بُعد السرعة على T.</div>
+    </li>
+    <li>
+      <div class="proof-equation">[F] = [m][a] = M·LT⁻²</div>
+      <div class="proof-step">قانون نيوتن: القوة = كتلة × عجلة، فنضرب البُعدين.</div>
+    </li>
+    <li>
+      <div class="proof-equation">[LHS] = [RHS]</div>
+      <div class="proof-step">أي حدود تُجمع أو تُطرح لازم تشترك في نفس البُعد، وإلا المعادلة مرفوضة.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>فحص سريع: لو قيل لك W = m v²، البُعد يمين = M·(LT⁻¹)² = ML²T⁻²، وده بُعد الشغل/الطاقة فعلاً ✓.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>الغلط الشائع: إنك تظن إن تطابق الأبعاد يثبت القانون. لا — بيثبت بس إنه «ممكن»، مش إنه «صح».</span></div>
+  </div>
+</div>
+        <div class="formula law-card" id="law-p_units" id="law-p_units">
+  <div class="fhead">
+    <div><span class="flabel">Dimensional check</span><span class="flabel-en">Dimensions &amp; homogeneity</span></div>
+    <span class="law-id">p_units</span>
+  </div>
+  <div class="fbody" aria-label="formula">[F] = [M L T⁻²]</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Use to test a relation, not to determine dimensionless constants.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>تخيّل إن كل كمية في الطبيعة ليها «بطاقة هوية» بتقول لك هي ما تُقاسش بـ متر ولا كيلو ولا ثانية ولا مزيج منهم. البطاقة دي اسمها «البُعد» (Dimension).</li>
+    <li>مثال: المسافة بطاقتها L (طول بس). الزمن بطاقته T (زمن بس). السرعة هي «مسافة ÷ زمن»، فبطاقتها بتقى L ÷ T، وبنكتبها LT⁻¹.</li>
+    <li>العجلة هي «تغيّر السرعة ÷ الزمن»، يعني (LT⁻¹) ÷ T = LT⁻². شُفت إزاي ما حفظناهاش من فراغ؟ استنتجناه خطوة بخطوة من تعريف السرعة!</li>
+    <li>القوة = كتلة × عجلة (من قانون نيوتن التاني)، فبطاقتها M × LT⁻² = MLT⁻². وبعدها الشغل = قوة × مسافة = MLT⁻² × L = ML²T⁻².</li>
+    <li>قاعدة التجانس بتقول: أي معادلة صحيحة لازم الطرف الأيسر والطرف الأيمن يكون ليهم نفس البطاقة بالظبط، زي ما ما ينفعش تجمع 3 تفاحات مع 2 ساعتين وتقول 5!</li>
+    <li>تقدر تستعمل القاعدة دي تختبر بيها أي قانون: لو لقيت الطرفين مختلفين، القانون غلط أكيد. بس انتبه: لو الطرفين متطابقين، القانون مش بالضرورة صح، لأن الأبعاد ما تعرفش تفرّق بين ½ و 2 و π.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>F</dt>
+      <dd><strong>القوة = ما يغيّر حركة الجسم</strong><span>force — الوحدة: N</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>M</dt>
+      <dd><strong>البُعد الكتلي (الكتلة)</strong><span>mass dimension — الوحدة: kg</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>L</dt>
+      <dd><strong>البُعد الطولي (الطول)</strong><span>length dimension — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>T</dt>
+      <dd><strong>البُعد الزمني (الزمن)</strong><span>time dimension — الوحدة: s</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li>p_speed_dim</li>
+    <li><a href="units.html#law-p_force_dim">p_force_dim</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">[v] = [s]/[t] = L/T = LT⁻¹</div>
+      <div class="proof-step">نبدأ من تعريف السرعة: مسافة مقسومة على زمن.</div>
+    </li>
+    <li>
+      <div class="proof-equation">[a] = [v]/[t] = (LT⁻¹)/T = LT⁻²</div>
+      <div class="proof-step">العجلة هي تغيّر السرعة في الثانية، فنقسم بُعد السرعة على T.</div>
+    </li>
+    <li>
+      <div class="proof-equation">[F] = [m][a] = M·LT⁻²</div>
+      <div class="proof-step">قانون نيوتن: القوة = كتلة × عجلة، فنضرب البُعدين.</div>
+    </li>
+    <li>
+      <div class="proof-equation">[LHS] = [RHS]</div>
+      <div class="proof-step">أي حدود تُجمع أو تُطرح لازم تشترك في نفس البُعد، وإلا المعادلة مرفوضة.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>فحص سريع: لو قيل لك W = m v²، البُعد يمين = M·(LT⁻¹)² = ML²T⁻²، وده بُعد الشغل/الطاقة فعلاً ✓.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>الغلط الشائع: إنك تظن إن تطابق الأبعاد يثبت القانون. لا — بيثبت بس إنه «ممكن»، مش إنه «صح».</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Conversion</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">value × (new unit / old unit)</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Convert every quantity to SI before substituting.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>عنوان البطاقة هو «Conversion». اقرأ العبارة كما هي، ثم حدّد الكمية أو الفكرة التي تصفها بدل التعامل معها كمعادلة للحساب.</li>
+    <li>اربط العبارة بمعناها الفيزيائي أو الرياضي: value × (new unit / old unit). لا تستخدمها إلا عندما تنطبق الشروط المذكورة في الدرس أو السؤال.</li>
+    <li>إن احتوت البطاقة على رموز، فمعانيها هنا: لا توجد متغيرات مستقلة في هذه العبارة..</li>
+    <li>اكتب المعطيات بجانب الكمية المقابلة، ثم اشرح بجملة لماذا تنطبق العلاقة قبل اختيارها للإجابة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar"><dt>—</dt><dd><strong>لا توجد رموز رياضية مستقلة في هذه البطاقة المفاهيمية.</strong><span>Conceptual card — no independent variable symbols</span></dd></div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">value × (new unit / old unit)</div>
+      <div class="proof-step">هذه علاقة وصفية بعنوان «Conversion»، وليست خطوة جبرية مشتقة هنا. ابدأ من معناها، وطبّقها فقط عند تحقق شروطها.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Density / specific gravity</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">ρ = m/V ; SG = ρ<sub>substance</sub> / ρ<sub>water</sub></div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> ρ_water = 1000 kg/m³.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Density / specific gravity» ثم اقرأ العلاقة نفسها: ρ = m/V ; SG = ρ_substance / ρ_water. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: ρ يعني كثافة المادة = كتلتها ÷ حجمها ووحدته kg/m³؛ m يعني الكتلة = كمية المادة التي تقاوم التغيّر في حركتها ووحدته kg؛ V يعني الحجم = المساحة التي يشغلها الجسم أو الغاز ووحدته m³؛ S يعني الكثافة النسبية = كثافة المادة ÷ كثافة الماء ووحدته بلا وحدة؛ G يعني ثابت الجاذبية العام = 6.67×10⁻¹¹ N·m²/kg² ووحدته N·m²/kg².</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>ρ</dt>
+      <dd><strong>كثافة المادة = كتلتها ÷ حجمها</strong><span>density = mass / volume — الوحدة: kg/m³</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>m</dt>
+      <dd><strong>الكتلة = كمية المادة التي تقاوم التغيّر في حركتها</strong><span>mass — الوحدة: kg</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>V</dt>
+      <dd><strong>الحجم = المساحة التي يشغلها الجسم أو الغاز</strong><span>volume — الوحدة: m³</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>S</dt>
+      <dd><strong>الكثافة النسبية = كثافة المادة ÷ كثافة الماء</strong><span>specific gravity — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>G</dt>
+      <dd><strong>ثابت الجاذبية العام = 6.67×10⁻¹¹ N·m²/kg²</strong><span>universal gravitational constant — الوحدة: N·m²/kg²</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">ρ = m/V ; SG = ρ_substance / ρ_water</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Density / specific gravity». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
       </div>
     </section>
     <section class="section" id="deformation">
       <div class="section-head"><div><div class="kicker">2 · Deformation of Solids · تشوه الأجسام الصلبة</div><h2>2 · Deformation of Solids · تشوه الأجسام الصلبة</h2></div></div>
       <div class="formula-grid">
-        <div class="formula"><div class="flabel">Stress & strain</div><div class="fbody">σ = F/A ; ε = ΔL/L</div><div class="fnote">Stress in Pa (N/m²); strain is dimensionless.</div></div>
-        <div class="formula"><div class="flabel">Hooke's law</div><div class="fbody">σ = Y ε</div><div class="fnote">Valid only within the elastic limit.</div></div>
-        <div class="formula"><div class="flabel">Young's modulus</div><div class="fbody">Y = (F L)/(A ΔL)</div><div class="fnote">Steel >> rubber.</div></div>
-        <div class="formula"><div class="flabel">Shear modulus</div><div class="fbody">η = (F_t / A) / (Δx / L) = F_t L/(A Δx)</div><div class="fnote">Angle of shear θ ≈ Δx/L.</div></div>
-        <div class="formula"><div class="flabel">Bulk modulus</div><div class="fbody">B = -V ΔP / ΔV</div><div class="fnote">Compressibility = 1/B, dimension [M⁻¹ L T²].</div></div>
-        <div class="formula"><div class="flabel">Elastic energy / volume</div><div class="fbody">u = ½ σ ε = ½ Y ε²</div><div class="fnote">Total energy U = ½ F ΔL.</div></div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Stress &amp; strain</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">σ = F/A ; ε = ΔL/L₀</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Stress in Pa (N/m²); strain is dimensionless.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Stress &amp; strain» ثم اقرأ العلاقة نفسها: σ = F/A ; ε = ΔL/L₀. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: L يعني الطول أو السماكة في اتجاه التأثير ووحدته m؛ ΔL يعني تغيّر L = القيمة النهائية − الابتدائية ووحدته نفس وحدة L؛ σ يعني الإجهاد = القوة ÷ مساحة المقطع ووحدته Pa = N/m²؛ F يعني القوة الشدّية أو الضاغطة المؤثرة على الجسم ووحدته N؛ A يعني المساحة التي يؤثّر عليها القانون ووحدته m²؛ ε يعني الانفعال = التغيّر في الطول ÷ الطول الأصلي ووحدته بلا وحدة؛ L_0 يعني الطول أو السماكة في اتجاه التأثير (الابتدائي / الأصلي قبل التغيّر) ووحدته m.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>L</dt>
+      <dd><strong>الطول أو السماكة في اتجاه التأثير</strong><span>length / thickness — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ΔL</dt>
+      <dd><strong>تغيّر L = القيمة النهائية − الابتدائية</strong><span>change in L = final minus initial — الوحدة: نفس وحدة L</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>σ</dt>
+      <dd><strong>الإجهاد = القوة ÷ مساحة المقطع</strong><span>stress = force / cross-sectional area — الوحدة: Pa = N/m²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>F</dt>
+      <dd><strong>القوة الشدّية أو الضاغطة المؤثرة على الجسم</strong><span>applied tensile / compressive force — الوحدة: N</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>A</dt>
+      <dd><strong>المساحة التي يؤثّر عليها القانون</strong><span>area — الوحدة: m²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ε</dt>
+      <dd><strong>الانفعال = التغيّر في الطول ÷ الطول الأصلي</strong><span>strain = extension / original length — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>L<sub>0</sub></dt>
+      <dd><strong>الطول أو السماكة في اتجاه التأثير (الابتدائي / الأصلي قبل التغيّر)</strong><span>length / thickness (initial / original) — الوحدة: m</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">σ = F/A ; ε = ΔL/L₀</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Stress &amp; strain». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Hooke&#x27;s law</span><span class="flabel-en">Young&#x27;s modulus &amp; general Hooke&#x27;s law</span></div>
+    <span class="law-id">p_young</span>
+  </div>
+  <div class="fbody" aria-label="formula">σ = Y ε</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Valid only within the elastic limit.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>إحنا عارفين الإجهاد σ (قوة على مساحة) والانفعال ε (تمدد على الطول الأصلي). دلوقتي نسأل: لو شدّينا سلكين، مين فيهم «أصلب»؟</li>
+    <li>اللي محتاج إجهاد أكبر عشان يعطي نفس الانفعال. فنقسم الإجهاد على الانفعال ونسمّي النتيجة «معامل يونج» Y.</li>
+    <li>Y = σ ÷ ε = (F/A) ÷ (ΔL/L₀) = (F·L₀)/(A·ΔL).</li>
+    <li>وقانون هوك العام بيقول: σ = Y·ε، يعني الإجهاد يتناسب مع الانفعال والتناسب ثابته Y (في منطقة المرونة بس).</li>
+    <li>مثال تخيلي: لو F = 1000 N، A = 0.001 m²، L₀ = 2 m، ΔL = 0.001 m: الإجهاد = 10⁶ Pa، الانفعال = 0.0005، فـ Y = 2×10⁹ Pa.</li>
+    <li>لاحظ إن Y وحدتها Pa زي الإجهاد، لأننا قسمنا على كمية بلا وحدة (الانفعال).</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>σ</dt>
+      <dd><strong>الإجهاد = القوة ÷ مساحة المقطع</strong><span>stress = force / cross-sectional area — الوحدة: Pa = N/m²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>Y</dt>
+      <dd><strong>معامل يونج = مقاومة السلك للتمدد الطولي</strong><span>Young&#x27;s modulus — الوحدة: Pa</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ε</dt>
+      <dd><strong>الانفعال = التغيّر في الطول ÷ الطول الأصلي</strong><span>strain = extension / original length — الوحدة: بلا وحدة</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="deformation.html#law-p_stress">p_stress</a></li>
+    <li><a href="deformation.html#law-p_strain">p_strain</a></li>
+    <li><a href="deformation.html#law-p_hooke_spring">p_hooke_spring</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">σ = F/A ,  ε = ΔL/L₀</div>
+      <div class="proof-step">نبدأ من تعريفَي الإجهاد والانفعال.</div>
+    </li>
+    <li>
+      <div class="proof-equation">σ ∝ ε  (law of Hooke for a wire)</div>
+      <div class="proof-step">التجربة بتقول إن في حدود المرونة الإجهاد يتناسب طرديًا مع الانفعال.</div>
+    </li>
+    <li>
+      <div class="proof-equation">σ = Y ε  ⇒  Y = σ/ε</div>
+      <div class="proof-step">ثابت التناسب اسمه معامل يونج Y.</div>
+    </li>
+    <li>
+      <div class="proof-equation">Y = (F/A)/(ΔL/L₀) = FL₀/(A ΔL)</div>
+      <div class="proof-step">نعوّض بالتعريفين ونرتب الكسر.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>Y بوحدة Pa (N/m²)، وغالبًا قيمته كبيرة جدًا (حدود 10¹⁰–10¹¹ للصلب).</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>أكتر غلط: قلب الكسر فأخدت ε/σ بدل σ/ε، أو نسيان تحويل cm² إلى m².</span></div>
+  </div>
+</div>
+        <div class="formula law-card" id="law-p_young" id="law-p_young">
+  <div class="fhead">
+    <div><span class="flabel">Young&#x27;s modulus</span><span class="flabel-en">Young&#x27;s modulus &amp; general Hooke&#x27;s law</span></div>
+    <span class="law-id">p_young</span>
+  </div>
+  <div class="fbody" aria-label="formula">Y = (F L)/(A ΔL)</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Steel &gt;&gt; rubber.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>إحنا عارفين الإجهاد σ (قوة على مساحة) والانفعال ε (تمدد على الطول الأصلي). دلوقتي نسأل: لو شدّينا سلكين، مين فيهم «أصلب»؟</li>
+    <li>اللي محتاج إجهاد أكبر عشان يعطي نفس الانفعال. فنقسم الإجهاد على الانفعال ونسمّي النتيجة «معامل يونج» Y.</li>
+    <li>Y = σ ÷ ε = (F/A) ÷ (ΔL/L₀) = (F·L₀)/(A·ΔL).</li>
+    <li>وقانون هوك العام بيقول: σ = Y·ε، يعني الإجهاد يتناسب مع الانفعال والتناسب ثابته Y (في منطقة المرونة بس).</li>
+    <li>مثال تخيلي: لو F = 1000 N، A = 0.001 m²، L₀ = 2 m، ΔL = 0.001 m: الإجهاد = 10⁶ Pa، الانفعال = 0.0005، فـ Y = 2×10⁹ Pa.</li>
+    <li>لاحظ إن Y وحدتها Pa زي الإجهاد، لأننا قسمنا على كمية بلا وحدة (الانفعال).</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>L</dt>
+      <dd><strong>الطول أو السماكة في اتجاه التأثير</strong><span>length / thickness — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ΔL</dt>
+      <dd><strong>تغيّر L = القيمة النهائية − الابتدائية</strong><span>change in L = final minus initial — الوحدة: نفس وحدة L</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>Y</dt>
+      <dd><strong>معامل يونج = مقاومة السلك للتمدد الطولي</strong><span>Young&#x27;s modulus — الوحدة: Pa</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>F</dt>
+      <dd><strong>القوة الشدّية أو الضاغطة المؤثرة على الجسم</strong><span>applied tensile / compressive force — الوحدة: N</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>A</dt>
+      <dd><strong>المساحة التي يؤثّر عليها القانون</strong><span>area — الوحدة: m²</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="deformation.html#law-p_stress">p_stress</a></li>
+    <li><a href="deformation.html#law-p_strain">p_strain</a></li>
+    <li><a href="deformation.html#law-p_hooke_spring">p_hooke_spring</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">σ = F/A ,  ε = ΔL/L₀</div>
+      <div class="proof-step">نبدأ من تعريفَي الإجهاد والانفعال.</div>
+    </li>
+    <li>
+      <div class="proof-equation">σ ∝ ε  (law of Hooke for a wire)</div>
+      <div class="proof-step">التجربة بتقول إن في حدود المرونة الإجهاد يتناسب طرديًا مع الانفعال.</div>
+    </li>
+    <li>
+      <div class="proof-equation">σ = Y ε  ⇒  Y = σ/ε</div>
+      <div class="proof-step">ثابت التناسب اسمه معامل يونج Y.</div>
+    </li>
+    <li>
+      <div class="proof-equation">Y = (F/A)/(ΔL/L₀) = FL₀/(A ΔL)</div>
+      <div class="proof-step">نعوّض بالتعريفين ونرتب الكسر.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>Y بوحدة Pa (N/m²)، وغالبًا قيمته كبيرة جدًا (حدود 10¹⁰–10¹¹ للصلب).</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>أكتر غلط: قلب الكسر فأخدت ε/σ بدل σ/ε، أو نسيان تحويل cm² إلى m².</span></div>
+  </div>
+</div>
+        <div class="formula law-card" id="law-p_shear_modulus" id="law-p_shear_modulus">
+  <div class="fhead">
+    <div><span class="flabel">Shear modulus</span><span class="flabel-en">Shear modulus</span></div>
+    <span class="law-id">p_shear_modulus</span>
+  </div>
+  <div class="fbody" aria-label="formula">η = (F<sub>t</sub> / A) / (Δx / L) = F<sub>t</sub> L/(A Δx)</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Angle of shear θ ≈ Δx/L.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>تخيّل كتاب ماسك غلافه السفلي بإيد ودفعت الغلاف العلوي لجانب. الصفحات بتنزلق عن بعض بمقدار x على ارتفاع h.</li>
+    <li>إجهاد القص = القوة الجانبية ÷ المساحة = F/A. وانفعال القص = الانزلاق ÷ الارتفاع = x/h.</li>
+    <li>معامل القص S (أو η في بعض الكتب) = إجهاد القص ÷ انفعال القص = (F/A)/(x/h).</li>
+    <li>دي نفس فكرة معامل يونج، بس بدل ما نمدّ طوليًا بنزلق جانبيًا.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>x</dt>
+      <dd><strong>مقدار الإطالة أو الانضغاط عن الوضع الأصلي</strong><span>extension / compression from natural position — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>Δx</dt>
+      <dd><strong>تغيّر x = القيمة النهائية − الابتدائية</strong><span>change in x = final minus initial — الوحدة: نفس وحدة x</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>η</dt>
+      <dd><strong>معامل القص (في بعض الكتب) = مقاومة الانزلاق</strong><span>shear modulus — الوحدة: Pa</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>F<sub>t</sub></dt>
+      <dd><strong>القوة الشدّية أو الضاغطة المؤثرة على الجسم</strong><span>applied tensile / compressive force — الوحدة: N</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>A</dt>
+      <dd><strong>المساحة التي يؤثّر عليها القانون</strong><span>area — الوحدة: m²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>L</dt>
+      <dd><strong>الطول أو السماكة في اتجاه التأثير</strong><span>length / thickness — الوحدة: m</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="deformation.html#law-p_stress">p_stress</a></li>
+    <li><a href="deformation.html#law-p_strain">p_strain</a></li>
+    <li><a href="formulas.html#law-p_young">p_young</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">τ = F_t/A ,  γ = x/h</div>
+      <div class="proof-step">تعريف إجهاد القص وانفعال القص.</div>
+    </li>
+    <li>
+      <div class="proof-equation">S = τ/γ = (F_t/A)/(x/h)</div>
+      <div class="proof-step">قانون هوك في حالة القص.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>Pa</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>الخلط بين x (الانزلاق الجانبي) و h (ارتفاع الجسم).</span></div>
+  </div>
+</div>
+        <div class="formula law-card" id="law-p_bulk_modulus" id="law-p_bulk_modulus">
+  <div class="fhead">
+    <div><span class="flabel">Bulk modulus</span><span class="flabel-en">Bulk modulus</span></div>
+    <span class="law-id">p_bulk_modulus</span>
+  </div>
+  <div class="fbody" aria-label="formula">B = -V ΔP / ΔV</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Compressibility = 1/B, dimension [M⁻¹ L T²].</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>تخيّل كرة غاطسة في أعماق البحر: الماء بيضغط عليها من كل الجهات، فحجمها يقل شوية. إزاي نقيس «كم مقاومة المادة للانضغاط»؟</li>
+    <li>الضغط زاد بمقدار ΔP (موجب)، والحجم قلّ بمقدار ΔV (سالب). عشان الناتج يطلع موجب، نحط إشارة سالب أمام الكسر: B = −ΔP/(ΔV/V₀).</li>
+    <li>يعني B = «التغيّر في الضغط ÷ النسبة اللي حصلت في الحجم»، والإشارة السالبة بس عشان الحجم بيقل لما الضغط يزيد.</li>
+    <li>كل ما B أكبر، المادة أصعب في الانضغاط (الصلب B ضخم، الهواء B صغير).</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>P</dt>
+      <dd><strong>الضغط = القوة الموزّعة على وحدة المساحة</strong><span>pressure — الوحدة: Pa = N/m²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ΔP</dt>
+      <dd><strong>تغيّر P = القيمة النهائية − الابتدائية</strong><span>change in P = final minus initial — الوحدة: نفس وحدة P</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>V</dt>
+      <dd><strong>الحجم = المساحة التي يشغلها الجسم أو الغاز</strong><span>volume — الوحدة: m³</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ΔV</dt>
+      <dd><strong>تغيّر V = القيمة النهائية − الابتدائية</strong><span>change in V = final minus initial — الوحدة: نفس وحدة V</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>B</dt>
+      <dd><strong>معامل الحجم = مقاومة المادة للانضغاط من كل الجهات</strong><span>bulk modulus — الوحدة: Pa</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="deformation.html#law-p_stress">p_stress</a></li>
+    <li><a href="deformation.html#law-p_strain">p_strain</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">ΔV/V₀ = volumetric strain</div>
+      <div class="proof-step">الانفعال الحجمي = التغيّر في الحجم ÷ الحجم الأصلي.</div>
+    </li>
+    <li>
+      <div class="proof-equation">B = −ΔP / (ΔV/V₀)</div>
+      <div class="proof-step">نسبة الضغط إلى الانفعال الحجمي، بإشارة سالبة لضبط الإشارة.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>Pa</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>نسيان الإشارة السالبة فتطلع B سالبة.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Elastic energy / volume</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">u = ½ σ ε = ½ Y ε²</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Total energy U = ½ F ΔL.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Elastic energy / volume» ثم اقرأ العلاقة نفسها: u = ½ σ ε = ½ Y ε². هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: u يعني كثافة طاقة المرونة = الطاقة المخزّنة في وحدة الحجم ووحدته J/m³؛ σ يعني الإجهاد = القوة ÷ مساحة المقطع ووحدته Pa = N/m²؛ ε يعني الانفعال = التغيّر في الطول ÷ الطول الأصلي ووحدته بلا وحدة؛ Y يعني معامل يونج = مقاومة السلك للتمدد الطولي ووحدته Pa.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>u</dt>
+      <dd><strong>كثافة طاقة المرونة = الطاقة المخزّنة في وحدة الحجم</strong><span>elastic energy per unit volume — الوحدة: J/m³</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>σ</dt>
+      <dd><strong>الإجهاد = القوة ÷ مساحة المقطع</strong><span>stress = force / cross-sectional area — الوحدة: Pa = N/m²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ε</dt>
+      <dd><strong>الانفعال = التغيّر في الطول ÷ الطول الأصلي</strong><span>strain = extension / original length — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>Y</dt>
+      <dd><strong>معامل يونج = مقاومة السلك للتمدد الطولي</strong><span>Young&#x27;s modulus — الوحدة: Pa</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">u = ½ σ ε = ½ Y ε²</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Elastic energy / volume». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
       </div>
     </section>
     <section class="section" id="gravitation">
       <div class="section-head"><div><div class="kicker">3 · Gravitation · الجاذبية</div><h2>3 · Gravitation · الجاذبية</h2></div></div>
       <div class="formula-grid">
-        <div class="formula"><div class="flabel">Newton's law</div><div class="fbody">F = G m₁ m₂ / r²</div><div class="fnote">G = 6.67 × 10⁻¹¹ N·m²/kg²; force is along the line joining masses.</div></div>
-        <div class="formula"><div class="flabel">Gravitational field</div><div class="fbody">g = G M / r²</div><div class="fnote">At altitude h: g_h = g(R/(R+h))².</div></div>
-        <div class="formula"><div class="flabel">Inside Earth (uniform)</div><div class="fbody">g(r) = g R? / R³ ... g(r) = g r / R</div><div class="fnote">g decreases with depth d as g(1 - d/R).</div></div>
-        <div class="formula"><div class="flabel">Gravitational potential</div><div class="fbody">V = -G M / r</div><div class="fnote">Zero at infinity; U = -G M m / r.</div></div>
-        <div class="formula"><div class="flabel">Orbital speed</div><div class="fbody">v = sqrt(GM/r)</div><div class="fnote">Period T² = (4π²/GM) r³ (Kepler's third law).</div></div>
-        <div class="formula"><div class="flabel">Escape speed</div><div class="fbody">v_e = sqrt(2GM/R) = sqrt(2gR)</div><div class="fnote">11.2 km/s for Earth; independent of launch angle and mass.</div></div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Newton&#x27;s law</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">F = G m₁ m₂ / r²</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> G = 6.67 × 10⁻¹¹ N·m²/kg²; force is along the line joining masses.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Newton&#x27;s law» ثم اقرأ العلاقة نفسها: F = G m₁ m₂ / r². هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: F يعني القوة = ما يغيّر حركة الجسم ووحدته N؛ G يعني ثابت الجاذبية العام = 6.67×10⁻¹¹ N·m²/kg² ووحدته N·m²/kg²؛ m_1 يعني الكتلة = كمية المادة التي تقاوم التغيّر في حركتها (الحالة الأولى أو الجسم الأول) ووحدته kg؛ m_2 يعني الكتلة = كمية المادة التي تقاوم التغيّر في حركتها (الحالة الثانية أو الجسم الثاني) ووحدته kg؛ r يعني المسافة من مركز الجاذبية أو نصف قطر الأنبوبة ووحدته m.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>F</dt>
+      <dd><strong>القوة = ما يغيّر حركة الجسم</strong><span>force — الوحدة: N</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>G</dt>
+      <dd><strong>ثابت الجاذبية العام = 6.67×10⁻¹¹ N·m²/kg²</strong><span>universal gravitational constant — الوحدة: N·m²/kg²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>m<sub>1</sub></dt>
+      <dd><strong>الكتلة = كمية المادة التي تقاوم التغيّر في حركتها (الحالة الأولى أو الجسم الأول)</strong><span>mass (state 1 / body 1) — الوحدة: kg</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>m<sub>2</sub></dt>
+      <dd><strong>الكتلة = كمية المادة التي تقاوم التغيّر في حركتها (الحالة الثانية أو الجسم الثاني)</strong><span>mass (state 2 / body 2) — الوحدة: kg</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>r</dt>
+      <dd><strong>المسافة من مركز الجاذبية أو نصف قطر الأنبوبة</strong><span>radius / distance from centre — الوحدة: m</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">F = G m₁ m₂ / r²</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Newton&#x27;s law». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Gravitational field</span><span class="flabel-en">Gravitational field strength</span></div>
+    <span class="law-id">p_grav_field</span>
+  </div>
+  <div class="fbody" aria-label="formula">g = G M / r²</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> At altitude h: g_h = g(R/(R+h))².</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>شدة المجال g معناها: «كم قوة جاذبية بتؤثر على كل 1 كجم»؟ يعني ببساطة القوة ÷ الكتلة.</li>
+    <li>نبدأ من قانون نيوتن F = G M m / r²، ونقسم على كتلة الجسم الصغير m: فتلاقي g = GM/r². لاحظ إن m اختفت! الجاذبية لا تعتمد على كتلة الجسم الساقط.</li>
+    <li>عشان كده أي حجر وريشة (لو مفيش هواء) بيقعوا بنفس العجلة g ≈ 9.81 m/s².</li>
+    <li>فوق سطح الأرض بارتفاع h، المسافة من المركز بقت R+h، فـ g_h = GM/(R+h)² = g(1+h/R)⁻².</li>
+    <li>جوه الأرض بعمق d، الكتلة اللي فوقك بس هي اللي بتجذبك (الكتلة جوه القشرة بتلغي بعضها)، وطلع g_d = g(1 − d/R)، يعني بتقل خطيًا لحد ما بتوصل صفر في المركز.</li>
+    <li>جوه كرة أرض كثافتها منتظمة: g(r) = g·r/R، بتزيد خطيًا من الصفر في المركز لـ g على السطح.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>g</dt>
+      <dd><strong>عجلة الجاذبية الأرضية ≈ 9.81 m/s²</strong><span>gravitational acceleration — الوحدة: m/s²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>M</dt>
+      <dd><strong>كتلة الجسم المركزي (مثل الأرض)</strong><span>mass of central body — الوحدة: kg</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>r</dt>
+      <dd><strong>المسافة بين مركزَي الكتلتين (ليس بين السطوح)</strong><span>distance between centres of mass — الوحدة: m</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="gravitation.html#law-p_newton_grav">p_newton_grav</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">F = G M m/r²</div>
+      <div class="proof-step">قانون نيوتن، وM كتلة الأرض وm كتلة الجسم.</div>
+    </li>
+    <li>
+      <div class="proof-equation">g = F/m = GM/r²</div>
+      <div class="proof-step">نقسم على m: شدة المجال = القوة لكل كجم.</div>
+    </li>
+    <li>
+      <div class="proof-equation">g_h = GM/(R+h)² = [GM/R²]/(1+h/R)² = g(1+h/R)⁻²</div>
+      <div class="proof-step">نعوّض r = R+h ونستخرج g السطح.</div>
+    </li>
+    <li>
+      <div class="proof-equation">g_d = g(1 − d/R)</div>
+      <div class="proof-step">للكرة المنتظمة الكتلة الفعّالة تتناسب مع R³ − d³، وبعد التبسيط تطلع خطية في d.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>g بوحدة m/s² أو N/kg (وما يُنفعش تكتب g = 9.81 N!)</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>الخلط بين G (ثابت عام) و g (عجلة محلية)، أو استعمال h بدل R+h.</span></div>
+  </div>
+</div>
+        <div class="formula law-card" id="law-p_grav_field" id="law-p_grav_field">
+  <div class="fhead">
+    <div><span class="flabel">Inside Earth (uniform)</span><span class="flabel-en">Gravitational field strength</span></div>
+    <span class="law-id">p_grav_field</span>
+  </div>
+  <div class="fbody" aria-label="formula">g(r) = g r / R</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> g decreases with depth d as g(1 - d/R).</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>شدة المجال g معناها: «كم قوة جاذبية بتؤثر على كل 1 كجم»؟ يعني ببساطة القوة ÷ الكتلة.</li>
+    <li>نبدأ من قانون نيوتن F = G M m / r²، ونقسم على كتلة الجسم الصغير m: فتلاقي g = GM/r². لاحظ إن m اختفت! الجاذبية لا تعتمد على كتلة الجسم الساقط.</li>
+    <li>عشان كده أي حجر وريشة (لو مفيش هواء) بيقعوا بنفس العجلة g ≈ 9.81 m/s².</li>
+    <li>فوق سطح الأرض بارتفاع h، المسافة من المركز بقت R+h، فـ g_h = GM/(R+h)² = g(1+h/R)⁻².</li>
+    <li>جوه الأرض بعمق d، الكتلة اللي فوقك بس هي اللي بتجذبك (الكتلة جوه القشرة بتلغي بعضها)، وطلع g_d = g(1 − d/R)، يعني بتقل خطيًا لحد ما بتوصل صفر في المركز.</li>
+    <li>جوه كرة أرض كثافتها منتظمة: g(r) = g·r/R، بتزيد خطيًا من الصفر في المركز لـ g على السطح.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>g</dt>
+      <dd><strong>عجلة الجاذبية الأرضية ≈ 9.81 m/s²</strong><span>gravitational acceleration — الوحدة: m/s²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>r</dt>
+      <dd><strong>المسافة بين مركزَي الكتلتين (ليس بين السطوح)</strong><span>distance between centres of mass — الوحدة: m</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="gravitation.html#law-p_newton_grav">p_newton_grav</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">F = G M m/r²</div>
+      <div class="proof-step">قانون نيوتن، وM كتلة الأرض وm كتلة الجسم.</div>
+    </li>
+    <li>
+      <div class="proof-equation">g = F/m = GM/r²</div>
+      <div class="proof-step">نقسم على m: شدة المجال = القوة لكل كجم.</div>
+    </li>
+    <li>
+      <div class="proof-equation">g_h = GM/(R+h)² = [GM/R²]/(1+h/R)² = g(1+h/R)⁻²</div>
+      <div class="proof-step">نعوّض r = R+h ونستخرج g السطح.</div>
+    </li>
+    <li>
+      <div class="proof-equation">g_d = g(1 − d/R)</div>
+      <div class="proof-step">للكرة المنتظمة الكتلة الفعّالة تتناسب مع R³ − d³، وبعد التبسيط تطلع خطية في d.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>g بوحدة m/s² أو N/kg (وما يُنفعش تكتب g = 9.81 N!)</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>الخلط بين G (ثابت عام) و g (عجلة محلية)، أو استعمال h بدل R+h.</span></div>
+  </div>
+</div>
+        <div class="formula law-card" id="law-p_grav_potential" id="law-p_grav_potential">
+  <div class="fhead">
+    <div><span class="flabel">Gravitational potential</span><span class="flabel-en">Gravitational potential &amp; energy</span></div>
+    <span class="law-id">p_grav_potential</span>
+  </div>
+  <div class="fbody" aria-label="formula">V = -G M / r</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Zero at infinity; U = -G M m / r.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>عشان نحسب الشغل عشان نرفع جسم بعيد عن الأرض، بنختار «الصفر» عند اللانهاية (بعيد جدًا لدرجة الجاذبية تنعدم).</li>
+    <li>لما الجسم يكون قريب من الأرض، طاقته الكامنة «أقل من الصفر»، فبنكتبها بعلامة سالبة: U = −GMm/r، والجهد لكل كجم V = −GM/r.</li>
+    <li>ليه سالبة؟ لأن الجاذبية قوة جاذبة: لما الجسم يقترب، الشغل بيطلع منه (موجب)، فالطاقة الكامنة بتنزل لأسفل الصفر.</li>
+    <li>لو رفعنا القمر الصناعي من r₁ إلى r₂، التغيّر ΔU = GMm(1/r₁ − 1/r₂) موجب، يعني محتاجين نضخ طاقة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>V</dt>
+      <dd><strong>الجهد الجاذبي = الطاقة الكامنة لكل كجم</strong><span>gravitational potential per unit mass — الوحدة: J/kg</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>G</dt>
+      <dd><strong>ثابت الجاذبية العام = 6.67×10⁻¹¹ N·m²/kg²</strong><span>universal gravitational constant — الوحدة: N·m²/kg²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>M</dt>
+      <dd><strong>كتلة الجسم المركزي (مثل الأرض)</strong><span>mass of central body — الوحدة: kg</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>r</dt>
+      <dd><strong>المسافة بين مركزَي الكتلتين (ليس بين السطوح)</strong><span>distance between centres of mass — الوحدة: m</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="gravitation.html#law-p_newton_grav">p_newton_grav</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">F = −GMm/r²  (باتجاه المركز)</div>
+      <div class="proof-step">القوة عكس اتجاه زيادة r، ففيها إشارة سالبة.</div>
+    </li>
+    <li>
+      <div class="proof-equation">V(r) − V(∞) = −∫∞^r (F/m) dr = −GM/r</div>
+      <div class="proof-step">نكامل شدة المجال من اللانهاية (حيث V=0) إلى المسافة r.</div>
+    </li>
+    <li>
+      <div class="proof-equation">U = m V = −GMm/r</div>
+      <div class="proof-step">الطاقة الكامنة = الجهد × الكتلة.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>V بوحدة J/kg، وU بوحدة J</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>نسيان الإشارة السالبة أو اختيار صفر الطاقة عند السطح بدل اللانهاية.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Orbital speed</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">v = √(GM/r)</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Period T² = (4π²/GM) r³ (Kepler&#x27;s third law).</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Orbital speed» ثم اقرأ العلاقة نفسها: v = √(GM/r). هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: v يعني سرعة القمر الصناعي في مدار دائري ووحدته m/s؛ r يعني المسافة بين مركزَي الكتلتين (ليس بين السطوح) ووحدته m.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>v</dt>
+      <dd><strong>سرعة القمر الصناعي في مدار دائري</strong><span>circular orbital speed — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>r</dt>
+      <dd><strong>المسافة بين مركزَي الكتلتين (ليس بين السطوح)</strong><span>distance between centres of mass — الوحدة: m</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">v = √(GM/r)</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Orbital speed». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card" id="law-p_escape" id="law-p_escape">
+  <div class="fhead">
+    <div><span class="flabel">Escape speed</span><span class="flabel-en">Escape speed</span></div>
+    <span class="law-id">p_escape</span>
+  </div>
+  <div class="fbody" aria-label="formula">v<sub>e</sub> = √(2GM/R) = √(2gR)</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> 11.2 km/s for Earth; independent of launch angle and mass.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>عايز تطلع مركبة من الأرض و ما ترجعش أبدًا، يعني توصل للانهاية وسرعتها لسه ≥ صفر.</li>
+    <li>أقل شرط: الطاقة الكلية عند السطح = صفر بالظبط (طاقة حركية تكفي تعوّض الطاقة الكامنة السالبة).</li>
+    <li>½ m v_e² + (−GMm/R) = 0  ⇒  ½ m v_e² = GMm/R  ⇒  v_e = √(2GM/R).</li>
+    <li>بما إن g = GM/R²، فـ GM = gR²، وتعويضها يعطي صيغة تانية: v_e = √(2gR) ≈ 11.2 km/s للأرض.</li>
+    <li>لاحظ إن v_e = √2 × السرعة المدارية عند السطح، وإنها ما بتعتمدش على كتلة المركبة ولا اتجاه الإطلاق (لكن الهواء والدوران بيأثّروا عمليًا).</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>v<sub>e</sub></dt>
+      <dd><strong>سرعة الإفلات = أقل سرعة تهرب بها المركبة من الجاذبية بلا عودة</strong><span>escape speed — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>G</dt>
+      <dd><strong>ثابت الجاذبية العام = 6.67×10⁻¹¹ N·m²/kg²</strong><span>universal gravitational constant — الوحدة: N·m²/kg²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>M</dt>
+      <dd><strong>كتلة الجسم المركزي (مثل الأرض)</strong><span>mass of central body — الوحدة: kg</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>R</dt>
+      <dd><strong>المسافة بين مركزَي الكتلتين (ليس بين السطوح)</strong><span>distance between centres of mass — الوحدة: m</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="formulas.html#law-p_grav_potential">p_grav_potential</a></li>
+    <li><a href="gravitation.html#law-p_orbital">p_orbital</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">½ m v_e² − GMm/R = 0</div>
+      <div class="proof-step">شرط الإفلات: الطاقة الكلية لا تقل عن الصفر عند اللانهاية.</div>
+    </li>
+    <li>
+      <div class="proof-equation">v_e² = 2GM/R  ⇒  v_e = √(2GM/R)</div>
+      <div class="proof-step">نرتب المعادلة.</div>
+    </li>
+    <li>
+      <div class="proof-equation">GM = gR²  ⇒  v_e = √(2gR)</div>
+      <div class="proof-step">نعوّض من g = GM/R².</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>m/s</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>نسيان عامل 2 أو الخلط بين سرعة الإفلات وسرعة المدار.</span></div>
+  </div>
+</div>
       </div>
     </section>
     <section class="section" id="fluids">
       <div class="section-head"><div><div class="kicker">4 · Fluid Statics · الموائع الساكنة</div><h2>4 · Fluid Statics · الموائع الساكنة</h2></div></div>
       <div class="formula-grid">
-        <div class="formula"><div class="flabel">Hydrostatic pressure</div><div class="fbody">P = P₀ + ρ g h</div><div class="fnote">h is depth below the free surface; pressure acts normal to any surface.</div></div>
-        <div class="formula"><div class="flabel">Gauge / absolute</div><div class="fbody">P_gauge = P_abs - P_atm</div><div class="fnote">Negative gauge means suction/vacuum.</div></div>
-        <div class="formula"><div class="flabel">Pascal's principle</div><div class="fbody">ΔP transmitted undiminished</div><div class="fnote">Hydraulic lift: F₂/A₂ = F₁/A₁.</div></div>
-        <div class="formula"><div class="flabel">Manometer (U-tube)</div><div class="fbody">ΔP = ρ g Δh</div><div class="fnote">Closed-end manometer measures an isolated gas pressure.</div></div>
-        <div class="formula"><div class="flabel">Archimedes' principle</div><div class="fbody">F_B = ρ_fluid g V_displaced</div><div class="fnote">Fully submerged: V_displaced = object's own volume.</div></div>
-        <div class="formula"><div class="flabel">Float / sink</div><div class="fbody">ρ_obj < ρ_fluid → floats</div><div class="fnote">At equilibrium floating: weight = buoyancy.</div></div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Hydrostatic pressure</span><span class="flabel-en">Hydrostatic pressure</span></div>
+    <span class="law-id">p_hydrostatic</span>
+  </div>
+  <div class="fbody" aria-label="formula">P = P₀ + ρ g h</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> h is depth below the free surface; pressure acts normal to any surface.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>كل ما نزلت أعمق في المية، زاد الضغط على أذنيك. ليه؟ لأن فوقك عمود من المية لازم يحمل وزنه.</li>
+    <li>نحسب وزن عمود مائع مساحته A وارتفاعه h: الكتلة = ρ·A·h، والوزن = ρ·A·h·g.</li>
+    <li>الضغط = الوزن ÷ المساحة A = ρgh. فـ A اختفت: الضغط معتمد بس على الكثافة والعمق، مش على شكل الوعاء ولا مساحته!</li>
+    <li>لو السطح مفتوح للهواء، فوق الضغط ده لازم نضيف الضغط الجوي P₀: فـ P = P₀ + ρgh.</li>
+    <li>الضغط «المقاس» بالمانومتر (Gauge) هو الزيادة بس: P_g = ρgh = P_abs − P_atm. أما المطلق فيشمل الجوي.</li>
+    <li>دي «مفارقة المائع»: وعاءان بأشكال مختلفة بنفس العمق عندهما نفس الضغط في القاع، رغم إن كمية المية مختلفة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>P</dt>
+      <dd><strong>الضغط = القوة الموزّعة على وحدة المساحة</strong><span>pressure — الوحدة: Pa = N/m²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>P<sub>0</sub></dt>
+      <dd><strong>الضغط عند السطح الحر للمائع (غالبًا الجوي)</strong><span>pressure at free surface — الوحدة: Pa</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ρ</dt>
+      <dd><strong>الكثافة = الكتلة ÷ الحجم</strong><span>density = mass / volume — الوحدة: kg/m³</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>g</dt>
+      <dd><strong>عجلة الجاذبية الأرضية ≈ 9.81 m/s²</strong><span>gravitational acceleration — الوحدة: m/s²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>h</dt>
+      <dd><strong>العمق تحت السطح الحر للمائع</strong><span>depth below free surface — الوحدة: m</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="fluids.html#law-p_pressure">p_pressure</a></li>
+    <li><a href="fluids.html#law-p_density">p_density</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">W_column = ρ(Ah)g</div>
+      <div class="proof-step">وزن عمود المائع فوق مساحة A.</div>
+    </li>
+    <li>
+      <div class="proof-equation">P_g = W/A = ρgh</div>
+      <div class="proof-step">الضغط الإضافي = الوزن ÷ المساحة.</div>
+    </li>
+    <li>
+      <div class="proof-equation">P_abs = P_atm + ρgh</div>
+      <div class="proof-step">نضيف ضغط الهواء فوق السطح الحر.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>Pa، وρ بوحدة kg/m³ وh بالمتر</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>استعمال P = ρgh كـ «ضغط مطلق» في قوانين الغازات (لازم تضيف P_atm).</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Gauge / absolute</span><span class="flabel-en">Hydrostatic pressure</span></div>
+    <span class="law-id">p_hydrostatic</span>
+  </div>
+  <div class="fbody" aria-label="formula">P<sub>gauge</sub> = P<sub>abs</sub> - P<sub>atm</sub></div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Negative gauge means suction/vacuum.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>كل ما نزلت أعمق في المية، زاد الضغط على أذنيك. ليه؟ لأن فوقك عمود من المية لازم يحمل وزنه.</li>
+    <li>نحسب وزن عمود مائع مساحته A وارتفاعه h: الكتلة = ρ·A·h، والوزن = ρ·A·h·g.</li>
+    <li>الضغط = الوزن ÷ المساحة A = ρgh. فـ A اختفت: الضغط معتمد بس على الكثافة والعمق، مش على شكل الوعاء ولا مساحته!</li>
+    <li>لو السطح مفتوح للهواء، فوق الضغط ده لازم نضيف الضغط الجوي P₀: فـ P = P₀ + ρgh.</li>
+    <li>الضغط «المقاس» بالمانومتر (Gauge) هو الزيادة بس: P_g = ρgh = P_abs − P_atm. أما المطلق فيشمل الجوي.</li>
+    <li>دي «مفارقة المائع»: وعاءان بأشكال مختلفة بنفس العمق عندهما نفس الضغط في القاع، رغم إن كمية المية مختلفة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>P</dt>
+      <dd><strong>الضغط = القوة الموزّعة على وحدة المساحة</strong><span>pressure — الوحدة: Pa = N/m²</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="fluids.html#law-p_pressure">p_pressure</a></li>
+    <li><a href="fluids.html#law-p_density">p_density</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">W_column = ρ(Ah)g</div>
+      <div class="proof-step">وزن عمود المائع فوق مساحة A.</div>
+    </li>
+    <li>
+      <div class="proof-equation">P_g = W/A = ρgh</div>
+      <div class="proof-step">الضغط الإضافي = الوزن ÷ المساحة.</div>
+    </li>
+    <li>
+      <div class="proof-equation">P_abs = P_atm + ρgh</div>
+      <div class="proof-step">نضيف ضغط الهواء فوق السطح الحر.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>Pa، وρ بوحدة kg/m³ وh بالمتر</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>استعمال P = ρgh كـ «ضغط مطلق» في قوانين الغازات (لازم تضيف P_atm).</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Pascal&#x27;s principle</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">ΔP transmitted undiminished</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Hydraulic lift: F₂/A₂ = F₁/A₁.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>عنوان البطاقة هو «Pascal&#x27;s principle». اقرأ العبارة كما هي، ثم حدّد الكمية أو الفكرة التي تصفها بدل التعامل معها كمعادلة للحساب.</li>
+    <li>اربط العبارة بمعناها الفيزيائي أو الرياضي: ΔP transmitted undiminished. لا تستخدمها إلا عندما تنطبق الشروط المذكورة في الدرس أو السؤال.</li>
+    <li>إن احتوت البطاقة على رموز، فمعانيها هنا: P يعني الضغط = القوة الموزّعة على وحدة المساحة ووحدته Pa = N/m²؛ ΔP يعني تغيّر P = القيمة النهائية − الابتدائية ووحدته نفس وحدة P.</li>
+    <li>اكتب المعطيات بجانب الكمية المقابلة، ثم اشرح بجملة لماذا تنطبق العلاقة قبل اختيارها للإجابة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>P</dt>
+      <dd><strong>الضغط = القوة الموزّعة على وحدة المساحة</strong><span>pressure — الوحدة: Pa = N/m²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ΔP</dt>
+      <dd><strong>تغيّر P = القيمة النهائية − الابتدائية</strong><span>change in P = final minus initial — الوحدة: نفس وحدة P</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">ΔP transmitted undiminished</div>
+      <div class="proof-step">هذه علاقة وصفية بعنوان «Pascal&#x27;s principle»، وليست خطوة جبرية مشتقة هنا. ابدأ من معناها، وطبّقها فقط عند تحقق شروطها.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card" id="law-p_hydrostatic" id="law-p_hydrostatic">
+  <div class="fhead">
+    <div><span class="flabel">Manometer (U-tube)</span><span class="flabel-en">Hydrostatic pressure</span></div>
+    <span class="law-id">p_hydrostatic</span>
+  </div>
+  <div class="fbody" aria-label="formula">ΔP = ρ g Δh</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Closed-end manometer measures an isolated gas pressure.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>كل ما نزلت أعمق في المية، زاد الضغط على أذنيك. ليه؟ لأن فوقك عمود من المية لازم يحمل وزنه.</li>
+    <li>نحسب وزن عمود مائع مساحته A وارتفاعه h: الكتلة = ρ·A·h، والوزن = ρ·A·h·g.</li>
+    <li>الضغط = الوزن ÷ المساحة A = ρgh. فـ A اختفت: الضغط معتمد بس على الكثافة والعمق، مش على شكل الوعاء ولا مساحته!</li>
+    <li>لو السطح مفتوح للهواء، فوق الضغط ده لازم نضيف الضغط الجوي P₀: فـ P = P₀ + ρgh.</li>
+    <li>الضغط «المقاس» بالمانومتر (Gauge) هو الزيادة بس: P_g = ρgh = P_abs − P_atm. أما المطلق فيشمل الجوي.</li>
+    <li>دي «مفارقة المائع»: وعاءان بأشكال مختلفة بنفس العمق عندهما نفس الضغط في القاع، رغم إن كمية المية مختلفة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>P</dt>
+      <dd><strong>الضغط = القوة الموزّعة على وحدة المساحة</strong><span>pressure — الوحدة: Pa = N/m²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ΔP</dt>
+      <dd><strong>تغيّر P = القيمة النهائية − الابتدائية</strong><span>change in P = final minus initial — الوحدة: نفس وحدة P</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>h</dt>
+      <dd><strong>العمق تحت السطح الحر للمائع</strong><span>depth below free surface — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>Δh</dt>
+      <dd><strong>تغيّر h = القيمة النهائية − الابتدائية</strong><span>change in h = final minus initial — الوحدة: نفس وحدة h</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ρ</dt>
+      <dd><strong>الكثافة = الكتلة ÷ الحجم</strong><span>density = mass / volume — الوحدة: kg/m³</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>g</dt>
+      <dd><strong>عجلة الجاذبية الأرضية ≈ 9.81 m/s²</strong><span>gravitational acceleration — الوحدة: m/s²</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="fluids.html#law-p_pressure">p_pressure</a></li>
+    <li><a href="fluids.html#law-p_density">p_density</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">W_column = ρ(Ah)g</div>
+      <div class="proof-step">وزن عمود المائع فوق مساحة A.</div>
+    </li>
+    <li>
+      <div class="proof-equation">P_g = W/A = ρgh</div>
+      <div class="proof-step">الضغط الإضافي = الوزن ÷ المساحة.</div>
+    </li>
+    <li>
+      <div class="proof-equation">P_abs = P_atm + ρgh</div>
+      <div class="proof-step">نضيف ضغط الهواء فوق السطح الحر.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>Pa، وρ بوحدة kg/m³ وh بالمتر</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>استعمال P = ρgh كـ «ضغط مطلق» في قوانين الغازات (لازم تضيف P_atm).</span></div>
+  </div>
+</div>
+        <div class="formula law-card" id="law-p_archimedes" id="law-p_archimedes">
+  <div class="fhead">
+    <div><span class="flabel">Archimedes&#x27; principle</span><span class="flabel-en">Archimedes&#x27; principle &amp; floating</span></div>
+    <span class="law-id">p_archimedes</span>
+  </div>
+  <div class="fbody" aria-label="formula">F<sub>B</sub> = ρ<sub>fluid</sub> g V<sub>displaced</sub></div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Fully submerged: V_displaced = object&#x27;s own volume.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>لما تدخل حوض مية، المية بتطلع لفوق: الجسم «أزاح» حجم من المية. المية بدورها بتدفع الجسم لفوق بقوة اسمها الطفو.</li>
+    <li>قانون أرخميدس بيقول: قوة الطفو = وزن المائع المزاح بالظبط: B = ρ_fluid · V_displaced · g.</li>
+    <li>لاحظ إنها تعتمد على كثافة المائع وحجم الجزء المغمور، مش على مادة الجسم نفسها ولا وزنه مباشرة.</li>
+    <li>الوزن الظاهري للجسم وهو مغمور = وزنه في الهواء − قوة الطفو: W_app = W_air − B. عشان كده الحجر أخف جوّه المية.</li>
+    <li>لو B = W الجسم يطفو واقف (V_sub/V_obj = ρ_obj/ρ_fluid). لو ρ_obj &lt; ρ_fluid يطفو فوق السطح، ولو ρ_obj &gt; ρ_fluid يغوص.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>F<sub>B</sub></dt>
+      <dd><strong>قوة الطفو = وزن المائع المزاح</strong><span>buoyant force — الوحدة: N</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ρ</dt>
+      <dd><strong>الكثافة = الكتلة ÷ الحجم</strong><span>density = mass / volume — الوحدة: kg/m³</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>g</dt>
+      <dd><strong>عجلة الجاذبية الأرضية ≈ 9.81 m/s²</strong><span>gravitational acceleration — الوحدة: m/s²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>V</dt>
+      <dd><strong>الحجم = المساحة التي يشغلها الجسم أو الغاز</strong><span>volume — الوحدة: m³</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="fluids.html#law-p_pressure">p_pressure</a></li>
+    <li><a href="fluids.html#law-p_density">p_density</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">ΔP = ρ_fluid g h</div>
+      <div class="proof-step">فرق الضغط بين أسفل الجسم وأعلاه.</div>
+    </li>
+    <li>
+      <div class="proof-equation">B = (P_bottom − P_top)A = ρ_fluid g (Ah) = ρ_fluid g V_displaced</div>
+      <div class="proof-step">القوة المحصلة لأعلى = فرق الضغط × المساحة، وAh هو الحجم المزاح.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>B بوحدة N</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>استعمال الحجم الكلي للجسم بدل «المغمور فقط» في حالة الطفو الجزئي.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Float / sink</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">ρ<sub>obj</sub> &lt; ρ<sub>fluid</sub> → floats</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> At equilibrium floating: weight = buoyancy.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Float / sink» ثم اقرأ العلاقة نفسها: ρ_obj &lt; ρ_fluid → floats. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: ρ يعني الكثافة = الكتلة ÷ الحجم ووحدته kg/m³.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>ρ</dt>
+      <dd><strong>الكثافة = الكتلة ÷ الحجم</strong><span>density = mass / volume — الوحدة: kg/m³</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">ρ_obj &lt; ρ_fluid → floats</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Float / sink». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
       </div>
     </section>
     <section class="section" id="fluid-dynamics">
       <div class="section-head"><div><div class="kicker">5 · Fluid Dynamics · ديناميكا الموائع</div><h2>5 · Fluid Dynamics · ديناميكا الموائع</h2></div></div>
       <div class="formula-grid">
-        <div class="formula"><div class="flabel">Continuity</div><div class="fbody">A₁ v₁ = A₂ v₂</div><div class="fnote">Incompressible steady flow.</div></div>
-        <div class="formula"><div class="flabel">Bernoulli</div><div class="fbody">P + ½ρv² + ρgy = constant</div><div class="fnote">Along one streamline for ideal incompressible non-viscous flow.</div></div>
-        <div class="formula"><div class="flabel">Torricelli</div><div class="fbody">v = sqrt(2 g h)</div><div class="fnote">Efflux speed from an orifice at depth h.</div></div>
-        <div class="formula"><div class="flabel">Venturi / dynamic pressure</div><div class="fbody">ΔP = ½ρ(v₂² - v₁²)</div><div class="fnote">Where speed rises, static pressure falls.</div></div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Continuity</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">A₁ v₁ = A₂ v₂</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Incompressible steady flow.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Continuity» ثم اقرأ العلاقة نفسها: A₁ v₁ = A₂ v₂. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: A_1 يعني المساحة التي يؤثّر عليها القانون (الحالة الأولى أو الجسم الأول) ووحدته m²؛ v_1 يعني السرعة = المسافة المقطوعة في الثانية (الحالة الأولى أو الجسم الأول) ووحدته m/s؛ A_2 يعني المساحة التي يؤثّر عليها القانون (الحالة الثانية أو الجسم الثاني) ووحدته m²؛ v_2 يعني السرعة = المسافة المقطوعة في الثانية (الحالة الثانية أو الجسم الثاني) ووحدته m/s.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>A<sub>1</sub></dt>
+      <dd><strong>المساحة التي يؤثّر عليها القانون (الحالة الأولى أو الجسم الأول)</strong><span>area (state 1 / body 1) — الوحدة: m²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>v<sub>1</sub></dt>
+      <dd><strong>السرعة = المسافة المقطوعة في الثانية (الحالة الأولى أو الجسم الأول)</strong><span>speed / velocity (state 1 / body 1) — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>A<sub>2</sub></dt>
+      <dd><strong>المساحة التي يؤثّر عليها القانون (الحالة الثانية أو الجسم الثاني)</strong><span>area (state 2 / body 2) — الوحدة: m²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>v<sub>2</sub></dt>
+      <dd><strong>السرعة = المسافة المقطوعة في الثانية (الحالة الثانية أو الجسم الثاني)</strong><span>speed / velocity (state 2 / body 2) — الوحدة: m/s</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">A₁ v₁ = A₂ v₂</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Continuity». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Bernoulli</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">P + ½ρv² + ρgy = constant</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Along one streamline for ideal incompressible non-viscous flow.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Bernoulli» ثم اقرأ العلاقة نفسها: P + ½ρv² + ρgy = constant. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: P يعني ضغط المائع في النقطة المدروسة ووحدته Pa؛ ρ يعني الكثافة = الكتلة ÷ الحجم ووحدته kg/m³؛ v يعني سرعة جريان المائع في النقطة المدروسة ووحدته m/s.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>P</dt>
+      <dd><strong>ضغط المائع في النقطة المدروسة</strong><span>fluid pressure — الوحدة: Pa</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ρ</dt>
+      <dd><strong>الكثافة = الكتلة ÷ الحجم</strong><span>density = mass / volume — الوحدة: kg/m³</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>v</dt>
+      <dd><strong>سرعة جريان المائع في النقطة المدروسة</strong><span>fluid speed — الوحدة: m/s</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">P + ½ρv² + ρgy = constant</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Bernoulli». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Torricelli</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">v = √(2 g h)</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Efflux speed from an orifice at depth h.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Torricelli» ثم اقرأ العلاقة نفسها: v = √(2 g h). هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: v يعني سرعة جريان المائع في النقطة المدروسة ووحدته m/s؛ g يعني عجلة الجاذبية الأرضية ≈ 9.81 m/s² ووحدته m/s²؛ h يعني ارتفاع عمود المائع فوق الفتحة ووحدته m.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>v</dt>
+      <dd><strong>سرعة جريان المائع في النقطة المدروسة</strong><span>fluid speed — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>g</dt>
+      <dd><strong>عجلة الجاذبية الأرضية ≈ 9.81 m/s²</strong><span>gravitational acceleration — الوحدة: m/s²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>h</dt>
+      <dd><strong>ارتفاع عمود المائع فوق الفتحة</strong><span>height of fluid column — الوحدة: m</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">v = √(2 g h)</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Torricelli». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card" id="law-p_venturi" id="law-p_venturi">
+  <div class="fhead">
+    <div><span class="flabel">Venturi / dynamic pressure</span><span class="flabel-en">Venturi meter</span></div>
+    <span class="law-id">p_venturi</span>
+  </div>
+  <div class="fbody" aria-label="formula">ΔP = ½ρ(v₂² - v₁²)</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Where speed rises, static pressure falls.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>أنبوبة ليها مقطع واسع A₁ ثم مقطع ضيق A₂. لما المية تدخل الضيق، لازم تسرع (الاستمرارية: A₁v₁ = A₂v₂).</li>
+    <li>ولما تسرع، الضغط يقل (برنولي). ففرق الضغط بين المقطعين بيقول لك إيه السرعة!</li>
+    <li>من برنولي عند نفس الارتفاع: ΔP = P₁ − P₂ = ½ρ(v₂² − v₁²).</li>
+    <li>نعوّض v₁ = (A₂/A₁)v₂ فنطلع: v₂ = √[2ΔP / (ρ(1 − (A₂/A₁)²))].</li>
+    <li>دي فكرة عدّاد التدفق في المواسير والكربراتير: نقيس فرق ضغط ونحسب التدفق Q = A₂v₂.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>P</dt>
+      <dd><strong>ضغط المائع في النقطة المدروسة</strong><span>fluid pressure — الوحدة: Pa</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ΔP</dt>
+      <dd><strong>تغيّر P = القيمة النهائية − الابتدائية</strong><span>change in P = final minus initial — الوحدة: نفس وحدة P</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ρ</dt>
+      <dd><strong>الكثافة = الكتلة ÷ الحجم</strong><span>density = mass / volume — الوحدة: kg/m³</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>v<sub>2</sub></dt>
+      <dd><strong>سرعة جريان المائع في النقطة المدروسة</strong><span>fluid speed — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>v<sub>1</sub></dt>
+      <dd><strong>سرعة جريان المائع في النقطة المدروسة</strong><span>fluid speed — الوحدة: m/s</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="fluid-dynamics.html#law-p_continuity">p_continuity</a></li>
+    <li><a href="fluid-dynamics.html#law-p_bernoulli">p_bernoulli</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">A₁v₁ = A₂v₂  ⇒  v₁ = (A₂/A₁)v₂</div>
+      <div class="proof-step">من الاستمرارية.</div>
+    </li>
+    <li>
+      <div class="proof-equation">P₁ + ½ρv₁² = P₂ + ½ρv₂²</div>
+      <div class="proof-step">برنولي عند نفس الارتفاع.</div>
+    </li>
+    <li>
+      <div class="proof-equation">v₂ = √[2ΔP / (ρ(1 − (A₂/A₁)²))]</div>
+      <div class="proof-step">نعوّض بـ v₁ ونحل لـ v₂.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>Pa للضغط، m/s للسرعة</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>قلب الإشارة فجعل ΔP = P₂ − P₁.</span></div>
+  </div>
+</div>
       </div>
     </section>
     <section class="section" id="viscosity">
       <div class="section-head"><div><div class="kicker">6 · Viscosity · اللزوجة</div><h2>6 · Viscosity · اللزوجة</h2></div></div>
       <div class="formula-grid">
-        <div class="formula"><div class="flabel">Newton's viscosity law</div><div class="fbody">F = η A (dv/dy)</div><div class="fnote">η in Pa·s; viscous force opposes relative motion.</div></div>
-        <div class="formula"><div class="flabel">Stokes' law</div><div class="fbody">F_d = 6 π η r v</div><div class="fnote">Small sphere at low speed in a viscous fluid.</div></div>
-        <div class="formula"><div class="flabel">Terminal speed</div><div class="fbody">v_t = 2 r² (ρ_s - ρ_f) g / (9 η)</div><div class="fnote">At terminal speed net force = 0.</div></div>
-        <div class="formula"><div class="flabel">Poiseuille's law</div><div class="fbody">Q = π r⁴ ΔP / (8 η L)</div><div class="fnote">Flow rate ∝ r⁴: doubling r multiplies Q by 16.</div></div>
-        <div class="formula"><div class="flabel">Kinematic viscosity</div><div class="fbody">ν = η / ρ</div><div class="fnote">Unit m²/s.</div></div>
-        <div class="formula"><div class="flabel">Reynolds number</div><div class="fbody">Re = ρ v D / η</div><div class="fnote">Re < 2000 laminar; > 3000 turbulent (pipe flow).</div></div>
+        <div class="formula law-card" id="law-p_viscosity_newton" id="law-p_viscosity_newton">
+  <div class="fhead">
+    <div><span class="flabel">Newton&#x27;s viscosity law</span><span class="flabel-en">Newton&#x27;s law of viscosity</span></div>
+    <span class="law-id">p_viscosity_newton</span>
+  </div>
+  <div class="fbody" aria-label="formula">F = η A (dv/dy)</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> η in Pa·s; viscous force opposes relative motion.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>تخيّل طبقتين من العسل فوق بعض: الطبقة اللي فوق تتحرك أسرع من اللي تحت، فبetweenهم قوة احتكاك داخلية بتقاوم الانزلاق.</li>
+    <li>الإجهاد القص = القوة ÷ المساحة = F/A، ومعدّل التغيّر في السرعة مع المسافة العمودية = dv/dy (اسمه تدرّج السرعة).</li>
+    <li>قانون نيوتن: إجهاد القص يتناسب مع تدرّج السرعة، وثابت التناسب هو اللزوجة η: F/A = η(dv/dy) ⇒ F = ηA(dv/dy).</li>
+    <li>اللزوجة η بتقيس «سماكة» المائع: العسل η كبير جدًا، المية η صغيرة، الهواء أصغر.</li>
+    <li>لو dv/dy = 0 (كل الطبقات بنفس السرعة، زي التدفق المنتظم في أنبوبة)، مفيش إجهاد لزج.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>F</dt>
+      <dd><strong>القوة = ما يغيّر حركة الجسم</strong><span>force — الوحدة: N</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>η</dt>
+      <dd><strong>اللزوجة الديناميكية = مدى «سماكة» المائع ومقاومته للحركة</strong><span>dynamic viscosity — الوحدة: Pa·s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>A</dt>
+      <dd><strong>المساحة التي يؤثّر عليها القانون</strong><span>area — الوحدة: m²</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="deformation.html#law-p_stress">p_stress</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">τ = F/A</div>
+      <div class="proof-step">تعريف إجهاد القص.</div>
+    </li>
+    <li>
+      <div class="proof-equation">τ ∝ dv/dy</div>
+      <div class="proof-step">التجربة: كل ما الطبقات اختلفت في السرعة على مسافة قصيرة، زادت المقاومة.</div>
+    </li>
+    <li>
+      <div class="proof-equation">F = η A (dv/dy)</div>
+      <div class="proof-step">نضيف ثابت التناسب η.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>η بوحدة Pa·s، وF بوحدة N</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>الخلط بين اللزوجة الديناميكية η واللزوجة الحركية ν = η/ρ.</span></div>
+  </div>
+</div>
+        <div class="formula law-card" id="law-p_stokes" id="law-p_stokes">
+  <div class="fhead">
+    <div><span class="flabel">Stokes&#x27; law</span><span class="flabel-en">Stokes&#x27; drag law</span></div>
+    <span class="law-id">p_stokes</span>
+  </div>
+  <div class="fbody" aria-label="formula">F<sub>d</sub> = 6 π η r v</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Small sphere at low speed in a viscous fluid.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>كرة صغيرة بتنزل ببطء في سائل لزج (زي كرة زجاجية في الجليسرين). السائل بيلزّ بيها ويبطّئها.</li>
+    <li>ستوكس لقى إن قوة المقاومة تزيد مع: اللزوجة η، ونصف قطر الكرة r، والسرعة v — وبالتحديد F = 6πηrv.</li>
+    <li>رقم 6π جاء من حل معادلات الجريان حول كرة كاملة، مش رقم عشوائي.</li>
+    <li>القانون ده بيصلح بس للسرعات الصغيرة جدًا (Re ≪ 1)، يعني الجريان الرقائقي الهادئ، مش لما الكرة تضرب المية بسرعة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>F<sub>d</sub></dt>
+      <dd><strong>القوة = ما يغيّر حركة الجسم (المخرج D (التقطير))</strong><span>force (distillate stream D) — الوحدة: N</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>η</dt>
+      <dd><strong>اللزوجة الديناميكية = مدى «سماكة» المائع ومقاومته للحركة</strong><span>dynamic viscosity — الوحدة: Pa·s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>r</dt>
+      <dd><strong>نصف قطر الكرة الساقطة في المائع</strong><span>radius of falling sphere — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>v</dt>
+      <dd><strong>السرعة = المسافة المقطوعة في الثانية</strong><span>speed / velocity — الوحدة: m/s</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="formulas.html#law-p_viscosity_newton">p_viscosity_newton</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">F_d ∝ η , F_d ∝ r , F_d ∝ v</div>
+      <div class="proof-step">ملاحظة تجريبية لجريان لزج بطيء حول كرة.</div>
+    </li>
+    <li>
+      <div class="proof-equation">F_d = 6πηrv</div>
+      <div class="proof-step">الحل الدقيق لمعادلات ستوكس يعطي الثابت 6π.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>N</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>تطبيقه عند سرعات عالية حيث يظهر اضطراب (Re كبير).</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Terminal speed</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">v<sub>t</sub> = 2 r² (ρ<sub>s</sub> - ρ<sub>f</sub>) g / (9 η)</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> At terminal speed net force = 0.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Terminal speed» ثم اقرأ العلاقة نفسها: v_t = 2 r² (ρ_s - ρ_f) g / (9 η). هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: v_t يعني السرعة = المسافة المقطوعة في الثانية (الإجمالي total / عند الزمن t) ووحدته m/s؛ r يعني نصف قطر الكرة الساقطة في المائع ووحدته m؛ ρ_s يعني كثافة مادة الكرة الساقطة ووحدته kg/m³؛ ρ_f يعني كثافة المائع الذي تسقط فيه الكرة ووحدته kg/m³؛ g يعني عجلة الجاذبية الأرضية ≈ 9.81 m/s² ووحدته m/s²؛ η يعني اللزوجة الديناميكية = مدى «سماكة» المائع ومقاومته للحركة ووحدته Pa·s.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>v<sub>t</sub></dt>
+      <dd><strong>السرعة = المسافة المقطوعة في الثانية (الإجمالي total / عند الزمن t)</strong><span>speed / velocity (total / at time t) — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>r</dt>
+      <dd><strong>نصف قطر الكرة الساقطة في المائع</strong><span>radius of falling sphere — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ρ<sub>s</sub></dt>
+      <dd><strong>كثافة مادة الكرة الساقطة</strong><span>density of the sphere — الوحدة: kg/m³</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ρ<sub>f</sub></dt>
+      <dd><strong>كثافة المائع الذي تسقط فيه الكرة</strong><span>density of the fluid — الوحدة: kg/m³</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>g</dt>
+      <dd><strong>عجلة الجاذبية الأرضية ≈ 9.81 m/s²</strong><span>gravitational acceleration — الوحدة: m/s²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>η</dt>
+      <dd><strong>اللزوجة الديناميكية = مدى «سماكة» المائع ومقاومته للحركة</strong><span>dynamic viscosity — الوحدة: Pa·s</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">v_t = 2 r² (ρ_s - ρ_f) g / (9 η)</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Terminal speed». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card" id="law-p_poiseuille" id="law-p_poiseuille">
+  <div class="fhead">
+    <div><span class="flabel">Poiseuille&#x27;s law</span><span class="flabel-en">Poiseuille&#x27;s law</span></div>
+    <span class="law-id">p_poiseuille</span>
+  </div>
+  <div class="fbody" aria-label="formula">Q = π r⁴ ΔP / (8 η L)</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Flow rate ∝ r⁴: doubling r multiplies Q by 16.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>تخيّل مية بتجري في أنبوبة رفيعة جدًا (شعريّة). إيه اللي بيحدد كمية المية في الثانية؟</li>
+    <li>فرق الضغط ΔP بيدفع، واللزوجة η وطول الأنبوبة L بيقاوموا، ونصف القطر r له تأثير ضخم جدًا لأنه «أس 4»!</li>
+    <li>القانون: Q = π r⁴ ΔP / (8 η L). لو ضاعفنا نصف القطر، التدفق يزيد 16 مرة (2⁴)!</li>
+    <li>نفس الفكرة تُكتب كـ «مقاومة تدفق»: Q = ΔP/R، حيث R = 8ηL/(πr⁴) (شبه قانون أوم للكهرباء).</li>
+    <li>الشرط: جريان رقائقي مستقر في أنبوبة مستقيمة دائرية، مائع غير قابل للانضغاط.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>P</dt>
+      <dd><strong>الضغط = القوة الموزّعة على وحدة المساحة</strong><span>pressure — الوحدة: Pa = N/m²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ΔP</dt>
+      <dd><strong>تغيّر P = القيمة النهائية − الابتدائية</strong><span>change in P = final minus initial — الوحدة: نفس وحدة P</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>Q</dt>
+      <dd><strong>التدفق الحجمي أو كمية الحرارة المنتقلة حسب القانون</strong><span>volumetric flow / heat transferred — الوحدة: m³/s أو J</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>r</dt>
+      <dd><strong>نصف قطر الأنبوبة الدقيقة (الشعريّة)</strong><span>tube radius — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>η</dt>
+      <dd><strong>اللزوجة الديناميكية = مدى «سماكة» المائع ومقاومته للحركة</strong><span>dynamic viscosity — الوحدة: Pa·s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>L</dt>
+      <dd><strong>طول الأنبوبة</strong><span>tube length — الوحدة: m</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="formulas.html#law-p_viscosity_newton">p_viscosity_newton</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">Q = ΔP / R</div>
+      <div class="proof-step">التدفق يتناسب مع فرق الضغط وعكسًا مع المقاومة.</div>
+    </li>
+    <li>
+      <div class="proof-equation">R = 8ηL/(πr⁴)</div>
+      <div class="proof-step">مقاومة الأنبوبة تزيد مع η وL، وتقل بسرعة مع r⁴.</div>
+    </li>
+    <li>
+      <div class="proof-equation">Q = π r⁴ ΔP/(8ηL)</div>
+      <div class="proof-step">نعوّض R.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>Q بوحدة m³/s، وR بوحدة Pa·s/m³</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>استعمال القطر d بدل نصف القطر r، أو نسيان الأس 4.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Kinematic viscosity</span><span class="flabel-en">Reynolds number</span></div>
+    <span class="law-id">p_reynolds</span>
+  </div>
+  <div class="fbody" aria-label="formula">ν = η / ρ</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Unit m²/s.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>متى بيبقى الجريان هادي منظّم (رقائقي) ومتى بيبقى مضطرب دوّامات؟ محتاجين ميزان.</li>
+    <li>الميزان هو نسبة «قوى القصور الذاتي» (اللي بتخلي المائع يندفع) إلى «قوى اللزوجة» (اللي بتسكّته): Re = ρvD/η.</li>
+    <li>لو Re صغير (&lt; ~2000 في الأنابيب): اللزوجة مسيطرة، الجريان رقائقي. لو كبير (&gt; ~4000): القصور مسيطر، الجريان مضطرب.</li>
+    <li>اللزوجة الحركية ν = η/ρ بتظهر لما نكتب Re = vD/ν، وبتُستخدم في معادلات الحركة بدل η.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>ν</dt>
+      <dd><strong>اللزوجة الحركية = η ÷ ρ</strong><span>kinematic viscosity — الوحدة: m²/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>η</dt>
+      <dd><strong>اللزوجة الديناميكية = مدى «سماكة» المائع ومقاومته للحركة</strong><span>dynamic viscosity — الوحدة: Pa·s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ρ</dt>
+      <dd><strong>الكثافة = الكتلة ÷ الحجم</strong><span>density = mass / volume — الوحدة: kg/m³</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="formulas.html#law-p_viscosity_newton">p_viscosity_newton</a></li>
+    <li><a href="fluids.html#law-p_density">p_density</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">inertial ∝ ρv²D² ,  viscous ∝ ηvD</div>
+      <div class="proof-step">تقدير قوى القصور واللزوجة لجسم حجمه ~D³.</div>
+    </li>
+    <li>
+      <div class="proof-equation">Re = inertial/viscous = ρvD/η = vD/ν</div>
+      <div class="proof-step">النسبة بلا وحدة، وν = η/ρ.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>بلا وحدة</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>استعمال n أو v بدل ν (نو الحركية) في الصيغة.</span></div>
+  </div>
+</div>
+        <div class="formula law-card" id="law-p_reynolds" id="law-p_reynolds">
+  <div class="fhead">
+    <div><span class="flabel">Reynolds number</span><span class="flabel-en">Reynolds number</span></div>
+    <span class="law-id">p_reynolds</span>
+  </div>
+  <div class="fbody" aria-label="formula">Re = ρ v D / η</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Re  3000 turbulent (pipe flow).</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>متى بيبقى الجريان هادي منظّم (رقائقي) ومتى بيبقى مضطرب دوّامات؟ محتاجين ميزان.</li>
+    <li>الميزان هو نسبة «قوى القصور الذاتي» (اللي بتخلي المائع يندفع) إلى «قوى اللزوجة» (اللي بتسكّته): Re = ρvD/η.</li>
+    <li>لو Re صغير (&lt; ~2000 في الأنابيب): اللزوجة مسيطرة، الجريان رقائقي. لو كبير (&gt; ~4000): القصور مسيطر، الجريان مضطرب.</li>
+    <li>اللزوجة الحركية ν = η/ρ بتظهر لما نكتب Re = vD/ν، وبتُستخدم في معادلات الحركة بدل η.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>R</dt>
+      <dd><strong>ثابت الغازات أو المحصلة أو المقاومة الحرارية حسب القانون</strong><span>gas constant / resultant / thermal resistance — الوحدة: حسب القانون</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>e</dt>
+      <dd><strong>معامل الكفاءة أو معامل الإشعاع حسب القانون</strong><span>efficiency / emissivity — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ρ</dt>
+      <dd><strong>الكثافة = الكتلة ÷ الحجم</strong><span>density = mass / volume — الوحدة: kg/m³</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>v</dt>
+      <dd><strong>السرعة = المسافة المقطوعة في الثانية</strong><span>speed / velocity — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>D</dt>
+      <dd><strong>قطر الأنبوبة أو حجم الجسم المميّز</strong><span>characteristic diameter — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>η</dt>
+      <dd><strong>اللزوجة الديناميكية = مدى «سماكة» المائع ومقاومته للحركة</strong><span>dynamic viscosity — الوحدة: Pa·s</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="formulas.html#law-p_viscosity_newton">p_viscosity_newton</a></li>
+    <li><a href="fluids.html#law-p_density">p_density</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">inertial ∝ ρv²D² ,  viscous ∝ ηvD</div>
+      <div class="proof-step">تقدير قوى القصور واللزوجة لجسم حجمه ~D³.</div>
+    </li>
+    <li>
+      <div class="proof-equation">Re = inertial/viscous = ρvD/η = vD/ν</div>
+      <div class="proof-step">النسبة بلا وحدة، وν = η/ρ.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>بلا وحدة</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>استعمال n أو v بدل ν (نو الحركية) في الصيغة.</span></div>
+  </div>
+</div>
       </div>
     </section>
     <section class="section" id="ideal-gas">
       <div class="section-head"><div><div class="kicker">7 · Ideal Gas · الغاز المثالي</div><h2>7 · Ideal Gas · الغاز المثالي</h2></div></div>
       <div class="formula-grid">
-        <div class="formula"><div class="flabel">Ideal gas law</div><div class="fbody">P V = n R T = N k_B T</div><div class="fnote">T in KELVIN; R = 8.31 J/(mol·K) = 0.0821 L·atm/(mol·K).</div></div>
-        <div class="formula"><div class="flabel">Boyle / Charles / Avogadro</div><div class="fbody">PV = const ; V/T = const ; V/n = const</div><div class="fnote">Constant T, constant P, constant P&T respectively.</div></div>
-        <div class="formula"><div class="flabel">RMS speed</div><div class="fbody">v_rms = sqrt(3RT/M)</div><div class="fnote">M in kg/mol; v ∝ sqrt(T/M).</div></div>
-        <div class="formula"><div class="flabel">Kinetic theory</div><div class="fbody">P V = ⅓ N m v_rms² ; E_int = ³⁄₂ n R T</div><div class="fnote">For a monatomic ideal gas; E_int depends only on T.</div></div>
-        <div class="formula"><div class="flabel">Dalton's law</div><div class="fbody">P_total = Σ P_i</div><div class="fnote">Each partial pressure uses the same V and T.</div></div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Ideal gas law</span><span class="flabel-en">Ideal gas law &amp; its special cases</span></div>
+    <span class="law-id">p_ideal_gas</span>
+  </div>
+  <div class="fbody" aria-label="formula">P V = n R T = N k<sub>B</sub> T</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> T in KELVIN; R = 8.31 J/(mol·K) = 0.0821 L·atm/(mol·K).</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>الغاز المثالي نموذج مبسّط: نفترض إن جزيئاته نقاط بلا حجم، وما بينهمش قوى جذب، وتصادماتهم مرنة تمامًا. عند الضغط المنخفض والحرارة العالية أي غاز حقيقي بيقترب منه جدًا.</li>
+    <li>القانون الجامع: PV = nRT. اقرأه هكذا: ضغط الغاز ينسب مع عدد جزيئاته (n) ومع حرارته (T)، وينخفض لما الحجم (V) يكبر.</li>
+    <li>إزاي استنتجنا القوانين القديمة منه؟ ببساطة بنُثبّت متغيّر ونشوف الباقي:
+• لو T وn ثابتين: PV = ثابت (بويل).
+• لو P وn ثابتين: V/T = ثابت (شارل).
+• لو V وn ثابتين: P/T = ثابت (جاي-لوساك).
+• لو P وT ثابتين: V/n = ثابت (أفوجادرو).</li>
+    <li>ولو نفس الكمية من الغاز انتقلت من حالة 1 لحالة 2، n وR ثابتان، فـ P₁V₁/T₁ = P₂V₂/T₂ (القانون المركّب).</li>
+    <li>R هو ثابت الغازات العام: 8.314 J/(mol·K) في وحدات SI، أو 0.0821 L·atm/(mol·K) لو الضغط atm والحجم لتر. اختار قيمة R على حسب وحدات السؤال!</li>
+    <li>أهم قاعدة: درجة الحرارة في كل قوانين الغازات لازم تكون بالكلفن K، مش °C أبدًا.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>P</dt>
+      <dd><strong>الضغط = القوة الموزّعة على وحدة المساحة</strong><span>pressure — الوحدة: Pa = N/m²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>V</dt>
+      <dd><strong>الحجم = المساحة التي يشغلها الجسم أو الغاز</strong><span>volume — الوحدة: m³</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>n</dt>
+      <dd><strong>عدد المولات = كتلة المادة ÷ كتلتها المولية</strong><span>number of moles — الوحدة: mol</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>R</dt>
+      <dd><strong>ثابت الغازات العام = 8.314 J/(mol·K)</strong><span>universal gas constant — الوحدة: J/(mol·K)</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>T</dt>
+      <dd><strong>درجة الحرارة المطلقة بالكلفن (لا تستخدم °C في قوانين الغازات)</strong><span>absolute temperature in kelvin — الوحدة: K</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>k<sub>B</sub></dt>
+      <dd><strong>ثابت بولتزمان = 1.38×10⁻²³ J/K</strong><span>Boltzmann constant — الوحدة: J/K</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="ideal-gas.html#law-p_moles">p_moles</a></li>
+    <li><a href="formulas.html#law-p_units">p_units</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">V ∝ n (at const P,T)</div>
+      <div class="proof-step">أفوجادرو: كل مول إضافي يضيف نفس الحجم عند نفس الضغط والحرارة.</div>
+    </li>
+    <li>
+      <div class="proof-equation">V ∝ T (at const P,n)</div>
+      <div class="proof-step">شارل: تسخين الغاز يزيد حركية الجزيئات فيحتاج حجمًا أكبر ليحافظ على نفس الضغط.</div>
+    </li>
+    <li>
+      <div class="proof-equation">P ∝ 1/V (at const T,n)</div>
+      <div class="proof-step">بويل: ضغط الحجم إلى النصف يضاعف تصادمات الجزيئات مع الجدران.</div>
+    </li>
+    <li>
+      <div class="proof-equation">PV ∝ nT  ⇒  PV = nRT</div>
+      <div class="proof-step">نجمع التناسبات الثلاثة في معادلة واحدة، وثابت التناسب هو R.</div>
+    </li>
+    <li>
+      <div class="proof-equation">P₁V₁/T₁ = P₂V₂/T₂</div>
+      <div class="proof-step">بما إن nR ثابت لنفس الكمية من الغاز، نُساوي الطرفين.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>PV = nRT ⇒ Pa·m³ = mol·(J/(mol·K))·K = J ✓</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>استعمال °C بدل K، أو مزج R = 8.314 مع ضغط atm وحجم L.</span></div>
+  </div>
+</div>
+        <div class="formula law-card" id="law-p_ideal_gas" id="law-p_ideal_gas">
+  <div class="fhead">
+    <div><span class="flabel">Boyle / Charles / Avogadro</span><span class="flabel-en">Ideal gas law &amp; its special cases</span></div>
+    <span class="law-id">p_ideal_gas</span>
+  </div>
+  <div class="fbody" aria-label="formula">PV = const ; V/T = const ; V/n = const</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Constant T, constant P, constant P&amp;T respectively.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>الغاز المثالي نموذج مبسّط: نفترض إن جزيئاته نقاط بلا حجم، وما بينهمش قوى جذب، وتصادماتهم مرنة تمامًا. عند الضغط المنخفض والحرارة العالية أي غاز حقيقي بيقترب منه جدًا.</li>
+    <li>القانون الجامع: PV = nRT. اقرأه هكذا: ضغط الغاز ينسب مع عدد جزيئاته (n) ومع حرارته (T)، وينخفض لما الحجم (V) يكبر.</li>
+    <li>إزاي استنتجنا القوانين القديمة منه؟ ببساطة بنُثبّت متغيّر ونشوف الباقي:
+• لو T وn ثابتين: PV = ثابت (بويل).
+• لو P وn ثابتين: V/T = ثابت (شارل).
+• لو V وn ثابتين: P/T = ثابت (جاي-لوساك).
+• لو P وT ثابتين: V/n = ثابت (أفوجادرو).</li>
+    <li>ولو نفس الكمية من الغاز انتقلت من حالة 1 لحالة 2، n وR ثابتان، فـ P₁V₁/T₁ = P₂V₂/T₂ (القانون المركّب).</li>
+    <li>R هو ثابت الغازات العام: 8.314 J/(mol·K) في وحدات SI، أو 0.0821 L·atm/(mol·K) لو الضغط atm والحجم لتر. اختار قيمة R على حسب وحدات السؤال!</li>
+    <li>أهم قاعدة: درجة الحرارة في كل قوانين الغازات لازم تكون بالكلفن K، مش °C أبدًا.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>V</dt>
+      <dd><strong>الحجم = المساحة التي يشغلها الجسم أو الغاز</strong><span>volume — الوحدة: m³</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>T</dt>
+      <dd><strong>درجة الحرارة المطلقة بالكلفن (لا تستخدم °C في قوانين الغازات)</strong><span>absolute temperature in kelvin — الوحدة: K</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>n</dt>
+      <dd><strong>عدد المولات = كتلة المادة ÷ كتلتها المولية</strong><span>number of moles — الوحدة: mol</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="ideal-gas.html#law-p_moles">p_moles</a></li>
+    <li><a href="formulas.html#law-p_units">p_units</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">V ∝ n (at const P,T)</div>
+      <div class="proof-step">أفوجادرو: كل مول إضافي يضيف نفس الحجم عند نفس الضغط والحرارة.</div>
+    </li>
+    <li>
+      <div class="proof-equation">V ∝ T (at const P,n)</div>
+      <div class="proof-step">شارل: تسخين الغاز يزيد حركية الجزيئات فيحتاج حجمًا أكبر ليحافظ على نفس الضغط.</div>
+    </li>
+    <li>
+      <div class="proof-equation">P ∝ 1/V (at const T,n)</div>
+      <div class="proof-step">بويل: ضغط الحجم إلى النصف يضاعف تصادمات الجزيئات مع الجدران.</div>
+    </li>
+    <li>
+      <div class="proof-equation">PV ∝ nT  ⇒  PV = nRT</div>
+      <div class="proof-step">نجمع التناسبات الثلاثة في معادلة واحدة، وثابت التناسب هو R.</div>
+    </li>
+    <li>
+      <div class="proof-equation">P₁V₁/T₁ = P₂V₂/T₂</div>
+      <div class="proof-step">بما إن nR ثابت لنفس الكمية من الغاز، نُساوي الطرفين.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>PV = nRT ⇒ Pa·m³ = mol·(J/(mol·K))·K = J ✓</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>استعمال °C بدل K، أو مزج R = 8.314 مع ضغط atm وحجم L.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">RMS speed</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">v<sub>rms</sub> = √(3RT/M)</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> M in kg/mol; v ∝ sqrt(T/M).</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «RMS speed» ثم اقرأ العلاقة نفسها: v_rms = √(3RT/M). هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: v يعني سرعة جزيء واحد في لحظة ما ووحدته m/s؛ R يعني ثابت الغازات العام = 8.314 J/(mol·K) ووحدته J/(mol·K)؛ T يعني درجة الحرارة المطلقة بالكلفن (لا تستخدم °C في قوانين الغازات) ووحدته K؛ M يعني الكتلة المولية للغاز بالكيلوجرام لكل مول ووحدته kg/mol.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>v</dt>
+      <dd><strong>سرعة جزيء واحد في لحظة ما</strong><span>speed of one molecule — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>R</dt>
+      <dd><strong>ثابت الغازات العام = 8.314 J/(mol·K)</strong><span>universal gas constant — الوحدة: J/(mol·K)</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>T</dt>
+      <dd><strong>درجة الحرارة المطلقة بالكلفن (لا تستخدم °C في قوانين الغازات)</strong><span>absolute temperature in kelvin — الوحدة: K</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>M</dt>
+      <dd><strong>الكتلة المولية للغاز بالكيلوجرام لكل مول</strong><span>molar mass in kg/mol — الوحدة: kg/mol</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">v_rms = √(3RT/M)</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «RMS speed». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card" id="law-p_rms" id="law-p_rms">
+  <div class="fhead">
+    <div><span class="flabel">Kinetic theory</span><span class="flabel-en">Kinetic theory &amp; rms speed</span></div>
+    <span class="law-id">p_rms</span>
+  </div>
+  <div class="fbody" aria-label="formula">P V = ⅓ N m v<sub>rms</sub>² ; E<sub>int</sub> = ³⁄₂ n R T</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> For a monatomic ideal gas; E_int depends only on T.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>الجزيئات في الغاز بتتحرك في كل اتجاه بسرعات مختلفة، فبنسأل: إزاي نلخّص كل السرعات في رقم واحد مفيد؟ ناخد «الجذر التربيعي لمتوسط المربعات» v_rms = √(⟨v²⟩).</li>
+    <li>ليه مربعات؟ لأن الضغط والطاقة بيعتمدوا على v²، ومتوسط مربعات السرعات بيطلع أنظف حسابيًا من متوسط السرعات.</li>
+    <li>إزاي استنتجنا الضغط؟ نحسب التغيّر في كمية الحركة لجزيء يرتد من الجدار (2mv_x)، ونقسم على الزمن بين ضربتين (2L/v_x)، فتطلع القوة mv_x²/L. نجمع كل الجزيئات ونقسم على المساحة A_L: P = (N/V)m⟨v_x²⟩.</li>
+    <li>بما إن الحركة متناظرة في 3 اتجاهات: ⟨v_x²⟩ = ⅓⟨v²⟩، فـ P = ⅓(N/V)m v_rms² = ⅔(N/V)(½m v_rms²).</li>
+    <li>نقارن ده بـ PV = Nk_BT فنطلع: ½ m v_rms² = (3/2)k_BT، يعني متوسط الطاقة الحركية لكل جزيء تعتمد على الحرارة بس!</li>
+    <li>ومنها v_rms = √(3k_BT/m) = √(3RT/M)، والطاقة الداخلية لغاز أحادي الذرة U = (3/2)Nk_BT = (3/2)nRT.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>P</dt>
+      <dd><strong>الضغط = القوة الموزّعة على وحدة المساحة</strong><span>pressure — الوحدة: Pa = N/m²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>V</dt>
+      <dd><strong>سرعة جزيء واحد في لحظة ما</strong><span>speed of one molecule — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>N</dt>
+      <dd><strong>عدد الجزيئات أو الذرات</strong><span>number of molecules / particles — الوحدة: عدد بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>m</dt>
+      <dd><strong>الكتلة المولية للغاز بالكيلوجرام لكل مول</strong><span>molar mass in kg/mol — الوحدة: kg/mol</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>E</dt>
+      <dd><strong>الطاقة أو معامل المرونة حسب القانون</strong><span>energy / elastic modulus — الوحدة: J أو Pa</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>R</dt>
+      <dd><strong>ثابت الغازات العام = 8.314 J/(mol·K)</strong><span>universal gas constant — الوحدة: J/(mol·K)</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>T</dt>
+      <dd><strong>درجة الحرارة المطلقة بالكلفن (لا تستخدم °C في قوانين الغازات)</strong><span>absolute temperature in kelvin — الوحدة: K</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="formulas.html#law-p_ideal_gas">p_ideal_gas</a></li>
+    <li><a href="ideal-gas.html#law-p_moles">p_moles</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">P = ⅓ (N/V) m ⟨v²⟩</div>
+      <div class="proof-step">تجميع دفع الجزيئات على جدران الوعاء مع استخدام ⟨v_x²⟩ = ⅓⟨v²⟩.</div>
+    </li>
+    <li>
+      <div class="proof-equation">PV = ⅓ N m v_rms²</div>
+      <div class="proof-step">نضرب في V.</div>
+    </li>
+    <li>
+      <div class="proof-equation">⅓ N m v_rms² = N k_B T</div>
+      <div class="proof-step">نُساوي مع الصيغة الجزيئية للغاز المثالي PV = Nk_BT.</div>
+    </li>
+    <li>
+      <div class="proof-equation">v_rms = √(3k_BT/m) = √(3RT/M)</div>
+      <div class="proof-step">نحل لـ v_rms ونستخدم R = N_A k_B وM = N_A m.</div>
+    </li>
+    <li>
+      <div class="proof-equation">U = (3/2) nRT</div>
+      <div class="proof-step">الطاقة الكلية = عدد الجزيئات × متوسط طاقة الجزيء.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>v_rms بوحدة m/s، وU بوحدة J</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>استعمال M بالـ g/mol مع R = 8.314، أو نسيان أن الحرارة بالكلفن.</span></div>
+  </div>
+</div>
+        <div class="formula law-card" id="law-p_dalton_gas" id="law-p_dalton_gas">
+  <div class="fhead">
+    <div><span class="flabel">Dalton&#x27;s law</span><span class="flabel-en">Dalton&#x27;s law of partial pressures</span></div>
+    <span class="law-id">p_dalton_gas</span>
+  </div>
+  <div class="fbody" aria-label="formula">P<sub>total</sub> = Σ P<sub>i</sub></div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Each partial pressure uses the same V and T.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>تخيّل بالون فيه خليط من الأكسجين والنيتروجين. كل غاز بيتصرّف كأنه لوحده، وبيضرب الجدران بضغطه الخاص.</li>
+    <li>قانون دالتون: الضغط الكلي = مجموع الضغوط الجزئية لكل غاز: P_total = P₁ + P₂ + … = ΣP_i.</li>
+    <li>وإزاي نعرف ضغط غاز واحد في الخليط؟ الكسر المولي y_i = n_i/n_total بيقول لك «نصيبه من عدد الجزيئات»، فـ P_i = y_i · P_total.</li>
+    <li>متوسط الكتلة المولية للخليط بنفس المنطق: M_avg = Σ y_i M_i (متوسط مرجّح بالكسر المولي).</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>P</dt>
+      <dd><strong>الضغط = القوة الموزّعة على وحدة المساحة</strong><span>pressure — الوحدة: Pa = N/m²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>P<sub>i</sub></dt>
+      <dd><strong>الضغط = القوة الموزّعة على وحدة المساحة</strong><span>pressure — الوحدة: Pa = N/m²</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="formulas.html#law-p_ideal_gas">p_ideal_gas</a></li>
+    <li><a href="ideal-gas.html#law-p_moles">p_moles</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">P_i V = n_i RT</div>
+      <div class="proof-step">كل غاز في الخليط يخضع لقانون الغاز المثالي بنفس V وT.</div>
+    </li>
+    <li>
+      <div class="proof-equation">Σ P_i V = (Σ n_i)RT  ⇒  Σ P_i = (n_total RT)/V = P_total</div>
+      <div class="proof-step">نجمع المعادلات ونلاحظ إن المجموع يساوي ضغط الخليط الكلي.</div>
+    </li>
+    <li>
+      <div class="proof-equation">P_i = (n_i/n_total)P_total = y_i P_total</div>
+      <div class="proof-step">نقسم المعادلتين ونعوّض بالكسر المولي.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>كل الضغوط بوحدة Pa أو atm بشرط توحيدها</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>جمع ضغوط بوحدات مختلفة (atm + Pa) قبل التحويل.</span></div>
+  </div>
+</div>
       </div>
     </section>
     <section class="section" id="zeroth-law">
       <div class="section-head"><div><div class="kicker">8 · Zeroth Law · القانون الصفري</div><h2>8 · Zeroth Law · القانون الصفري</h2></div></div>
       <div class="formula-grid">
-        <div class="formula"><div class="flabel">Zeroth law</div><div class="fbody">A = B and B = C ⇒ A = C</div><div class="fnote">Defines thermal equilibrium and temperature.</div></div>
-        <div class="formula"><div class="flabel">Celsius ↔ Kelvin</div><div class="fbody">T(K) = t(°C) + 273.15</div><div class="fnote">Always use kelvin in gas, Carnot and radiation formulas.</div></div>
-        <div class="formula"><div class="flabel">Fahrenheit ↔ Celsius</div><div class="fbody">t_F = (9/5)t_C + 32</div><div class="fnote">Equal at -40°.</div></div>
-        <div class="formula"><div class="flabel">Thermometric property</div><div class="fbody">X ∝ T (linear calibration)</div><div class="fnote">Resistance, volume, pressure or emf changes with temperature.</div></div>
+        <div class="formula law-card" id="law-p_zeroth" id="law-p_zeroth">
+  <div class="fhead">
+    <div><span class="flabel">Zeroth law</span><span class="flabel-en">Zeroth law &amp; temperature scales</span></div>
+    <span class="law-id">p_zeroth</span>
+  </div>
+  <div class="fbody" aria-label="formula">A = B and B = C ⇒ A = C</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Defines thermal equilibrium and temperature.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>القانون الصفري بيقول: لو جسم A في اتزان حراري مع B، وB في اتزان حراري مع C، فـ A في اتزان حراري مع C. يعني «الحرارة» خاصية مشتركة بتسمح لنا نبني ترمومتر ونقارن الأجسام.</li>
+    <li>الترمومتر بيقرأ خاصية بتتغير مع الحرارة (زي طول عمود الزئبق X)، وبنعايرها بخط مستقيم: T = a·X + b.</li>
+    <li>التحويل بين المقاييس: الكلفن = المئوية + 273.15. والصفر المطلق (0 K = −273.15°C) هو أدنى حرارة ممكنة نظريًا.</li>
+    <li>فهرنهايت: t_F = (9/5)t_C + 32، لأن المدى بين تجمد الماء وغليانه 100 درجة مئوية يقابله 180 درجة فهرنهايت (نسبة 9/5)، وصفر المئوية يقابل 32 فهرنهايت.</li>
+    <li>في كل قوانين الغازات والإشعاع وكارنو بنستخدم الكلفن دايمًا، لأنه مقياس مطلق يبدأ من الصفر الحقيقي للطاقة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>A</dt>
+      <dd><strong>المساحة التي يؤثّر عليها القانون</strong><span>area — الوحدة: m²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>B</dt>
+      <dd><strong>معامل الحجم = مقاومة المادة للانضغاط من كل الجهات</strong><span>bulk modulus — الوحدة: Pa</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>C</dt>
+      <dd><strong>السعة الحرارية = الحرارة اللازمة لرفع الدرجة 1 K</strong><span>heat capacity — الوحدة: J/K</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">A ↔ B , B ↔ C  ⇒  A ↔ C</div>
+      <div class="proof-step">الاتزان الحراري علاقة متعدّية؛ دي أساس تعريف درجة الحرارة.</div>
+    </li>
+    <li>
+      <div class="proof-equation">T(K) = t(°C) + 273.15</div>
+      <div class="proof-step">نُزيح صفر المقياس من تجمد الماء إلى الصفر المطلق.</div>
+    </li>
+    <li>
+      <div class="proof-equation">t(°F) = (9/5)t(°C) + 32</div>
+      <div class="proof-step">نضبط الفرق في حجم الدرجة (180/100 = 9/5) وفرق نقطة الصفر (32).</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>K و°C و°F</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>إضافة 273 لدرجة فهرنهايت بدل المئوية، أو استعمال °C في PV = nRT.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Celsius ↔ Kelvin</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">T(K) = t(°C) + 273.15</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Always use kelvin in gas, Carnot and radiation formulas.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Celsius ↔ Kelvin» ثم اقرأ العلاقة نفسها: T(K) = t(°C) + 273.15. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: T يعني درجة الحرارة بالكلفن (تُقاس من الصفر المطلق) ووحدته K؛ C يعني السعة الحرارية = الحرارة اللازمة لرفع الدرجة 1 K ووحدته J/K.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>T</dt>
+      <dd><strong>درجة الحرارة بالكلفن (تُقاس من الصفر المطلق)</strong><span>temperature on the absolute (kelvin) scale — الوحدة: K</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>C</dt>
+      <dd><strong>السعة الحرارية = الحرارة اللازمة لرفع الدرجة 1 K</strong><span>heat capacity — الوحدة: J/K</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">T(K) = t(°C) + 273.15</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Celsius ↔ Kelvin». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Fahrenheit ↔ Celsius</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">t<sub>F</sub> = (9/5)t<sub>C</sub> + 32</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Equal at -40°.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Fahrenheit ↔ Celsius» ثم اقرأ العلاقة نفسها: t_F = (9/5)t_C + 32. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: t_F يعني درجة الحرارة بالكلفن (تُقاس من الصفر المطلق) ووحدته K؛ t_C يعني درجة الحرارة بالكلفن (تُقاس من الصفر المطلق) ووحدته K.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>t<sub>F</sub></dt>
+      <dd><strong>درجة الحرارة بالكلفن (تُقاس من الصفر المطلق)</strong><span>temperature on the absolute (kelvin) scale — الوحدة: K</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>t<sub>C</sub></dt>
+      <dd><strong>درجة الحرارة بالكلفن (تُقاس من الصفر المطلق)</strong><span>temperature on the absolute (kelvin) scale — الوحدة: K</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">t_F = (9/5)t_C + 32</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Fahrenheit ↔ Celsius». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Thermometric property</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">X ∝ T (linear calibration)</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Resistance, volume, pressure or emf changes with temperature.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Thermometric property» ثم اقرأ العلاقة نفسها: X ∝ T (linear calibration). هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: X يعني الخاصية القابلة للقياس في الترمومتر (مثل طول العمود) ووحدته حسب الجهاز؛ T يعني درجة الحرارة المطلقة بالكلفن (لا تستخدم °C في قوانين الغازات) ووحدته K.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>X</dt>
+      <dd><strong>الخاصية القابلة للقياس في الترمومتر (مثل طول العمود)</strong><span>thermometric property — الوحدة: حسب الجهاز</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>T</dt>
+      <dd><strong>درجة الحرارة المطلقة بالكلفن (لا تستخدم °C في قوانين الغازات)</strong><span>absolute temperature in kelvin — الوحدة: K</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">X ∝ T (linear calibration)</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Thermometric property». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
       </div>
     </section>
     <section class="section" id="first-law">
       <div class="section-head"><div><div class="kicker">9 · First Law · القانون الأول</div><h2>9 · First Law · القانون الأول</h2></div></div>
       <div class="formula-grid">
-        <div class="formula"><div class="flabel">First law (book convention)</div><div class="fbody">ΔE_int = Q + W_on ; W_on = -∫P dV</div><div class="fnote">Expansion: dV > 0 ⇒ W_on < 0. Q > 0 into gas.</div></div>
-        <div class="formula"><div class="flabel">Isochoric (V = const)</div><div class="fbody">W = 0 ; Q = n C_V ΔT = ΔE_int</div><div class="fnote">All heat goes into internal energy.</div></div>
-        <div class="formula"><div class="flabel">Isobaric (P = const)</div><div class="fbody">W = -P ΔV ; Q = n C_P ΔT</div><div class="fnote">C_P - C_V = R.</div></div>
-        <div class="formula"><div class="flabel">Isothermal (T = const)</div><div class="fbody">ΔE_int = 0 ; W = -nRT ln(V₂/V₁) ; Q = -W</div><div class="fnote">Ideal gas.</div></div>
-        <div class="formula"><div class="flabel">Adiabatic (Q = 0)</div><div class="fbody">P V^γ = const ; T V^(γ-1) = const</div><div class="fnote">ΔE_int = W_on ; γ = C_P/C_V.</div></div>
-        <div class="formula"><div class="flabel">Free expansion (vacuum)</div><div class="fbody">Q = W = ΔE_int = ΔT = 0</div><div class="fnote">Irreversible; ΔS > 0.</div></div>
+        <div class="formula law-card" id="law-p_first_law_sign" id="law-p_first_law_sign">
+  <div class="fhead">
+    <div><span class="flabel">First law (book convention)</span><span class="flabel-en">First law of thermodynamics (book sign convention)</span></div>
+    <span class="law-id">p_first_law_sign</span>
+  </div>
+  <div class="fbody" aria-label="formula">ΔE<sub>int</sub> = Q + W<sub>on</sub> ; W<sub>on</sub> = -∫P dV</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Expansion: dV &gt; 0 ⇒ W_on  0 into gas.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>القانون الأول هو ببساطة «حفظ الطاقة» للنظام الحراري: الطاقة لا تُخلق ولا تُفنى، بس بتتحرك بين الحرارة والشغل والطاقة الداخلية.</li>
+    <li>الطاقة الداخلية E_int هي مجموع طاقات كل جزيئات المادة (حركية + كامنة جزيئية).</li>
+    <li>كتاب المنهج بيختار إشارة واضحة: Q موجبة لو «دخلت» الحرارة للنظام، وW_on موجبة لو «اتبذل شغل على» النظام (أي انضغط). فـ ΔE_int = Q + W_on.</li>
+    <li>ولما الغاز يتمدد بضغط P، الشغل المبذول «على» الغاز سالب: W_on = −∫P dV، لأن الحجم بيزيد (dV &gt; 0) والغاز هو اللي بيبذل الشغل على الخارج.</li>
+    <li>دي أهم نقطة في الامتحان: لو سألك السؤال «الشغل المبذول بواسطة الغاز» فإشارته المعاكسة: W_by = +∫P dV، والقانون يبقى ΔE_int = Q − W_by.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>E<sub>int</sub></dt>
+      <dd><strong>الطاقة أو معامل المرونة حسب القانون (داخلي (للنظام))</strong><span>energy / elastic modulus (internal (of the system)) — الوحدة: J أو Pa</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ΔE<sub>int</sub></dt>
+      <dd><strong>تغيّر E_int = القيمة النهائية − الابتدائية</strong><span>change in E_int = final minus initial — الوحدة: نفس وحدة E_int</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>E</dt>
+      <dd><strong>الطاقة أو معامل المرونة حسب القانون</strong><span>energy / elastic modulus — الوحدة: J أو Pa</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>Q</dt>
+      <dd><strong>الحرارة الداخلة إلى الغاز (موجبة لو دخلت)</strong><span>heat added to the gas (positive IN) — الوحدة: J</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>W</dt>
+      <dd><strong>الشغل المبذول على الغاز (موجب لو انضغط)</strong><span>work done ON the gas (book sign) — الوحدة: J</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>P</dt>
+      <dd><strong>الضغط = القوة الموزّعة على وحدة المساحة</strong><span>pressure — الوحدة: Pa = N/m²</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="formulas.html#law-p_ideal_gas">p_ideal_gas</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">ΔE_int = Q + W_on</div>
+      <div class="proof-step">حفظ الطاقة: التغيّر في مخزون النظام = ما دخله من حرارة + ما بُذل عليه من شغل.</div>
+    </li>
+    <li>
+      <div class="proof-equation">dW_on = −P dV</div>
+      <div class="proof-step">قوة الضغط تعاكس زيادة الحجم، فالشغل على الغاز سالب عند التمدد.</div>
+    </li>
+    <li>
+      <div class="proof-equation">W_on = −∫_{V₁}^{V₂} P dV</div>
+      <div class="proof-step">نكامل على طول العملية لأن الضغط قد يتغيّر مع الحجم.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>كلها بوحدة J</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>خلط إشارة W_on (على النظام) مع W_by (بواسطة النظام) — ده بيقلب الإجابة.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Isochoric (V = const)</span><span class="flabel-en">Special processes of the first law</span></div>
+    <span class="law-id">p_first_special</span>
+  </div>
+  <div class="fbody" aria-label="formula">W = 0 ; Q = n C<sub>V</sub> ΔT = ΔE<sub>int</sub></div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> All heat goes into internal energy.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>بعد ما عرفنا ΔE_int = Q + W_on وW_on = −∫P dV، بنطبّقها على أربع عمليات مشهورة بنُثبّت فيها حاجة واحدة:</li>
+    <li>١) عند ثبات الحجم (Isochoric): dV = 0 ⇒ W = 0، فكل الحرارة تروح للطاقة الداخلية: Q = ΔE_int = nC_VΔT.</li>
+    <li>٢) عند ثبات الضغط (Isobaric): W_on = −P(V₂ − V₁)، والحرارة Q = nC_PΔT. ولاحظ إن C_P أكبر من C_V لأن جزء من الحرارة بيتبذل شغل تمدد.</li>
+    <li>٣) عند ثبات الحرارة (Isothermal): ΔE_int = 0 للغاز المثالي (لأن الطاقة تعتمد على T بس)، فـ Q = −W_on = nRT ln(V₂/V₁).</li>
+    <li>٤) عند انعدام الحرارة (Adiabatic): Q = 0، فـ ΔE_int = W_on. وبالتعويض يطلع PV^γ = ثابت وT V^(γ−1) = ثابت، حيث γ = C_P/C_V.</li>
+    <li>٥) التمدد الحر في فراغ: P_ext = 0 ⇒ W = 0، وQ = 0 ⇒ ΔE_int = 0 ⇒ ΔT = 0 للغاز المثالي.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>T</dt>
+      <dd><strong>درجة الحرارة المطلقة بالكلفن (لا تستخدم °C في قوانين الغازات)</strong><span>absolute temperature in kelvin — الوحدة: K</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ΔT</dt>
+      <dd><strong>تغيّر T = القيمة النهائية − الابتدائية</strong><span>change in T = final minus initial — الوحدة: نفس وحدة T</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>E<sub>int</sub></dt>
+      <dd><strong>الطاقة أو معامل المرونة حسب القانون (داخلي (للنظام))</strong><span>energy / elastic modulus (internal (of the system)) — الوحدة: J أو Pa</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ΔE<sub>int</sub></dt>
+      <dd><strong>تغيّر E_int = القيمة النهائية − الابتدائية</strong><span>change in E_int = final minus initial — الوحدة: نفس وحدة E_int</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>W</dt>
+      <dd><strong>الشغل المبذول على الغاز (موجب لو انضغط)</strong><span>work done ON the gas (book sign) — الوحدة: J</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>Q</dt>
+      <dd><strong>الحرارة الداخلة إلى الغاز (موجبة لو دخلت)</strong><span>heat added to the gas (positive IN) — الوحدة: J</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>n</dt>
+      <dd><strong>عدد المولات = كتلة المادة ÷ كتلتها المولية</strong><span>number of moles — الوحدة: mol</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>C<sub>V</sub></dt>
+      <dd><strong>السعة الحرارية المولية عند ثبات الحجم</strong><span>molar heat capacity at constant volume — الوحدة: J/(mol·K)</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>E</dt>
+      <dd><strong>الطاقة أو معامل المرونة حسب القانون</strong><span>energy / elastic modulus — الوحدة: J أو Pa</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="formulas.html#law-p_first_law_sign">p_first_law_sign</a></li>
+    <li><a href="formulas.html#law-p_ideal_gas">p_ideal_gas</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">dV = 0  ⇒  W = 0  ⇒  Q = ΔE_int = nC_VΔT</div>
+      <div class="proof-step">عند ثبات الحجم مفيش شغل تمدد.</div>
+    </li>
+    <li>
+      <div class="proof-equation">P = const  ⇒  Q = ΔE_int + PΔV = n(C_V+R)ΔT ≡ nC_PΔT</div>
+      <div class="proof-step">نستنتج علاقة ماير C_P − C_V = R.</div>
+    </li>
+    <li>
+      <div class="proof-equation">T = const  ⇒  ΔE_int = 0  ⇒  W_on = −∫(nRT/V)dV = −nRT ln(V₂/V₁)</div>
+      <div class="proof-step">نعوّض P = nRT/V في تكامل الشغل.</div>
+    </li>
+    <li>
+      <div class="proof-equation">Q = 0  ⇒  nC_V dT = −P dV  ⇒  PV^γ = const</div>
+      <div class="proof-step">نعوّض P = nRT/V ونكامل، فنحصل على T V^(γ−1) = ثابت ثم PV^γ = ثابت.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>كل الشغل والحرارة بوحدة J، وC_V وC_P بوحدة J/(mol·K)</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>استعمال القوانين دي على غاز حقيقي عند ضغط عالٍ، أو افتراض T ثابت في عملية أداباتيكية.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Isobaric (P = const)</span><span class="flabel-en">Special processes of the first law</span></div>
+    <span class="law-id">p_first_special</span>
+  </div>
+  <div class="fbody" aria-label="formula">W = -P ΔV ; Q = n C<sub>P</sub> ΔT</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> C_P - C_V = R.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>بعد ما عرفنا ΔE_int = Q + W_on وW_on = −∫P dV، بنطبّقها على أربع عمليات مشهورة بنُثبّت فيها حاجة واحدة:</li>
+    <li>١) عند ثبات الحجم (Isochoric): dV = 0 ⇒ W = 0، فكل الحرارة تروح للطاقة الداخلية: Q = ΔE_int = nC_VΔT.</li>
+    <li>٢) عند ثبات الضغط (Isobaric): W_on = −P(V₂ − V₁)، والحرارة Q = nC_PΔT. ولاحظ إن C_P أكبر من C_V لأن جزء من الحرارة بيتبذل شغل تمدد.</li>
+    <li>٣) عند ثبات الحرارة (Isothermal): ΔE_int = 0 للغاز المثالي (لأن الطاقة تعتمد على T بس)، فـ Q = −W_on = nRT ln(V₂/V₁).</li>
+    <li>٤) عند انعدام الحرارة (Adiabatic): Q = 0، فـ ΔE_int = W_on. وبالتعويض يطلع PV^γ = ثابت وT V^(γ−1) = ثابت، حيث γ = C_P/C_V.</li>
+    <li>٥) التمدد الحر في فراغ: P_ext = 0 ⇒ W = 0، وQ = 0 ⇒ ΔE_int = 0 ⇒ ΔT = 0 للغاز المثالي.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>V</dt>
+      <dd><strong>الحجم = المساحة التي يشغلها الجسم أو الغاز</strong><span>volume — الوحدة: m³</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ΔV</dt>
+      <dd><strong>تغيّر V = القيمة النهائية − الابتدائية</strong><span>change in V = final minus initial — الوحدة: نفس وحدة V</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>T</dt>
+      <dd><strong>درجة الحرارة المطلقة بالكلفن (لا تستخدم °C في قوانين الغازات)</strong><span>absolute temperature in kelvin — الوحدة: K</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ΔT</dt>
+      <dd><strong>تغيّر T = القيمة النهائية − الابتدائية</strong><span>change in T = final minus initial — الوحدة: نفس وحدة T</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>W</dt>
+      <dd><strong>الشغل المبذول على الغاز (موجب لو انضغط)</strong><span>work done ON the gas (book sign) — الوحدة: J</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>P</dt>
+      <dd><strong>الضغط الثابت أثناء التمدد أو الانضغاط</strong><span>constant pressure — الوحدة: Pa</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>Q</dt>
+      <dd><strong>الحرارة الداخلة إلى الغاز (موجبة لو دخلت)</strong><span>heat added to the gas (positive IN) — الوحدة: J</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>n</dt>
+      <dd><strong>عدد المولات = كتلة المادة ÷ كتلتها المولية</strong><span>number of moles — الوحدة: mol</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>C<sub>P</sub></dt>
+      <dd><strong>السعة حرارية مولية عند ثبات الضغط</strong><span>molar heat capacity at constant pressure — الوحدة: J/(mol·K)</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="formulas.html#law-p_first_law_sign">p_first_law_sign</a></li>
+    <li><a href="formulas.html#law-p_ideal_gas">p_ideal_gas</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">dV = 0  ⇒  W = 0  ⇒  Q = ΔE_int = nC_VΔT</div>
+      <div class="proof-step">عند ثبات الحجم مفيش شغل تمدد.</div>
+    </li>
+    <li>
+      <div class="proof-equation">P = const  ⇒  Q = ΔE_int + PΔV = n(C_V+R)ΔT ≡ nC_PΔT</div>
+      <div class="proof-step">نستنتج علاقة ماير C_P − C_V = R.</div>
+    </li>
+    <li>
+      <div class="proof-equation">T = const  ⇒  ΔE_int = 0  ⇒  W_on = −∫(nRT/V)dV = −nRT ln(V₂/V₁)</div>
+      <div class="proof-step">نعوّض P = nRT/V في تكامل الشغل.</div>
+    </li>
+    <li>
+      <div class="proof-equation">Q = 0  ⇒  nC_V dT = −P dV  ⇒  PV^γ = const</div>
+      <div class="proof-step">نعوّض P = nRT/V ونكامل، فنحصل على T V^(γ−1) = ثابت ثم PV^γ = ثابت.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>كل الشغل والحرارة بوحدة J، وC_V وC_P بوحدة J/(mol·K)</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>استعمال القوانين دي على غاز حقيقي عند ضغط عالٍ، أو افتراض T ثابت في عملية أداباتيكية.</span></div>
+  </div>
+</div>
+        <div class="formula law-card" id="law-p_first_special" id="law-p_first_special">
+  <div class="fhead">
+    <div><span class="flabel">Isothermal (T = const)</span><span class="flabel-en">Special processes of the first law</span></div>
+    <span class="law-id">p_first_special</span>
+  </div>
+  <div class="fbody" aria-label="formula">ΔE<sub>int</sub> = 0 ; W = -nRT ln(V₂/V₁) ; Q = -W</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Ideal gas.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>بعد ما عرفنا ΔE_int = Q + W_on وW_on = −∫P dV، بنطبّقها على أربع عمليات مشهورة بنُثبّت فيها حاجة واحدة:</li>
+    <li>١) عند ثبات الحجم (Isochoric): dV = 0 ⇒ W = 0، فكل الحرارة تروح للطاقة الداخلية: Q = ΔE_int = nC_VΔT.</li>
+    <li>٢) عند ثبات الضغط (Isobaric): W_on = −P(V₂ − V₁)، والحرارة Q = nC_PΔT. ولاحظ إن C_P أكبر من C_V لأن جزء من الحرارة بيتبذل شغل تمدد.</li>
+    <li>٣) عند ثبات الحرارة (Isothermal): ΔE_int = 0 للغاز المثالي (لأن الطاقة تعتمد على T بس)، فـ Q = −W_on = nRT ln(V₂/V₁).</li>
+    <li>٤) عند انعدام الحرارة (Adiabatic): Q = 0، فـ ΔE_int = W_on. وبالتعويض يطلع PV^γ = ثابت وT V^(γ−1) = ثابت، حيث γ = C_P/C_V.</li>
+    <li>٥) التمدد الحر في فراغ: P_ext = 0 ⇒ W = 0، وQ = 0 ⇒ ΔE_int = 0 ⇒ ΔT = 0 للغاز المثالي.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>E<sub>int</sub></dt>
+      <dd><strong>الطاقة أو معامل المرونة حسب القانون (داخلي (للنظام))</strong><span>energy / elastic modulus (internal (of the system)) — الوحدة: J أو Pa</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ΔE<sub>int</sub></dt>
+      <dd><strong>تغيّر E_int = القيمة النهائية − الابتدائية</strong><span>change in E_int = final minus initial — الوحدة: نفس وحدة E_int</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ln</dt>
+      <dd><strong>اللوغاريتم الطبيعي: السؤال «ما الأساس الذي نرفع e إليه؟»</strong><span>natural logarithm (power of e) — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>E</dt>
+      <dd><strong>الطاقة أو معامل المرونة حسب القانون</strong><span>energy / elastic modulus — الوحدة: J أو Pa</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>W</dt>
+      <dd><strong>الشغل المبذول على الغاز (موجب لو انضغط)</strong><span>work done ON the gas (book sign) — الوحدة: J</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>V<sub>2</sub></dt>
+      <dd><strong>حجم الغاز بعد العملية</strong><span>final volume — الوحدة: m³</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>V<sub>1</sub></dt>
+      <dd><strong>حجم الغاز قبل العملية</strong><span>initial volume — الوحدة: m³</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>Q</dt>
+      <dd><strong>الحرارة الداخلة إلى الغاز (موجبة لو دخلت)</strong><span>heat added to the gas (positive IN) — الوحدة: J</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="formulas.html#law-p_first_law_sign">p_first_law_sign</a></li>
+    <li><a href="formulas.html#law-p_ideal_gas">p_ideal_gas</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">dV = 0  ⇒  W = 0  ⇒  Q = ΔE_int = nC_VΔT</div>
+      <div class="proof-step">عند ثبات الحجم مفيش شغل تمدد.</div>
+    </li>
+    <li>
+      <div class="proof-equation">P = const  ⇒  Q = ΔE_int + PΔV = n(C_V+R)ΔT ≡ nC_PΔT</div>
+      <div class="proof-step">نستنتج علاقة ماير C_P − C_V = R.</div>
+    </li>
+    <li>
+      <div class="proof-equation">T = const  ⇒  ΔE_int = 0  ⇒  W_on = −∫(nRT/V)dV = −nRT ln(V₂/V₁)</div>
+      <div class="proof-step">نعوّض P = nRT/V في تكامل الشغل.</div>
+    </li>
+    <li>
+      <div class="proof-equation">Q = 0  ⇒  nC_V dT = −P dV  ⇒  PV^γ = const</div>
+      <div class="proof-step">نعوّض P = nRT/V ونكامل، فنحصل على T V^(γ−1) = ثابت ثم PV^γ = ثابت.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>كل الشغل والحرارة بوحدة J، وC_V وC_P بوحدة J/(mol·K)</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>استعمال القوانين دي على غاز حقيقي عند ضغط عالٍ، أو افتراض T ثابت في عملية أداباتيكية.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Adiabatic (Q = 0)</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">PV<sup>γ</sup> = const ; T V<sup>(γ-1)</sup> = const</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> ΔE_int = W_on ; γ = C_P/C_V.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Adiabatic (Q = 0)» ثم اقرأ العلاقة نفسها: PV^γ = const ; T V^(γ-1) = const. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: γ يعني نسبة C_P إلى C_V للغاز ووحدته بلا وحدة؛ T يعني درجة الحرارة المطلقة بالكلفن (لا تستخدم °C في قوانين الغازات) ووحدته K؛ V يعني الحجم = المساحة التي يشغلها الجسم أو الغاز ووحدته m³.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>γ</dt>
+      <dd><strong>نسبة C_P إلى C_V للغاز</strong><span>ratio of specific heats — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>T</dt>
+      <dd><strong>درجة الحرارة المطلقة بالكلفن (لا تستخدم °C في قوانين الغازات)</strong><span>absolute temperature in kelvin — الوحدة: K</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>V</dt>
+      <dd><strong>الحجم = المساحة التي يشغلها الجسم أو الغاز</strong><span>volume — الوحدة: m³</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">PV^γ = const ; T V^(γ-1) = const</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Adiabatic (Q = 0)». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Free expansion (vacuum)</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">Q = W = ΔE<sub>int</sub> = ΔT = 0</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Irreversible; ΔS &gt; 0.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Free expansion (vacuum)» ثم اقرأ العلاقة نفسها: Q = W = ΔE_int = ΔT = 0. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: E_int يعني الطاقة أو معامل المرونة حسب القانون (داخلي (للنظام)) ووحدته J أو Pa؛ ΔE_int يعني تغيّر E_int = القيمة النهائية − الابتدائية ووحدته نفس وحدة E_int؛ T يعني درجة الحرارة المطلقة بالكلفن (لا تستخدم °C في قوانين الغازات) ووحدته K؛ ΔT يعني تغيّر T = القيمة النهائية − الابتدائية ووحدته نفس وحدة T؛ Q يعني الحرارة الداخلة إلى الغاز (موجبة لو دخلت) ووحدته J؛ W يعني الشغل المبذول على الغاز (موجب لو انضغط) ووحدته J؛ E يعني الطاقة أو معامل المرونة حسب القانون ووحدته J أو Pa.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>E<sub>int</sub></dt>
+      <dd><strong>الطاقة أو معامل المرونة حسب القانون (داخلي (للنظام))</strong><span>energy / elastic modulus (internal (of the system)) — الوحدة: J أو Pa</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ΔE<sub>int</sub></dt>
+      <dd><strong>تغيّر E_int = القيمة النهائية − الابتدائية</strong><span>change in E_int = final minus initial — الوحدة: نفس وحدة E_int</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>T</dt>
+      <dd><strong>درجة الحرارة المطلقة بالكلفن (لا تستخدم °C في قوانين الغازات)</strong><span>absolute temperature in kelvin — الوحدة: K</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ΔT</dt>
+      <dd><strong>تغيّر T = القيمة النهائية − الابتدائية</strong><span>change in T = final minus initial — الوحدة: نفس وحدة T</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>Q</dt>
+      <dd><strong>الحرارة الداخلة إلى الغاز (موجبة لو دخلت)</strong><span>heat added to the gas (positive IN) — الوحدة: J</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>W</dt>
+      <dd><strong>الشغل المبذول على الغاز (موجب لو انضغط)</strong><span>work done ON the gas (book sign) — الوحدة: J</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>E</dt>
+      <dd><strong>الطاقة أو معامل المرونة حسب القانون</strong><span>energy / elastic modulus — الوحدة: J أو Pa</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">Q = W = ΔE_int = ΔT = 0</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Free expansion (vacuum)». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
       </div>
     </section>
     <section class="section" id="second-law">
       <div class="section-head"><div><div class="kicker">10 · Second Law · القانون الثاني</div><h2>10 · Second Law · القانون الثاني</h2></div></div>
       <div class="formula-grid">
-        <div class="formula"><div class="flabel">Kelvin–Planck / Clausius</div><div class="fbody">No 100% heat engine; heat does not flow cold → hot unaided</div><div class="fnote">Equivalent statements of the second law.</div></div>
-        <div class="formula"><div class="flabel">Carnot efficiency</div><div class="fbody">e_C = 1 - T_c / T_h</div><div class="fnote">Kelvin only; maximum possible efficiency between two reservoirs.</div></div>
-        <div class="formula"><div class="flabel">Engine / refrigerator</div><div class="fbody">e = W_out / Q_h ; COP = Q_c / W_in</div><div class="fnote">For a Carnot refrigerator COP = T_c/(T_h - T_c).</div></div>
-        <div class="formula"><div class="flabel">Entropy</div><div class="fbody">ΔS = ∫dQ_rev/T</div><div class="fnote">State function; ΔS_universe ≥ 0 for any real process.</div></div>
-        <div class="formula"><div class="flabel">Isolated irreversible process</div><div class="fbody">ΔS > 0</div><div class="fnote">Free expansion of an ideal gas: ΔS = nR ln(V₂/V₁).</div></div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Kelvin–Planck / Clausius</span><span class="flabel-en">Second law, Carnot efficiency &amp; COP</span></div>
+    <span class="law-id">p_carnot</span>
+  </div>
+  <div class="fbody" aria-label="formula">No 100% heat engine; heat does not flow cold → hot unaided</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Equivalent statements of the second law.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>القانون الأول بيقول «الطاقة محفوظة»، بس ما بيمنعش تحويل كل الحرارة لشغل. القانون الثاني بيضيف: لازم جزء من الحرارة يروح للخزان البارد، فما فيش محرك حراري بكفاءة 100%.</li>
+    <li>كفاءة أي محرك = الشغل المفيد ÷ الحرارة المسحوبة من الساخن: e = W_out/Q_h = 1 − Q_c/Q_h (لأن W_out = Q_h − Q_c).</li>
+    <li>كارنو أثبت إن أعلى كفاءة ممكنة بين خزانين ساخن وبارد تعتمد على درجتي الحرارة المطلقتين بس: e_C = 1 − T_c/T_h. ولو T_c = 0K بس توصل 100%، وده مستحيل عمليًا.</li>
+    <li>الثلاجة عكس المحرك: نُدخل شغل W_in عشان نسحب حرارة Q_c من البارد ونطرح Q_h في الساخن، فـ COP = Q_c/W_in = Q_c/(Q_h − Q_c).</li>
+    <li>صيغة الإنتروبيا ΔS = ∫dQ_rev/T بتقيس «توزّع الطاقة»؛ في أي عملية عكوسة ΔS_total = 0، وفي أي عملية غير عكوسة في نظام معزول ΔS_total &gt; 0. كل العمليات الحقيقية غير عكوسة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar"><dt>الرموز</dt><dd><strong>يجب تعريف الرموز حسب السياق المكتوب في المعادلة.</strong><span>All symbols follow the surrounding context</span></dd></div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="formulas.html#law-p_first_law_sign">p_first_law_sign</a></li>
+    <li><a href="formulas.html#law-p_zeroth">p_zeroth</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">W_out = Q_h − Q_c</div>
+      <div class="proof-step">حفظ الطاقة في دورة المحرك: ترجع للشكل الأصلي فـ ΔE_int = 0.</div>
+    </li>
+    <li>
+      <div class="proof-equation">e = W_out/Q_h = 1 − Q_c/Q_h</div>
+      <div class="proof-step">تعريف الكفاءة.</div>
+    </li>
+    <li>
+      <div class="proof-equation">Q_c/Q_h = T_c/T_h  (Carnot reversible cycle)</div>
+      <div class="proof-step">للدورة العكوسة الكاملة يكون مجموع ΔS = 0 ⇒ Q_h/T_h = Q_c/T_c.</div>
+    </li>
+    <li>
+      <div class="proof-equation">e_C = 1 − T_c/T_h</div>
+      <div class="proof-step">نعوّض في الكفاءة.</div>
+    </li>
+    <li>
+      <div class="proof-equation">COP = Q_c/W_in = Q_c/(Q_h − Q_c)</div>
+      <div class="proof-step">تعريف معامل أداء الثلاجة.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>e وCOP بلا وحدة، وT لازم بالكلفن، وS بوحدة J/K</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>استعمال °C في e_C = 1 − T_c/T_h، أو حساب COP للمحرك بدل الثلاجة.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Carnot efficiency</span><span class="flabel-en">Second law, Carnot efficiency &amp; COP</span></div>
+    <span class="law-id">p_carnot</span>
+  </div>
+  <div class="fbody" aria-label="formula">e<sub>C</sub> = 1 - T<sub>c</sub> / T<sub>h</sub></div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Kelvin only; maximum possible efficiency between two reservoirs.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>القانون الأول بيقول «الطاقة محفوظة»، بس ما بيمنعش تحويل كل الحرارة لشغل. القانون الثاني بيضيف: لازم جزء من الحرارة يروح للخزان البارد، فما فيش محرك حراري بكفاءة 100%.</li>
+    <li>كفاءة أي محرك = الشغل المفيد ÷ الحرارة المسحوبة من الساخن: e = W_out/Q_h = 1 − Q_c/Q_h (لأن W_out = Q_h − Q_c).</li>
+    <li>كارنو أثبت إن أعلى كفاءة ممكنة بين خزانين ساخن وبارد تعتمد على درجتي الحرارة المطلقتين بس: e_C = 1 − T_c/T_h. ولو T_c = 0K بس توصل 100%، وده مستحيل عمليًا.</li>
+    <li>الثلاجة عكس المحرك: نُدخل شغل W_in عشان نسحب حرارة Q_c من البارد ونطرح Q_h في الساخن، فـ COP = Q_c/W_in = Q_c/(Q_h − Q_c).</li>
+    <li>صيغة الإنتروبيا ΔS = ∫dQ_rev/T بتقيس «توزّع الطاقة»؛ في أي عملية عكوسة ΔS_total = 0، وفي أي عملية غير عكوسة في نظام معزول ΔS_total &gt; 0. كل العمليات الحقيقية غير عكوسة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>e<sub>C</sub></dt>
+      <dd><strong>كفاءة المحرك الحراري = الشغل الناتج ÷ الحرارة المأخوذة</strong><span>thermal efficiency — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>T<sub>c</sub></dt>
+      <dd><strong>درجة حرارة الخزان البارد بالكلفن</strong><span>cold-reservoir temperature in kelvin — الوحدة: K</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>T<sub>h</sub></dt>
+      <dd><strong>درجة حرارة الخزان الساخن بالكلفن</strong><span>hot-reservoir temperature in kelvin — الوحدة: K</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="formulas.html#law-p_first_law_sign">p_first_law_sign</a></li>
+    <li><a href="formulas.html#law-p_zeroth">p_zeroth</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">W_out = Q_h − Q_c</div>
+      <div class="proof-step">حفظ الطاقة في دورة المحرك: ترجع للشكل الأصلي فـ ΔE_int = 0.</div>
+    </li>
+    <li>
+      <div class="proof-equation">e = W_out/Q_h = 1 − Q_c/Q_h</div>
+      <div class="proof-step">تعريف الكفاءة.</div>
+    </li>
+    <li>
+      <div class="proof-equation">Q_c/Q_h = T_c/T_h  (Carnot reversible cycle)</div>
+      <div class="proof-step">للدورة العكوسة الكاملة يكون مجموع ΔS = 0 ⇒ Q_h/T_h = Q_c/T_c.</div>
+    </li>
+    <li>
+      <div class="proof-equation">e_C = 1 − T_c/T_h</div>
+      <div class="proof-step">نعوّض في الكفاءة.</div>
+    </li>
+    <li>
+      <div class="proof-equation">COP = Q_c/W_in = Q_c/(Q_h − Q_c)</div>
+      <div class="proof-step">تعريف معامل أداء الثلاجة.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>e وCOP بلا وحدة، وT لازم بالكلفن، وS بوحدة J/K</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>استعمال °C في e_C = 1 − T_c/T_h، أو حساب COP للمحرك بدل الثلاجة.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Engine / refrigerator</span><span class="flabel-en">Second law, Carnot efficiency &amp; COP</span></div>
+    <span class="law-id">p_carnot</span>
+  </div>
+  <div class="fbody" aria-label="formula">e = W<sub>out</sub> / Q<sub>h</sub> ; COP = Q<sub>c</sub> / W<sub>in</sub></div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> For a Carnot refrigerator COP = T_c/(T_h - T_c).</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>القانون الأول بيقول «الطاقة محفوظة»، بس ما بيمنعش تحويل كل الحرارة لشغل. القانون الثاني بيضيف: لازم جزء من الحرارة يروح للخزان البارد، فما فيش محرك حراري بكفاءة 100%.</li>
+    <li>كفاءة أي محرك = الشغل المفيد ÷ الحرارة المسحوبة من الساخن: e = W_out/Q_h = 1 − Q_c/Q_h (لأن W_out = Q_h − Q_c).</li>
+    <li>كارنو أثبت إن أعلى كفاءة ممكنة بين خزانين ساخن وبارد تعتمد على درجتي الحرارة المطلقتين بس: e_C = 1 − T_c/T_h. ولو T_c = 0K بس توصل 100%، وده مستحيل عمليًا.</li>
+    <li>الثلاجة عكس المحرك: نُدخل شغل W_in عشان نسحب حرارة Q_c من البارد ونطرح Q_h في الساخن، فـ COP = Q_c/W_in = Q_c/(Q_h − Q_c).</li>
+    <li>صيغة الإنتروبيا ΔS = ∫dQ_rev/T بتقيس «توزّع الطاقة»؛ في أي عملية عكوسة ΔS_total = 0، وفي أي عملية غير عكوسة في نظام معزول ΔS_total &gt; 0. كل العمليات الحقيقية غير عكوسة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>e</dt>
+      <dd><strong>كفاءة المحرك الحراري = الشغل الناتج ÷ الحرارة المأخوذة</strong><span>thermal efficiency — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>W</dt>
+      <dd><strong>الشغل = القوة × الإزاحة في اتجاهها</strong><span>work — الوحدة: J</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>Q<sub>h</sub></dt>
+      <dd><strong>الحرارة المسحوبة من الخزان الساخن</strong><span>heat absorbed from hot reservoir — الوحدة: J</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>C</dt>
+      <dd><strong>السعة الحرارية = الحرارة اللازمة لرفع الدرجة 1 K</strong><span>heat capacity — الوحدة: J/K</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>O</dt>
+      <dd><strong>نقطة الأصل O</strong><span>origin O — الوحدة: نقطة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>P</dt>
+      <dd><strong>الضغط = القوة الموزّعة على وحدة المساحة</strong><span>pressure — الوحدة: Pa = N/m²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>Q<sub>c</sub></dt>
+      <dd><strong>الحرارة المطرحة إلى الخزان البارد</strong><span>heat rejected to cold reservoir — الوحدة: J</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="formulas.html#law-p_first_law_sign">p_first_law_sign</a></li>
+    <li><a href="formulas.html#law-p_zeroth">p_zeroth</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">W_out = Q_h − Q_c</div>
+      <div class="proof-step">حفظ الطاقة في دورة المحرك: ترجع للشكل الأصلي فـ ΔE_int = 0.</div>
+    </li>
+    <li>
+      <div class="proof-equation">e = W_out/Q_h = 1 − Q_c/Q_h</div>
+      <div class="proof-step">تعريف الكفاءة.</div>
+    </li>
+    <li>
+      <div class="proof-equation">Q_c/Q_h = T_c/T_h  (Carnot reversible cycle)</div>
+      <div class="proof-step">للدورة العكوسة الكاملة يكون مجموع ΔS = 0 ⇒ Q_h/T_h = Q_c/T_c.</div>
+    </li>
+    <li>
+      <div class="proof-equation">e_C = 1 − T_c/T_h</div>
+      <div class="proof-step">نعوّض في الكفاءة.</div>
+    </li>
+    <li>
+      <div class="proof-equation">COP = Q_c/W_in = Q_c/(Q_h − Q_c)</div>
+      <div class="proof-step">تعريف معامل أداء الثلاجة.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>e وCOP بلا وحدة، وT لازم بالكلفن، وS بوحدة J/K</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>استعمال °C في e_C = 1 − T_c/T_h، أو حساب COP للمحرك بدل الثلاجة.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Entropy</span><span class="flabel-en">Second law, Carnot efficiency &amp; COP</span></div>
+    <span class="law-id">p_carnot</span>
+  </div>
+  <div class="fbody" aria-label="formula">ΔS = ∫dQ<sub>rev</sub>/T</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> State function; ΔS_universe ≥ 0 for any real process.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>القانون الأول بيقول «الطاقة محفوظة»، بس ما بيمنعش تحويل كل الحرارة لشغل. القانون الثاني بيضيف: لازم جزء من الحرارة يروح للخزان البارد، فما فيش محرك حراري بكفاءة 100%.</li>
+    <li>كفاءة أي محرك = الشغل المفيد ÷ الحرارة المسحوبة من الساخن: e = W_out/Q_h = 1 − Q_c/Q_h (لأن W_out = Q_h − Q_c).</li>
+    <li>كارنو أثبت إن أعلى كفاءة ممكنة بين خزانين ساخن وبارد تعتمد على درجتي الحرارة المطلقتين بس: e_C = 1 − T_c/T_h. ولو T_c = 0K بس توصل 100%، وده مستحيل عمليًا.</li>
+    <li>الثلاجة عكس المحرك: نُدخل شغل W_in عشان نسحب حرارة Q_c من البارد ونطرح Q_h في الساخن، فـ COP = Q_c/W_in = Q_c/(Q_h − Q_c).</li>
+    <li>صيغة الإنتروبيا ΔS = ∫dQ_rev/T بتقيس «توزّع الطاقة»؛ في أي عملية عكوسة ΔS_total = 0، وفي أي عملية غير عكوسة في نظام معزول ΔS_total &gt; 0. كل العمليات الحقيقية غير عكوسة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>S</dt>
+      <dd><strong>الإنتروبيا = مقياس توزّع الطاقة وعدم قابلية العملية للعكس</strong><span>entropy — الوحدة: J/K</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ΔS</dt>
+      <dd><strong>تغيّر S = القيمة النهائية − الابتدائية</strong><span>change in S = final minus initial — الوحدة: نفس وحدة S</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>T</dt>
+      <dd><strong>درجة الحرارة المطلقة بالكلفن (لا تستخدم °C في قوانين الغازات)</strong><span>absolute temperature in kelvin — الوحدة: K</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="formulas.html#law-p_first_law_sign">p_first_law_sign</a></li>
+    <li><a href="formulas.html#law-p_zeroth">p_zeroth</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">W_out = Q_h − Q_c</div>
+      <div class="proof-step">حفظ الطاقة في دورة المحرك: ترجع للشكل الأصلي فـ ΔE_int = 0.</div>
+    </li>
+    <li>
+      <div class="proof-equation">e = W_out/Q_h = 1 − Q_c/Q_h</div>
+      <div class="proof-step">تعريف الكفاءة.</div>
+    </li>
+    <li>
+      <div class="proof-equation">Q_c/Q_h = T_c/T_h  (Carnot reversible cycle)</div>
+      <div class="proof-step">للدورة العكوسة الكاملة يكون مجموع ΔS = 0 ⇒ Q_h/T_h = Q_c/T_c.</div>
+    </li>
+    <li>
+      <div class="proof-equation">e_C = 1 − T_c/T_h</div>
+      <div class="proof-step">نعوّض في الكفاءة.</div>
+    </li>
+    <li>
+      <div class="proof-equation">COP = Q_c/W_in = Q_c/(Q_h − Q_c)</div>
+      <div class="proof-step">تعريف معامل أداء الثلاجة.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>e وCOP بلا وحدة، وT لازم بالكلفن، وS بوحدة J/K</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>استعمال °C في e_C = 1 − T_c/T_h، أو حساب COP للمحرك بدل الثلاجة.</span></div>
+  </div>
+</div>
+        <div class="formula law-card" id="law-p_carnot" id="law-p_carnot">
+  <div class="fhead">
+    <div><span class="flabel">Isolated irreversible process</span><span class="flabel-en">Second law, Carnot efficiency &amp; COP</span></div>
+    <span class="law-id">p_carnot</span>
+  </div>
+  <div class="fbody" aria-label="formula">ΔS &gt; 0</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Free expansion of an ideal gas: ΔS = nR ln(V₂/V₁).</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>القانون الأول بيقول «الطاقة محفوظة»، بس ما بيمنعش تحويل كل الحرارة لشغل. القانون الثاني بيضيف: لازم جزء من الحرارة يروح للخزان البارد، فما فيش محرك حراري بكفاءة 100%.</li>
+    <li>كفاءة أي محرك = الشغل المفيد ÷ الحرارة المسحوبة من الساخن: e = W_out/Q_h = 1 − Q_c/Q_h (لأن W_out = Q_h − Q_c).</li>
+    <li>كارنو أثبت إن أعلى كفاءة ممكنة بين خزانين ساخن وبارد تعتمد على درجتي الحرارة المطلقتين بس: e_C = 1 − T_c/T_h. ولو T_c = 0K بس توصل 100%، وده مستحيل عمليًا.</li>
+    <li>الثلاجة عكس المحرك: نُدخل شغل W_in عشان نسحب حرارة Q_c من البارد ونطرح Q_h في الساخن، فـ COP = Q_c/W_in = Q_c/(Q_h − Q_c).</li>
+    <li>صيغة الإنتروبيا ΔS = ∫dQ_rev/T بتقيس «توزّع الطاقة»؛ في أي عملية عكوسة ΔS_total = 0، وفي أي عملية غير عكوسة في نظام معزول ΔS_total &gt; 0. كل العمليات الحقيقية غير عكوسة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>S</dt>
+      <dd><strong>معامل القص = مقاومة المادة للانزلاق</strong><span>shear modulus — الوحدة: Pa</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ΔS</dt>
+      <dd><strong>تغيّر S = القيمة النهائية − الابتدائية</strong><span>change in S = final minus initial — الوحدة: نفس وحدة S</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="formulas.html#law-p_first_law_sign">p_first_law_sign</a></li>
+    <li><a href="formulas.html#law-p_zeroth">p_zeroth</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">W_out = Q_h − Q_c</div>
+      <div class="proof-step">حفظ الطاقة في دورة المحرك: ترجع للشكل الأصلي فـ ΔE_int = 0.</div>
+    </li>
+    <li>
+      <div class="proof-equation">e = W_out/Q_h = 1 − Q_c/Q_h</div>
+      <div class="proof-step">تعريف الكفاءة.</div>
+    </li>
+    <li>
+      <div class="proof-equation">Q_c/Q_h = T_c/T_h  (Carnot reversible cycle)</div>
+      <div class="proof-step">للدورة العكوسة الكاملة يكون مجموع ΔS = 0 ⇒ Q_h/T_h = Q_c/T_c.</div>
+    </li>
+    <li>
+      <div class="proof-equation">e_C = 1 − T_c/T_h</div>
+      <div class="proof-step">نعوّض في الكفاءة.</div>
+    </li>
+    <li>
+      <div class="proof-equation">COP = Q_c/W_in = Q_c/(Q_h − Q_c)</div>
+      <div class="proof-step">تعريف معامل أداء الثلاجة.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>e وCOP بلا وحدة، وT لازم بالكلفن، وS بوحدة J/K</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>استعمال °C في e_C = 1 − T_c/T_h، أو حساب COP للمحرك بدل الثلاجة.</span></div>
+  </div>
+</div>
       </div>
     </section>
     <section class="section" id="energy-transfer">
       <div class="section-head"><div><div class="kicker">11 · Energy Transfer · انتقال الطاقة</div><h2>11 · Energy Transfer · انتقال الطاقة</h2></div></div>
       <div class="formula-grid">
-        <div class="formula"><div class="flabel">Conduction</div><div class="fbody">P = k A ΔT / L</div><div class="fnote">k = thermal conductivity (W/m·K); doubles A doubles P.</div></div>
-        <div class="formula"><div class="flabel">Convection</div><div class="fbody">P = h A ΔT</div><div class="fnote">Due to bulk motion of a fluid.</div></div>
-        <div class="formula"><div class="flabel">Radiation (Stefan–Boltzmann)</div><div class="fbody">P = σ e A T⁴</div><div class="fnote">σ = 5.67 × 10⁻⁸ W/(m²·K⁴), Kelvin ONLY; P₂/P₁ = (T₂/T₁)⁴.</div></div>
-        <div class="formula"><div class="flabel">Net radiation exchange</div><div class="fbody">P_net = σ e A (T₂⁴ - T₁⁴)</div><div class="fnote">Dewar silvering lowers emissivity e (radiation), not conduction.</div></div>
-        <div class="formula"><div class="flabel">Specific heat & latent heat</div><div class="fbody">Q = m c ΔT ; Q = m L</div><div class="fnote">Phase change uses mL, NOT mcΔT.</div></div>
-        <div class="formula"><div class="flabel">Calorimetry</div><div class="fbody">Σ Q_lost = Σ Q_gained</div><div class="fnote">Include container heat capacity and phase changes.</div></div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Conduction</span><span class="flabel-en">Heat transfer: conduction, convection &amp; radiation</span></div>
+    <span class="law-id">p_conduction</span>
+  </div>
+  <div class="fbody" aria-label="formula">P = k A ΔT / L</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> k = thermal conductivity (W/m·K); doubles A doubles P.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>الحرارة بتنتقل من الأسخن للأبرد بثلاث طرق:</li>
+    <li>١) التوصيل (Conduction): في مادة صلبة بتتصادم الجزيئات وتنقل الطاقة من جزيء لجزيء بدون ما المادة تتحرك. معدل الانتقال P = kA(T_h − T_c)/L: يزيد مع التوصيلية k والمساحة A وفرق الحرارة، ويقل مع سماكة الجدار L.</li>
+    <li>٢) الحمل (Convection): سائل أو غاز متحرك بيشيل الحرارة معاه، P = hAΔT، وh معامل الحمل.</li>
+    <li>٣) الإشعاع (Radiation): موجات كهرومغناطيسية بتسري حتى في الفراغ، P = σ e A T⁴. لاحظ الأس 4 والكلفن الإجباري! والتبادل الصافي مع المحيط P_net = σeA(T⁴ − T_s⁴).</li>
+    <li>للجدار المركّب من طبقات على التوالي: كل طبقة مقاومة حرارية R_i = L_i/(k_iA)، والمقاومات تُجمع مثل مقاومات الكهرباء: ΣR_th، فـ P = ΔT/ΣR_th.</li>
+    <li>وفي التغيّر في درجة الحرارة: Q = CΔT = mcΔT، أما تغيير الحالة فـ Q = mL (الحرارة الكامنة) بدون تغيير T.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>T</dt>
+      <dd><strong>درجة الحرارة المطلقة بالكلفن (لا تستخدم °C في قوانين الغازات)</strong><span>absolute temperature in kelvin — الوحدة: K</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ΔT</dt>
+      <dd><strong>تغيّر T = القيمة النهائية − الابتدائية</strong><span>change in T = final minus initial — الوحدة: نفس وحدة T</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>P</dt>
+      <dd><strong>معدل انتقال الحرارة = جول في الثانية</strong><span>rate of heat transfer (power) — الوحدة: W</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>k</dt>
+      <dd><strong>التوصيلية الحرارية = سهولة مرور الحرارة في المادة</strong><span>thermal conductivity — الوحدة: W/(m·K)</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>A</dt>
+      <dd><strong>المساحة التي يؤثّر عليها القانون</strong><span>area — الوحدة: m²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>L</dt>
+      <dd><strong>سماكة الجدار في اتجاه سريان الحرارة</strong><span>wall thickness — الوحدة: m</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="formulas.html#law-p_zeroth">p_zeroth</a></li>
+    <li><a href="formulas.html#law-p_units">p_units</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">P = ΔT / (L/kA)</div>
+      <div class="proof-step">التوصيل: فرق الحرارة «يدفع» التدفق، والمقاومة L/(kA) تعاكسه (شبه قانون أوم).</div>
+    </li>
+    <li>
+      <div class="proof-equation">ΣR_th = Σ L_i/(k_iA)</div>
+      <div class="proof-step">الطبقات على التوالي يمرّ خلالها نفس التدفق، فتُجمع المقاومات.</div>
+    </li>
+    <li>
+      <div class="proof-equation">P_rad = σ e A T⁴</div>
+      <div class="proof-step">قانون ستيفان–بولتزمان مستنتج من النظرية الكهرومغناطيسية للجسم الأسود (e = 1).</div>
+    </li>
+    <li>
+      <div class="proof-equation">P_net = σ e A (T⁴ − T_s⁴)</div>
+      <div class="proof-step">الجسم يشعّ ويستقبل من محيطه فيكون الصافي الفرق.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>P بوحدة W، وR_th بوحدة K/W، وT بالكلفن</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>استعمال °C في T⁴، أو نسيان تحويل السماكة إلى متر.</span></div>
+  </div>
+</div>
+        <div class="formula law-card" id="law-p_conduction" id="law-p_conduction">
+  <div class="fhead">
+    <div><span class="flabel">Convection</span><span class="flabel-en">Heat transfer: conduction, convection &amp; radiation</span></div>
+    <span class="law-id">p_conduction</span>
+  </div>
+  <div class="fbody" aria-label="formula">P = h A ΔT</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Due to bulk motion of a fluid.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>الحرارة بتنتقل من الأسخن للأبرد بثلاث طرق:</li>
+    <li>١) التوصيل (Conduction): في مادة صلبة بتتصادم الجزيئات وتنقل الطاقة من جزيء لجزيء بدون ما المادة تتحرك. معدل الانتقال P = kA(T_h − T_c)/L: يزيد مع التوصيلية k والمساحة A وفرق الحرارة، ويقل مع سماكة الجدار L.</li>
+    <li>٢) الحمل (Convection): سائل أو غاز متحرك بيشيل الحرارة معاه، P = hAΔT، وh معامل الحمل.</li>
+    <li>٣) الإشعاع (Radiation): موجات كهرومغناطيسية بتسري حتى في الفراغ، P = σ e A T⁴. لاحظ الأس 4 والكلفن الإجباري! والتبادل الصافي مع المحيط P_net = σeA(T⁴ − T_s⁴).</li>
+    <li>للجدار المركّب من طبقات على التوالي: كل طبقة مقاومة حرارية R_i = L_i/(k_iA)، والمقاومات تُجمع مثل مقاومات الكهرباء: ΣR_th، فـ P = ΔT/ΣR_th.</li>
+    <li>وفي التغيّر في درجة الحرارة: Q = CΔT = mcΔT، أما تغيير الحالة فـ Q = mL (الحرارة الكامنة) بدون تغيير T.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>T</dt>
+      <dd><strong>درجة الحرارة المطلقة بالكلفن (لا تستخدم °C في قوانين الغازات)</strong><span>absolute temperature in kelvin — الوحدة: K</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ΔT</dt>
+      <dd><strong>تغيّر T = القيمة النهائية − الابتدائية</strong><span>change in T = final minus initial — الوحدة: نفس وحدة T</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>P</dt>
+      <dd><strong>معدل انتقال الحرارة = جول في الثانية</strong><span>rate of heat transfer (power) — الوحدة: W</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>h</dt>
+      <dd><strong>معاملانتقال الحرارة بالحمل (سائل/غاز متحرك)</strong><span>convection heat-transfer coefficient — الوحدة: W/(m²·K)</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>A</dt>
+      <dd><strong>المساحة التي يؤثّر عليها القانون</strong><span>area — الوحدة: m²</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="formulas.html#law-p_zeroth">p_zeroth</a></li>
+    <li><a href="formulas.html#law-p_units">p_units</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">P = ΔT / (L/kA)</div>
+      <div class="proof-step">التوصيل: فرق الحرارة «يدفع» التدفق، والمقاومة L/(kA) تعاكسه (شبه قانون أوم).</div>
+    </li>
+    <li>
+      <div class="proof-equation">ΣR_th = Σ L_i/(k_iA)</div>
+      <div class="proof-step">الطبقات على التوالي يمرّ خلالها نفس التدفق، فتُجمع المقاومات.</div>
+    </li>
+    <li>
+      <div class="proof-equation">P_rad = σ e A T⁴</div>
+      <div class="proof-step">قانون ستيفان–بولتزمان مستنتج من النظرية الكهرومغناطيسية للجسم الأسود (e = 1).</div>
+    </li>
+    <li>
+      <div class="proof-equation">P_net = σ e A (T⁴ − T_s⁴)</div>
+      <div class="proof-step">الجسم يشعّ ويستقبل من محيطه فيكون الصافي الفرق.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>P بوحدة W، وR_th بوحدة K/W، وT بالكلفن</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>استعمال °C في T⁴، أو نسيان تحويل السماكة إلى متر.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Radiation (Stefan–Boltzmann)</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">P = σ e A T⁴</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> σ = 5.67 × 10⁻⁸ W/(m²·K⁴), Kelvin ONLY; P₂/P₁ = (T₂/T₁)⁴.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Radiation (Stefan–Boltzmann)» ثم اقرأ العلاقة نفسها: P = σ e A T⁴. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: P يعني الضغط = القوة الموزّعة على وحدة المساحة ووحدته Pa = N/m²؛ σ يعني ثابت ستيفان–بولتزمان = 5.67×10⁻⁸ ووحدته W/(m²·K⁴)؛ e يعني معامل الإشعاع: من 0 (لا يشعّ) إلى 1 (جسم أسود) ووحدته بلا وحدة؛ A يعني المساحة التي يؤثّر عليها القانون ووحدته m²؛ T يعني درجة الحرارة المطلقة بالكلفن (لا تستخدم °C في قوانين الغازات) ووحدته K.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>P</dt>
+      <dd><strong>الضغط = القوة الموزّعة على وحدة المساحة</strong><span>pressure — الوحدة: Pa = N/m²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>σ</dt>
+      <dd><strong>ثابت ستيفان–بولتزمان = 5.67×10⁻⁸</strong><span>Stefan–Boltzmann constant — الوحدة: W/(m²·K⁴)</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>e</dt>
+      <dd><strong>معامل الإشعاع: من 0 (لا يشعّ) إلى 1 (جسم أسود)</strong><span>emissivity (0 to 1) — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>A</dt>
+      <dd><strong>المساحة التي يؤثّر عليها القانون</strong><span>area — الوحدة: m²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>T</dt>
+      <dd><strong>درجة الحرارة المطلقة بالكلفن (لا تستخدم °C في قوانين الغازات)</strong><span>absolute temperature in kelvin — الوحدة: K</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">P = σ e A T⁴</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Radiation (Stefan–Boltzmann)». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Net radiation exchange</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">P<sub>net</sub> = σ e A (T₂⁴ - T₁⁴)</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Dewar silvering lowers emissivity e (radiation), not conduction.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Net radiation exchange» ثم اقرأ العلاقة نفسها: P_net = σ e A (T₂⁴ - T₁⁴). هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: P يعني الضغط = القوة الموزّعة على وحدة المساحة ووحدته Pa = N/m²؛ σ يعني ثابت ستيفان–بولتزمان = 5.67×10⁻⁸ ووحدته W/(m²·K⁴)؛ e يعني معامل الإشعاع: من 0 (لا يشعّ) إلى 1 (جسم أسود) ووحدته بلا وحدة؛ A يعني المساحة التي يؤثّر عليها القانون ووحدته m²؛ T_2 يعني درجة الحرارة المطلقة بالكلفن (لا تستخدم °C في قوانين الغازات) (الحالة الثانية أو الجسم الثاني) ووحدته K؛ T_1 يعني درجة الحرارة المطلقة بالكلفن (لا تستخدم °C في قوانين الغازات) (الحالة الأولى أو الجسم الأول) ووحدته K.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>P</dt>
+      <dd><strong>الضغط = القوة الموزّعة على وحدة المساحة</strong><span>pressure — الوحدة: Pa = N/m²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>σ</dt>
+      <dd><strong>ثابت ستيفان–بولتزمان = 5.67×10⁻⁸</strong><span>Stefan–Boltzmann constant — الوحدة: W/(m²·K⁴)</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>e</dt>
+      <dd><strong>معامل الإشعاع: من 0 (لا يشعّ) إلى 1 (جسم أسود)</strong><span>emissivity (0 to 1) — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>A</dt>
+      <dd><strong>المساحة التي يؤثّر عليها القانون</strong><span>area — الوحدة: m²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>T<sub>2</sub></dt>
+      <dd><strong>درجة الحرارة المطلقة بالكلفن (لا تستخدم °C في قوانين الغازات) (الحالة الثانية أو الجسم الثاني)</strong><span>absolute temperature in kelvin (state 2 / body 2) — الوحدة: K</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>T<sub>1</sub></dt>
+      <dd><strong>درجة الحرارة المطلقة بالكلفن (لا تستخدم °C في قوانين الغازات) (الحالة الأولى أو الجسم الأول)</strong><span>absolute temperature in kelvin (state 1 / body 1) — الوحدة: K</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">P_net = σ e A (T₂⁴ - T₁⁴)</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Net radiation exchange». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Specific heat &amp; latent heat</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">Q = m c ΔT ; Q = m L</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Phase change uses mL, NOT mcΔT.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Specific heat &amp; latent heat» ثم اقرأ العلاقة نفسها: Q = m c ΔT ; Q = m L. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: T يعني درجة الحرارة المطلقة بالكلفن (لا تستخدم °C في قوانين الغازات) ووحدته K؛ ΔT يعني تغيّر T = القيمة النهائية − الابتدائية ووحدته نفس وحدة T؛ Q يعني كمية الحرارة الممتصّة أو المفقدة ووحدته J؛ m يعني الكتلة = كمية المادة التي تقاوم التغيّر في حركتها ووحدته kg؛ c يعني السعة الحرارية للجسم كله ووحدته J/K؛ L يعني الحرارة الكامنة لتغيير الحالة (مثل الذوبان) ووحدته J/kg.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>T</dt>
+      <dd><strong>درجة الحرارة المطلقة بالكلفن (لا تستخدم °C في قوانين الغازات)</strong><span>absolute temperature in kelvin — الوحدة: K</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ΔT</dt>
+      <dd><strong>تغيّر T = القيمة النهائية − الابتدائية</strong><span>change in T = final minus initial — الوحدة: نفس وحدة T</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>Q</dt>
+      <dd><strong>كمية الحرارة الممتصّة أو المفقدة</strong><span>quantity of heat absorbed or lost — الوحدة: J</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>m</dt>
+      <dd><strong>الكتلة = كمية المادة التي تقاوم التغيّر في حركتها</strong><span>mass — الوحدة: kg</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>c</dt>
+      <dd><strong>السعة الحرارية للجسم كله</strong><span>heat capacity of the whole body — الوحدة: J/K</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>L</dt>
+      <dd><strong>الحرارة الكامنة لتغيير الحالة (مثل الذوبان)</strong><span>latent heat — الوحدة: J/kg</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">Q = m c ΔT ; Q = m L</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Specific heat &amp; latent heat». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Calorimetry</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">Σ Q<sub>lost</sub> = Σ Q<sub>gained</sub></div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Include container heat capacity and phase changes.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Calorimetry» ثم اقرأ العلاقة نفسها: Σ Q_lost = Σ Q_gained. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: Q يعني كمية الحرارة الممتصّة أو المفقدة ووحدته J.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>Q</dt>
+      <dd><strong>كمية الحرارة الممتصّة أو المفقدة</strong><span>quantity of heat absorbed or lost — الوحدة: J</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">Σ Q_lost = Σ Q_gained</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Calorimetry». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
       </div>
     </section>
   <section class="section">

@@ -110,125 +110,2822 @@
   <section class="section">
     <div class="section-head"><div><div class="kicker">1 · Ideal gas</div><h2>الغاز المثالي</h2></div></div>
     <div class="formula-grid">
-      <div class="formula"><div class="flabel">Equation of state</div><div class="fbody">P V = n R T</div><div class="fnote">T in K, P absolute</div></div>
-      <div class="formula"><div class="flabel">Moles</div><div class="fbody">n = m/M = N/N<sub>A</sub></div><div class="fnote">m in g, M in g/mol</div></div>
-      <div class="formula"><div class="flabel">Density</div><div class="fbody">d = P M / (R T)</div><div class="fnote">Use consistent R and units</div></div>
-      <div class="formula"><div class="flabel">Molar mass from density</div><div class="fbody">M = d R T / P</div></div>
-      <div class="formula"><div class="flabel">Combined gas law</div><div class="fbody">P₁V₁/T₁ = P₂V₂/T₂</div><div class="fnote">Fixed mass</div></div>
-      <div class="formula"><div class="flabel">Boyle</div><div class="fbody">P₁V₁ = P₂V₂</div><div class="fnote">T, n constant</div></div>
-      <div class="formula"><div class="flabel">Charles</div><div class="fbody">V₁/T₁ = V₂/T₂</div><div class="fnote">P, n constant</div></div>
-      <div class="formula"><div class="flabel">Gay-Lussac</div><div class="fbody">P₁/T₁ = P₂/T₂</div><div class="fnote">V, n constant</div></div>
-      <div class="formula"><div class="flabel">Avogadro</div><div class="fbody">V₁/n₁ = V₂/n₂</div><div class="fnote">P, T constant</div></div>
-      <div class="formula"><div class="flabel">Molar volume at STP</div><div class="fbody">22.4 L/mol</div><div class="fnote">0 °C, 1 atm</div></div>
+      <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Equation of state</span><span class="flabel-en">Ideal gas law &amp; conversions</span></div>
+    <span class="law-id">c_ideal_gas</span>
+  </div>
+  <div class="fbody" aria-label="formula">P V = n R T</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> T in K, P absolute</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>قانون الغاز المثالي PV = nRT بيجمع أربع خصائص للغاز: الضغط P والحجم V وعدد المولات n ودرجة الحرارة المطلقة T.</li>
+    <li>الثابت R يتغيّر رقمه بتغيّر وحدات P وV: 0.0821 L·atm/(mol·K) لو V باللتر وP بـ atm، و8.314 J/(mol·K) لو V بـ m³ وP بـ Pa. اختار الرقم المناسب لوحدات السؤال!</li>
+    <li>نعوّض n = m/M فنطلع كثافة الغاز d = PM/(RT)، ومنها M = dRT/P لمعرفة الكتلة المولية لغاز مجهول.</li>
+    <li>عند 0°C و1 atm (الظروف القياسية STP) يشغل مول واحد من أي غاز مثالي 22.4 لتر.</li>
+    <li>لو نفس الغاز تغيّرت حالته من 1 لـ 2: P₁V₁/T₁ = P₂V₂/T₂ (بشرط T بالكلفن دايمًا).</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>P</dt>
+      <dd><strong>الضغط المطلق للغاز أو ضغط البخار</strong><span>absolute pressure / vapour pressure — الوحدة: atm أو Pa</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>V</dt>
+      <dd><strong>الحجم باللتر أو بالـ m³ حسب القانون</strong><span>volume — الوحدة: L أو m³</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>n</dt>
+      <dd><strong>عدد المولات = كتلة المادة ÷ كتلتها المولية</strong><span>number of moles — الوحدة: mol</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>R</dt>
+      <dd><strong>ثابت الغازات العام = 0.0821 L·atm/(mol·K) أو 8.314 J/(mol·K)</strong><span>universal gas constant — الوحدة: حسب الوحدات</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>T</dt>
+      <dd><strong>درجة الحرارة المطلقة بالكلفن</strong><span>absolute temperature — الوحدة: K</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="gases.html#law-c_units">c_units</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">PV = nRT</div>
+      <div class="proof-step">قانون الحالة للغاز المثالي (جزيئات بلا حجم بلا تجاذب).</div>
+    </li>
+    <li>
+      <div class="proof-equation">n = m/M  ⇒  PV = (m/M)RT  ⇒  d = PM/(RT)</div>
+      <div class="proof-step">نعوّض عدد المولات ونستخرج الكثافة.</div>
+    </li>
+    <li>
+      <div class="proof-equation">V_m = RT/P = (0.0821×273.15)/1 ≈ 22.4 L/mol</div>
+      <div class="proof-step">نعوّض n = 1 عند STP.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>PV بوحدة L·atm أو J، وT بالكلفن</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>استخدام R = 0.0821 مع الضغط بالـ Pa، أو نسيان تحويل °C إلى K.</span></div>
+  </div>
+</div>
+      <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Moles</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">n = m/M = N/N<sub>A</sub></div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> m in g, M in g/mol</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Moles» ثم اقرأ العلاقة نفسها: n = m/M = N/N_A. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: n يعني عدد المولات = كتلة المادة ÷ كتلتها المولية ووحدته mol؛ m يعني الكتلة بالجرام أو المولالية حسب القانون ووحدته g أو mol/kg؛ N_A يعني النورمالية = عدد المكافئات لكل لتر (الجسم A أو المادة A) ووحدته eq/L.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>n</dt>
+      <dd><strong>عدد المولات = كتلة المادة ÷ كتلتها المولية</strong><span>number of moles — الوحدة: mol</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>m</dt>
+      <dd><strong>الكتلة بالجرام أو المولالية حسب القانون</strong><span>mass in grams / molality — الوحدة: g أو mol/kg</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>N<sub>A</sub></dt>
+      <dd><strong>النورمالية = عدد المكافئات لكل لتر (الجسم A أو المادة A)</strong><span>normality (body A / species A) — الوحدة: eq/L</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">n = m/M = N/N_A</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Moles». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+      <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Density</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">d = P M / (R T)</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Use consistent R and units</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Density» ثم اقرأ العلاقة نفسها: d = P M / (R T). هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: d يعني الكثافة (density) أو القطر حسب القانون ووحدته g/mL أو m؛ P يعني الضغط المطلق للغاز أو ضغط البخار ووحدته atm أو Pa؛ M يعني الكتلة المولية = كتلة مول واحد ووحدته g/mol؛ R يعني ثابت الغازات العام = 0.0821 L·atm/(mol·K) أو 8.314 J/(mol·K) ووحدته حسب الوحدات؛ T يعني درجة الحرارة المطلقة بالكلفن ووحدته K.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>d</dt>
+      <dd><strong>الكثافة (density) أو القطر حسب القانون</strong><span>density / diameter — الوحدة: g/mL أو m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>P</dt>
+      <dd><strong>الضغط المطلق للغاز أو ضغط البخار</strong><span>absolute pressure / vapour pressure — الوحدة: atm أو Pa</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>M</dt>
+      <dd><strong>الكتلة المولية = كتلة مول واحد</strong><span>molar mass — الوحدة: g/mol</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>R</dt>
+      <dd><strong>ثابت الغازات العام = 0.0821 L·atm/(mol·K) أو 8.314 J/(mol·K)</strong><span>universal gas constant — الوحدة: حسب الوحدات</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>T</dt>
+      <dd><strong>درجة الحرارة المطلقة بالكلفن</strong><span>absolute temperature — الوحدة: K</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">d = P M / (R T)</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Density». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+      <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Molar mass from density</span><span class="flabel-en">Ideal gas law &amp; conversions</span></div>
+    <span class="law-id">c_ideal_gas</span>
+  </div>
+  <div class="fbody" aria-label="formula">M = d R T / P</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>قانون الغاز المثالي PV = nRT بيجمع أربع خصائص للغاز: الضغط P والحجم V وعدد المولات n ودرجة الحرارة المطلقة T.</li>
+    <li>الثابت R يتغيّر رقمه بتغيّر وحدات P وV: 0.0821 L·atm/(mol·K) لو V باللتر وP بـ atm، و8.314 J/(mol·K) لو V بـ m³ وP بـ Pa. اختار الرقم المناسب لوحدات السؤال!</li>
+    <li>نعوّض n = m/M فنطلع كثافة الغاز d = PM/(RT)، ومنها M = dRT/P لمعرفة الكتلة المولية لغاز مجهول.</li>
+    <li>عند 0°C و1 atm (الظروف القياسية STP) يشغل مول واحد من أي غاز مثالي 22.4 لتر.</li>
+    <li>لو نفس الغاز تغيّرت حالته من 1 لـ 2: P₁V₁/T₁ = P₂V₂/T₂ (بشرط T بالكلفن دايمًا).</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>M</dt>
+      <dd><strong>الكتلة المولية = كتلة مول واحد</strong><span>molar mass — الوحدة: g/mol</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>d</dt>
+      <dd><strong>الكثافة (density) أو القطر حسب القانون</strong><span>density / diameter — الوحدة: g/mL أو m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>R</dt>
+      <dd><strong>ثابت الغازات العام = 0.0821 L·atm/(mol·K) أو 8.314 J/(mol·K)</strong><span>universal gas constant — الوحدة: حسب الوحدات</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>T</dt>
+      <dd><strong>درجة الحرارة المطلقة بالكلفن</strong><span>absolute temperature — الوحدة: K</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>P</dt>
+      <dd><strong>الضغط المطلق للغاز أو ضغط البخار</strong><span>absolute pressure / vapour pressure — الوحدة: atm أو Pa</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="gases.html#law-c_units">c_units</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">PV = nRT</div>
+      <div class="proof-step">قانون الحالة للغاز المثالي (جزيئات بلا حجم بلا تجاذب).</div>
+    </li>
+    <li>
+      <div class="proof-equation">n = m/M  ⇒  PV = (m/M)RT  ⇒  d = PM/(RT)</div>
+      <div class="proof-step">نعوّض عدد المولات ونستخرج الكثافة.</div>
+    </li>
+    <li>
+      <div class="proof-equation">V_m = RT/P = (0.0821×273.15)/1 ≈ 22.4 L/mol</div>
+      <div class="proof-step">نعوّض n = 1 عند STP.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>PV بوحدة L·atm أو J، وT بالكلفن</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>استخدام R = 0.0821 مع الضغط بالـ Pa، أو نسيان تحويل °C إلى K.</span></div>
+  </div>
+</div>
+      <div class="formula law-card" id="law-c_ideal_gas" id="law-c_ideal_gas">
+  <div class="fhead">
+    <div><span class="flabel">Combined gas law</span><span class="flabel-en">Ideal gas law &amp; conversions</span></div>
+    <span class="law-id">c_ideal_gas</span>
+  </div>
+  <div class="fbody" aria-label="formula">P₁V₁/T₁ = P₂V₂/T₂</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Fixed mass</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>قانون الغاز المثالي PV = nRT بيجمع أربع خصائص للغاز: الضغط P والحجم V وعدد المولات n ودرجة الحرارة المطلقة T.</li>
+    <li>الثابت R يتغيّر رقمه بتغيّر وحدات P وV: 0.0821 L·atm/(mol·K) لو V باللتر وP بـ atm، و8.314 J/(mol·K) لو V بـ m³ وP بـ Pa. اختار الرقم المناسب لوحدات السؤال!</li>
+    <li>نعوّض n = m/M فنطلع كثافة الغاز d = PM/(RT)، ومنها M = dRT/P لمعرفة الكتلة المولية لغاز مجهول.</li>
+    <li>عند 0°C و1 atm (الظروف القياسية STP) يشغل مول واحد من أي غاز مثالي 22.4 لتر.</li>
+    <li>لو نفس الغاز تغيّرت حالته من 1 لـ 2: P₁V₁/T₁ = P₂V₂/T₂ (بشرط T بالكلفن دايمًا).</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>P<sub>1</sub></dt>
+      <dd><strong>الضغط المطلق للغاز أو ضغط البخار (الحالة الأولى أو الجسم الأول)</strong><span>absolute pressure / vapour pressure (state 1 / body 1) — الوحدة: atm أو Pa</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>V<sub>1</sub></dt>
+      <dd><strong>حجم الغاز</strong><span>gas volume — الوحدة: L أو m³</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>T<sub>1</sub></dt>
+      <dd><strong>درجة الحرارة المطلقة بالكلفن</strong><span>absolute temperature — الوحدة: K</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>P<sub>2</sub></dt>
+      <dd><strong>الضغط المطلق للغاز أو ضغط البخار (الحالة الثانية أو الجسم الثاني)</strong><span>absolute pressure / vapour pressure (state 2 / body 2) — الوحدة: atm أو Pa</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>V<sub>2</sub></dt>
+      <dd><strong>حجم الغاز</strong><span>gas volume — الوحدة: L أو m³</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>T<sub>2</sub></dt>
+      <dd><strong>درجة الحرارة المطلقة بالكلفن</strong><span>absolute temperature — الوحدة: K</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="gases.html#law-c_units">c_units</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">PV = nRT</div>
+      <div class="proof-step">قانون الحالة للغاز المثالي (جزيئات بلا حجم بلا تجاذب).</div>
+    </li>
+    <li>
+      <div class="proof-equation">n = m/M  ⇒  PV = (m/M)RT  ⇒  d = PM/(RT)</div>
+      <div class="proof-step">نعوّض عدد المولات ونستخرج الكثافة.</div>
+    </li>
+    <li>
+      <div class="proof-equation">V_m = RT/P = (0.0821×273.15)/1 ≈ 22.4 L/mol</div>
+      <div class="proof-step">نعوّض n = 1 عند STP.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>PV بوحدة L·atm أو J، وT بالكلفن</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>استخدام R = 0.0821 مع الضغط بالـ Pa، أو نسيان تحويل °C إلى K.</span></div>
+  </div>
+</div>
+      <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Boyle</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">P₁V₁ = P₂V₂</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> T, n constant</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Boyle» ثم اقرأ العلاقة نفسها: P₁V₁ = P₂V₂. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: P_1 يعني الضغط المطلق للغاز أو ضغط البخار (الحالة الأولى أو الجسم الأول) ووحدته atm أو Pa؛ V_1 يعني حجم الغاز ووحدته L أو m³؛ P_2 يعني الضغط المطلق للغاز أو ضغط البخار (الحالة الثانية أو الجسم الثاني) ووحدته atm أو Pa؛ V_2 يعني حجم الغاز ووحدته L أو m³.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>P<sub>1</sub></dt>
+      <dd><strong>الضغط المطلق للغاز أو ضغط البخار (الحالة الأولى أو الجسم الأول)</strong><span>absolute pressure / vapour pressure (state 1 / body 1) — الوحدة: atm أو Pa</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>V<sub>1</sub></dt>
+      <dd><strong>حجم الغاز</strong><span>gas volume — الوحدة: L أو m³</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>P<sub>2</sub></dt>
+      <dd><strong>الضغط المطلق للغاز أو ضغط البخار (الحالة الثانية أو الجسم الثاني)</strong><span>absolute pressure / vapour pressure (state 2 / body 2) — الوحدة: atm أو Pa</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>V<sub>2</sub></dt>
+      <dd><strong>حجم الغاز</strong><span>gas volume — الوحدة: L أو m³</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">P₁V₁ = P₂V₂</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Boyle». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+      <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Charles</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">V₁/T₁ = V₂/T₂</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> P, n constant</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Charles» ثم اقرأ العلاقة نفسها: V₁/T₁ = V₂/T₂. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: V_1 يعني حجم الغاز ووحدته L أو m³؛ T_1 يعني درجة الحرارة المطلقة بالكلفن ووحدته K؛ V_2 يعني حجم الغاز ووحدته L أو m³؛ T_2 يعني درجة الحرارة المطلقة بالكلفن ووحدته K.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>V<sub>1</sub></dt>
+      <dd><strong>حجم الغاز</strong><span>gas volume — الوحدة: L أو m³</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>T<sub>1</sub></dt>
+      <dd><strong>درجة الحرارة المطلقة بالكلفن</strong><span>absolute temperature — الوحدة: K</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>V<sub>2</sub></dt>
+      <dd><strong>حجم الغاز</strong><span>gas volume — الوحدة: L أو m³</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>T<sub>2</sub></dt>
+      <dd><strong>درجة الحرارة المطلقة بالكلفن</strong><span>absolute temperature — الوحدة: K</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">V₁/T₁ = V₂/T₂</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Charles». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+      <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Gay-Lussac</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">P₁/T₁ = P₂/T₂</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> V, n constant</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Gay-Lussac» ثم اقرأ العلاقة نفسها: P₁/T₁ = P₂/T₂. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: P_1 يعني الضغط المطلق للغاز أو ضغط البخار (الحالة الأولى أو الجسم الأول) ووحدته atm أو Pa؛ T_1 يعني درجة الحرارة المطلقة بالكلفن (الحالة الأولى أو الجسم الأول) ووحدته K؛ P_2 يعني الضغط المطلق للغاز أو ضغط البخار (الحالة الثانية أو الجسم الثاني) ووحدته atm أو Pa؛ T_2 يعني درجة الحرارة المطلقة بالكلفن (الحالة الثانية أو الجسم الثاني) ووحدته K.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>P<sub>1</sub></dt>
+      <dd><strong>الضغط المطلق للغاز أو ضغط البخار (الحالة الأولى أو الجسم الأول)</strong><span>absolute pressure / vapour pressure (state 1 / body 1) — الوحدة: atm أو Pa</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>T<sub>1</sub></dt>
+      <dd><strong>درجة الحرارة المطلقة بالكلفن (الحالة الأولى أو الجسم الأول)</strong><span>absolute temperature (state 1 / body 1) — الوحدة: K</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>P<sub>2</sub></dt>
+      <dd><strong>الضغط المطلق للغاز أو ضغط البخار (الحالة الثانية أو الجسم الثاني)</strong><span>absolute pressure / vapour pressure (state 2 / body 2) — الوحدة: atm أو Pa</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>T<sub>2</sub></dt>
+      <dd><strong>درجة الحرارة المطلقة بالكلفن (الحالة الثانية أو الجسم الثاني)</strong><span>absolute temperature (state 2 / body 2) — الوحدة: K</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">P₁/T₁ = P₂/T₂</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Gay-Lussac». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+      <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Avogadro</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">V₁/n₁ = V₂/n₂</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> P, T constant</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Avogadro» ثم اقرأ العلاقة نفسها: V₁/n₁ = V₂/n₂. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: V_1 يعني الحجم باللتر أو بالـ m³ حسب القانون (الحالة الأولى أو الجسم الأول) ووحدته L أو m³؛ n_1 يعني عدد المولات = كتلة المادة ÷ كتلتها المولية (الحالة الأولى أو الجسم الأول) ووحدته mol؛ V_2 يعني الحجم باللتر أو بالـ m³ حسب القانون (الحالة الثانية أو الجسم الثاني) ووحدته L أو m³؛ n_2 يعني عدد المولات = كتلة المادة ÷ كتلتها المولية (الحالة الثانية أو الجسم الثاني) ووحدته mol.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>V<sub>1</sub></dt>
+      <dd><strong>الحجم باللتر أو بالـ m³ حسب القانون (الحالة الأولى أو الجسم الأول)</strong><span>volume (state 1 / body 1) — الوحدة: L أو m³</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>n<sub>1</sub></dt>
+      <dd><strong>عدد المولات = كتلة المادة ÷ كتلتها المولية (الحالة الأولى أو الجسم الأول)</strong><span>number of moles (state 1 / body 1) — الوحدة: mol</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>V<sub>2</sub></dt>
+      <dd><strong>الحجم باللتر أو بالـ m³ حسب القانون (الحالة الثانية أو الجسم الثاني)</strong><span>volume (state 2 / body 2) — الوحدة: L أو m³</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>n<sub>2</sub></dt>
+      <dd><strong>عدد المولات = كتلة المادة ÷ كتلتها المولية (الحالة الثانية أو الجسم الثاني)</strong><span>number of moles (state 2 / body 2) — الوحدة: mol</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">V₁/n₁ = V₂/n₂</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Avogadro». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+      <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Molar volume at STP</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">22.4 L/mol</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> 0 °C, 1 atm</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Molar volume at STP» ثم اقرأ العلاقة نفسها: 22.4 L/mol. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: L يعني طول الخلية أو مسافة القطبين ووحدته m.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>L</dt>
+      <dd><strong>طول الخلية أو مسافة القطبين</strong><span>length between electrodes — الوحدة: m</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">22.4 L/mol</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Molar volume at STP». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
     </div>
   </section>
 
   <section class="section">
     <div class="section-head"><div><div class="kicker">2 · Gas mixtures</div><h2>مخاليط الغازات</h2></div></div>
     <div class="formula-grid">
-      <div class="formula"><div class="flabel">Dalton's law</div><div class="fbody">P<sub>t</sub> = ΣP<sub>i</sub></div><div class="fnote">Non-reacting gases</div></div>
-      <div class="formula"><div class="flabel">Mole fraction</div><div class="fbody">y<sub>i</sub> = n<sub>i</sub>/n<sub>t</sub></div><div class="fnote">Σy<sub>i</sub> = 1</div></div>
-      <div class="formula"><div class="flabel">Partial pressure</div><div class="fbody">P<sub>i</sub> = y<sub>i</sub>P<sub>t</sub></div><div class="fnote">Also volume fraction for ideal gases</div></div>
-      <div class="formula"><div class="flabel">Average molar mass</div><div class="fbody">M<sub>avg</sub> = Σy<sub>i</sub>M<sub>i</sub></div><div class="fnote">Mole-fraction weighted</div></div>
-      <div class="formula"><div class="flabel">Graham's law</div><div class="fbody">D₁/D₂ = √(M₂/M₁)</div><div class="fnote">Same T and P</div></div>
-      <div class="formula"><div class="flabel">Air as O₂ + N₂</div><div class="fbody">n<sub>air</sub> = n<sub>O₂</sub>/0.21</div><div class="fnote">Molar basis, dry air</div></div>
+      <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Dalton&#x27;s law</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">Pt</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Non-reacting gases</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>عنوان البطاقة هو «Dalton&#x27;s law». اقرأ العبارة كما هي، ثم حدّد الكمية أو الفكرة التي تصفها بدل التعامل معها كمعادلة للحساب.</li>
+    <li>اربط العبارة بمعناها الفيزيائي أو الرياضي: Pt. لا تستخدمها إلا عندما تنطبق الشروط المذكورة في الدرس أو السؤال.</li>
+    <li>إن احتوت البطاقة على رموز، فمعانيها هنا: لا توجد متغيرات مستقلة في هذه العبارة..</li>
+    <li>اكتب المعطيات بجانب الكمية المقابلة، ثم اشرح بجملة لماذا تنطبق العلاقة قبل اختيارها للإجابة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar"><dt>—</dt><dd><strong>لا توجد رموز رياضية مستقلة في هذه البطاقة المفاهيمية.</strong><span>Conceptual card — no independent variable symbols</span></dd></div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">Pt</div>
+      <div class="proof-step">هذه علاقة وصفية بعنوان «Dalton&#x27;s law»، وليست خطوة جبرية مشتقة هنا. ابدأ من معناها، وطبّقها فقط عند تحقق شروطها.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+      <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Mole fraction</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">yi</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Σyi</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>عنوان البطاقة هو «Mole fraction». اقرأ العبارة كما هي، ثم حدّد الكمية أو الفكرة التي تصفها بدل التعامل معها كمعادلة للحساب.</li>
+    <li>اربط العبارة بمعناها الفيزيائي أو الرياضي: yi. لا تستخدمها إلا عندما تنطبق الشروط المذكورة في الدرس أو السؤال.</li>
+    <li>إن احتوت البطاقة على رموز، فمعانيها هنا: لا توجد متغيرات مستقلة في هذه العبارة..</li>
+    <li>اكتب المعطيات بجانب الكمية المقابلة، ثم اشرح بجملة لماذا تنطبق العلاقة قبل اختيارها للإجابة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar"><dt>—</dt><dd><strong>لا توجد رموز رياضية مستقلة في هذه البطاقة المفاهيمية.</strong><span>Conceptual card — no independent variable symbols</span></dd></div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">yi</div>
+      <div class="proof-step">هذه علاقة وصفية بعنوان «Mole fraction»، وليست خطوة جبرية مشتقة هنا. ابدأ من معناها، وطبّقها فقط عند تحقق شروطها.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+      <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Partial pressure</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">Pi</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Also volume fraction for ideal gases</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>عنوان البطاقة هو «Partial pressure». اقرأ العبارة كما هي، ثم حدّد الكمية أو الفكرة التي تصفها بدل التعامل معها كمعادلة للحساب.</li>
+    <li>اربط العبارة بمعناها الفيزيائي أو الرياضي: Pi. لا تستخدمها إلا عندما تنطبق الشروط المذكورة في الدرس أو السؤال.</li>
+    <li>إن احتوت البطاقة على رموز، فمعانيها هنا: لا توجد متغيرات مستقلة في هذه العبارة..</li>
+    <li>اكتب المعطيات بجانب الكمية المقابلة، ثم اشرح بجملة لماذا تنطبق العلاقة قبل اختيارها للإجابة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar"><dt>—</dt><dd><strong>لا توجد رموز رياضية مستقلة في هذه البطاقة المفاهيمية.</strong><span>Conceptual card — no independent variable symbols</span></dd></div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">Pi</div>
+      <div class="proof-step">هذه علاقة وصفية بعنوان «Partial pressure»، وليست خطوة جبرية مشتقة هنا. ابدأ من معناها، وطبّقها فقط عند تحقق شروطها.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+      <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Average molar mass</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">Mavg</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Mole-fraction weighted</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>عنوان البطاقة هو «Average molar mass». اقرأ العبارة كما هي، ثم حدّد الكمية أو الفكرة التي تصفها بدل التعامل معها كمعادلة للحساب.</li>
+    <li>اربط العبارة بمعناها الفيزيائي أو الرياضي: Mavg. لا تستخدمها إلا عندما تنطبق الشروط المذكورة في الدرس أو السؤال.</li>
+    <li>إن احتوت البطاقة على رموز، فمعانيها هنا: لا توجد متغيرات مستقلة في هذه العبارة..</li>
+    <li>اكتب المعطيات بجانب الكمية المقابلة، ثم اشرح بجملة لماذا تنطبق العلاقة قبل اختيارها للإجابة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar"><dt>—</dt><dd><strong>لا توجد رموز رياضية مستقلة في هذه البطاقة المفاهيمية.</strong><span>Conceptual card — no independent variable symbols</span></dd></div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">Mavg</div>
+      <div class="proof-step">هذه علاقة وصفية بعنوان «Average molar mass»، وليست خطوة جبرية مشتقة هنا. ابدأ من معناها، وطبّقها فقط عند تحقق شروطها.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+      <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Graham&#x27;s law</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">D₁/D₂ = √(M₂/M₁)</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Same T and P</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Graham&#x27;s law» ثم اقرأ العلاقة نفسها: D₁/D₂ = √(M₂/M₁). هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: D_1 يعني معدل انتشار أو نفاذ الغاز (أسرع للأخف) ووحدته حسب الوحدة؛ D_2 يعني معدل انتشار أو نفاذ الغاز (أسرع للأخف) ووحدته حسب الوحدة؛ M_2 يعني الكتلة المولية = كتلة مول واحد (الحالة الثانية أو الجسم الثاني) ووحدته g/mol؛ M_1 يعني الكتلة المولية = كتلة مول واحد (الحالة الأولى أو الجسم الأول) ووحدته g/mol.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>D<sub>1</sub></dt>
+      <dd><strong>معدل انتشار أو نفاذ الغاز (أسرع للأخف)</strong><span>rate of diffusion / effusion — الوحدة: حسب الوحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>D<sub>2</sub></dt>
+      <dd><strong>معدل انتشار أو نفاذ الغاز (أسرع للأخف)</strong><span>rate of diffusion / effusion — الوحدة: حسب الوحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>M<sub>2</sub></dt>
+      <dd><strong>الكتلة المولية = كتلة مول واحد (الحالة الثانية أو الجسم الثاني)</strong><span>molar mass (state 2 / body 2) — الوحدة: g/mol</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>M<sub>1</sub></dt>
+      <dd><strong>الكتلة المولية = كتلة مول واحد (الحالة الأولى أو الجسم الأول)</strong><span>molar mass (state 1 / body 1) — الوحدة: g/mol</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">D₁/D₂ = √(M₂/M₁)</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Graham&#x27;s law». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+      <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Air as O₂ + N₂</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">nair</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Molar basis, dry air</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>عنوان البطاقة هو «Air as O₂ + N₂». اقرأ العبارة كما هي، ثم حدّد الكمية أو الفكرة التي تصفها بدل التعامل معها كمعادلة للحساب.</li>
+    <li>اربط العبارة بمعناها الفيزيائي أو الرياضي: nair. لا تستخدمها إلا عندما تنطبق الشروط المذكورة في الدرس أو السؤال.</li>
+    <li>إن احتوت البطاقة على رموز، فمعانيها هنا: لا توجد متغيرات مستقلة في هذه العبارة..</li>
+    <li>اكتب المعطيات بجانب الكمية المقابلة، ثم اشرح بجملة لماذا تنطبق العلاقة قبل اختيارها للإجابة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar"><dt>—</dt><dd><strong>لا توجد رموز رياضية مستقلة في هذه البطاقة المفاهيمية.</strong><span>Conceptual card — no independent variable symbols</span></dd></div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">nair</div>
+      <div class="proof-step">هذه علاقة وصفية بعنوان «Air as O₂ + N₂»، وليست خطوة جبرية مشتقة هنا. ابدأ من معناها، وطبّقها فقط عند تحقق شروطها.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
     </div>
   </section>
 
   <section class="section">
     <div class="section-head"><div><div class="kicker">3 · Real gases</div><h2>الغازات الحقيقية</h2></div></div>
     <div class="formula-grid">
-      <div class="formula"><div class="flabel">Compressibility factor</div><div class="fbody">Z = P V / (n R T)</div><div class="fnote">Ideal: Z = 1</div></div>
-      <div class="formula"><div class="flabel">Van der Waals</div><div class="fbody">(P + a n²/V²)(V − n b) = n R T</div><div class="fnote">a = attraction; b = excluded volume</div></div>
-      <div class="formula"><div class="flabel">Pressure form</div><div class="fbody">P = nRT/(V − nb) − a n²/V²</div><div class="fnote">Solve for P directly</div></div>
-      <div class="formula"><div class="flabel">Ideal conditions</div><div class="fbody">Low P, high T</div><div class="fnote">Molecules far apart</div></div>
+      <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Compressibility factor</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">Z = P V / (n R T)</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Ideal: Z = 1</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Compressibility factor» ثم اقرأ العلاقة نفسها: Z = P V / (n R T). هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: Z يعني عامل الانضغاطية = 1 للغاز المثالي تمامًا ووحدته بلا وحدة؛ P يعني الضغط المطلق للغاز أو ضغط البخار ووحدته atm أو Pa؛ V يعني الحجم باللتر أو بالـ m³ حسب القانون ووحدته L أو m³؛ n يعني عدد المولات = كتلة المادة ÷ كتلتها المولية ووحدته mol؛ R يعني ثابت الغازات العام = 0.0821 L·atm/(mol·K) أو 8.314 J/(mol·K) ووحدته حسب الوحدات؛ T يعني درجة الحرارة المطلقة بالكلفن ووحدته K.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>Z</dt>
+      <dd><strong>عامل الانضغاطية = 1 للغاز المثالي تمامًا</strong><span>compressibility factor — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>P</dt>
+      <dd><strong>الضغط المطلق للغاز أو ضغط البخار</strong><span>absolute pressure / vapour pressure — الوحدة: atm أو Pa</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>V</dt>
+      <dd><strong>الحجم باللتر أو بالـ m³ حسب القانون</strong><span>volume — الوحدة: L أو m³</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>n</dt>
+      <dd><strong>عدد المولات = كتلة المادة ÷ كتلتها المولية</strong><span>number of moles — الوحدة: mol</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>R</dt>
+      <dd><strong>ثابت الغازات العام = 0.0821 L·atm/(mol·K) أو 8.314 J/(mol·K)</strong><span>universal gas constant — الوحدة: حسب الوحدات</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>T</dt>
+      <dd><strong>درجة الحرارة المطلقة بالكلفن</strong><span>absolute temperature — الوحدة: K</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">Z = P V / (n R T)</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Compressibility factor». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+      <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Van der Waals</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">(P + a n²/V²)(V − n b) = n R T</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> a = attraction; b = excluded volume</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Van der Waals» ثم اقرأ العلاقة نفسها: (P + a n²/V²)(V − n b) = n R T. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: P يعني الضغط المطلق للغاز أو ضغط البخار ووحدته atm أو Pa؛ a يعني تصحيح قوى التجاذب بين جزيئات الغاز الحقيقي ووحدته Pa·m⁶/mol²؛ n يعني عدد المولات = كتلة المادة ÷ كتلتها المولية ووحدته mol؛ V يعني الحجم باللتر أو بالـ m³ حسب القانون ووحدته L أو m³؛ b يعني الحجم الذي تشغله جزيئات المول الواحد فعليًا ووحدته m³/mol؛ R يعني ثابت الغازات العام = 0.0821 L·atm/(mol·K) أو 8.314 J/(mol·K) ووحدته حسب الوحدات؛ T يعني درجة الحرارة المطلقة بالكلفن ووحدته K.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>P</dt>
+      <dd><strong>الضغط المطلق للغاز أو ضغط البخار</strong><span>absolute pressure / vapour pressure — الوحدة: atm أو Pa</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>a</dt>
+      <dd><strong>تصحيح قوى التجاذب بين جزيئات الغاز الحقيقي</strong><span>van der Waals attraction correction — الوحدة: Pa·m⁶/mol²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>n</dt>
+      <dd><strong>عدد المولات = كتلة المادة ÷ كتلتها المولية</strong><span>number of moles — الوحدة: mol</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>V</dt>
+      <dd><strong>الحجم باللتر أو بالـ m³ حسب القانون</strong><span>volume — الوحدة: L أو m³</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>b</dt>
+      <dd><strong>الحجم الذي تشغله جزيئات المول الواحد فعليًا</strong><span>excluded volume per mole — الوحدة: m³/mol</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>R</dt>
+      <dd><strong>ثابت الغازات العام = 0.0821 L·atm/(mol·K) أو 8.314 J/(mol·K)</strong><span>universal gas constant — الوحدة: حسب الوحدات</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>T</dt>
+      <dd><strong>درجة الحرارة المطلقة بالكلفن</strong><span>absolute temperature — الوحدة: K</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">(P + a n²/V²)(V − n b) = n R T</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Van der Waals». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+      <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Pressure form</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">P = nRT/(V − nb) − a n²/V²</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Solve for P directly</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Pressure form» ثم اقرأ العلاقة نفسها: P = nRT/(V − nb) − a n²/V². هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: P يعني الضغط المطلق للغاز أو ضغط البخار ووحدته atm أو Pa؛ V يعني الحجم باللتر أو بالـ m³ حسب القانون ووحدته L أو m³؛ a يعني تصحيح قوى التجاذب بين جزيئات الغاز الحقيقي ووحدته Pa·m⁶/mol²؛ n يعني عدد المولات = كتلة المادة ÷ كتلتها المولية ووحدته mol.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>P</dt>
+      <dd><strong>الضغط المطلق للغاز أو ضغط البخار</strong><span>absolute pressure / vapour pressure — الوحدة: atm أو Pa</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>V</dt>
+      <dd><strong>الحجم باللتر أو بالـ m³ حسب القانون</strong><span>volume — الوحدة: L أو m³</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>a</dt>
+      <dd><strong>تصحيح قوى التجاذب بين جزيئات الغاز الحقيقي</strong><span>van der Waals attraction correction — الوحدة: Pa·m⁶/mol²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>n</dt>
+      <dd><strong>عدد المولات = كتلة المادة ÷ كتلتها المولية</strong><span>number of moles — الوحدة: mol</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">P = nRT/(V − nb) − a n²/V²</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Pressure form». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+      <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Ideal conditions</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">Low P, high T</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Molecules far apart</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>عنوان البطاقة هو «Ideal conditions». اقرأ العبارة كما هي، ثم حدّد الكمية أو الفكرة التي تصفها بدل التعامل معها كمعادلة للحساب.</li>
+    <li>اربط العبارة بمعناها الفيزيائي أو الرياضي: Low P, high T. لا تستخدمها إلا عندما تنطبق الشروط المذكورة في الدرس أو السؤال.</li>
+    <li>إن احتوت البطاقة على رموز، فمعانيها هنا: P يعني الضغط المطلق للغاز أو ضغط البخار ووحدته atm أو Pa؛ T يعني درجة الحرارة المطلقة بالكلفن ووحدته K.</li>
+    <li>اكتب المعطيات بجانب الكمية المقابلة، ثم اشرح بجملة لماذا تنطبق العلاقة قبل اختيارها للإجابة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>P</dt>
+      <dd><strong>الضغط المطلق للغاز أو ضغط البخار</strong><span>absolute pressure / vapour pressure — الوحدة: atm أو Pa</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>T</dt>
+      <dd><strong>درجة الحرارة المطلقة بالكلفن</strong><span>absolute temperature — الوحدة: K</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">Low P, high T</div>
+      <div class="proof-step">هذه علاقة وصفية بعنوان «Ideal conditions»، وليست خطوة جبرية مشتقة هنا. ابدأ من معناها، وطبّقها فقط عند تحقق شروطها.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
     </div>
   </section>
 
   <section class="section">
     <div class="section-head"><div><div class="kicker">4 · Material balance</div><h2>الموازنة المادية</h2></div></div>
     <div class="formula-grid">
-      <div class="formula"><div class="flabel">Overall balance</div><div class="fbody">In = Out + Accumulation</div><div class="fnote">Steady state: Accumulation = 0</div></div>
-      <div class="formula"><div class="flabel">Distillation</div><div class="fbody">F = D + W</div><div class="fnote">Feed = distillate + bottoms</div></div>
-      <div class="formula"><div class="flabel">Component balance</div><div class="fbody">F x<sub>F</sub> = D x<sub>D</sub> + W x<sub>W</sub></div><div class="fnote">x = mass or mole fraction</div></div>
-      <div class="formula"><div class="flabel">Mixing</div><div class="fbody">m₁x₁ + m₂x₂ = m<sub>total</sub>x<sub>total</sub></div><div class="fnote">Conservation of component</div></div>
-      <div class="formula"><div class="flabel">Drying / evaporation</div><div class="fbody">Solute balance: F x<sub>F</sub> = P x<sub>P</sub></div><div class="fnote">Water leaves, solute stays</div></div>
-      <div class="formula"><div class="flabel">Basis</div><div class="fbody">100 kg or 100 kgmol or 1 h</div><div class="fnote">Choose the most informative stream</div></div>
+      <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Overall balance</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">In = Out + Accumulation</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Steady state: Accumulation = 0</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Overall balance» ثم اقرأ العلاقة نفسها: In = Out + Accumulation. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: ارجع لمعاني الرموز الظاهرة في المعادلة..</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar"><dt>الرموز</dt><dd><strong>يجب تعريف الرموز حسب السياق المكتوب في المعادلة.</strong><span>All symbols follow the surrounding context</span></dd></div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">In = Out + Accumulation</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Overall balance». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+      <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Distillation</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">F = D + W</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Feed = distillate + bottoms</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Distillation» ثم اقرأ العلاقة نفسها: F = D + W. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: F يعني معدل التغذية الداخلة للوحدة ووحدته kg/s أو kgmol/h؛ D يعني معدل التدفق الخارج (التقطير) أو معامل الانتشار ووحدته kg/s أو kgmol/h؛ W يعني معدل التدفق الخارج الآخر (القاع / المخلفات) ووحدته kg/s أو kgmol/h.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>F</dt>
+      <dd><strong>معدل التغذية الداخلة للوحدة</strong><span>feed flow rate — الوحدة: kg/s أو kgmol/h</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>D</dt>
+      <dd><strong>معدل التدفق الخارج (التقطير) أو معامل الانتشار</strong><span>distillate flow / diffusivity — الوحدة: kg/s أو kgmol/h</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>W</dt>
+      <dd><strong>معدل التدفق الخارج الآخر (القاع / المخلفات)</strong><span>bottom / waste flow rate — الوحدة: kg/s أو kgmol/h</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">F = D + W</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Distillation». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+      <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Component balance</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">F xF</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> x = mass or mole fraction</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>عنوان البطاقة هو «Component balance». اقرأ العبارة كما هي، ثم حدّد الكمية أو الفكرة التي تصفها بدل التعامل معها كمعادلة للحساب.</li>
+    <li>اربط العبارة بمعناها الفيزيائي أو الرياضي: F xF. لا تستخدمها إلا عندما تنطبق الشروط المذكورة في الدرس أو السؤال.</li>
+    <li>إن احتوت البطاقة على رموز، فمعانيها هنا: F يعني معدل التغذية الداخلة للوحدة ووحدته kg/s أو kgmol/h.</li>
+    <li>اكتب المعطيات بجانب الكمية المقابلة، ثم اشرح بجملة لماذا تنطبق العلاقة قبل اختيارها للإجابة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>F</dt>
+      <dd><strong>معدل التغذية الداخلة للوحدة</strong><span>feed flow rate — الوحدة: kg/s أو kgmol/h</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">F xF</div>
+      <div class="proof-step">هذه علاقة وصفية بعنوان «Component balance»، وليست خطوة جبرية مشتقة هنا. ابدأ من معناها، وطبّقها فقط عند تحقق شروطها.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+      <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Mixing</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">m₁x₁ + m₂x₂ = mtotal</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Conservation of component</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Mixing» ثم اقرأ العلاقة نفسها: m₁x₁ + m₂x₂ = mtotal. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: m_1 يعني الكتلة بالجرام أو المولالية حسب القانون (الحالة الأولى أو الجسم الأول) ووحدته g أو mol/kg؛ x_1 يعني كسر المكوّن في الطور السائل أو الكسر المولي (الحالة الأولى أو الجسم الأول) ووحدته بلا وحدة؛ m_2 يعني الكتلة بالجرام أو المولالية حسب القانون (الحالة الثانية أو الجسم الثاني) ووحدته g أو mol/kg؛ x_2 يعني كسر المكوّن في الطور السائل أو الكسر المولي (الحالة الثانية أو الجسم الثاني) ووحدته بلا وحدة.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>m<sub>1</sub></dt>
+      <dd><strong>الكتلة بالجرام أو المولالية حسب القانون (الحالة الأولى أو الجسم الأول)</strong><span>mass in grams / molality (state 1 / body 1) — الوحدة: g أو mol/kg</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>x<sub>1</sub></dt>
+      <dd><strong>كسر المكوّن في الطور السائل أو الكسر المولي (الحالة الأولى أو الجسم الأول)</strong><span>mass / mole fraction in liquid (state 1 / body 1) — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>m<sub>2</sub></dt>
+      <dd><strong>الكتلة بالجرام أو المولالية حسب القانون (الحالة الثانية أو الجسم الثاني)</strong><span>mass in grams / molality (state 2 / body 2) — الوحدة: g أو mol/kg</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>x<sub>2</sub></dt>
+      <dd><strong>كسر المكوّن في الطور السائل أو الكسر المولي (الحالة الثانية أو الجسم الثاني)</strong><span>mass / mole fraction in liquid (state 2 / body 2) — الوحدة: بلا وحدة</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">m₁x₁ + m₂x₂ = mtotal</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Mixing». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+      <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Drying / evaporation</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">Solute balance: F xF</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Water leaves, solute stays</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>عنوان البطاقة هو «Drying / evaporation». اقرأ العبارة كما هي، ثم حدّد الكمية أو الفكرة التي تصفها بدل التعامل معها كمعادلة للحساب.</li>
+    <li>اربط العبارة بمعناها الفيزيائي أو الرياضي: Solute balance: F xF. لا تستخدمها إلا عندما تنطبق الشروط المذكورة في الدرس أو السؤال.</li>
+    <li>إن احتوت البطاقة على رموز، فمعانيها هنا: F يعني معدل التغذية الداخلة للوحدة ووحدته kg/s أو kgmol/h.</li>
+    <li>اكتب المعطيات بجانب الكمية المقابلة، ثم اشرح بجملة لماذا تنطبق العلاقة قبل اختيارها للإجابة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>F</dt>
+      <dd><strong>معدل التغذية الداخلة للوحدة</strong><span>feed flow rate — الوحدة: kg/s أو kgmol/h</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">Solute balance: F xF</div>
+      <div class="proof-step">هذه علاقة وصفية بعنوان «Drying / evaporation»، وليست خطوة جبرية مشتقة هنا. ابدأ من معناها، وطبّقها فقط عند تحقق شروطها.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+      <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Basis</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">100 kg or 100 kgmol or 1 h</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Choose the most informative stream</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Basis» ثم اقرأ العلاقة نفسها: 100 kg or 100 kgmol or 1 h. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: h يعني ساعة (وحدة زمن) أو ارتفاع ووحدته h أو m.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>h</dt>
+      <dd><strong>ساعة (وحدة زمن) أو ارتفاع</strong><span>hour (time unit) / height — الوحدة: h أو m</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">100 kg or 100 kgmol or 1 h</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Basis». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
     </div>
   </section>
 
   <section class="section">
     <div class="section-head"><div><div class="kicker">5 · Reaction &amp; combustion</div><h2>التفاعل والاحتراق</h2></div></div>
     <div class="formula-grid">
-      <div class="formula"><div class="flabel">Stoichiometric ratio</div><div class="fbody">n<sub>A</sub>/n<sub>B</sub> = ν<sub>A</sub>/ν<sub>B</sub></div><div class="fnote">From balanced equation</div></div>
-      <div class="formula"><div class="flabel">Fractional conversion</div><div class="fbody">f = n<sub>reacted</sub>/n<sub>fed</sub></div><div class="fnote">% conversion = 100f</div></div>
-      <div class="formula"><div class="flabel">% excess reactant</div><div class="fbody">(fed − theoretical)/theoretical × 100</div><div class="fnote">Theoretical = stoichiometric</div></div>
-      <div class="formula"><div class="flabel">% yield</div><div class="fbody">actual product/theoretical product × 100</div><div class="fnote">Theoretical from limiting reactant</div></div>
-      <div class="formula"><div class="flabel">Theoretical O₂</div><div class="fbody">C → CO₂: 1 O₂ per C</div><div class="fnote">H → H₂O: ¼ O₂ per H</div></div>
-      <div class="formula"><div class="flabel">Theoretical air</div><div class="fbody">Air = O₂/0.21</div><div class="fnote">Molar basis</div></div>
-      <div class="formula"><div class="flabel">% excess air</div><div class="fbody">(O₂ supplied − O₂ theoretical)/O₂ theoretical × 100</div><div class="fnote">Same percentage as air excess</div></div>
-      <div class="formula"><div class="flabel">Orsat (dry)</div><div class="fbody">CO₂ + O₂ + N₂ (+ CO) = 100%</div><div class="fnote">Water removed</div></div>
+      <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Stoichiometric ratio</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">nA</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> From balanced equation</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>عنوان البطاقة هو «Stoichiometric ratio». اقرأ العبارة كما هي، ثم حدّد الكمية أو الفكرة التي تصفها بدل التعامل معها كمعادلة للحساب.</li>
+    <li>اربط العبارة بمعناها الفيزيائي أو الرياضي: nA. لا تستخدمها إلا عندما تنطبق الشروط المذكورة في الدرس أو السؤال.</li>
+    <li>إن احتوت البطاقة على رموز، فمعانيها هنا: N_A يعني النورمالية = عدد المكافئات لكل لتر (الجسم A أو المادة A) ووحدته eq/L.</li>
+    <li>اكتب المعطيات بجانب الكمية المقابلة، ثم اشرح بجملة لماذا تنطبق العلاقة قبل اختيارها للإجابة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>N<sub>A</sub></dt>
+      <dd><strong>النورمالية = عدد المكافئات لكل لتر (الجسم A أو المادة A)</strong><span>normality (body A / species A) — الوحدة: eq/L</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">nA</div>
+      <div class="proof-step">هذه علاقة وصفية بعنوان «Stoichiometric ratio»، وليست خطوة جبرية مشتقة هنا. ابدأ من معناها، وطبّقها فقط عند تحقق شروطها.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+      <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Fractional conversion</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">f = nreacted</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> % conversion = 100f</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Fractional conversion» ثم اقرأ العلاقة نفسها: f = nreacted. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: f يعني كسر التحويل = المولات التي تفاعلت ÷ المولات الداخلة ووحدته بلا وحدة.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>f</dt>
+      <dd><strong>كسر التحويل = المولات التي تفاعلت ÷ المولات الداخلة</strong><span>fractional conversion — الوحدة: بلا وحدة</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">f = nreacted</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Fractional conversion». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+      <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">% excess reactant</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">(fed − theoretical)/theoretical × 100</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Theoretical = stoichiometric</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «% excess reactant» ثم اقرأ العلاقة نفسها: (fed − theoretical)/theoretical × 100. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: ارجع لمعاني الرموز الظاهرة في المعادلة..</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar"><dt>الرموز</dt><dd><strong>يجب تعريف الرموز حسب السياق المكتوب في المعادلة.</strong><span>All symbols follow the surrounding context</span></dd></div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">(fed − theoretical)/theoretical × 100</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «% excess reactant». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+      <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">% yield</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">actual product/theoretical product × 100</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Theoretical from limiting reactant</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «% yield» ثم اقرأ العلاقة نفسها: actual product/theoretical product × 100. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: ارجع لمعاني الرموز الظاهرة في المعادلة..</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar"><dt>الرموز</dt><dd><strong>يجب تعريف الرموز حسب السياق المكتوب في المعادلة.</strong><span>All symbols follow the surrounding context</span></dd></div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">actual product/theoretical product × 100</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «% yield». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+      <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Theoretical O₂</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">C → CO₂: 1 O₂ per C</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> H → H₂O: ¼ O₂ per H</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Theoretical O₂» ثم اقرأ العلاقة نفسها: C → CO₂: 1 O₂ per C. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: CO₂ يعني ثاني أكسيد الكربون ووحدته مادة / أيون؛ O₂ يعني الأكسجين الجزيئي ووحدته مادة / أيون؛ C يعني التركيز = عدد المولات ÷ حجم المحلول ووحدته mol/L.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>CO₂</dt>
+      <dd><strong>ثاني أكسيد الكربون</strong><span>carbon dioxide — الوحدة: مادة / أيون</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>O₂</dt>
+      <dd><strong>الأكسجين الجزيئي</strong><span>molecular oxygen — الوحدة: مادة / أيون</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>C</dt>
+      <dd><strong>التركيز = عدد المولات ÷ حجم المحلول</strong><span>concentration — الوحدة: mol/L</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">C → CO₂: 1 O₂ per C</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Theoretical O₂». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+      <div class="formula law-card" id="law-c_stoich" id="law-c_stoich">
+  <div class="fhead">
+    <div><span class="flabel">Theoretical air</span><span class="flabel-en">Stoichiometry, conversion, excess &amp; yield</span></div>
+    <span class="law-id">c_stoich</span>
+  </div>
+  <div class="fbody" aria-label="formula">Air = O₂/0.21</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Molar basis</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>المعادلة الكيميائية الموزونة هي «وصفة»: بتقول لك كل كم نحتاج من كل مادة ونحصل على كل كم ناتج. النسبة بين أي مادتين = نسبة معامليهما: n_A/n_B = ν_A/ν_B.</li>
+    <li>التحويل الكسري f = المولات اللي تفاعلت فعليًا ÷ المولات اللي دخلت، والـ % = f × 100.</li>
+    <li>المادة «المحدِّدة» هي اللي تخلص أولًا وتوقف التفاعل، فالباقي من غيرها اسمه «فائض»: % فائض = (الداخل − النظري المطلوب) ÷ النظري × 100.</li>
+    <li>في الاحتراق نحسب الأكسجين النظري من المعادلة الموزونة (مثلًا C + O₂ → CO₂: مول O₂ لكل مول C)، وبما إن الهواء 21% O₂ حجمًا/مولًا: الهواء النظري = O₂/0.21.</li>
+    <li>الهواء الفائض % = (O₂ المُدخل − O₂ النظري)/O₂ النظري × 100، والعائد % = الناتج الفعلي ÷ الناتج النظري × 100.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>O₂</dt>
+      <dd><strong>الأكسجين الجزيئي</strong><span>molecular oxygen — الوحدة: مادة / أيون</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li>c_balance</li>
+    <li><a href="gases.html#law-c_units">c_units</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">n_A/ν_A = n_B/ν_B</div>
+      <div class="proof-step">من المعادلة الموزونة: تقدّم التفاعل واحد لكل المركات.</div>
+    </li>
+    <li>
+      <div class="proof-equation">f = n_reacted/n_fed</div>
+      <div class="proof-step">تعريف التحويل.</div>
+    </li>
+    <li>
+      <div class="proof-equation">% excess = (fed − theoretical)/theoretical × 100</div>
+      <div class="proof-step">الفرق بين ما أضفناه وما احتجناه فعليًا.</div>
+    </li>
+    <li>
+      <div class="proof-equation">Air_theor = O₂_theor / 0.21</div>
+      <div class="proof-step">الهواء يحتوي 21% أكسجين بالمول/الحجم.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>النسب والتحويلات بلا وحدة</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>حساب الفائض على أساس المولات بدل الكتلة في معادلة غير متساوية المولات، أو استخدام 0.21 مع كتلة الهواء.</span></div>
+  </div>
+</div>
+      <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">% excess air</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">(O₂ supplied − O₂ theoretical)/O₂ theoretical × 100</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Same percentage as air excess</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «% excess air» ثم اقرأ العلاقة نفسها: (O₂ supplied − O₂ theoretical)/O₂ theoretical × 100. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: O₂ يعني الأكسجين الجزيئي ووحدته مادة / أيون.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>O₂</dt>
+      <dd><strong>الأكسجين الجزيئي</strong><span>molecular oxygen — الوحدة: مادة / أيون</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">(O₂ supplied − O₂ theoretical)/O₂ theoretical × 100</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «% excess air». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+      <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Orsat (dry)</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">CO₂ + O₂ + N₂ (+ CO) = 100%</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Water removed</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Orsat (dry)» ثم اقرأ العلاقة نفسها: CO₂ + O₂ + N₂ (+ CO) = 100%. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: CO₂ يعني ثاني أكسيد الكربون ووحدته مادة / أيون؛ O₂ يعني الأكسجين الجزيئي ووحدته مادة / أيون؛ N₂ يعني النيتروجين الجزيئي ووحدته مادة / أيون؛ CO يعني أول أكسيد الكربون ووحدته مادة / أيون.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>CO₂</dt>
+      <dd><strong>ثاني أكسيد الكربون</strong><span>carbon dioxide — الوحدة: مادة / أيون</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>O₂</dt>
+      <dd><strong>الأكسجين الجزيئي</strong><span>molecular oxygen — الوحدة: مادة / أيون</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>N₂</dt>
+      <dd><strong>النيتروجين الجزيئي</strong><span>molecular nitrogen — الوحدة: مادة / أيون</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>CO</dt>
+      <dd><strong>أول أكسيد الكربون</strong><span>carbon monoxide — الوحدة: مادة / أيون</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">CO₂ + O₂ + N₂ (+ CO) = 100%</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Orsat (dry)». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
     </div>
   </section>
 
   <section class="section">
     <div class="section-head"><div><div class="kicker">6 · Solutions &amp; concentration</div><h2>المحاليل والتراكيز</h2></div></div>
     <div class="formula-grid">
-      <div class="formula"><div class="flabel">Molarity</div><div class="fbody">M = n<sub>solute</sub> / V<sub>solution</sub> (L)</div><div class="fnote">mol/L</div></div>
-      <div class="formula"><div class="flabel">Molality</div><div class="fbody">m = n<sub>solute</sub> / kg<sub>solvent</sub></div><div class="fnote">mol/kg; temperature independent</div></div>
-      <div class="formula"><div class="flabel">Mass percent</div><div class="fbody">%w/w = m<sub>solute</sub>/m<sub>solution</sub> × 100</div></div>
-      <div class="formula"><div class="flabel">Mole fraction</div><div class="fbody">x<sub>i</sub> = n<sub>i</sub>/Σn</div><div class="fnote">Σx = 1</div></div>
-      <div class="formula"><div class="flabel">Dilution</div><div class="fbody">M₁V₁ = M₂V₂</div><div class="fnote">Moles of solute constant</div></div>
-      <div class="formula"><div class="flabel">Molarity from mass percent</div><div class="fbody">M = (10 × %w/w × d) / M<sub>r</sub></div><div class="fnote">d in g/mL, M<sub>r</sub> in g/mol</div></div>
-      <div class="formula"><div class="flabel">Equivalent mass</div><div class="fbody">E = M<sub>r</sub> / n</div><div class="fnote">n = valency or electrons exchanged</div></div>
-      <div class="formula"><div class="flabel">Normality</div><div class="fbody">N = M × n</div><div class="fnote">Equivalents per litre</div></div>
-      <div class="formula"><div class="flabel">Raoult's law</div><div class="fbody">P<sub>solution</sub> = x<sub>solvent</sub> P°<sub>solvent</sub></div><div class="fnote">Non-volatile solute</div></div>
-      <div class="formula"><div class="flabel">Boiling-point elevation</div><div class="fbody">ΔT<sub>b</sub> = K<sub>b</sub> m</div><div class="fnote">m = molality</div></div>
-      <div class="formula"><div class="flabel">Freezing-point depression</div><div class="fbody">ΔT<sub>f</sub> = K<sub>f</sub> m</div><div class="fnote">m = molality</div></div>
-      <div class="formula"><div class="flabel">Osmotic pressure</div><div class="fbody">π = i M R T</div><div class="fnote">i = van 't Hoff factor</div></div>
+      <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Molarity</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">M = nsolute</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> mol/L</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Molarity» ثم اقرأ العلاقة نفسها: M = nsolute. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: M يعني المولارية = مولات المذاب ÷ لترات المحلول ووحدته mol/L.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>M</dt>
+      <dd><strong>المولارية = مولات المذاب ÷ لترات المحلول</strong><span>molarity = moles solute / L solution — الوحدة: mol/L</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">M = nsolute</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Molarity». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+      <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Molality</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">m = nsolute</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> mol/kg; temperature independent</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Molality» ثم اقرأ العلاقة نفسها: m = nsolute. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: m يعني المولالية = مولات المذاب ÷ كجم المذيب ووحدته mol/kg.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>m</dt>
+      <dd><strong>المولالية = مولات المذاب ÷ كجم المذيب</strong><span>molality = moles solute / kg solvent — الوحدة: mol/kg</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">m = nsolute</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Molality». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+      <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Mass percent</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">%w/w = msolute</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Mass percent» ثم اقرأ العلاقة نفسها: %w/w = msolute. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: w يعني الكسر الكتلي للمكوّن ووحدته بلا وحدة.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>w</dt>
+      <dd><strong>الكسر الكتلي للمكوّن</strong><span>mass fraction — الوحدة: بلا وحدة</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">%w/w = msolute</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Mass percent». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+      <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Mole fraction</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">xi</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Σx = 1</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>عنوان البطاقة هو «Mole fraction». اقرأ العبارة كما هي، ثم حدّد الكمية أو الفكرة التي تصفها بدل التعامل معها كمعادلة للحساب.</li>
+    <li>اربط العبارة بمعناها الفيزيائي أو الرياضي: xi. لا تستخدمها إلا عندما تنطبق الشروط المذكورة في الدرس أو السؤال.</li>
+    <li>إن احتوت البطاقة على رموز، فمعانيها هنا: لا توجد متغيرات مستقلة في هذه العبارة..</li>
+    <li>اكتب المعطيات بجانب الكمية المقابلة، ثم اشرح بجملة لماذا تنطبق العلاقة قبل اختيارها للإجابة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar"><dt>—</dt><dd><strong>لا توجد رموز رياضية مستقلة في هذه البطاقة المفاهيمية.</strong><span>Conceptual card — no independent variable symbols</span></dd></div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">xi</div>
+      <div class="proof-step">هذه علاقة وصفية بعنوان «Mole fraction»، وليست خطوة جبرية مشتقة هنا. ابدأ من معناها، وطبّقها فقط عند تحقق شروطها.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+      <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Dilution</span><span class="flabel-en">Solution concentrations &amp; dilution</span></div>
+    <span class="law-id">c_conc</span>
+  </div>
+  <div class="fbody" aria-label="formula">M₁V₁ = M₂V₂</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Moles of solute constant</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>المولارية M = مولات المذاب ÷ لترات «المحلول» كله (مش المذيب بس)، وحدتها mol/L.</li>
+    <li>المولالية m = مولات المذاب ÷ كيلوجرام «المذيب» بس، وحدتها mol/kg. ودي بتفضل ثابتة لما تتغير الحرارة عكس المولارية لأن الحجم يتمدد.</li>
+    <li>الكسر المولي x_A = n_A/(n_A + n_B)، والوزن النسبي %w/w = كتلة المذاب ÷ كتلة المحلول × 100.</li>
+    <li>عند التخفيف بنضيف مذيب بس، فعدد مولات المذاب ما بيتغيرش: M₁V₁ = M₂V₂ (المولات قبل = المولات بعد).</li>
+    <li>للتحويل من الوزن النسبي إلى مولارية: لو فرضنا 1 لتر محلول كتلته 1000×d جرام، كمية المذاب = (%w/w/100)×1000×d، فـ M = (10 × %w/w × d)/M_r.</li>
+    <li>النورمالية N = M × n (حيث n عدد المكافئات لكل مول، مثلاً 2 لأيون Ca²⁺)، والكتلة المكافئة E = M_r/n.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>M<sub>1</sub></dt>
+      <dd><strong>المولارية = مولات المذاب ÷ لترات المحلول</strong><span>molarity = moles solute / L solution — الوحدة: mol/L</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>V<sub>1</sub></dt>
+      <dd><strong>حجم المحلول باللتر</strong><span>solution volume in litres — الوحدة: L</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>M<sub>2</sub></dt>
+      <dd><strong>المولارية = مولات المذاب ÷ لترات المحلول</strong><span>molarity = moles solute / L solution — الوحدة: mol/L</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>V<sub>2</sub></dt>
+      <dd><strong>حجم المحلول باللتر</strong><span>solution volume in litres — الوحدة: L</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="gases.html#law-c_units">c_units</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">M = n_solute/V_solution(L)</div>
+      <div class="proof-step">تعريف المولارية.</div>
+    </li>
+    <li>
+      <div class="proof-equation">M₁V₁ = M₂V₂</div>
+      <div class="proof-step">حفظ مولات المذاب قبل وبعد إضافة المذيب (n = MV).</div>
+    </li>
+    <li>
+      <div class="proof-equation">N = M × n ,  E = M_r/n</div>
+      <div class="proof-step">المكافئ يجمع الشحنة أو عدد H⁺/OH⁻، فنضرب أو نقسم على التكافؤ.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>M بـ mol/L، وm بـ mol/kg، وN بـ eq/L</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>قسمة مولات المذاب على كجم المحلول بدل كجم المذيب في المولالية، أو استعمال V بالملي لتر في M₁V₁.</span></div>
+  </div>
+</div>
+      <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Molarity from mass percent</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">M = (10 × %w/w × d) / Mr</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> d in g/mL, Mr</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Molarity from mass percent» ثم اقرأ العلاقة نفسها: M = (10 × %w/w × d) / Mr. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: M يعني المولارية = مولات المذاب ÷ لترات المحلول ووحدته mol/L؛ w يعني الكسر الكتلي للمكوّن ووحدته بلا وحدة؛ d يعني الكثافة (density) أو القطر حسب القانون ووحدته g/mL أو m.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>M</dt>
+      <dd><strong>المولارية = مولات المذاب ÷ لترات المحلول</strong><span>molarity = moles solute / L solution — الوحدة: mol/L</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>w</dt>
+      <dd><strong>الكسر الكتلي للمكوّن</strong><span>mass fraction — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>d</dt>
+      <dd><strong>الكثافة (density) أو القطر حسب القانون</strong><span>density / diameter — الوحدة: g/mL أو m</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">M = (10 × %w/w × d) / Mr</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Molarity from mass percent». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+      <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Equivalent mass</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">E = Mr</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> n = valency or electrons exchanged</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Equivalent mass» ثم اقرأ العلاقة نفسها: E = Mr. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: E يعني الجهد الكهربائي للخلية أو الكتلة المكافئة ووحدته V أو g/eq.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>E</dt>
+      <dd><strong>الجهد الكهربائي للخلية أو الكتلة المكافئة</strong><span>cell potential / equivalent mass — الوحدة: V أو g/eq</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">E = Mr</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Equivalent mass». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+      <div class="formula law-card" id="law-c_conc" id="law-c_conc">
+  <div class="fhead">
+    <div><span class="flabel">Normality</span><span class="flabel-en">Solution concentrations &amp; dilution</span></div>
+    <span class="law-id">c_conc</span>
+  </div>
+  <div class="fbody" aria-label="formula">N = M × n</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Equivalents per litre</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>المولارية M = مولات المذاب ÷ لترات «المحلول» كله (مش المذيب بس)، وحدتها mol/L.</li>
+    <li>المولالية m = مولات المذاب ÷ كيلوجرام «المذيب» بس، وحدتها mol/kg. ودي بتفضل ثابتة لما تتغير الحرارة عكس المولارية لأن الحجم يتمدد.</li>
+    <li>الكسر المولي x_A = n_A/(n_A + n_B)، والوزن النسبي %w/w = كتلة المذاب ÷ كتلة المحلول × 100.</li>
+    <li>عند التخفيف بنضيف مذيب بس، فعدد مولات المذاب ما بيتغيرش: M₁V₁ = M₂V₂ (المولات قبل = المولات بعد).</li>
+    <li>للتحويل من الوزن النسبي إلى مولارية: لو فرضنا 1 لتر محلول كتلته 1000×d جرام، كمية المذاب = (%w/w/100)×1000×d، فـ M = (10 × %w/w × d)/M_r.</li>
+    <li>النورمالية N = M × n (حيث n عدد المكافئات لكل مول، مثلاً 2 لأيون Ca²⁺)، والكتلة المكافئة E = M_r/n.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>N</dt>
+      <dd><strong>النورمالية = عدد المكافئات لكل لتر</strong><span>normality — الوحدة: eq/L</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>M</dt>
+      <dd><strong>الكتلة المولية = كتلة مول واحد</strong><span>molar mass — الوحدة: g/mol</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="gases.html#law-c_units">c_units</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">M = n_solute/V_solution(L)</div>
+      <div class="proof-step">تعريف المولارية.</div>
+    </li>
+    <li>
+      <div class="proof-equation">M₁V₁ = M₂V₂</div>
+      <div class="proof-step">حفظ مولات المذاب قبل وبعد إضافة المذيب (n = MV).</div>
+    </li>
+    <li>
+      <div class="proof-equation">N = M × n ,  E = M_r/n</div>
+      <div class="proof-step">المكافئ يجمع الشحنة أو عدد H⁺/OH⁻، فنضرب أو نقسم على التكافؤ.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>M بـ mol/L، وm بـ mol/kg، وN بـ eq/L</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>قسمة مولات المذاب على كجم المحلول بدل كجم المذيب في المولالية، أو استعمال V بالملي لتر في M₁V₁.</span></div>
+  </div>
+</div>
+      <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Raoult&#x27;s law</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">Psolution</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Non-volatile solute</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>عنوان البطاقة هو «Raoult&#x27;s law». اقرأ العبارة كما هي، ثم حدّد الكمية أو الفكرة التي تصفها بدل التعامل معها كمعادلة للحساب.</li>
+    <li>اربط العبارة بمعناها الفيزيائي أو الرياضي: Psolution. لا تستخدمها إلا عندما تنطبق الشروط المذكورة في الدرس أو السؤال.</li>
+    <li>إن احتوت البطاقة على رموز، فمعانيها هنا: لا توجد متغيرات مستقلة في هذه العبارة..</li>
+    <li>اكتب المعطيات بجانب الكمية المقابلة، ثم اشرح بجملة لماذا تنطبق العلاقة قبل اختيارها للإجابة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar"><dt>—</dt><dd><strong>لا توجد رموز رياضية مستقلة في هذه البطاقة المفاهيمية.</strong><span>Conceptual card — no independent variable symbols</span></dd></div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">Psolution</div>
+      <div class="proof-step">هذه علاقة وصفية بعنوان «Raoult&#x27;s law»، وليست خطوة جبرية مشتقة هنا. ابدأ من معناها، وطبّقها فقط عند تحقق شروطها.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+      <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Boiling-point elevation</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">ΔTb</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> m = molality</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>عنوان البطاقة هو «Boiling-point elevation». اقرأ العبارة كما هي، ثم حدّد الكمية أو الفكرة التي تصفها بدل التعامل معها كمعادلة للحساب.</li>
+    <li>اربط العبارة بمعناها الفيزيائي أو الرياضي: ΔTb. لا تستخدمها إلا عندما تنطبق الشروط المذكورة في الدرس أو السؤال.</li>
+    <li>إن احتوت البطاقة على رموز، فمعانيها هنا: T يعني درجة الحرارة المطلقة بالكلفن ووحدته K؛ ΔT يعني تغيّر T = القيمة النهائية − الابتدائية ووحدته نفس وحدة T.</li>
+    <li>اكتب المعطيات بجانب الكمية المقابلة، ثم اشرح بجملة لماذا تنطبق العلاقة قبل اختيارها للإجابة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>T</dt>
+      <dd><strong>درجة الحرارة المطلقة بالكلفن</strong><span>absolute temperature — الوحدة: K</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ΔT</dt>
+      <dd><strong>تغيّر T = القيمة النهائية − الابتدائية</strong><span>change in T = final minus initial — الوحدة: نفس وحدة T</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">ΔTb</div>
+      <div class="proof-step">هذه علاقة وصفية بعنوان «Boiling-point elevation»، وليست خطوة جبرية مشتقة هنا. ابدأ من معناها، وطبّقها فقط عند تحقق شروطها.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+      <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Freezing-point depression</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">ΔTf</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> m = molality</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>عنوان البطاقة هو «Freezing-point depression». اقرأ العبارة كما هي، ثم حدّد الكمية أو الفكرة التي تصفها بدل التعامل معها كمعادلة للحساب.</li>
+    <li>اربط العبارة بمعناها الفيزيائي أو الرياضي: ΔTf. لا تستخدمها إلا عندما تنطبق الشروط المذكورة في الدرس أو السؤال.</li>
+    <li>إن احتوت البطاقة على رموز، فمعانيها هنا: T يعني درجة الحرارة المطلقة بالكلفن ووحدته K؛ ΔT يعني تغيّر T = القيمة النهائية − الابتدائية ووحدته نفس وحدة T.</li>
+    <li>اكتب المعطيات بجانب الكمية المقابلة، ثم اشرح بجملة لماذا تنطبق العلاقة قبل اختيارها للإجابة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>T</dt>
+      <dd><strong>درجة الحرارة المطلقة بالكلفن</strong><span>absolute temperature — الوحدة: K</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ΔT</dt>
+      <dd><strong>تغيّر T = القيمة النهائية − الابتدائية</strong><span>change in T = final minus initial — الوحدة: نفس وحدة T</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">ΔTf</div>
+      <div class="proof-step">هذه علاقة وصفية بعنوان «Freezing-point depression»، وليست خطوة جبرية مشتقة هنا. ابدأ من معناها، وطبّقها فقط عند تحقق شروطها.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+      <div class="formula law-card" id="law-c_colligative" id="law-c_colligative">
+  <div class="fhead">
+    <div><span class="flabel">Osmotic pressure</span><span class="flabel-en">Colligative properties &amp; Henry&#x27;s law</span></div>
+    <span class="law-id">c_colligative</span>
+  </div>
+  <div class="fbody" aria-label="formula">π = i M R T</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> i = van &#x27;t Hoff factor</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>الخصائص الغولية بتعتمد على «عدد جزيئات المذاب» مش على نوعها، فهي بتتغير مع تركيز المذاب بس.</li>
+    <li>قانون راؤولت: إضافة مذاب غير متطاير بيقلّل ضغط بخار المذيب: P_solution = x_solvent·P°_solvent. ومنه الانخفاض النسبي = (P° − P)/P° = x_solute.</li>
+    <li>لأن ضغط البخار قلّ، المحلول محتاج حرارة أعلى ليغلي (ΔT_b = K_b·m·i) ودرجة أقل ليتجمد (ΔT_f = K_f·m·i)، حيث m المولالية وi معامل فانْت هوف (عدد الجسيمات اللي يعطيها المذاب عند الذوبان).</li>
+    <li>الضغط الأسموزي π = iMRT هو الضغط اللي لازم نسلطه عشان نوقف مرور المذيب عبر غشاء شبه منفذ من التركيز المنخفض للعالي.</li>
+    <li>أما قانون هنري فيخصّ «غاز مذاب في سائل»: P = K_H·x، يعني كمية الغاز الذائب تزيد مع ضغطه فوق المحلول (أساس المشروبات الغازية).</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>i</dt>
+      <dd><strong>معامل فانْت هوف = عدد الجسيمات التي يعطيها المذاب</strong><span>van&#x27;t Hoff factor — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>M</dt>
+      <dd><strong>المولارية = مولات المذاب ÷ لترات المحلول</strong><span>molarity = moles solute / L solution — الوحدة: mol/L</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>R</dt>
+      <dd><strong>ثابت الغازات العام = 0.0821 L·atm/(mol·K) أو 8.314 J/(mol·K)</strong><span>universal gas constant — الوحدة: حسب الوحدات</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>T</dt>
+      <dd><strong>درجة الحرارة المطلقة بالكلفن</strong><span>absolute temperature — الوحدة: K</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="formulas.html#law-c_conc">c_conc</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">P_A = x_A P°_A</div>
+      <div class="proof-step">جزيئات المذاب على سطح السائل تقلّل عدد جزيئات المذيب القادرة على التبخر.</div>
+    </li>
+    <li>
+      <div class="proof-equation">(P° − P)/P° = 1 − x_solvent = x_solute</div>
+      <div class="proof-step">نطرح من 1 بعد قسمة راؤولت على P°.</div>
+    </li>
+    <li>
+      <div class="proof-equation">ΔT_b = K_b m i ,  ΔT_f = K_f m i</div>
+      <div class="proof-step">تغيّر ضغط البخار يزيح نقطة الغليان لأعلى والتجمد لأسفل، ويتناسب مع تركيز الجسيمات الفعلي m·i.</div>
+    </li>
+    <li>
+      <div class="proof-equation">π = iMRT</div>
+      <div class="proof-step">شبه قانون الغاز المثالي لمولات الجسيمات المذابة في وحدة حجم.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>ΔT بـ K، وπ بـ atm أو Pa، وm بـ mol/kg</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>نسيان معامل فانْت هوف i للمذابات المتأيّنة (مثل NaCl يعطي i ≈ 2).</span></div>
+  </div>
+</div>
     </div>
   </section>
 
   <section class="section">
     <div class="section-head"><div><div class="kicker">7 · Electrochemistry</div><h2>الكيمياء الكهربية</h2></div></div>
     <div class="formula-grid">
-      <div class="formula"><div class="flabel">Cell emf</div><div class="fbody">E°<sub>cell</sub> = E°<sub>cathode</sub> − E°<sub>anode</sub></div><div class="fnote">Reduction potentials</div></div>
-      <div class="formula"><div class="flabel">Free energy and emf</div><div class="fbody">ΔG° = −n F E°<sub>cell</sub></div><div class="fnote">F = 96 485 C/mol</div></div>
-      <div class="formula"><div class="flabel">Nernst equation</div><div class="fbody">E = E° − (RT/nF) ln Q</div><div class="fnote">At 25 °C: E = E° − (0.0592/n) log Q</div></div>
-      <div class="formula"><div class="flabel">Equilibrium constant</div><div class="fbody">log K = n F E° / (2.303 R T)</div><div class="fnote">At 25 °C: log K = nE°/0.0592</div></div>
-      <div class="formula"><div class="flabel">Faraday's first law</div><div class="fbody">m = (M I t) / (n F)</div><div class="fnote">Mass deposited by electrolysis</div></div>
-      <div class="formula"><div class="flabel">Charge</div><div class="fbody">Q = I t</div><div class="fnote">Coulombs; I in A, t in s</div></div>
-      <div class="formula"><div class="flabel">Moles of electrons</div><div class="fbody">n<sub>e</sub> = Q / F = I t / F</div></div>
-      <div class="formula"><div class="flabel">Faraday's second law</div><div class="fbody">m₁/m₂ = E₁/E₂</div><div class="fnote">Same charge, different electrolytes</div></div>
-      <div class="formula"><div class="flabel">Conductance</div><div class="fbody">G = 1/R</div><div class="fnote">Siemens</div></div>
-      <div class="formula"><div class="flabel">Conductivity</div><div class="fbody">κ = G (L/A)</div><div class="fnote">S/m; cell constant L/A</div></div>
-      <div class="formula"><div class="flabel">Molar conductivity</div><div class="fbody">Λ<sub>m</sub> = κ / c</div><div class="fnote">c in mol/m³</div></div>
+      <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Cell emf</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">E°cell</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Reduction potentials</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>عنوان البطاقة هو «Cell emf». اقرأ العبارة كما هي، ثم حدّد الكمية أو الفكرة التي تصفها بدل التعامل معها كمعادلة للحساب.</li>
+    <li>اربط العبارة بمعناها الفيزيائي أو الرياضي: E°cell. لا تستخدمها إلا عندما تنطبق الشروط المذكورة في الدرس أو السؤال.</li>
+    <li>إن احتوت البطاقة على رموز، فمعانيها هنا: E يعني الجهد الكهربائي للخلية أو الكتلة المكافئة ووحدته V أو g/eq.</li>
+    <li>اكتب المعطيات بجانب الكمية المقابلة، ثم اشرح بجملة لماذا تنطبق العلاقة قبل اختيارها للإجابة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>E</dt>
+      <dd><strong>الجهد الكهربائي للخلية أو الكتلة المكافئة</strong><span>cell potential / equivalent mass — الوحدة: V أو g/eq</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">E°cell</div>
+      <div class="proof-step">هذه علاقة وصفية بعنوان «Cell emf»، وليست خطوة جبرية مشتقة هنا. ابدأ من معناها، وطبّقها فقط عند تحقق شروطها.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+      <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Free energy and emf</span><span class="flabel-en">Electrochemistry: cells, Nernst &amp; Faraday</span></div>
+    <span class="law-id">c_electrochem</span>
+  </div>
+  <div class="fbody" aria-label="formula">ΔG° = −n F E°cell</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> F = 96 485 C/mol</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>الخلية الجلفانية بتحوّل الطاقة الكيميائية لكهرباء: الأكسدة بالمصعد (Anode) والاختزال بالمهبط (Cathode).</li>
+    <li>الجهد القياسي للخلية = جهد المهبط − جهد المصعد: E°_cell = E°_cathode − E°_anode. لو E_cell &gt; 0 التفاعل تلقائي (ΔG° = −nFE°_cell &lt; 0).</li>
+    <li>بعيدًا عن الظروف القياسية يدخل حاصل التفاعل Q في معادلة نرنست: E = E° − (RT/nF)ln Q، وعند 25°C تختصر لـ E = E° − (0.0592/n)log Q. وعند الاتزان E = 0 فـ log K = nFE°/(2.303RT).</li>
+    <li>قانون فاراداي: الشحنة Q = I·t (كولوم)، ومولات الإلكترونات n_e = Q/F (F = 96485 C/mol)، فكتلة المادة المترسّبة أو المتآكلة m = (M·I·t)/(n·F).</li>
+    <li>وقانون فاراداي الثاني: كتل المواد المتأثرة بنفس الشحنة تتناسب مع أوزانها المكافئة: m₁/m₂ = E₁/E₂.</li>
+    <li>للمحاليل الأيونية: التوصيلية الكهربائية G = 1/R، والـ κ = G·(L/A) (لأن المقاومة تزيد مع الطول وتقل مع المساحة)، والموصلية المولية Λ_m = κ/c.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>G</dt>
+      <dd><strong>التوصيلية الكهربائية = سهولة مرور التيار</strong><span>conductance — الوحدة: S</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ΔG</dt>
+      <dd><strong>تغيّر G = القيمة النهائية − الابتدائية</strong><span>change in G = final minus initial — الوحدة: نفس وحدة G</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>n</dt>
+      <dd><strong>عدد مولات الإلكترونات المنقولة في التفاعل</strong><span>moles of electrons transferred — الوحدة: mol</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>F</dt>
+      <dd><strong>ثابت فاراداي = 96485 كولوم لكل مول إلكترون</strong><span>Faraday constant — الوحدة: C/mol</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>E</dt>
+      <dd><strong>الجهد الكهربائي للخلية أو الكتلة المكافئة</strong><span>cell potential / equivalent mass — الوحدة: V أو g/eq</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="formulas.html#law-c_conc">c_conc</a></li>
+    <li><a href="gases.html#law-c_units">c_units</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">E°_cell = E°_cathode − E°_anode</div>
+      <div class="proof-step">نطرح جهد الأكسدة من جهد الاختزال لنحصل على دافع الخلية.</div>
+    </li>
+    <li>
+      <div class="proof-equation">ΔG° = −nFE°_cell</div>
+      <div class="proof-step">الشغل الكهربائي الأقصى = شحنة الإلكترونات × الجهد، وبإشارة سالبة لأنه شغل مبذول من النظام.</div>
+    </li>
+    <li>
+      <div class="proof-equation">E = E° − (RT/nF) ln Q</div>
+      <div class="proof-step">من ΔG = ΔG° + RT ln Q بالتعويض من ΔG = −nFE.</div>
+    </li>
+    <li>
+      <div class="proof-equation">m = (M I t)/(n F)</div>
+      <div class="proof-step">Q = It ⇒ مولات الإلكترون = It/F ⇒ مولات المادة = It/(nF) ⇒ الكتلة × M.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>E بـ V، وQ بـ C، وm بـ g، وF = 96485 C/mol</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>استعمال log بدل ln مع (RT/nF)، أو نسيان n (عدد الإلكترونات في المعادلة الموزونة).</span></div>
+  </div>
+</div>
+      <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Nernst equation</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">E = E° − (RT/nF) ln Q</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> At 25 °C: E = E° − (0.0592/n) log Q</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Nernst equation» ثم اقرأ العلاقة نفسها: E = E° − (RT/nF) ln Q. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: ln يعني اللوغاريتم الطبيعي: السؤال «ما الأساس الذي نرفع e إليه؟» ووحدته بلا وحدة؛ E يعني الجهد الكهربائي للخلية أو الكتلة المكافئة ووحدته V أو g/eq؛ Q يعني حاصل التفاعل = نسبة تركيز النواتج إلى المتفاعلات في اللحظة الحالية ووحدته بلا وحدة.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>ln</dt>
+      <dd><strong>اللوغاريتم الطبيعي: السؤال «ما الأساس الذي نرفع e إليه؟»</strong><span>natural logarithm (power of e) — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>E</dt>
+      <dd><strong>الجهد الكهربائي للخلية أو الكتلة المكافئة</strong><span>cell potential / equivalent mass — الوحدة: V أو g/eq</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>Q</dt>
+      <dd><strong>حاصل التفاعل = نسبة تركيز النواتج إلى المتفاعلات في اللحظة الحالية</strong><span>reaction quotient — الوحدة: بلا وحدة</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">E = E° − (RT/nF) ln Q</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Nernst equation». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+      <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Equilibrium constant</span><span class="flabel-en">Electrochemistry: cells, Nernst &amp; Faraday</span></div>
+    <span class="law-id">c_electrochem</span>
+  </div>
+  <div class="fbody" aria-label="formula">log K = n F E° / (2.303 R T)</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> At 25 °C: log K = nE°/0.0592</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>الخلية الجلفانية بتحوّل الطاقة الكيميائية لكهرباء: الأكسدة بالمصعد (Anode) والاختزال بالمهبط (Cathode).</li>
+    <li>الجهد القياسي للخلية = جهد المهبط − جهد المصعد: E°_cell = E°_cathode − E°_anode. لو E_cell &gt; 0 التفاعل تلقائي (ΔG° = −nFE°_cell &lt; 0).</li>
+    <li>بعيدًا عن الظروف القياسية يدخل حاصل التفاعل Q في معادلة نرنست: E = E° − (RT/nF)ln Q، وعند 25°C تختصر لـ E = E° − (0.0592/n)log Q. وعند الاتزان E = 0 فـ log K = nFE°/(2.303RT).</li>
+    <li>قانون فاراداي: الشحنة Q = I·t (كولوم)، ومولات الإلكترونات n_e = Q/F (F = 96485 C/mol)، فكتلة المادة المترسّبة أو المتآكلة m = (M·I·t)/(n·F).</li>
+    <li>وقانون فاراداي الثاني: كتل المواد المتأثرة بنفس الشحنة تتناسب مع أوزانها المكافئة: m₁/m₂ = E₁/E₂.</li>
+    <li>للمحاليل الأيونية: التوصيلية الكهربائية G = 1/R، والـ κ = G·(L/A) (لأن المقاومة تزيد مع الطول وتقل مع المساحة)، والموصلية المولية Λ_m = κ/c.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>log</dt>
+      <dd><strong>اللوغاريتم العشري: السؤال «ما الأساس الذي نرفع 10 إليه؟»</strong><span>base-10 logarithm — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>K</dt>
+      <dd><strong>ثابت التوازن أو ثابت قانون هنري أو ثابت الخصائص الغولية</strong><span>equilibrium / Henry / colligative constant — الوحدة: حسب القانون</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>n</dt>
+      <dd><strong>عدد المولات = كتلة المادة ÷ كتلتها المولية</strong><span>number of moles — الوحدة: mol</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>F</dt>
+      <dd><strong>معدل التغذية الداخلة للوحدة</strong><span>feed flow rate — الوحدة: kg/s أو kgmol/h</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>E</dt>
+      <dd><strong>الجهد الكهربائي للخلية أو الكتلة المكافئة</strong><span>cell potential / equivalent mass — الوحدة: V أو g/eq</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>R</dt>
+      <dd><strong>ثابت الغازات العام = 0.0821 L·atm/(mol·K) أو 8.314 J/(mol·K)</strong><span>universal gas constant — الوحدة: حسب الوحدات</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>T</dt>
+      <dd><strong>درجة الحرارة المطلقة بالكلفن</strong><span>absolute temperature — الوحدة: K</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="formulas.html#law-c_conc">c_conc</a></li>
+    <li><a href="gases.html#law-c_units">c_units</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">E°_cell = E°_cathode − E°_anode</div>
+      <div class="proof-step">نطرح جهد الأكسدة من جهد الاختزال لنحصل على دافع الخلية.</div>
+    </li>
+    <li>
+      <div class="proof-equation">ΔG° = −nFE°_cell</div>
+      <div class="proof-step">الشغل الكهربائي الأقصى = شحنة الإلكترونات × الجهد، وبإشارة سالبة لأنه شغل مبذول من النظام.</div>
+    </li>
+    <li>
+      <div class="proof-equation">E = E° − (RT/nF) ln Q</div>
+      <div class="proof-step">من ΔG = ΔG° + RT ln Q بالتعويض من ΔG = −nFE.</div>
+    </li>
+    <li>
+      <div class="proof-equation">m = (M I t)/(n F)</div>
+      <div class="proof-step">Q = It ⇒ مولات الإلكترون = It/F ⇒ مولات المادة = It/(nF) ⇒ الكتلة × M.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>E بـ V، وQ بـ C، وm بـ g، وF = 96485 C/mol</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>استعمال log بدل ln مع (RT/nF)، أو نسيان n (عدد الإلكترونات في المعادلة الموزونة).</span></div>
+  </div>
+</div>
+      <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Faraday&#x27;s first law</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">m = (M I t) / (n F)</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Mass deposited by electrolysis</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Faraday&#x27;s first law» ثم اقرأ العلاقة نفسها: m = (M I t) / (n F). هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: m يعني كتلة المادة المترسّبة أو المتآكلة ووحدته g؛ I يعني شدة التيار الكهربائي المار في الخلية ووحدته A؛ t يعني الزمن بالثواني أو درجة الحرارة المئوية ووحدته s أو °C؛ n يعني عدد مولات الإلكترونات المنقولة في التفاعل ووحدته mol؛ F يعني ثابت فاراداي = 96485 كولوم لكل مول إلكترون ووحدته C/mol.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>m</dt>
+      <dd><strong>كتلة المادة المترسّبة أو المتآكلة</strong><span>mass deposited or corroded — الوحدة: g</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>I</dt>
+      <dd><strong>شدة التيار الكهربائي المار في الخلية</strong><span>electric current — الوحدة: A</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>t</dt>
+      <dd><strong>الزمن بالثواني أو درجة الحرارة المئوية</strong><span>time / Celsius temperature — الوحدة: s أو °C</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>n</dt>
+      <dd><strong>عدد مولات الإلكترونات المنقولة في التفاعل</strong><span>moles of electrons transferred — الوحدة: mol</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>F</dt>
+      <dd><strong>ثابت فاراداي = 96485 كولوم لكل مول إلكترون</strong><span>Faraday constant — الوحدة: C/mol</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">m = (M I t) / (n F)</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Faraday&#x27;s first law». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+      <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Charge</span><span class="flabel-en">Electrochemistry: cells, Nernst &amp; Faraday</span></div>
+    <span class="law-id">c_electrochem</span>
+  </div>
+  <div class="fbody" aria-label="formula">Q = I t</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Coulombs; I in A, t in s</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>الخلية الجلفانية بتحوّل الطاقة الكيميائية لكهرباء: الأكسدة بالمصعد (Anode) والاختزال بالمهبط (Cathode).</li>
+    <li>الجهد القياسي للخلية = جهد المهبط − جهد المصعد: E°_cell = E°_cathode − E°_anode. لو E_cell &gt; 0 التفاعل تلقائي (ΔG° = −nFE°_cell &lt; 0).</li>
+    <li>بعيدًا عن الظروف القياسية يدخل حاصل التفاعل Q في معادلة نرنست: E = E° − (RT/nF)ln Q، وعند 25°C تختصر لـ E = E° − (0.0592/n)log Q. وعند الاتزان E = 0 فـ log K = nFE°/(2.303RT).</li>
+    <li>قانون فاراداي: الشحنة Q = I·t (كولوم)، ومولات الإلكترونات n_e = Q/F (F = 96485 C/mol)، فكتلة المادة المترسّبة أو المتآكلة m = (M·I·t)/(n·F).</li>
+    <li>وقانون فاراداي الثاني: كتل المواد المتأثرة بنفس الشحنة تتناسب مع أوزانها المكافئة: m₁/m₂ = E₁/E₂.</li>
+    <li>للمحاليل الأيونية: التوصيلية الكهربائية G = 1/R، والـ κ = G·(L/A) (لأن المقاومة تزيد مع الطول وتقل مع المساحة)، والموصلية المولية Λ_m = κ/c.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>Q</dt>
+      <dd><strong>الكمية / الشحنة الكهربائية = تيار × زمن</strong><span>electric charge / heat quantity — الوحدة: C أو J</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>I</dt>
+      <dd><strong>التيار الكهربائي = كمية الشحنة في الثانية</strong><span>electric current — الوحدة: A</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>t</dt>
+      <dd><strong>الزمن بالثواني أو درجة الحرارة المئوية</strong><span>time / Celsius temperature — الوحدة: s أو °C</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="formulas.html#law-c_conc">c_conc</a></li>
+    <li><a href="gases.html#law-c_units">c_units</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">E°_cell = E°_cathode − E°_anode</div>
+      <div class="proof-step">نطرح جهد الأكسدة من جهد الاختزال لنحصل على دافع الخلية.</div>
+    </li>
+    <li>
+      <div class="proof-equation">ΔG° = −nFE°_cell</div>
+      <div class="proof-step">الشغل الكهربائي الأقصى = شحنة الإلكترونات × الجهد، وبإشارة سالبة لأنه شغل مبذول من النظام.</div>
+    </li>
+    <li>
+      <div class="proof-equation">E = E° − (RT/nF) ln Q</div>
+      <div class="proof-step">من ΔG = ΔG° + RT ln Q بالتعويض من ΔG = −nFE.</div>
+    </li>
+    <li>
+      <div class="proof-equation">m = (M I t)/(n F)</div>
+      <div class="proof-step">Q = It ⇒ مولات الإلكترون = It/F ⇒ مولات المادة = It/(nF) ⇒ الكتلة × M.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>E بـ V، وQ بـ C، وm بـ g، وF = 96485 C/mol</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>استعمال log بدل ln مع (RT/nF)، أو نسيان n (عدد الإلكترونات في المعادلة الموزونة).</span></div>
+  </div>
+</div>
+      <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Moles of electrons</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">ne</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>عنوان البطاقة هو «Moles of electrons». اقرأ العبارة كما هي، ثم حدّد الكمية أو الفكرة التي تصفها بدل التعامل معها كمعادلة للحساب.</li>
+    <li>اربط العبارة بمعناها الفيزيائي أو الرياضي: ne. لا تستخدمها إلا عندما تنطبق الشروط المذكورة في الدرس أو السؤال.</li>
+    <li>إن احتوت البطاقة على رموز، فمعانيها هنا: لا توجد متغيرات مستقلة في هذه العبارة..</li>
+    <li>اكتب المعطيات بجانب الكمية المقابلة، ثم اشرح بجملة لماذا تنطبق العلاقة قبل اختيارها للإجابة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar"><dt>—</dt><dd><strong>لا توجد رموز رياضية مستقلة في هذه البطاقة المفاهيمية.</strong><span>Conceptual card — no independent variable symbols</span></dd></div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">ne</div>
+      <div class="proof-step">هذه علاقة وصفية بعنوان «Moles of electrons»، وليست خطوة جبرية مشتقة هنا. ابدأ من معناها، وطبّقها فقط عند تحقق شروطها.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+      <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Faraday&#x27;s second law</span><span class="flabel-en">Electrochemistry: cells, Nernst &amp; Faraday</span></div>
+    <span class="law-id">c_electrochem</span>
+  </div>
+  <div class="fbody" aria-label="formula">m₁/m₂ = E₁/E₂</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Same charge, different electrolytes</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>الخلية الجلفانية بتحوّل الطاقة الكيميائية لكهرباء: الأكسدة بالمصعد (Anode) والاختزال بالمهبط (Cathode).</li>
+    <li>الجهد القياسي للخلية = جهد المهبط − جهد المصعد: E°_cell = E°_cathode − E°_anode. لو E_cell &gt; 0 التفاعل تلقائي (ΔG° = −nFE°_cell &lt; 0).</li>
+    <li>بعيدًا عن الظروف القياسية يدخل حاصل التفاعل Q في معادلة نرنست: E = E° − (RT/nF)ln Q، وعند 25°C تختصر لـ E = E° − (0.0592/n)log Q. وعند الاتزان E = 0 فـ log K = nFE°/(2.303RT).</li>
+    <li>قانون فاراداي: الشحنة Q = I·t (كولوم)، ومولات الإلكترونات n_e = Q/F (F = 96485 C/mol)، فكتلة المادة المترسّبة أو المتآكلة m = (M·I·t)/(n·F).</li>
+    <li>وقانون فاراداي الثاني: كتل المواد المتأثرة بنفس الشحنة تتناسب مع أوزانها المكافئة: m₁/m₂ = E₁/E₂.</li>
+    <li>للمحاليل الأيونية: التوصيلية الكهربائية G = 1/R، والـ κ = G·(L/A) (لأن المقاومة تزيد مع الطول وتقل مع المساحة)، والموصلية المولية Λ_m = κ/c.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>m<sub>1</sub></dt>
+      <dd><strong>كتلة المادة المترسّبة أو المتآكلة</strong><span>mass deposited or corroded — الوحدة: g</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>m<sub>2</sub></dt>
+      <dd><strong>كتلة المادة المترسّبة أو المتآكلة</strong><span>mass deposited or corroded — الوحدة: g</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>E<sub>1</sub></dt>
+      <dd><strong>الجهد الكهربائي للخلية أو الكتلة المكافئة (الحالة الأولى أو الجسم الأول)</strong><span>cell potential / equivalent mass (state 1 / body 1) — الوحدة: V أو g/eq</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>E<sub>2</sub></dt>
+      <dd><strong>الجهد الكهربائي للخلية أو الكتلة المكافئة (الحالة الثانية أو الجسم الثاني)</strong><span>cell potential / equivalent mass (state 2 / body 2) — الوحدة: V أو g/eq</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="formulas.html#law-c_conc">c_conc</a></li>
+    <li><a href="gases.html#law-c_units">c_units</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">E°_cell = E°_cathode − E°_anode</div>
+      <div class="proof-step">نطرح جهد الأكسدة من جهد الاختزال لنحصل على دافع الخلية.</div>
+    </li>
+    <li>
+      <div class="proof-equation">ΔG° = −nFE°_cell</div>
+      <div class="proof-step">الشغل الكهربائي الأقصى = شحنة الإلكترونات × الجهد، وبإشارة سالبة لأنه شغل مبذول من النظام.</div>
+    </li>
+    <li>
+      <div class="proof-equation">E = E° − (RT/nF) ln Q</div>
+      <div class="proof-step">من ΔG = ΔG° + RT ln Q بالتعويض من ΔG = −nFE.</div>
+    </li>
+    <li>
+      <div class="proof-equation">m = (M I t)/(n F)</div>
+      <div class="proof-step">Q = It ⇒ مولات الإلكترون = It/F ⇒ مولات المادة = It/(nF) ⇒ الكتلة × M.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>E بـ V، وQ بـ C، وm بـ g، وF = 96485 C/mol</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>استعمال log بدل ln مع (RT/nF)، أو نسيان n (عدد الإلكترونات في المعادلة الموزونة).</span></div>
+  </div>
+</div>
+      <div class="formula law-card" id="law-c_electrochem" id="law-c_electrochem">
+  <div class="fhead">
+    <div><span class="flabel">Conductance</span><span class="flabel-en">Electrochemistry: cells, Nernst &amp; Faraday</span></div>
+    <span class="law-id">c_electrochem</span>
+  </div>
+  <div class="fbody" aria-label="formula">G = 1/R</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Siemens</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>الخلية الجلفانية بتحوّل الطاقة الكيميائية لكهرباء: الأكسدة بالمصعد (Anode) والاختزال بالمهبط (Cathode).</li>
+    <li>الجهد القياسي للخلية = جهد المهبط − جهد المصعد: E°_cell = E°_cathode − E°_anode. لو E_cell &gt; 0 التفاعل تلقائي (ΔG° = −nFE°_cell &lt; 0).</li>
+    <li>بعيدًا عن الظروف القياسية يدخل حاصل التفاعل Q في معادلة نرنست: E = E° − (RT/nF)ln Q، وعند 25°C تختصر لـ E = E° − (0.0592/n)log Q. وعند الاتزان E = 0 فـ log K = nFE°/(2.303RT).</li>
+    <li>قانون فاراداي: الشحنة Q = I·t (كولوم)، ومولات الإلكترونات n_e = Q/F (F = 96485 C/mol)، فكتلة المادة المترسّبة أو المتآكلة m = (M·I·t)/(n·F).</li>
+    <li>وقانون فاراداي الثاني: كتل المواد المتأثرة بنفس الشحنة تتناسب مع أوزانها المكافئة: m₁/m₂ = E₁/E₂.</li>
+    <li>للمحاليل الأيونية: التوصيلية الكهربائية G = 1/R، والـ κ = G·(L/A) (لأن المقاومة تزيد مع الطول وتقل مع المساحة)، والموصلية المولية Λ_m = κ/c.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>G</dt>
+      <dd><strong>التوصيلية الكهربائية = سهولة مرور التيار</strong><span>conductance — الوحدة: S</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>R</dt>
+      <dd><strong>ثابت الغازات العام = 0.0821 L·atm/(mol·K) أو 8.314 J/(mol·K)</strong><span>universal gas constant — الوحدة: حسب الوحدات</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="formulas.html#law-c_conc">c_conc</a></li>
+    <li><a href="gases.html#law-c_units">c_units</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">E°_cell = E°_cathode − E°_anode</div>
+      <div class="proof-step">نطرح جهد الأكسدة من جهد الاختزال لنحصل على دافع الخلية.</div>
+    </li>
+    <li>
+      <div class="proof-equation">ΔG° = −nFE°_cell</div>
+      <div class="proof-step">الشغل الكهربائي الأقصى = شحنة الإلكترونات × الجهد، وبإشارة سالبة لأنه شغل مبذول من النظام.</div>
+    </li>
+    <li>
+      <div class="proof-equation">E = E° − (RT/nF) ln Q</div>
+      <div class="proof-step">من ΔG = ΔG° + RT ln Q بالتعويض من ΔG = −nFE.</div>
+    </li>
+    <li>
+      <div class="proof-equation">m = (M I t)/(n F)</div>
+      <div class="proof-step">Q = It ⇒ مولات الإلكترون = It/F ⇒ مولات المادة = It/(nF) ⇒ الكتلة × M.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>E بـ V، وQ بـ C، وm بـ g، وF = 96485 C/mol</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>استعمال log بدل ln مع (RT/nF)، أو نسيان n (عدد الإلكترونات في المعادلة الموزونة).</span></div>
+  </div>
+</div>
+      <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Conductivity</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">κ = G (L/A)</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> S/m; cell constant L/A</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Conductivity» ثم اقرأ العلاقة نفسها: κ = G (L/A). هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: κ يعني الموصلية الكهربائية = التوصيلية لكل وحدة طول ومساحة ووحدته S/m؛ G يعني التوصيلية الكهربائية = سهولة مرور التيار ووحدته S؛ L يعني طول الخلية أو مسافة القطبين ووحدته m؛ A يعني مكوّن كيميائي A أو مساحة ووحدته حسب السياق.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>κ</dt>
+      <dd><strong>الموصلية الكهربائية = التوصيلية لكل وحدة طول ومساحة</strong><span>conductivity — الوحدة: S/m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>G</dt>
+      <dd><strong>التوصيلية الكهربائية = سهولة مرور التيار</strong><span>conductance — الوحدة: S</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>L</dt>
+      <dd><strong>طول الخلية أو مسافة القطبين</strong><span>length between electrodes — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>A</dt>
+      <dd><strong>مكوّن كيميائي A أو مساحة</strong><span>chemical species A / area — الوحدة: حسب السياق</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">κ = G (L/A)</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Conductivity». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+      <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Molar conductivity</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">Λm</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> c in mol/m³</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>عنوان البطاقة هو «Molar conductivity». اقرأ العبارة كما هي، ثم حدّد الكمية أو الفكرة التي تصفها بدل التعامل معها كمعادلة للحساب.</li>
+    <li>اربط العبارة بمعناها الفيزيائي أو الرياضي: Λm. لا تستخدمها إلا عندما تنطبق الشروط المذكورة في الدرس أو السؤال.</li>
+    <li>إن احتوت البطاقة على رموز، فمعانيها هنا: m يعني الكتلة بالجرام أو المولالية حسب القانون ووحدته g أو mol/kg.</li>
+    <li>اكتب المعطيات بجانب الكمية المقابلة، ثم اشرح بجملة لماذا تنطبق العلاقة قبل اختيارها للإجابة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>m</dt>
+      <dd><strong>الكتلة بالجرام أو المولالية حسب القانون</strong><span>mass in grams / molality — الوحدة: g أو mol/kg</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">Λm</div>
+      <div class="proof-step">هذه علاقة وصفية بعنوان «Molar conductivity»، وليست خطوة جبرية مشتقة هنا. ابدأ من معناها، وطبّقها فقط عند تحقق شروطها.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
     </div>
   </section>
 
   <section class="section">
     <div class="section-head"><div><div class="kicker">8 · Water treatment</div><h2>معالجة المياه</h2></div></div>
     <div class="formula-grid">
-      <div class="formula"><div class="flabel">Hardness (as CaCO₃)</div><div class="fbody">mg/L as CaCO₃ = mg/L ion × (100 / equivalent mass)</div><div class="fnote">Equivalent mass of CaCO₃ = 50</div></div>
-      <div class="formula"><div class="flabel">Lime required (CO₂)</div><div class="fbody">Ca(OH)₂ + CO₂ → CaCO₃ + H₂O</div><div class="fnote">1 mol lime per mol CO₂</div></div>
-      <div class="formula"><div class="flabel">Lime–soda reaction</div><div class="fbody">Ca(HCO₃)₂ + Ca(OH)₂ → 2CaCO₃ + 2H₂O</div><div class="fnote">Removes temporary hardness</div></div>
-      <div class="formula"><div class="flabel">Soda ash reaction</div><div class="fbody">CaSO₄ + Na₂CO₃ → CaCO₃ + Na₂SO₄</div><div class="fnote">Removes permanent hardness</div></div>
-      <div class="formula"><div class="flabel">Chlorine dose</div><div class="fbody">Cl₂ + H₂O → HOCl + HCl</div><div class="fnote">Breakpoint chlorination</div></div>
-      <div class="formula"><div class="flabel">BOD</div><div class="fbody">BOD = (D₁ − D₂) × dilution factor</div><div class="fnote">D = dissolved oxygen</div></div>
-      <div class="formula"><div class="flabel">Softening by ion exchange</div><div class="fbody">Ca²⁺ + 2NaR → CaR₂ + 2Na⁺</div><div class="fnote">R = resin</div></div>
+      <div class="formula law-card" id="law-c_cement_water" id="law-c_cement_water">
+  <div class="fhead">
+    <div><span class="flabel">Hardness (as CaCO₃)</span><span class="flabel-en">Water treatment &amp; pollution</span></div>
+    <span class="law-id">c_cement_water</span>
+  </div>
+  <div class="fbody" aria-label="formula">mg/L as CaCO₃ = mg/L ion × (100 / equivalent mass)</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Equivalent mass of CaCO₃ = 50</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>العسرة بسبب أملاح الكالسيوم والمغنيسيوم، وبتُعبَّر كلها كأنها «كالسيوم كربونات CaCO₃» عشان نجمعها في رقم واحد.</li>
+    <li>الكتلة المكافئة E_w = الكتلة المولية ÷ التكافؤ، وCaCO₃ كتلته المكافئة 50 g/eq، فـ mg/L as CaCO₃ = mg/L أيون × (50/E_w). مثلًا Ca²⁺: 50/(40/2) = 2.50، وMg²⁺: 50/(24.3/2) ≈ 4.12. والعسرة الكلية TH = عسرة Ca + عسرة Mg.</li>
+    <li>العسرة المؤقتة (بيكربونات) تُزال بالجير Ca(OH)₂: Ca(HCO₃)₂ + Ca(OH)₂ → 2CaCO₃↓ + 2H₂O. والعسرة الدائمة (كبريتات CaSO₄) تُزال بالصودا Na₂CO₃: CaSO₄ + Na₂CO₃ → CaCO₃↓ + Na₂SO₄.</li>
+    <li>التعقيم بالكلور: Cl₂ + H₂O → HOCl + HCl، وحمض HOCl هو المطهّر الفعّال. وتبادل الأيونات يبدّل Ca²⁺ بـ Na⁺ من الراتنج: Ca²⁺ + 2NaR → CaR₂ + 2Na⁺.</li>
+    <li>BOD = (D₁ − D₂) × معامل التخفيف يقيس الأكسجين اللي استهلكته البكتيريا، وCOD يقيس الأكسجين اللازم لأكسدة الملوثات كيميائيًا، وppm = (كتلة المذاب ÷ كتلة المحلول) × 10⁶.</li>
+    <li>مستوى الضوضاء L = 10 log(I/I₀) بالديسيبل، وتشتت الملوثات في مجرى مائي يتناسب عكسيًا مع التدفق Q أو سرعة الرياح u.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>CaCO₃</dt>
+      <dd><strong>كربونات الكالسيوم = المرجع القياسي للعسرة</strong><span>calcium carbonate = hardness reference — الوحدة: مادة / أيون</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>L</dt>
+      <dd><strong>طول الخلية أو مسافة القطبين</strong><span>length between electrodes — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>E<sub>w</sub></dt>
+      <dd><strong>الكتلة المكافئة للأيون = كتلته المولية ÷ شحنته</strong><span>equivalent weight of the ion — الوحدة: g/eq</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="formulas.html#law-c_conc">c_conc</a></li>
+    <li><a href="formulas.html#law-c_stoich">c_stoich</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">E_w = M/n ,  mg/L as CaCO₃ = mg/L ion × (50/E_w)</div>
+      <div class="proof-step">نحوّل كل أيون إلى مكافئات، ثم نضرب في الوزن المكافئ لـ CaCO₃ = 50.</div>
+    </li>
+    <li>
+      <div class="proof-equation">Ca(HCO₃)₂ + Ca(OH)₂ → 2CaCO₃↓ + 2H₂O</div>
+      <div class="proof-step">الجير يحوّل البيكربونات الذائبة إلى راسب لا يذيب.</div>
+    </li>
+    <li>
+      <div class="proof-equation">BOD = (D₁ − D₂) × dilution factor</div>
+      <div class="proof-step">الفرق بين الأكسجين المذاب قبل وبعد 5 أيام، مصحّحًا بالتخفيف.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>العسرة وBOD وCOD بـ mg/L، وL بديسيبل</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>استعمال 100 بدل 50 في تحويل العسرة إلى CaCO₃، أو نسيان معامل التخفيف في BOD.</span></div>
+  </div>
+</div>
+      <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Lime required (CO₂)</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">Ca(OH)₂ + CO₂ → CaCO₃ + H₂O</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> 1 mol lime per mol CO₂</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Lime required (CO₂)» ثم اقرأ العلاقة نفسها: Ca(OH)₂ + CO₂ → CaCO₃ + H₂O. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: Ca(OH)₂ يعني هيدروكسيد الكالسيوم = الجير المطفأ ووحدته مادة / أيون؛ CO₂ يعني ثاني أكسيد الكربون ووحدته مادة / أيون؛ CaCO₃ يعني كربونات الكالسيوم = المرجع القياسي للعسرة ووحدته مادة / أيون؛ H₂O يعني الماء ووحدته مادة / أيون.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>Ca(OH)₂</dt>
+      <dd><strong>هيدروكسيد الكالسيوم = الجير المطفأ</strong><span>calcium hydroxide = slaked lime — الوحدة: مادة / أيون</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>CO₂</dt>
+      <dd><strong>ثاني أكسيد الكربون</strong><span>carbon dioxide — الوحدة: مادة / أيون</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>CaCO₃</dt>
+      <dd><strong>كربونات الكالسيوم = المرجع القياسي للعسرة</strong><span>calcium carbonate = hardness reference — الوحدة: مادة / أيون</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>H₂O</dt>
+      <dd><strong>الماء</strong><span>water — الوحدة: مادة / أيون</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">Ca(OH)₂ + CO₂ → CaCO₃ + H₂O</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Lime required (CO₂)». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+      <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Lime–soda reaction</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">Ca(HCO₃)₂ + Ca(OH)₂ → 2CaCO₃ + 2H₂O</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Removes temporary hardness</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Lime–soda reaction» ثم اقرأ العلاقة نفسها: Ca(HCO₃)₂ + Ca(OH)₂ → 2CaCO₃ + 2H₂O. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: Ca(HCO₃)₂ يعني بيكربونات الكالسيوم المذابة (عسرة مؤقتة) ووحدته مادة / أيون؛ Ca(OH)₂ يعني هيدروكسيد الكالسيوم = الجير المطفأ ووحدته مادة / أيون؛ CaCO₃ يعني كربونات الكالسيوم = المرجع القياسي للعسرة ووحدته مادة / أيون؛ H₂O يعني الماء ووحدته مادة / أيون.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>Ca(HCO₃)₂</dt>
+      <dd><strong>بيكربونات الكالسيوم المذابة (عسرة مؤقتة)</strong><span>calcium bicarbonate (temporary hardness) — الوحدة: مادة / أيون</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>Ca(OH)₂</dt>
+      <dd><strong>هيدروكسيد الكالسيوم = الجير المطفأ</strong><span>calcium hydroxide = slaked lime — الوحدة: مادة / أيون</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>CaCO₃</dt>
+      <dd><strong>كربونات الكالسيوم = المرجع القياسي للعسرة</strong><span>calcium carbonate = hardness reference — الوحدة: مادة / أيون</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>H₂O</dt>
+      <dd><strong>الماء</strong><span>water — الوحدة: مادة / أيون</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">Ca(HCO₃)₂ + Ca(OH)₂ → 2CaCO₃ + 2H₂O</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Lime–soda reaction». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+      <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Soda ash reaction</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">CaSO₄ + Na₂CO₃ → CaCO₃ + Na₂SO₄</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Removes permanent hardness</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Soda ash reaction» ثم اقرأ العلاقة نفسها: CaSO₄ + Na₂CO₃ → CaCO₃ + Na₂SO₄. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: CaSO₄ يعني كبريتات الكالسيوم (عسرة دائمة) ووحدته مادة / أيون؛ Na₂CO₃ يعني كربونات الصوديوم = الصودا Ash ووحدته مادة / أيون؛ CaCO₃ يعني كربونات الكالسيوم = المرجع القياسي للعسرة ووحدته مادة / أيون؛ Na₂SO₄ يعني كربونات الصوديوم المتحوّلة إلى كبريتات الصوديوم ووحدته مادة / أيون.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>CaSO₄</dt>
+      <dd><strong>كبريتات الكالسيوم (عسرة دائمة)</strong><span>calcium sulfate (permanent hardness) — الوحدة: مادة / أيون</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>Na₂CO₃</dt>
+      <dd><strong>كربونات الصوديوم = الصودا Ash</strong><span>sodium carbonate = soda ash — الوحدة: مادة / أيون</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>CaCO₃</dt>
+      <dd><strong>كربونات الكالسيوم = المرجع القياسي للعسرة</strong><span>calcium carbonate = hardness reference — الوحدة: مادة / أيون</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>Na₂SO₄</dt>
+      <dd><strong>كربونات الصوديوم المتحوّلة إلى كبريتات الصوديوم</strong><span>sodium sulfate — الوحدة: مادة / أيون</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">CaSO₄ + Na₂CO₃ → CaCO₃ + Na₂SO₄</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Soda ash reaction». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+      <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Chlorine dose</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">Cl₂ + H₂O → HOCl + HCl</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Breakpoint chlorination</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Chlorine dose» ثم اقرأ العلاقة نفسها: Cl₂ + H₂O → HOCl + HCl. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: Cl₂ يعني الكلور الجزيئي ووحدته مادة / أيون؛ H₂O يعني الماء ووحدته مادة / أيون؛ HOCl يعني حمض هيبوكلوروس = المطهّر الفعّال ووحدته مادة / أيون؛ HCl يعني حمض الهيدروكلوريك ووحدته مادة / أيون.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>Cl₂</dt>
+      <dd><strong>الكلور الجزيئي</strong><span>chlorine gas — الوحدة: مادة / أيون</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>H₂O</dt>
+      <dd><strong>الماء</strong><span>water — الوحدة: مادة / أيون</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>HOCl</dt>
+      <dd><strong>حمض هيبوكلوروس = المطهّر الفعّال</strong><span>hypochlorous acid = active disinfectant — الوحدة: مادة / أيون</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>HCl</dt>
+      <dd><strong>حمض الهيدروكلوريك</strong><span>hydrochloric acid — الوحدة: مادة / أيون</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">Cl₂ + H₂O → HOCl + HCl</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Chlorine dose». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+      <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">BOD</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">BOD = (D₁ − D₂) × dilution factor</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> D = dissolved oxygen</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «BOD» ثم اقرأ العلاقة نفسها: BOD = (D₁ − D₂) × dilution factor. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: B يعني مكوّن كيميائي B أو قاعدة ووحدته حسب السياق؛ O يعني الأكسجين الذرّي أو نقطة الأصل ووحدته —؛ D يعني معدل التدفق الخارج (التقطير) أو معامل الانتشار ووحدته kg/s أو kgmol/h؛ D_1 يعني الأكسجين المذاب بعد 5 أيام من الحضانة ووحدته mg/L؛ D_2 يعني الأكسجين المذاب عند بداية الحضانة ووحدته mg/L.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>B</dt>
+      <dd><strong>مكوّن كيميائي B أو قاعدة</strong><span>chemical species B / base — الوحدة: حسب السياق</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>O</dt>
+      <dd><strong>الأكسجين الذرّي أو نقطة الأصل</strong><span>atomic oxygen / origin — الوحدة: —</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>D</dt>
+      <dd><strong>معدل التدفق الخارج (التقطير) أو معامل الانتشار</strong><span>distillate flow / diffusivity — الوحدة: kg/s أو kgmol/h</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>D<sub>1</sub></dt>
+      <dd><strong>الأكسجين المذاب بعد 5 أيام من الحضانة</strong><span>dissolved oxygen after 5 days — الوحدة: mg/L</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>D<sub>2</sub></dt>
+      <dd><strong>الأكسجين المذاب عند بداية الحضانة</strong><span>dissolved oxygen at the start — الوحدة: mg/L</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">BOD = (D₁ − D₂) × dilution factor</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «BOD». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+      <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Softening by ion exchange</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">Ca²⁺ + 2NaR → CaR₂ + 2Na⁺</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> R = resin</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Softening by ion exchange» ثم اقرأ العلاقة نفسها: Ca²⁺ + 2NaR → CaR₂ + 2Na⁺. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: Ca²⁺ يعني أيون الكالسيوم الموجب ووحدته مادة / أيون؛ NaR يعني راتنج التبادل الأيوني في صورة الصوديوم ووحدته مادة / أيون؛ CaR₂ يعني كالسيوم مرتبط براتنج التبادل الأيوني ووحدته مادة / أيون؛ Na⁺ يعني أيون الصوديوم الموجب ووحدته مادة / أيون.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>Ca²⁺</dt>
+      <dd><strong>أيون الكالسيوم الموجب</strong><span>calcium ion — الوحدة: مادة / أيون</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>NaR</dt>
+      <dd><strong>راتنج التبادل الأيوني في صورة الصوديوم</strong><span>sodium-form ion-exchange resin — الوحدة: مادة / أيون</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>CaR₂</dt>
+      <dd><strong>كالسيوم مرتبط براتنج التبادل الأيوني</strong><span>calcium bound to ion-exchange resin — الوحدة: مادة / أيون</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>Na⁺</dt>
+      <dd><strong>أيون الصوديوم الموجب</strong><span>sodium ion — الوحدة: مادة / أيون</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">Ca²⁺ + 2NaR → CaR₂ + 2Na⁺</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Softening by ion exchange». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
     </div>
   </section>
 
   <section class="section">
     <div class="section-head"><div><div class="kicker">9 · Fertilizers</div><h2>الأسمدة</h2></div></div>
     <div class="formula-grid">
-      <div class="formula"><div class="flabel">N–P–K rating</div><div class="fbody">%N – %P₂O₅ – %K₂O</div><div class="fnote">By mass of the fertilizer</div></div>
-      <div class="formula"><div class="flabel">%N from ammonia</div><div class="fbody">%N = (14 / M<sub>compound</sub>) × 100</div><div class="fnote">One N atom per formula unit</div></div>
-      <div class="formula"><div class="flabel">P₂O₅ from P</div><div class="fbody">%P₂O₅ = %P × (142/62)</div><div class="fnote">M(P₂O₅) = 142, 2P = 62</div></div>
-      <div class="formula"><div class="flabel">K₂O from K</div><div class="fbody">%K₂O = %K × (94/78)</div><div class="fnote">M(K₂O) = 94, 2K = 78</div></div>
-      <div class="formula"><div class="flabel">Urea nitrogen</div><div class="fbody">%N = 28/60 × 100 = 46.7%</div><div class="fnote">CO(NH₂)₂</div></div>
-      <div class="formula"><div class="flabel">Ammonium nitrate</div><div class="fbody">%N = 28/80 × 100 = 35%</div><div class="fnote">NH₄NO₃</div></div>
-      <div class="formula"><div class="flabel">Fertilizer requirement</div><div class="fbody">mass = nutrient required / fraction in fertilizer</div><div class="fnote">Divide by % composition</div></div>
+      <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">N–P–K rating</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">%N – %P₂O₅ – %K₂O</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> By mass of the fertilizer</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>عنوان البطاقة هو «N–P–K rating». اقرأ العبارة كما هي، ثم حدّد الكمية أو الفكرة التي تصفها بدل التعامل معها كمعادلة للحساب.</li>
+    <li>اربط العبارة بمعناها الفيزيائي أو الرياضي: %N – %P₂O₅ – %K₂O. لا تستخدمها إلا عندما تنطبق الشروط المذكورة في الدرس أو السؤال.</li>
+    <li>إن احتوت البطاقة على رموز، فمعانيها هنا: P₂O₅ يعني خماسي أكسيد الفوسفور (صيغة تسمية الأسمدة) ووحدته مادة / أيون؛ K₂O يعني أكسيد البوتاسيوم (صيغة تسمية الأسمدة) ووحدته مادة / أيون؛ N يعني النورمالية = عدد المكافئات لكل لتر ووحدته eq/L.</li>
+    <li>اكتب المعطيات بجانب الكمية المقابلة، ثم اشرح بجملة لماذا تنطبق العلاقة قبل اختيارها للإجابة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>P₂O₅</dt>
+      <dd><strong>خماسي أكسيد الفوسفور (صيغة تسمية الأسمدة)</strong><span>phosphorus pentoxide (fertiliser grade basis) — الوحدة: مادة / أيون</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>K₂O</dt>
+      <dd><strong>أكسيد البوتاسيوم (صيغة تسمية الأسمدة)</strong><span>potassium oxide (fertiliser grade basis) — الوحدة: مادة / أيون</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>N</dt>
+      <dd><strong>النورمالية = عدد المكافئات لكل لتر</strong><span>normality — الوحدة: eq/L</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">%N – %P₂O₅ – %K₂O</div>
+      <div class="proof-step">هذه علاقة وصفية بعنوان «N–P–K rating»، وليست خطوة جبرية مشتقة هنا. ابدأ من معناها، وطبّقها فقط عند تحقق شروطها.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+      <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">%N from ammonia</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">%N = (14 / Mcompound</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> One N atom per formula unit</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «%N from ammonia» ثم اقرأ العلاقة نفسها: %N = (14 / Mcompound. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: N يعني النورمالية = عدد المكافئات لكل لتر ووحدته eq/L.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>N</dt>
+      <dd><strong>النورمالية = عدد المكافئات لكل لتر</strong><span>normality — الوحدة: eq/L</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">%N = (14 / Mcompound</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «%N from ammonia». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+      <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">P₂O₅ from P</span><span class="flabel-en">Fertiliser grade &amp; nutrient content</span></div>
+    <span class="law-id">c_fertilizer</span>
+  </div>
+  <div class="fbody" aria-label="formula">%P₂O₅ = %P × (142/62)</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> M(P₂O₅) = 142, 2P = 62</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>السماد بيُقيّم بثلاث أرقام (مثل 20-10-5) معناها: % نيتروجين N، % خماسي أكسيد الفوسفور P₂O₅، % أكسيد البوتاسيوم K₂O بالكتلة.</li>
+    <li>لحساب % عنصر في مركّب: %X = (كتلة العنصر في صيغة المركّب ÷ الكتلة المولية للمركّب) × 100.</li>
+    <li>اليوريا CO(NH₂)₂ كتلتها المولية 60 وفيها ذرتا نيتروجين (28 g)، فـ %N = 28/60 × 100 ≈ 46.7%. نترات الأمونيوم NH₄NO₃ كتلتها 80 وفيها 28 g نيتروجين، فـ %N = 35%.</li>
+    <li>أما الفوسفور والبوتاسيوم فيتحسبوا كـ أكاسيد قياسية: %P₂O₅ = %P × (142/62) ≈ %P × 2.29، و%K₂O = %K × (94/78) ≈ %K × 1.205.</li>
+    <li>وعشان نعرف كم كجم سماد نحتاج لتوفير كمية عنصر: كتلة السماد = العنصر المطلوب ÷ كسره في السماد.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>P₂O₅</dt>
+      <dd><strong>خماسي أكسيد الفوسفور (صيغة تسمية الأسمدة)</strong><span>phosphorus pentoxide (fertiliser grade basis) — الوحدة: مادة / أيون</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>P</dt>
+      <dd><strong>الضغط المطلق للغاز أو ضغط البخار</strong><span>absolute pressure / vapour pressure — الوحدة: atm أو Pa</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="gases.html#law-c_units">c_units</a></li>
+    <li><a href="formulas.html#law-c_conc">c_conc</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">%N = (mass N in formula)/(molar mass) × 100</div>
+      <div class="proof-step">نسبة الكتلة في المركّب.</div>
+    </li>
+    <li>
+      <div class="proof-equation">%P₂O₅ = %P × M(P₂O₅)/(2 M(P)) = %P × 142/62</div>
+      <div class="proof-step">نحوّل كتلة الفوسفور إلى ما يقابلها من أكسيده القياسي.</div>
+    </li>
+    <li>
+      <div class="proof-equation">mass fertiliser = nutrient required / (fraction of nutrient)</div>
+      <div class="proof-step">نقسم المطلوب على تركيزه في السماد.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>النسب % بلا وحدة، والكتل بـ kg أو g بشرط توحيدها</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>الخلط بين %P و%P₂O₅ أو بين %K و%K₂O في مقارنة الأسمدة.</span></div>
+  </div>
+</div>
+      <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">K₂O from K</span><span class="flabel-en">Fertiliser grade &amp; nutrient content</span></div>
+    <span class="law-id">c_fertilizer</span>
+  </div>
+  <div class="fbody" aria-label="formula">%K₂O = %K × (94/78)</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> M(K₂O) = 94, 2K = 78</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>السماد بيُقيّم بثلاث أرقام (مثل 20-10-5) معناها: % نيتروجين N، % خماسي أكسيد الفوسفور P₂O₅، % أكسيد البوتاسيوم K₂O بالكتلة.</li>
+    <li>لحساب % عنصر في مركّب: %X = (كتلة العنصر في صيغة المركّب ÷ الكتلة المولية للمركّب) × 100.</li>
+    <li>اليوريا CO(NH₂)₂ كتلتها المولية 60 وفيها ذرتا نيتروجين (28 g)، فـ %N = 28/60 × 100 ≈ 46.7%. نترات الأمونيوم NH₄NO₃ كتلتها 80 وفيها 28 g نيتروجين، فـ %N = 35%.</li>
+    <li>أما الفوسفور والبوتاسيوم فيتحسبوا كـ أكاسيد قياسية: %P₂O₅ = %P × (142/62) ≈ %P × 2.29، و%K₂O = %K × (94/78) ≈ %K × 1.205.</li>
+    <li>وعشان نعرف كم كجم سماد نحتاج لتوفير كمية عنصر: كتلة السماد = العنصر المطلوب ÷ كسره في السماد.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>K₂O</dt>
+      <dd><strong>أكسيد البوتاسيوم (صيغة تسمية الأسمدة)</strong><span>potassium oxide (fertiliser grade basis) — الوحدة: مادة / أيون</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>K</dt>
+      <dd><strong>ثابت التوازن أو ثابت قانون هنري أو ثابت الخصائص الغولية</strong><span>equilibrium / Henry / colligative constant — الوحدة: حسب القانون</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="gases.html#law-c_units">c_units</a></li>
+    <li><a href="formulas.html#law-c_conc">c_conc</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">%N = (mass N in formula)/(molar mass) × 100</div>
+      <div class="proof-step">نسبة الكتلة في المركّب.</div>
+    </li>
+    <li>
+      <div class="proof-equation">%P₂O₅ = %P × M(P₂O₅)/(2 M(P)) = %P × 142/62</div>
+      <div class="proof-step">نحوّل كتلة الفوسفور إلى ما يقابلها من أكسيده القياسي.</div>
+    </li>
+    <li>
+      <div class="proof-equation">mass fertiliser = nutrient required / (fraction of nutrient)</div>
+      <div class="proof-step">نقسم المطلوب على تركيزه في السماد.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>النسب % بلا وحدة، والكتل بـ kg أو g بشرط توحيدها</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>الخلط بين %P و%P₂O₅ أو بين %K و%K₂O في مقارنة الأسمدة.</span></div>
+  </div>
+</div>
+      <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Urea nitrogen</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">%N = 28/60 × 100 = 46.7%</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> CO(NH₂)₂</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Urea nitrogen» ثم اقرأ العلاقة نفسها: %N = 28/60 × 100 = 46.7%. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: N يعني النورمالية = عدد المكافئات لكل لتر ووحدته eq/L.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>N</dt>
+      <dd><strong>النورمالية = عدد المكافئات لكل لتر</strong><span>normality — الوحدة: eq/L</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">%N = 28/60 × 100 = 46.7%</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Urea nitrogen». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+      <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Ammonium nitrate</span><span class="flabel-en">Fertiliser grade &amp; nutrient content</span></div>
+    <span class="law-id">c_fertilizer</span>
+  </div>
+  <div class="fbody" aria-label="formula">%N = 28/80 × 100 = 35%</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> NH₄NO₃</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>السماد بيُقيّم بثلاث أرقام (مثل 20-10-5) معناها: % نيتروجين N، % خماسي أكسيد الفوسفور P₂O₅، % أكسيد البوتاسيوم K₂O بالكتلة.</li>
+    <li>لحساب % عنصر في مركّب: %X = (كتلة العنصر في صيغة المركّب ÷ الكتلة المولية للمركّب) × 100.</li>
+    <li>اليوريا CO(NH₂)₂ كتلتها المولية 60 وفيها ذرتا نيتروجين (28 g)، فـ %N = 28/60 × 100 ≈ 46.7%. نترات الأمونيوم NH₄NO₃ كتلتها 80 وفيها 28 g نيتروجين، فـ %N = 35%.</li>
+    <li>أما الفوسفور والبوتاسيوم فيتحسبوا كـ أكاسيد قياسية: %P₂O₅ = %P × (142/62) ≈ %P × 2.29، و%K₂O = %K × (94/78) ≈ %K × 1.205.</li>
+    <li>وعشان نعرف كم كجم سماد نحتاج لتوفير كمية عنصر: كتلة السماد = العنصر المطلوب ÷ كسره في السماد.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>N</dt>
+      <dd><strong>النورمالية = عدد المكافئات لكل لتر</strong><span>normality — الوحدة: eq/L</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="gases.html#law-c_units">c_units</a></li>
+    <li><a href="formulas.html#law-c_conc">c_conc</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">%N = (mass N in formula)/(molar mass) × 100</div>
+      <div class="proof-step">نسبة الكتلة في المركّب.</div>
+    </li>
+    <li>
+      <div class="proof-equation">%P₂O₅ = %P × M(P₂O₅)/(2 M(P)) = %P × 142/62</div>
+      <div class="proof-step">نحوّل كتلة الفوسفور إلى ما يقابلها من أكسيده القياسي.</div>
+    </li>
+    <li>
+      <div class="proof-equation">mass fertiliser = nutrient required / (fraction of nutrient)</div>
+      <div class="proof-step">نقسم المطلوب على تركيزه في السماد.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>النسب % بلا وحدة، والكتل بـ kg أو g بشرط توحيدها</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>الخلط بين %P و%P₂O₅ أو بين %K و%K₂O في مقارنة الأسمدة.</span></div>
+  </div>
+</div>
+      <div class="formula law-card" id="law-c_fertilizer" id="law-c_fertilizer">
+  <div class="fhead">
+    <div><span class="flabel">Fertilizer requirement</span><span class="flabel-en">Fertiliser grade &amp; nutrient content</span></div>
+    <span class="law-id">c_fertilizer</span>
+  </div>
+  <div class="fbody" aria-label="formula">mass = nutrient required / fraction in fertilizer</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Divide by % composition</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>السماد بيُقيّم بثلاث أرقام (مثل 20-10-5) معناها: % نيتروجين N، % خماسي أكسيد الفوسفور P₂O₅، % أكسيد البوتاسيوم K₂O بالكتلة.</li>
+    <li>لحساب % عنصر في مركّب: %X = (كتلة العنصر في صيغة المركّب ÷ الكتلة المولية للمركّب) × 100.</li>
+    <li>اليوريا CO(NH₂)₂ كتلتها المولية 60 وفيها ذرتا نيتروجين (28 g)، فـ %N = 28/60 × 100 ≈ 46.7%. نترات الأمونيوم NH₄NO₃ كتلتها 80 وفيها 28 g نيتروجين، فـ %N = 35%.</li>
+    <li>أما الفوسفور والبوتاسيوم فيتحسبوا كـ أكاسيد قياسية: %P₂O₅ = %P × (142/62) ≈ %P × 2.29، و%K₂O = %K × (94/78) ≈ %K × 1.205.</li>
+    <li>وعشان نعرف كم كجم سماد نحتاج لتوفير كمية عنصر: كتلة السماد = العنصر المطلوب ÷ كسره في السماد.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar"><dt>الرموز</dt><dd><strong>يجب تعريف الرموز حسب السياق المكتوب في المعادلة.</strong><span>All symbols follow the surrounding context</span></dd></div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="gases.html#law-c_units">c_units</a></li>
+    <li><a href="formulas.html#law-c_conc">c_conc</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">%N = (mass N in formula)/(molar mass) × 100</div>
+      <div class="proof-step">نسبة الكتلة في المركّب.</div>
+    </li>
+    <li>
+      <div class="proof-equation">%P₂O₅ = %P × M(P₂O₅)/(2 M(P)) = %P × 142/62</div>
+      <div class="proof-step">نحوّل كتلة الفوسفور إلى ما يقابلها من أكسيده القياسي.</div>
+    </li>
+    <li>
+      <div class="proof-equation">mass fertiliser = nutrient required / (fraction of nutrient)</div>
+      <div class="proof-step">نقسم المطلوب على تركيزه في السماد.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>النسب % بلا وحدة، والكتل بـ kg أو g بشرط توحيدها</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>الخلط بين %P و%P₂O₅ أو بين %K و%K₂O في مقارنة الأسمدة.</span></div>
+  </div>
+</div>
     </div>
   </section>
 

@@ -85,10 +85,171 @@
     <section id="properties" class="section">
       <div class="section-head"><div><div class="kicker">1 · Fluid properties</div><h2>خواص الموائع · Properties of fluids</h2></div></div>
       <div class="formula-grid">
-        <div class="formula"><div class="flabel">Density · الكثافة</div><div class="fbody">ρ = m / V</div><div class="fnote">kg/m³ · water = 1000 kg/m³ = 1 g/cm³</div></div>
-        <div class="formula"><div class="flabel">Specific weight · الوزن النوعي</div><div class="fbody">w = W / V = ρ g</div><div class="fnote">N/m³</div></div>
-        <div class="formula"><div class="flabel">Specific volume · الحجم النوعي</div><div class="fbody">v = V / m = 1 / ρ</div><div class="fnote">m³/kg</div></div>
-        <div class="formula"><div class="flabel">Specific gravity · الكثافة النسبية</div><div class="fbody">S = ρ<sub>fluid</sub> / ρ<sub>water</sub></div><div class="fnote">Dimensionless · بلا أبعاد</div></div>
+        <div class="formula law-card" id="law-p_density" id="law-p_density">
+  <div class="fhead">
+    <div><span class="flabel">Density · الكثافة</span><span class="flabel-en">Density</span></div>
+    <span class="law-id">p_density</span>
+  </div>
+  <div class="fbody" aria-label="formula">ρ = m / V</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> kg/m³ · water = 1000 kg/m³ = 1 g/cm³</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>تخيّل عندك علبتين بنفس الحجم: واحدة مليانة رمل وواحدة مليانة قطن. الرمل أثقل، فكثافته أكبر. الكثافة بتقيس «قد إيه المادة مركّزة في وحدة حجم».</li>
+    <li>عشان نحسبها: خُد الكتلة كلها (m) واقسمها على الحجم كله (V). دي بسيطة جدًا: كيلو ÷ لتر.</li>
+    <li>لو عايز تطلع الكتلة من الكثافة: اضرب الكثافة في الحجم (m = ρV). لو عايز الحجم: اقسم الكتلة على الكثافة (V = m/ρ).</li>
+    <li>في قوانين الغازات بنحتاج صيغة تانية: نعوّض n = m/M في PV = nRT فنطلع d = PM/(RT). يعني كثافة الغاز تزيد مع الضغط وكتلته المولية، وتقل مع الحرارة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>ρ</dt>
+      <dd><strong>كثافة المادة = كتلتها ÷ حجمها</strong><span>density = mass / volume — الوحدة: kg/m³</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>m</dt>
+      <dd><strong>الكتلة = كمية المادة التي تقاوم التغيّر في حركتها</strong><span>mass — الوحدة: kg</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>V</dt>
+      <dd><strong>الحجم = المساحة التي يشغلها الجسم أو الغاز</strong><span>volume — الوحدة: m³</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="formulas.html#law-p_ideal_gas">p_ideal_gas</a></li>
+    <li><a href="ideal-gas.html#law-p_moles">p_moles</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">PV = nRT</div>
+      <div class="proof-step">نبدأ بقانون الغاز المثالي.</div>
+    </li>
+    <li>
+      <div class="proof-equation">n = m/M</div>
+      <div class="proof-step">عدد المولات = الكتلة ÷ الكتلة المولية.</div>
+    </li>
+    <li>
+      <div class="proof-equation">PV = (m/M)RT</div>
+      <div class="proof-step">نعوّض بدل n.</div>
+    </li>
+    <li>
+      <div class="proof-equation">P = (m/V)(RT/M) = d RT/M  ⇒  d = PM/(RT)</div>
+      <div class="proof-step">بما إن m/V هي الكثافة d، نرتب المعادلة.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>وحدة الكثافة kg/m³ (أو g/cm³)، والكثافة النسبية SG = ρ/ρ_water بلا وحدة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>الخلط بين الكتلة (kg) والوزن (N) في قانون الكثافة.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Specific weight · الوزن النوعي</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">w = W / V = ρ g</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> N/m³</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Specific weight · الوزن النوعي» ثم اقرأ العلاقة نفسها: w = W / V = ρ g. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: w يعني الوزن النوعي = وزن وحدة الحجم من المادة ووحدته N/m³؛ V يعني الحجم = المساحة التي يشغلها الجسم أو الغاز ووحدته m³؛ ρ يعني الكثافة = الكتلة ÷ الحجم ووحدته kg/m³؛ g يعني عجلة الجاذبية الأرضية ≈ 9.81 m/s² ووحدته m/s².</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>w</dt>
+      <dd><strong>الوزن النوعي = وزن وحدة الحجم من المادة</strong><span>specific weight = weight per volume — الوحدة: N/m³</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>V</dt>
+      <dd><strong>الحجم = المساحة التي يشغلها الجسم أو الغاز</strong><span>volume — الوحدة: m³</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ρ</dt>
+      <dd><strong>الكثافة = الكتلة ÷ الحجم</strong><span>density = mass / volume — الوحدة: kg/m³</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>g</dt>
+      <dd><strong>عجلة الجاذبية الأرضية ≈ 9.81 m/s²</strong><span>gravitational acceleration — الوحدة: m/s²</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">w = W / V = ρ g</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Specific weight · الوزن النوعي». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Specific volume · الحجم النوعي</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">v = V / m = 1 / ρ</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> m³/kg</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Specific volume · الحجم النوعي» ثم اقرأ العلاقة نفسها: v = V / m = 1 / ρ. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: v يعني الحجم النوعي = الحجم الذي تشغله وحدة الكتلة ووحدته m³/kg؛ m يعني الكتلة = كمية المادة التي تقاوم التغيّر في حركتها ووحدته kg؛ ρ يعني الكثافة = الكتلة ÷ الحجم ووحدته kg/m³.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>v</dt>
+      <dd><strong>الحجم النوعي = الحجم الذي تشغله وحدة الكتلة</strong><span>specific volume = volume per mass — الوحدة: m³/kg</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>m</dt>
+      <dd><strong>الكتلة = كمية المادة التي تقاوم التغيّر في حركتها</strong><span>mass — الوحدة: kg</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ρ</dt>
+      <dd><strong>الكثافة = الكتلة ÷ الحجم</strong><span>density = mass / volume — الوحدة: kg/m³</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">v = V / m = 1 / ρ</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Specific volume · الحجم النوعي». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Specific gravity · الكثافة النسبية</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">S = ρfluid</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Dimensionless · بلا أبعاد</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Specific gravity · الكثافة النسبية» ثم اقرأ العلاقة نفسها: S = ρfluid. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: S يعني الكثافة النسبية = كثافة المادة ÷ كثافة الماء ووحدته بلا وحدة؛ ρ يعني الكثافة = الكتلة ÷ الحجم ووحدته kg/m³.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>S</dt>
+      <dd><strong>الكثافة النسبية = كثافة المادة ÷ كثافة الماء</strong><span>specific gravity — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ρ</dt>
+      <dd><strong>الكثافة = الكتلة ÷ الحجم</strong><span>density = mass / volume — الوحدة: kg/m³</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">S = ρfluid</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Specific gravity · الكثافة النسبية». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
       </div>
 
       <div class="table-wrap mt-2">
@@ -126,10 +287,125 @@
     <section id="pressure" class="section">
       <div class="section-head"><div><div class="kicker">2 · Pressure</div><h2>الضغط · Pressure</h2></div></div>
       <div class="formula-grid">
-        <div class="formula"><div class="flabel">Definition · التعريف</div><div class="fbody">P = F / A</div><div class="fnote">1 Pa = 1 N/m²</div></div>
-        <div class="formula"><div class="flabel">Hydrostatic pressure · الضغط مع العمق</div><div class="fbody">P<sub>h</sub> = P₀ + ρ g h</div><div class="fnote">P₀ = atmospheric pressure at the surface</div></div>
-        <div class="formula"><div class="flabel">Gauge pressure · الضغط المقاس</div><div class="fbody">P<sub>g</sub> = P<sub>abs</sub> − P<sub>atm</sub> = ρ g h</div><div class="fnote">Can be positive or negative</div></div>
-        <div class="formula"><div class="flabel">Absolute pressure · الضغط المطلق</div><div class="fbody">P<sub>abs</sub> = P<sub>g</sub> + P<sub>atm</sub></div><div class="fnote">Measured from absolute zero</div></div>
+        <div class="formula law-card" id="law-p_pressure" id="law-p_pressure">
+  <div class="fhead">
+    <div><span class="flabel">Definition · التعريف</span><span class="flabel-en">Pressure</span></div>
+    <span class="law-id">p_pressure</span>
+  </div>
+  <div class="fbody" aria-label="formula">P = F / A</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> 1 Pa = 1 N/m²</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>لو داس شخص بحذاء رفيع على إيدك هيؤلمك أكتر من شخص بنفس الوزن لابس حذاء عريض. نفس القوة… بس مساحة أصغر.</li>
+    <li>عشان كده الضغط = القوة العمودية ÷ المساحة اللي موزّعة عليها: P = F/A.</li>
+    <li>الوحدة: نيوتن على متر مربع = باسكال (Pa). والضغط «مقدار» مش متجه، لأنه القوة العمودية بس.</li>
+    <li>لازم القوة تكون عمودية على السطح؛ لو ميلة، ناخد المركّبة العمودية بس F⊥ = F sinθ.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>P</dt>
+      <dd><strong>الضغط = القوة الموزّعة على وحدة المساحة</strong><span>pressure — الوحدة: Pa = N/m²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>F</dt>
+      <dd><strong>القوة = ما يغيّر حركة الجسم</strong><span>force — الوحدة: N</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>A</dt>
+      <dd><strong>المساحة التي يؤثّر عليها القانون</strong><span>area — الوحدة: m²</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="units.html#law-p_force_dim">p_force_dim</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">P = F⊥/A</div>
+      <div class="proof-step">تعريف: القوة العمودية لكل وحدة مساحة.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>Pa = N/m² ; 1 atm ≈ 1.013×10⁵ Pa</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>استعمال القوة المائلة كلها بدل مركّبتها العمودية.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Hydrostatic pressure · الضغط مع العمق</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">Ph</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> P₀ = atmospheric pressure at the surface</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>عنوان البطاقة هو «Hydrostatic pressure · الضغط مع العمق». اقرأ العبارة كما هي، ثم حدّد الكمية أو الفكرة التي تصفها بدل التعامل معها كمعادلة للحساب.</li>
+    <li>اربط العبارة بمعناها الفيزيائي أو الرياضي: Ph. لا تستخدمها إلا عندما تنطبق الشروط المذكورة في الدرس أو السؤال.</li>
+    <li>إن احتوت البطاقة على رموز، فمعانيها هنا: لا توجد متغيرات مستقلة في هذه العبارة..</li>
+    <li>اكتب المعطيات بجانب الكمية المقابلة، ثم اشرح بجملة لماذا تنطبق العلاقة قبل اختيارها للإجابة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar"><dt>—</dt><dd><strong>لا توجد رموز رياضية مستقلة في هذه البطاقة المفاهيمية.</strong><span>Conceptual card — no independent variable symbols</span></dd></div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">Ph</div>
+      <div class="proof-step">هذه علاقة وصفية بعنوان «Hydrostatic pressure · الضغط مع العمق»، وليست خطوة جبرية مشتقة هنا. ابدأ من معناها، وطبّقها فقط عند تحقق شروطها.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Gauge pressure · الضغط المقاس</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">Pg</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Can be positive or negative</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>عنوان البطاقة هو «Gauge pressure · الضغط المقاس». اقرأ العبارة كما هي، ثم حدّد الكمية أو الفكرة التي تصفها بدل التعامل معها كمعادلة للحساب.</li>
+    <li>اربط العبارة بمعناها الفيزيائي أو الرياضي: Pg. لا تستخدمها إلا عندما تنطبق الشروط المذكورة في الدرس أو السؤال.</li>
+    <li>إن احتوت البطاقة على رموز، فمعانيها هنا: لا توجد متغيرات مستقلة في هذه العبارة..</li>
+    <li>اكتب المعطيات بجانب الكمية المقابلة، ثم اشرح بجملة لماذا تنطبق العلاقة قبل اختيارها للإجابة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar"><dt>—</dt><dd><strong>لا توجد رموز رياضية مستقلة في هذه البطاقة المفاهيمية.</strong><span>Conceptual card — no independent variable symbols</span></dd></div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">Pg</div>
+      <div class="proof-step">هذه علاقة وصفية بعنوان «Gauge pressure · الضغط المقاس»، وليست خطوة جبرية مشتقة هنا. ابدأ من معناها، وطبّقها فقط عند تحقق شروطها.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Absolute pressure · الضغط المطلق</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">Pabs</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Measured from absolute zero</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>عنوان البطاقة هو «Absolute pressure · الضغط المطلق». اقرأ العبارة كما هي، ثم حدّد الكمية أو الفكرة التي تصفها بدل التعامل معها كمعادلة للحساب.</li>
+    <li>اربط العبارة بمعناها الفيزيائي أو الرياضي: Pabs. لا تستخدمها إلا عندما تنطبق الشروط المذكورة في الدرس أو السؤال.</li>
+    <li>إن احتوت البطاقة على رموز، فمعانيها هنا: لا توجد متغيرات مستقلة في هذه العبارة..</li>
+    <li>اكتب المعطيات بجانب الكمية المقابلة، ثم اشرح بجملة لماذا تنطبق العلاقة قبل اختيارها للإجابة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar"><dt>—</dt><dd><strong>لا توجد رموز رياضية مستقلة في هذه البطاقة المفاهيمية.</strong><span>Conceptual card — no independent variable symbols</span></dd></div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">Pabs</div>
+      <div class="proof-step">هذه علاقة وصفية بعنوان «Absolute pressure · الضغط المطلق»، وليست خطوة جبرية مشتقة هنا. ابدأ من معناها، وطبّقها فقط عند تحقق شروطها.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
       </div>
 
       <p class="en">The same force on a smaller area gives a larger pressure: that is why a needle pokes a balloon more easily than a finger. All points at the same depth in a connected static fluid are at the same pressure; otherwise the fluid would not be in equilibrium. The pressure at depth h does not depend on the shape of the container.</p>
@@ -162,11 +438,35 @@
         <div class="card"><h3>Absolute pressure · الضغط المطلق</h3><p class="en">Measured from complete vacuum: P<sub>abs</sub> = P<sub>g</sub> + P<sub>atm</sub>. Standard atmospheric pressure = 1.013 × 10⁵ Pa = 101 kPa = 1 atm.</p><p class="ar">بيتقاس من الفراغ التام: P<sub>abs</sub> = P<sub>g</sub> + P<sub>atm</sub>. الضغط الجوي القياسي = 1.013×10⁵ Pa = 101 kPa = 1 atm.</p></div>
       </div>
 
-      <div class="formula mt-2">
-        <div class="flabel">Atmospheric pressure · الضغط الجوي</div>
-        <div class="fbody">1 atm = 1.013 × 10⁵ Pa = 760 mmHg = 10.34 m of water</div>
-        <div class="fnote">The 10.34 m water height is why a simple suction pump cannot lift water more than about 10 m.</div>
-      </div>
+      <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Atmospheric pressure · الضغط الجوي</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">1 atm = 1.013 × 10⁵ Pa = 760 mmHg = 10.34 m of water</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> The 10.34 m water height is why a simple suction pump cannot lift water more than about 10 m.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Atmospheric pressure · الضغط الجوي» ثم اقرأ العلاقة نفسها: 1 atm = 1.013 × 10⁵ Pa = 760 mmHg = 10.34 m of water. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: m يعني الكتلة = كمية المادة التي تقاوم التغيّر في حركتها ووحدته kg.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>m</dt>
+      <dd><strong>الكتلة = كمية المادة التي تقاوم التغيّر في حركتها</strong><span>mass — الوحدة: kg</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">1 atm = 1.013 × 10⁵ Pa = 760 mmHg = 10.34 m of water</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Atmospheric pressure · الضغط الجوي». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
     </section>
 
     <section id="measuring" class="section">
@@ -211,9 +511,209 @@
       <p class="en">A change in pressure applied to an enclosed fluid is transmitted undiminished to every portion of the fluid and to the walls of the container. Pressure at any point is the same in all directions — pressure is a scalar in fluid statics. Also, any two points at the same elevation in a continuous static fluid have the same pressure.</p>
       <p class="ar">أي تغير في الضغط على مائع محصور ينتقل بدون نقصان لكل أجزاء المائع وجدران الإناء. الضغط عند أي نقطة واحد في كل الاتجاهات — يعني الضغط كمية قياسية في استاتيكا الموائع. وأي نقطتين على نفس الارتفاع في مائع ساكن متصل ليهم نفس الضغط.</p>
       <div class="formula-grid">
-        <div class="formula"><div class="flabel">Hydraulic press · المكبس الهيدروليكي</div><div class="fbody">P₁ = P₂ → F₁/A₁ = F₂/A₂</div><div class="fnote">F₂ = F₁ (A₂/A₁) — force multiplication</div></div>
-        <div class="formula"><div class="flabel">Volume conservation · حفظ الحجم</div><div class="fbody">A₁ Δx₁ = A₂ Δx₂</div><div class="fnote">Incompressible fluid: volume pushed down = volume pushed up</div></div>
-        <div class="formula"><div class="flabel">Work / mechanical advantage</div><div class="fbody">F₁Δx₁ = F₂Δx₂ → F₂/F₁ = A₂/A₁ = Δx₁/Δx₂</div><div class="fnote">No energy is created: small force × large distance = large force × small distance</div></div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Hydraulic press · المكبس الهيدروليكي</span><span class="flabel-en">Pascal&#x27;s principle &amp; hydraulic press</span></div>
+    <span class="law-id">p_pascal</span>
+  </div>
+  <div class="fbody" aria-label="formula">P₁ = P₂ → F₁/A₁ = F₂/A₂</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> F₂ = F₁ (A₂/A₁) — force multiplication</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>لو ضغطيت على مكبس صغير في وعاء مغلق مليان زيت، الضغط بيتنقل لكل نقطة بنفس المقدار بالظبط، بدون ما يقل.</li>
+    <li>فـ P₁ = P₂، يعني F₁/A₁ = F₂/A₂. لو المكبس الكبير مساحته 10 أضعاف الصغير، القوة الخارجة تكبر 10 أضعاف!</li>
+    <li>«الغداء المجاني»؟ لا! المكبس الصغير لازم ينزل مسافة أكبر 10 أضعاف علشان الحجم المحفوظ: A₁Δx₁ = A₂Δx₂.</li>
+    <li>وبالتالي الشغل الداخل = الشغل الخارج (لو مفيش احتكاك): F₁Δx₁ = F₂Δx₂. إحنا كسبنا قوة… ودفعنا مسافة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>P<sub>1</sub></dt>
+      <dd><strong>الضغط = القوة الموزّعة على وحدة المساحة (الحالة الأولى أو الجسم الأول)</strong><span>pressure (state 1 / body 1) — الوحدة: Pa = N/m²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>P<sub>2</sub></dt>
+      <dd><strong>الضغط = القوة الموزّعة على وحدة المساحة (الحالة الثانية أو الجسم الثاني)</strong><span>pressure (state 2 / body 2) — الوحدة: Pa = N/m²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>F<sub>1</sub></dt>
+      <dd><strong>القوة التي تضعها على المكبس الصغير</strong><span>force on small piston — الوحدة: N</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>A<sub>1</sub></dt>
+      <dd><strong>مساحة المكبس الصغير الذي تضغط عليه</strong><span>area of small piston — الوحدة: m²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>F<sub>2</sub></dt>
+      <dd><strong>القوة الكبيرة التي يرفعها المكبس الكبير</strong><span>force on large piston — الوحدة: N</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>A<sub>2</sub></dt>
+      <dd><strong>مساحة المكبس الكبير الذي يرفع الحِمل</strong><span>area of large piston — الوحدة: m²</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="fluids.html#law-p_pressure">p_pressure</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">P₁ = P₂</div>
+      <div class="proof-step">مبدأ باسكال: الضغط ينتقل غير منقوص في مائع ساكن.</div>
+    </li>
+    <li>
+      <div class="proof-equation">F₁/A₁ = F₂/A₂  ⇒  F₂/F₁ = A₂/A₁</div>
+      <div class="proof-step">نعوّض بتعريف الضغط.</div>
+    </li>
+    <li>
+      <div class="proof-equation">A₁Δx₁ = A₂Δx₂</div>
+      <div class="proof-step">حجم الزيت المزاح متساوي (المائع غير قابل للانضغاط).</div>
+    </li>
+    <li>
+      <div class="proof-equation">F₁Δx₁ = F₂Δx₂</div>
+      <div class="proof-step">حفظ الطاقة: مكسب القوة بمقابل زيادة المسافة.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>النسب بلا وحدة، والقوى N</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>نسيان إن المكبس الكبير يتحرك مسافة أقل.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Volume conservation · حفظ الحجم</span><span class="flabel-en">Pascal&#x27;s principle &amp; hydraulic press</span></div>
+    <span class="law-id">p_pascal</span>
+  </div>
+  <div class="fbody" aria-label="formula">A₁ Δx₁ = A₂ Δx₂</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Incompressible fluid: volume pushed down = volume pushed up</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>لو ضغطيت على مكبس صغير في وعاء مغلق مليان زيت، الضغط بيتنقل لكل نقطة بنفس المقدار بالظبط، بدون ما يقل.</li>
+    <li>فـ P₁ = P₂، يعني F₁/A₁ = F₂/A₂. لو المكبس الكبير مساحته 10 أضعاف الصغير، القوة الخارجة تكبر 10 أضعاف!</li>
+    <li>«الغداء المجاني»؟ لا! المكبس الصغير لازم ينزل مسافة أكبر 10 أضعاف علشان الحجم المحفوظ: A₁Δx₁ = A₂Δx₂.</li>
+    <li>وبالتالي الشغل الداخل = الشغل الخارج (لو مفيش احتكاك): F₁Δx₁ = F₂Δx₂. إحنا كسبنا قوة… ودفعنا مسافة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>x</dt>
+      <dd><strong>الإزاحة أو المسافة المقاسة</strong><span>displacement / distance — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>Δx</dt>
+      <dd><strong>تغيّر x = القيمة النهائية − الابتدائية</strong><span>change in x = final minus initial — الوحدة: نفس وحدة x</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>A<sub>1</sub></dt>
+      <dd><strong>مساحة المكبس الصغير الذي تضغط عليه</strong><span>area of small piston — الوحدة: m²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>x<sub>1</sub></dt>
+      <dd><strong>الإزاحة أو المسافة المقاسة (الحالة الأولى أو الجسم الأول)</strong><span>displacement / distance (state 1 / body 1) — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>A<sub>2</sub></dt>
+      <dd><strong>مساحة المكبس الكبير الذي يرفع الحِمل</strong><span>area of large piston — الوحدة: m²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>x<sub>2</sub></dt>
+      <dd><strong>الإزاحة أو المسافة المقاسة (الحالة الثانية أو الجسم الثاني)</strong><span>displacement / distance (state 2 / body 2) — الوحدة: m</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="fluids.html#law-p_pressure">p_pressure</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">P₁ = P₂</div>
+      <div class="proof-step">مبدأ باسكال: الضغط ينتقل غير منقوص في مائع ساكن.</div>
+    </li>
+    <li>
+      <div class="proof-equation">F₁/A₁ = F₂/A₂  ⇒  F₂/F₁ = A₂/A₁</div>
+      <div class="proof-step">نعوّض بتعريف الضغط.</div>
+    </li>
+    <li>
+      <div class="proof-equation">A₁Δx₁ = A₂Δx₂</div>
+      <div class="proof-step">حجم الزيت المزاح متساوي (المائع غير قابل للانضغاط).</div>
+    </li>
+    <li>
+      <div class="proof-equation">F₁Δx₁ = F₂Δx₂</div>
+      <div class="proof-step">حفظ الطاقة: مكسب القوة بمقابل زيادة المسافة.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>النسب بلا وحدة، والقوى N</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>نسيان إن المكبس الكبير يتحرك مسافة أقل.</span></div>
+  </div>
+</div>
+        <div class="formula law-card" id="law-p_pascal" id="law-p_pascal">
+  <div class="fhead">
+    <div><span class="flabel">Work / mechanical advantage</span><span class="flabel-en">Pascal&#x27;s principle &amp; hydraulic press</span></div>
+    <span class="law-id">p_pascal</span>
+  </div>
+  <div class="fbody" aria-label="formula">F₁Δx₁ = F₂Δx₂ → F₂/F₁ = A₂/A₁ = Δx₁/Δx₂</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> No energy is created: small force × large distance = large force × small distance</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>لو ضغطيت على مكبس صغير في وعاء مغلق مليان زيت، الضغط بيتنقل لكل نقطة بنفس المقدار بالظبط، بدون ما يقل.</li>
+    <li>فـ P₁ = P₂، يعني F₁/A₁ = F₂/A₂. لو المكبس الكبير مساحته 10 أضعاف الصغير، القوة الخارجة تكبر 10 أضعاف!</li>
+    <li>«الغداء المجاني»؟ لا! المكبس الصغير لازم ينزل مسافة أكبر 10 أضعاف علشان الحجم المحفوظ: A₁Δx₁ = A₂Δx₂.</li>
+    <li>وبالتالي الشغل الداخل = الشغل الخارج (لو مفيش احتكاك): F₁Δx₁ = F₂Δx₂. إحنا كسبنا قوة… ودفعنا مسافة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>x</dt>
+      <dd><strong>الإزاحة أو المسافة المقاسة</strong><span>displacement / distance — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>Δx</dt>
+      <dd><strong>تغيّر x = القيمة النهائية − الابتدائية</strong><span>change in x = final minus initial — الوحدة: نفس وحدة x</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>F<sub>1</sub></dt>
+      <dd><strong>القوة = ما يغيّر حركة الجسم (الحالة الأولى أو الجسم الأول)</strong><span>force (state 1 / body 1) — الوحدة: N</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>x<sub>1</sub></dt>
+      <dd><strong>الإزاحة أو المسافة المقاسة (الحالة الأولى أو الجسم الأول)</strong><span>displacement / distance (state 1 / body 1) — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>F<sub>2</sub></dt>
+      <dd><strong>القوة = ما يغيّر حركة الجسم (الحالة الثانية أو الجسم الثاني)</strong><span>force (state 2 / body 2) — الوحدة: N</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>x<sub>2</sub></dt>
+      <dd><strong>الإزاحة أو المسافة المقاسة (الحالة الثانية أو الجسم الثاني)</strong><span>displacement / distance (state 2 / body 2) — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>A<sub>2</sub></dt>
+      <dd><strong>المساحة التي يؤثّر عليها القانون (الحالة الثانية أو الجسم الثاني)</strong><span>area (state 2 / body 2) — الوحدة: m²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>A<sub>1</sub></dt>
+      <dd><strong>المساحة التي يؤثّر عليها القانون (الحالة الأولى أو الجسم الأول)</strong><span>area (state 1 / body 1) — الوحدة: m²</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="fluids.html#law-p_pressure">p_pressure</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">P₁ = P₂</div>
+      <div class="proof-step">مبدأ باسكال: الضغط ينتقل غير منقوص في مائع ساكن.</div>
+    </li>
+    <li>
+      <div class="proof-equation">F₁/A₁ = F₂/A₂  ⇒  F₂/F₁ = A₂/A₁</div>
+      <div class="proof-step">نعوّض بتعريف الضغط.</div>
+    </li>
+    <li>
+      <div class="proof-equation">A₁Δx₁ = A₂Δx₂</div>
+      <div class="proof-step">حجم الزيت المزاح متساوي (المائع غير قابل للانضغاط).</div>
+    </li>
+    <li>
+      <div class="proof-equation">F₁Δx₁ = F₂Δx₂</div>
+      <div class="proof-step">حفظ الطاقة: مكسب القوة بمقابل زيادة المسافة.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>النسب بلا وحدة، والقوى N</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>نسيان إن المكبس الكبير يتحرك مسافة أقل.</span></div>
+  </div>
+</div>
       </div>
 
       <figure class="diagram">
@@ -238,10 +738,140 @@
       <p class="en">Any object completely or partially submerged in a fluid is buoyed up by a force equal to the weight of the fluid displaced by the object. Buoyancy is the pressure difference between the lower and upper sides of the object.</p>
       <p class="ar">أي جسم مغمور كليًا أو جزئيًا في مائع يتأثر بقوة دفع لأعلى تساوي وزن المائع المزاح. قوة الطفو هي فرق الضغط بين السطح السفلي والعلوي للجسم.</p>
       <div class="formula-grid">
-        <div class="formula"><div class="flabel">Buoyant force · قوة الطفو</div><div class="fbody">B = ρ<sub>fluid</sub> V<sub>displaced</sub> g</div><div class="fnote">Equals weight of displaced fluid</div></div>
-        <div class="formula"><div class="flabel">Apparent weight · الوزن الظاهري</div><div class="fbody">W<sub>app</sub> = W<sub>air</sub> − B</div><div class="fnote">What a scale reads when the object is submerged</div></div>
-        <div class="formula"><div class="flabel">Floating condition · شرط الطفو</div><div class="fbody">B = W → ρ<sub>fluid</sub> V<sub>submerged</sub> g = ρ<sub>object</sub> V<sub>object</sub> g</div><div class="fnote">Fraction submerged = ρ<sub>object</sub>/ρ<sub>fluid</sub></div></div>
-        <div class="formula"><div class="flabel">Density test · اختبار الكثافة</div><div class="fbody">ρ<sub>object</sub> &lt; ρ<sub>fluid</sub> → floats; ρ<sub>object</sub> &gt; ρ<sub>fluid</sub> → sinks</div></div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Buoyant force · قوة الطفو</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">B = ρfluid</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Equals weight of displaced fluid</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Buoyant force · قوة الطفو» ثم اقرأ العلاقة نفسها: B = ρfluid. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: B يعني قوة الطفو = وزن المائع الذي أزاحه الجسم ووحدته N؛ ρ يعني الكثافة = الكتلة ÷ الحجم ووحدته kg/m³.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>B</dt>
+      <dd><strong>قوة الطفو = وزن المائع الذي أزاحه الجسم</strong><span>buoyant force — الوحدة: N</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ρ</dt>
+      <dd><strong>الكثافة = الكتلة ÷ الحجم</strong><span>density = mass / volume — الوحدة: kg/m³</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">B = ρfluid</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Buoyant force · قوة الطفو». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Apparent weight · الوزن الظاهري</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">Wapp</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> What a scale reads when the object is submerged</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>عنوان البطاقة هو «Apparent weight · الوزن الظاهري». اقرأ العبارة كما هي، ثم حدّد الكمية أو الفكرة التي تصفها بدل التعامل معها كمعادلة للحساب.</li>
+    <li>اربط العبارة بمعناها الفيزيائي أو الرياضي: Wapp. لا تستخدمها إلا عندما تنطبق الشروط المذكورة في الدرس أو السؤال.</li>
+    <li>إن احتوت البطاقة على رموز، فمعانيها هنا: لا توجد متغيرات مستقلة في هذه العبارة..</li>
+    <li>اكتب المعطيات بجانب الكمية المقابلة، ثم اشرح بجملة لماذا تنطبق العلاقة قبل اختيارها للإجابة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar"><dt>—</dt><dd><strong>لا توجد رموز رياضية مستقلة في هذه البطاقة المفاهيمية.</strong><span>Conceptual card — no independent variable symbols</span></dd></div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">Wapp</div>
+      <div class="proof-step">هذه علاقة وصفية بعنوان «Apparent weight · الوزن الظاهري»، وليست خطوة جبرية مشتقة هنا. ابدأ من معناها، وطبّقها فقط عند تحقق شروطها.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Floating condition · شرط الطفو</span><span class="flabel-en">Archimedes&#x27; principle &amp; floating</span></div>
+    <span class="law-id">p_archimedes</span>
+  </div>
+  <div class="fbody" aria-label="formula">B = W → ρfluid</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Fraction submerged = ρobject</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>لما تدخل حوض مية، المية بتطلع لفوق: الجسم «أزاح» حجم من المية. المية بدورها بتدفع الجسم لفوق بقوة اسمها الطفو.</li>
+    <li>قانون أرخميدس بيقول: قوة الطفو = وزن المائع المزاح بالظبط: B = ρ_fluid · V_displaced · g.</li>
+    <li>لاحظ إنها تعتمد على كثافة المائع وحجم الجزء المغمور، مش على مادة الجسم نفسها ولا وزنه مباشرة.</li>
+    <li>الوزن الظاهري للجسم وهو مغمور = وزنه في الهواء − قوة الطفو: W_app = W_air − B. عشان كده الحجر أخف جوّه المية.</li>
+    <li>لو B = W الجسم يطفو واقف (V_sub/V_obj = ρ_obj/ρ_fluid). لو ρ_obj &lt; ρ_fluid يطفو فوق السطح، ولو ρ_obj &gt; ρ_fluid يغوص.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>B</dt>
+      <dd><strong>قوة الطفو = وزن المائع الذي أزاحه الجسم</strong><span>buoyant force — الوحدة: N</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>W</dt>
+      <dd><strong>الشغل = القوة × الإزاحة في اتجاهها</strong><span>work — الوحدة: J</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ρ</dt>
+      <dd><strong>الكثافة = الكتلة ÷ الحجم</strong><span>density = mass / volume — الوحدة: kg/m³</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="fluids.html#law-p_pressure">p_pressure</a></li>
+    <li><a href="fluids.html#law-p_density">p_density</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">ΔP = ρ_fluid g h</div>
+      <div class="proof-step">فرق الضغط بين أسفل الجسم وأعلاه.</div>
+    </li>
+    <li>
+      <div class="proof-equation">B = (P_bottom − P_top)A = ρ_fluid g (Ah) = ρ_fluid g V_displaced</div>
+      <div class="proof-step">القوة المحصلة لأعلى = فرق الضغط × المساحة، وAh هو الحجم المزاح.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>B بوحدة N</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>استعمال الحجم الكلي للجسم بدل «المغمور فقط» في حالة الطفو الجزئي.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Density test · اختبار الكثافة</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">ρobject</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>عنوان البطاقة هو «Density test · اختبار الكثافة». اقرأ العبارة كما هي، ثم حدّد الكمية أو الفكرة التي تصفها بدل التعامل معها كمعادلة للحساب.</li>
+    <li>اربط العبارة بمعناها الفيزيائي أو الرياضي: ρobject. لا تستخدمها إلا عندما تنطبق الشروط المذكورة في الدرس أو السؤال.</li>
+    <li>إن احتوت البطاقة على رموز، فمعانيها هنا: ρ يعني كثافة المادة = كتلتها ÷ حجمها ووحدته kg/m³.</li>
+    <li>اكتب المعطيات بجانب الكمية المقابلة، ثم اشرح بجملة لماذا تنطبق العلاقة قبل اختيارها للإجابة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>ρ</dt>
+      <dd><strong>كثافة المادة = كتلتها ÷ حجمها</strong><span>density = mass / volume — الوحدة: kg/m³</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">ρobject</div>
+      <div class="proof-step">هذه علاقة وصفية بعنوان «Density test · اختبار الكثافة»، وليست خطوة جبرية مشتقة هنا. ابدأ من معناها، وطبّقها فقط عند تحقق شروطها.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
       </div>
 
       <div class="grid three mt-2">

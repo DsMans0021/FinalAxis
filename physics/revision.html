@@ -71,10 +71,201 @@
     <section class="section" id="transfers">
       <div class="section-head"><div><div class="kicker">Energy transfer · انتقال الطاقة</div><h2>التوصيل والإشعاع والسعرات · Conduction, radiation & calorimetry</h2></div></div>
       <div class="formula-grid">
-        <div class="formula"><div class="flabel">Conduction</div><div class="fbody">P = k A ΔT / L</div><div class="fnote">Doubling L halves P; quadrupling A and doubling L doubles P.</div></div>
-        <div class="formula"><div class="flabel">Radiation</div><div class="fbody">P = σ e A T⁴</div><div class="fnote">σ = 5.67e-8 W/m²K⁴; Kelvin ONLY. Doubling T multiplies power by 16.</div></div>
-        <div class="formula"><div class="flabel">Increase factor</div><div class="fbody">P2/P1 = (T2/T1)⁴</div><div class="fnote">27 °C -> 37 °C is 300 K -> 310 K, about 14% increase.</div></div>
-        <div class="formula"><div class="flabel">Heat & phase change</div><div class="fbody">Q = m c ΔT ; Q = m L</div><div class="fnote">Dewar silvering lowers emissivity (radiation), NOT conduction.</div></div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Conduction</span><span class="flabel-en">Heat transfer: conduction, convection &amp; radiation</span></div>
+    <span class="law-id">p_conduction</span>
+  </div>
+  <div class="fbody" aria-label="formula">P = k A ΔT / L</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Doubling L halves P; quadrupling A and doubling L doubles P.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>الحرارة بتنتقل من الأسخن للأبرد بثلاث طرق:</li>
+    <li>١) التوصيل (Conduction): في مادة صلبة بتتصادم الجزيئات وتنقل الطاقة من جزيء لجزيء بدون ما المادة تتحرك. معدل الانتقال P = kA(T_h − T_c)/L: يزيد مع التوصيلية k والمساحة A وفرق الحرارة، ويقل مع سماكة الجدار L.</li>
+    <li>٢) الحمل (Convection): سائل أو غاز متحرك بيشيل الحرارة معاه، P = hAΔT، وh معامل الحمل.</li>
+    <li>٣) الإشعاع (Radiation): موجات كهرومغناطيسية بتسري حتى في الفراغ، P = σ e A T⁴. لاحظ الأس 4 والكلفن الإجباري! والتبادل الصافي مع المحيط P_net = σeA(T⁴ − T_s⁴).</li>
+    <li>للجدار المركّب من طبقات على التوالي: كل طبقة مقاومة حرارية R_i = L_i/(k_iA)، والمقاومات تُجمع مثل مقاومات الكهرباء: ΣR_th، فـ P = ΔT/ΣR_th.</li>
+    <li>وفي التغيّر في درجة الحرارة: Q = CΔT = mcΔT، أما تغيير الحالة فـ Q = mL (الحرارة الكامنة) بدون تغيير T.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>T</dt>
+      <dd><strong>درجة الحرارة المطلقة بالكلفن (لا تستخدم °C في قوانين الغازات)</strong><span>absolute temperature in kelvin — الوحدة: K</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ΔT</dt>
+      <dd><strong>تغيّر T = القيمة النهائية − الابتدائية</strong><span>change in T = final minus initial — الوحدة: نفس وحدة T</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>P</dt>
+      <dd><strong>معدل انتقال الحرارة = جول في الثانية</strong><span>rate of heat transfer (power) — الوحدة: W</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>k</dt>
+      <dd><strong>التوصيلية الحرارية = سهولة مرور الحرارة في المادة</strong><span>thermal conductivity — الوحدة: W/(m·K)</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>A</dt>
+      <dd><strong>المساحة التي يؤثّر عليها القانون</strong><span>area — الوحدة: m²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>L</dt>
+      <dd><strong>سماكة الجدار في اتجاه سريان الحرارة</strong><span>wall thickness — الوحدة: m</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="formulas.html#law-p_zeroth">p_zeroth</a></li>
+    <li><a href="formulas.html#law-p_units">p_units</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">P = ΔT / (L/kA)</div>
+      <div class="proof-step">التوصيل: فرق الحرارة «يدفع» التدفق، والمقاومة L/(kA) تعاكسه (شبه قانون أوم).</div>
+    </li>
+    <li>
+      <div class="proof-equation">ΣR_th = Σ L_i/(k_iA)</div>
+      <div class="proof-step">الطبقات على التوالي يمرّ خلالها نفس التدفق، فتُجمع المقاومات.</div>
+    </li>
+    <li>
+      <div class="proof-equation">P_rad = σ e A T⁴</div>
+      <div class="proof-step">قانون ستيفان–بولتزمان مستنتج من النظرية الكهرومغناطيسية للجسم الأسود (e = 1).</div>
+    </li>
+    <li>
+      <div class="proof-equation">P_net = σ e A (T⁴ − T_s⁴)</div>
+      <div class="proof-step">الجسم يشعّ ويستقبل من محيطه فيكون الصافي الفرق.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>P بوحدة W، وR_th بوحدة K/W، وT بالكلفن</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>استعمال °C في T⁴، أو نسيان تحويل السماكة إلى متر.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Radiation</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">P = σ e A T⁴</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> σ = 5.67e-8 W/m²K⁴; Kelvin ONLY. Doubling T multiplies power by 16.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Radiation» ثم اقرأ العلاقة نفسها: P = σ e A T⁴. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: P يعني الضغط = القوة الموزّعة على وحدة المساحة ووحدته Pa = N/m²؛ σ يعني ثابت ستيفان–بولتزمان = 5.67×10⁻⁸ ووحدته W/(m²·K⁴)؛ e يعني معامل الإشعاع: من 0 (لا يشعّ) إلى 1 (جسم أسود) ووحدته بلا وحدة؛ A يعني المساحة التي يؤثّر عليها القانون ووحدته m²؛ T يعني درجة الحرارة المطلقة بالكلفن (لا تستخدم °C في قوانين الغازات) ووحدته K.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>P</dt>
+      <dd><strong>الضغط = القوة الموزّعة على وحدة المساحة</strong><span>pressure — الوحدة: Pa = N/m²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>σ</dt>
+      <dd><strong>ثابت ستيفان–بولتزمان = 5.67×10⁻⁸</strong><span>Stefan–Boltzmann constant — الوحدة: W/(m²·K⁴)</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>e</dt>
+      <dd><strong>معامل الإشعاع: من 0 (لا يشعّ) إلى 1 (جسم أسود)</strong><span>emissivity (0 to 1) — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>A</dt>
+      <dd><strong>المساحة التي يؤثّر عليها القانون</strong><span>area — الوحدة: m²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>T</dt>
+      <dd><strong>درجة الحرارة المطلقة بالكلفن (لا تستخدم °C في قوانين الغازات)</strong><span>absolute temperature in kelvin — الوحدة: K</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">P = σ e A T⁴</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Radiation». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Increase factor</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">P2/P1 = (T2/T1)⁴</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> 27 °C -&gt; 37 °C is 300 K -&gt; 310 K, about 14% increase.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Increase factor» ثم اقرأ العلاقة نفسها: P2/P1 = (T2/T1)⁴. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: P يعني الضغط = القوة الموزّعة على وحدة المساحة ووحدته Pa = N/m²؛ T يعني درجة الحرارة المطلقة بالكلفن (لا تستخدم °C في قوانين الغازات) ووحدته K.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>P</dt>
+      <dd><strong>الضغط = القوة الموزّعة على وحدة المساحة</strong><span>pressure — الوحدة: Pa = N/m²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>T</dt>
+      <dd><strong>درجة الحرارة المطلقة بالكلفن (لا تستخدم °C في قوانين الغازات)</strong><span>absolute temperature in kelvin — الوحدة: K</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">P2/P1 = (T2/T1)⁴</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Increase factor». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Heat &amp; phase change</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">Q = m c ΔT ; Q = m L</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Dewar silvering lowers emissivity (radiation), NOT conduction.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Heat &amp; phase change» ثم اقرأ العلاقة نفسها: Q = m c ΔT ; Q = m L. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: T يعني درجة الحرارة المطلقة بالكلفن (لا تستخدم °C في قوانين الغازات) ووحدته K؛ ΔT يعني تغيّر T = القيمة النهائية − الابتدائية ووحدته نفس وحدة T؛ Q يعني التدفق الحجمي أو كمية الحرارة المنتقلة حسب القانون ووحدته m³/s أو J؛ m يعني الكتلة = كمية المادة التي تقاوم التغيّر في حركتها ووحدته kg؛ c يعني الحرارة النوعية = الحرارة لرفع 1 kg درجة واحدة ووحدته J/(kg·K)؛ L يعني الطول أو السماكة في اتجاه التأثير ووحدته m.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>T</dt>
+      <dd><strong>درجة الحرارة المطلقة بالكلفن (لا تستخدم °C في قوانين الغازات)</strong><span>absolute temperature in kelvin — الوحدة: K</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ΔT</dt>
+      <dd><strong>تغيّر T = القيمة النهائية − الابتدائية</strong><span>change in T = final minus initial — الوحدة: نفس وحدة T</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>Q</dt>
+      <dd><strong>التدفق الحجمي أو كمية الحرارة المنتقلة حسب القانون</strong><span>volumetric flow / heat transferred — الوحدة: m³/s أو J</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>m</dt>
+      <dd><strong>الكتلة = كمية المادة التي تقاوم التغيّر في حركتها</strong><span>mass — الوحدة: kg</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>c</dt>
+      <dd><strong>الحرارة النوعية = الحرارة لرفع 1 kg درجة واحدة</strong><span>specific heat capacity — الوحدة: J/(kg·K)</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>L</dt>
+      <dd><strong>الطول أو السماكة في اتجاه التأثير</strong><span>length / thickness — الوحدة: m</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">Q = m c ΔT ; Q = m L</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Heat &amp; phase change». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
       </div>
     </section>
     <section class="section" id="quick">

@@ -67,17 +67,417 @@
     <section class="section" id="laws">
       <div class="section-head"><div><div class="kicker">2 · Laws</div><h2>القوانين · Core formulas</h2></div></div>
       <div class="formula-grid">
-        <div class="formula"><div class="flabel">Relative velocity</div><div class="fbody">v_A/B = v_A − v_B</div><div class="fnote">A as seen by B</div></div>
-        <div class="formula"><div class="flabel">Relative position</div><div class="fbody">r_A/B = r_A − r_B</div><div class="fnote">Vector form</div></div>
-        <div class="formula"><div class="flabel">Relative acceleration</div><div class="fbody">a_A/B = a_A − a_B</div><div class="fnote">Vector form</div></div>
-        <div class="formula"><div class="flabel">Same direction</div><div class="fbody">v_rel = |v_A − v_B|</div><div class="fnote">1D</div></div>
-        <div class="formula"><div class="flabel">Opposite direction</div><div class="fbody">v_rel = v_A + v_B</div><div class="fnote">1D</div></div>
-        <div class="formula"><div class="flabel">River: straight across</div><div class="fbody">t = d / v_s</div><div class="fnote">Heading perpendicular</div></div>
-        <div class="formula"><div class="flabel">River: drift</div><div class="fbody">x = v_r t</div><div class="fnote">Downstream distance</div></div>
-        <div class="formula"><div class="flabel">River: resultant</div><div class="fbody">v = √(v_s² + v_r²)</div><div class="fnote">When heading across</div></div>
-        <div class="formula"><div class="flabel">Shortest path heading</div><div class="fbody">sin θ = v_r / v_s</div><div class="fnote">Upstream angle, v_s > v_r</div></div>
-        <div class="formula"><div class="flabel">Shortest path speed</div><div class="fbody">v = √(v_s² − v_r²)</div><div class="fnote">Resultant along the bank</div></div>
-        <div class="formula"><div class="flabel">Rain relative to a moving observer</div><div class="fbody">tan θ = v_observer / v_rain</div><div class="fnote">Angle from vertical</div></div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Relative velocity</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">v<sub>A</sub>/B = v<sub>A</sub> − v<sub>B</sub></div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> A as seen by B</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Relative velocity» ثم اقرأ العلاقة نفسها: v_A/B = v_A − v_B. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: v_A يعني السرعة = معدّل تغيّر الموضع مع الزمن (الجسم A أو المادة A) ووحدته m/s؛ B يعني المتجه B ووحدته حسب الكمية؛ v_B يعني السرعة = معدّل تغيّر الموضع مع الزمن (الجسم B أو المادة B) ووحدته m/s.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>v<sub>A</sub></dt>
+      <dd><strong>السرعة = معدّل تغيّر الموضع مع الزمن (الجسم A أو المادة A)</strong><span>velocity (body A / species A) — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>B</dt>
+      <dd><strong>المتجه B</strong><span>vector B — الوحدة: حسب الكمية</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>v<sub>B</sub></dt>
+      <dd><strong>السرعة = معدّل تغيّر الموضع مع الزمن (الجسم B أو المادة B)</strong><span>velocity (body B / species B) — الوحدة: m/s</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">v_A/B = v_A − v_B</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Relative velocity». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Relative position</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">r<sub>A</sub>/B = r<sub>A</sub> − r<sub>B</sub></div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Vector form</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Relative position» ثم اقرأ العلاقة نفسها: r_A/B = r_A − r_B. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: r_A يعني متجه الموضع من النقطة المرجعية إلى نقطة تأثير القوة (الجسم A أو المادة A) ووحدته m؛ B يعني المتجه B ووحدته حسب الكمية؛ r_B يعني متجه الموضع من النقطة المرجعية إلى نقطة تأثير القوة (الجسم B أو المادة B) ووحدته m.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>r<sub>A</sub></dt>
+      <dd><strong>متجه الموضع من النقطة المرجعية إلى نقطة تأثير القوة (الجسم A أو المادة A)</strong><span>position vector (body A / species A) — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>B</dt>
+      <dd><strong>المتجه B</strong><span>vector B — الوحدة: حسب الكمية</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>r<sub>B</sub></dt>
+      <dd><strong>متجه الموضع من النقطة المرجعية إلى نقطة تأثير القوة (الجسم B أو المادة B)</strong><span>position vector (body B / species B) — الوحدة: m</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">r_A/B = r_A − r_B</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Relative position». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Relative acceleration</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">a<sub>A</sub>/B = a<sub>A</sub> − a<sub>B</sub></div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Vector form</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Relative acceleration» ثم اقرأ العلاقة نفسها: a_A/B = a_A − a_B. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: a_A يعني العجلة = معدّل تغيّر السرعة مع الزمن (الجسم A أو المادة A) ووحدته m/s²؛ B يعني المتجه B ووحدته حسب الكمية؛ a_B يعني العجلة = معدّل تغيّر السرعة مع الزمن (الجسم B أو المادة B) ووحدته m/s².</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>a<sub>A</sub></dt>
+      <dd><strong>العجلة = معدّل تغيّر السرعة مع الزمن (الجسم A أو المادة A)</strong><span>acceleration (body A / species A) — الوحدة: m/s²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>B</dt>
+      <dd><strong>المتجه B</strong><span>vector B — الوحدة: حسب الكمية</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>a<sub>B</sub></dt>
+      <dd><strong>العجلة = معدّل تغيّر السرعة مع الزمن (الجسم B أو المادة B)</strong><span>acceleration (body B / species B) — الوحدة: m/s²</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">a_A/B = a_A − a_B</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Relative acceleration». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Same direction</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">v<sub>rel</sub> = |v<sub>A</sub> − v<sub>B</sub>|</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> 1D</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Same direction» ثم اقرأ العلاقة نفسها: v_rel = |v_A − v_B|. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: v يعني السرعة = معدّل تغيّر الموضع مع الزمن ووحدته m/s؛ v_A يعني السرعة = معدّل تغيّر الموضع مع الزمن (الجسم A أو المادة A) ووحدته m/s؛ v_B يعني السرعة = معدّل تغيّر الموضع مع الزمن (الجسم B أو المادة B) ووحدته m/s.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>v</dt>
+      <dd><strong>السرعة = معدّل تغيّر الموضع مع الزمن</strong><span>velocity — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>v<sub>A</sub></dt>
+      <dd><strong>السرعة = معدّل تغيّر الموضع مع الزمن (الجسم A أو المادة A)</strong><span>velocity (body A / species A) — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>v<sub>B</sub></dt>
+      <dd><strong>السرعة = معدّل تغيّر الموضع مع الزمن (الجسم B أو المادة B)</strong><span>velocity (body B / species B) — الوحدة: m/s</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">v_rel = |v_A − v_B|</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Same direction». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Opposite direction</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">v<sub>rel</sub> = v<sub>A</sub> + v<sub>B</sub></div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> 1D</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Opposite direction» ثم اقرأ العلاقة نفسها: v_rel = v_A + v_B. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: v يعني السرعة = معدّل تغيّر الموضع مع الزمن ووحدته m/s؛ v_A يعني السرعة = معدّل تغيّر الموضع مع الزمن (الجسم A أو المادة A) ووحدته m/s؛ v_B يعني السرعة = معدّل تغيّر الموضع مع الزمن (الجسم B أو المادة B) ووحدته m/s.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>v</dt>
+      <dd><strong>السرعة = معدّل تغيّر الموضع مع الزمن</strong><span>velocity — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>v<sub>A</sub></dt>
+      <dd><strong>السرعة = معدّل تغيّر الموضع مع الزمن (الجسم A أو المادة A)</strong><span>velocity (body A / species A) — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>v<sub>B</sub></dt>
+      <dd><strong>السرعة = معدّل تغيّر الموضع مع الزمن (الجسم B أو المادة B)</strong><span>velocity (body B / species B) — الوحدة: m/s</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">v_rel = v_A + v_B</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Opposite direction». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">River: straight across</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">t = d / v<sub>s</sub></div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Heading perpendicular</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «River: straight across» ثم اقرأ العلاقة نفسها: t = d / v_s. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: t يعني الزمن المنقضي ووحدته s؛ d يعني الذراع العمودي = أقصر مسافة من النقطة إلى خط فعل القوة ووحدته m؛ v_s يعني سرعة القارب بالنسبة للماء ووحدته m/s.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>t</dt>
+      <dd><strong>الزمن المنقضي</strong><span>elapsed time — الوحدة: s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>d</dt>
+      <dd><strong>الذراع العمودي = أقصر مسافة من النقطة إلى خط فعل القوة</strong><span>perpendicular moment arm — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>v<sub>s</sub></dt>
+      <dd><strong>سرعة القارب بالنسبة للماء</strong><span>speed of boat relative to water — الوحدة: m/s</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">t = d / v_s</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «River: straight across». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">River: drift</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">x = v<sub>r</sub> t</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Downstream distance</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «River: drift» ثم اقرأ العلاقة نفسها: x = v_r t. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: x يعني الإحداثي الأفقي أو الإزاحة الأفقية ووحدته m؛ v_r يعني سرعة جريان النهر أو المطر ووحدته m/s؛ t يعني الزمن المنقضي ووحدته s.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>x</dt>
+      <dd><strong>الإحداثي الأفقي أو الإزاحة الأفقية</strong><span>horizontal coordinate / displacement — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>v<sub>r</sub></dt>
+      <dd><strong>سرعة جريان النهر أو المطر</strong><span>river current / rain speed — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>t</dt>
+      <dd><strong>الزمن المنقضي</strong><span>elapsed time — الوحدة: s</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">x = v_r t</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «River: drift». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">River: resultant</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">v = √(v<sub>s</sub>² + v<sub>r</sub>²)</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> When heading across</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «River: resultant» ثم اقرأ العلاقة نفسها: v = √(v_s² + v_r²). هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: v يعني السرعة = معدّل تغيّر الموضع مع الزمن ووحدته m/s؛ v_s يعني سرعة القارب بالنسبة للماء ووحدته m/s؛ v_r يعني سرعة جريان النهر أو المطر ووحدته m/s.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>v</dt>
+      <dd><strong>السرعة = معدّل تغيّر الموضع مع الزمن</strong><span>velocity — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>v<sub>s</sub></dt>
+      <dd><strong>سرعة القارب بالنسبة للماء</strong><span>speed of boat relative to water — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>v<sub>r</sub></dt>
+      <dd><strong>سرعة جريان النهر أو المطر</strong><span>river current / rain speed — الوحدة: m/s</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">v = √(v_s² + v_r²)</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «River: resultant». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Shortest path heading</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">sin θ = v<sub>r</sub> / v<sub>s</sub></div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Upstream angle, v_s &gt; v_r</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Shortest path heading» ثم اقرأ العلاقة نفسها: sin θ = v_r / v_s. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: sin يعني جيب الزاوية = الضلع المقابل ÷ الوتر ووحدته بلا وحدة؛ θ يعني الزاوية المقاسة من المحور الأفقي ووحدته rad أو °؛ v_r يعني السرعة = معدّل تغيّر الموضع مع الزمن (الاتجاه القطري radial / رد الفعل) ووحدته m/s؛ v_s يعني السرعة = معدّل تغيّر الموضع مع الزمن (الصلب solid / المحيط surroundings) ووحدته m/s.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>sin</dt>
+      <dd><strong>جيب الزاوية = الضلع المقابل ÷ الوتر</strong><span>sine = opposite / hypotenuse — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>θ</dt>
+      <dd><strong>الزاوية المقاسة من المحور الأفقي</strong><span>angle from horizontal — الوحدة: rad أو °</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>v<sub>r</sub></dt>
+      <dd><strong>السرعة = معدّل تغيّر الموضع مع الزمن (الاتجاه القطري radial / رد الفعل)</strong><span>velocity (radial / reaction) — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>v<sub>s</sub></dt>
+      <dd><strong>السرعة = معدّل تغيّر الموضع مع الزمن (الصلب solid / المحيط surroundings)</strong><span>velocity (solid / surroundings) — الوحدة: m/s</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">sin θ = v_r / v_s</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Shortest path heading». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Shortest path speed</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">v = √(v<sub>s</sub>² − v<sub>r</sub>²)</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Resultant along the bank</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Shortest path speed» ثم اقرأ العلاقة نفسها: v = √(v_s² − v_r²). هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: v يعني السرعة = معدّل تغيّر الموضع مع الزمن ووحدته m/s؛ v_s يعني السرعة = معدّل تغيّر الموضع مع الزمن (الصلب solid / المحيط surroundings) ووحدته m/s؛ v_r يعني السرعة = معدّل تغيّر الموضع مع الزمن (الاتجاه القطري radial / رد الفعل) ووحدته m/s.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>v</dt>
+      <dd><strong>السرعة = معدّل تغيّر الموضع مع الزمن</strong><span>velocity — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>v<sub>s</sub></dt>
+      <dd><strong>السرعة = معدّل تغيّر الموضع مع الزمن (الصلب solid / المحيط surroundings)</strong><span>velocity (solid / surroundings) — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>v<sub>r</sub></dt>
+      <dd><strong>السرعة = معدّل تغيّر الموضع مع الزمن (الاتجاه القطري radial / رد الفعل)</strong><span>velocity (radial / reaction) — الوحدة: m/s</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">v = √(v_s² − v_r²)</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Shortest path speed». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Rain relative to a moving observer</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">tan θ = v<sub>observer</sub> / v<sub>rain</sub></div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Angle from vertical</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Rain relative to a moving observer» ثم اقرأ العلاقة نفسها: tan θ = v_observer / v_rain. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: tan يعني ظل الزاوية = الضلع المقابل ÷ الضلع المجاور ووحدته بلا وحدة؛ θ يعني الزاوية المقاسة من المحور الأفقي ووحدته rad أو °؛ v يعني السرعة = معدّل تغيّر الموضع مع الزمن ووحدته m/s.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>tan</dt>
+      <dd><strong>ظل الزاوية = الضلع المقابل ÷ الضلع المجاور</strong><span>tangent = opposite / adjacent — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>θ</dt>
+      <dd><strong>الزاوية المقاسة من المحور الأفقي</strong><span>angle from horizontal — الوحدة: rad أو °</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>v</dt>
+      <dd><strong>السرعة = معدّل تغيّر الموضع مع الزمن</strong><span>velocity — الوحدة: m/s</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">tan θ = v_observer / v_rain</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Rain relative to a moving observer». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
       </div>
       <div class="callout tip mt-2">
         <div class="icon">↘</div>

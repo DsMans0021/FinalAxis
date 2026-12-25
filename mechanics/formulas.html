@@ -58,99 +58,2057 @@
     <section class="section" id="vectors">
       <div class="section-head"><div><div class="kicker">1 · Vectors · المتجهات</div><h2>1 · Vectors · المتجهات</h2></div></div>
       <div class="formula-grid">
-        <div class="formula"><div class="flabel">Magnitude & unit vector</div><div class="fbody">|A| = sqrt(A_x²+A_y²+A_z²) ; Â = A/|A|</div><div class="fnote">Direction cosines: cos²α + cos²β + cos²γ = 1.</div></div>
-        <div class="formula"><div class="flabel">Dot product</div><div class="fbody">A·B = |A||B| cosθ = A_xB_x+A_yB_y+A_zB_z</div><div class="fnote">Perpendicular ⇒ A·B = 0.</div></div>
-        <div class="formula"><div class="flabel">Cross product</div><div class="fbody">A×B = |A||B| sinθ n̂</div><div class="fnote">Anticommutative: A×B = -(B×A); right-hand rule.</div></div>
-        <div class="formula"><div class="flabel">Triple products</div><div class="fbody">A·(B×C) = scalar volume ; A×(B×C) = B(A·C) - C(A·B)</div><div class="fnote">Zero scalar triple product ⇒ coplanar vectors.</div></div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Magnitude &amp; unit vector</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">|A| = √(A<sub>x</sub>²+A<sub>y</sub>²+A<sub>z</sub>²) ; Â = A/|A|</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Direction cosines: cos²α + cos²β + cos²γ = 1.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Magnitude &amp; unit vector» ثم اقرأ العلاقة نفسها: |A| = √(A_x²+A_y²+A_z²) ; Â = A/|A|. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: A يعني المتجه A (كمية لها مقدار واتجاه) ووحدته حسب الكمية؛ A_x يعني المتجه A (كمية لها مقدار واتجاه) (المركّبة على محور x) ووحدته حسب الكمية؛ A_y يعني المتجه A (كمية لها مقدار واتجاه) (المركّبة على محور y) ووحدته حسب الكمية؛ A_z يعني المتجه A (كمية لها مقدار واتجاه) (المركّبة على محور z) ووحدته حسب الكمية.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>A</dt>
+      <dd><strong>المتجه A (كمية لها مقدار واتجاه)</strong><span>vector A — الوحدة: حسب الكمية</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>A<sub>x</sub></dt>
+      <dd><strong>المتجه A (كمية لها مقدار واتجاه) (المركّبة على محور x)</strong><span>vector A (x-component) — الوحدة: حسب الكمية</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>A<sub>y</sub></dt>
+      <dd><strong>المتجه A (كمية لها مقدار واتجاه) (المركّبة على محور y)</strong><span>vector A (y-component) — الوحدة: حسب الكمية</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>A<sub>z</sub></dt>
+      <dd><strong>المتجه A (كمية لها مقدار واتجاه) (المركّبة على محور z)</strong><span>vector A (z-component) — الوحدة: حسب الكمية</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">|A| = √(A_x²+A_y²+A_z²) ; Â = A/|A|</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Magnitude &amp; unit vector». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Dot product</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">A·B = |A||B| cosθ = A<sub>xB</sub><sub>x+A</sub><sub>yB</sub><sub>y+A</sub><sub>zB</sub><sub>z</sub></div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Perpendicular ⇒ A·B = 0.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Dot product» ثم اقرأ العلاقة نفسها: A·B = |A||B| cosθ = A_xB_x+A_yB_y+A_zB_z. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: cos يعني جيب تمام الزاوية = الضلع المجاور ÷ الوتر ووحدته بلا وحدة؛ A يعني المتجه A (كمية لها مقدار واتجاه) ووحدته حسب الكمية؛ B يعني المتجه B ووحدته حسب الكمية؛ θ يعني الزاوية المقاسة من المحور الأفقي ووحدته rad أو °؛ x يعني الإحداثي الأفقي أو الإزاحة الأفقية ووحدته m؛ y يعني الإحداثي الرأسي أو الإزاحة الرأسية ووحدته m؛ z يعني الإحداثي الثالث أو متجه الموضع ووحدته m.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>cos</dt>
+      <dd><strong>جيب تمام الزاوية = الضلع المجاور ÷ الوتر</strong><span>cosine = adjacent / hypotenuse — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>A</dt>
+      <dd><strong>المتجه A (كمية لها مقدار واتجاه)</strong><span>vector A — الوحدة: حسب الكمية</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>B</dt>
+      <dd><strong>المتجه B</strong><span>vector B — الوحدة: حسب الكمية</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>θ</dt>
+      <dd><strong>الزاوية المقاسة من المحور الأفقي</strong><span>angle from horizontal — الوحدة: rad أو °</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>x</dt>
+      <dd><strong>الإحداثي الأفقي أو الإزاحة الأفقية</strong><span>horizontal coordinate / displacement — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>y</dt>
+      <dd><strong>الإحداثي الرأسي أو الإزاحة الرأسية</strong><span>vertical coordinate / displacement — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>z</dt>
+      <dd><strong>الإحداثي الثالث أو متجه الموضع</strong><span>third coordinate / position vector — الوحدة: m</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">A·B = |A||B| cosθ = A_xB_x+A_yB_y+A_zB_z</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Dot product». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Cross product</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">A×B = |A||B| sinθ n̂</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Anticommutative: A×B = -(B×A); right-hand rule.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Cross product» ثم اقرأ العلاقة نفسها: A×B = |A||B| sinθ n̂. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: sin يعني جيب الزاوية = الضلع المقابل ÷ الوتر ووحدته بلا وحدة؛ A يعني المتجه A (كمية لها مقدار واتجاه) ووحدته حسب الكمية؛ B يعني المتجه B ووحدته حسب الكمية؛ θ يعني الزاوية المقاسة من المحور الأفقي ووحدته rad أو °؛ n يعني الاتجاه العمودي على المسار ووحدته متجه وحدة.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>sin</dt>
+      <dd><strong>جيب الزاوية = الضلع المقابل ÷ الوتر</strong><span>sine = opposite / hypotenuse — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>A</dt>
+      <dd><strong>المتجه A (كمية لها مقدار واتجاه)</strong><span>vector A — الوحدة: حسب الكمية</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>B</dt>
+      <dd><strong>المتجه B</strong><span>vector B — الوحدة: حسب الكمية</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>θ</dt>
+      <dd><strong>الزاوية المقاسة من المحور الأفقي</strong><span>angle from horizontal — الوحدة: rad أو °</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>n</dt>
+      <dd><strong>الاتجاه العمودي على المسار</strong><span>normal direction — الوحدة: متجه وحدة</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">A×B = |A||B| sinθ n̂</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Cross product». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Triple products</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">A·(B×C) = scalar volume ; A×(B×C) = B(A·C) - C(A·B)</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Zero scalar triple product ⇒ coplanar vectors.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Triple products» ثم اقرأ العلاقة نفسها: A·(B×C) = scalar volume ; A×(B×C) = B(A·C) - C(A·B). هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: A يعني المتجه A (كمية لها مقدار واتجاه) ووحدته حسب الكمية؛ B يعني المتجه B ووحدته حسب الكمية؛ C يعني المتجه C أو عزم الزوج القوّي ووحدته حسب الكمية.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>A</dt>
+      <dd><strong>المتجه A (كمية لها مقدار واتجاه)</strong><span>vector A — الوحدة: حسب الكمية</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>B</dt>
+      <dd><strong>المتجه B</strong><span>vector B — الوحدة: حسب الكمية</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>C</dt>
+      <dd><strong>المتجه C أو عزم الزوج القوّي</strong><span>vector C / couple moment — الوحدة: حسب الكمية</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">A·(B×C) = scalar volume ; A×(B×C) = B(A·C) - C(A·B)</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Triple products». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
       </div>
     </section>
     <section class="section" id="forces">
       <div class="section-head"><div><div class="kicker">2 · Forces & Resultants · القوى والمحصلة</div><h2>2 · Forces & Resultants · القوى والمحصلة</h2></div></div>
       <div class="formula-grid">
-        <div class="formula"><div class="flabel">Resultant (Cartesian)</div><div class="fbody">R = ΣF = (ΣF_x)i + (ΣF_y)j + (ΣF_z)k</div><div class="fnote">|R| = sqrt(R_x²+R_y²+R_z²).</div></div>
-        <div class="formula"><div class="flabel">Direction angles</div><div class="fbody">cos α = R_x/|R|, cos β = R_y/|R|, cos γ = R_z/|R|</div><div class="fnote">Check cos²α + cos²β + cos²γ = 1.</div></div>
-        <div class="formula"><div class="flabel">2D resultant</div><div class="fbody">R = sqrt(R_x²+R_y²) ; tanθ = R_y/R_x</div><div class="fnote">Use atan2 for the correct quadrant.</div></div>
-        <div class="formula"><div class="flabel">Projection</div><div class="fbody">proj_u F = (F·û) û</div><div class="fnote">Scalar component = F·û.</div></div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Resultant (Cartesian)</span><span class="flabel-en">Forces, components &amp; resultant</span></div>
+    <span class="law-id">m_forces</span>
+  </div>
+  <div class="fbody" aria-label="formula">R = ΣF = (ΣF<sub>x</sub>)i + (ΣF<sub>y</sub>)j + (ΣF<sub>z</sub>)k</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> |R| = sqrt(R_x²+R_y²+R_z²).</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>القوة متجه، فالتأثير يعرّف بمقدار واتجاه ونقطة تطبيق.</li>
+    <li>لو اتجاه القوة معطى بمتجه الوحدة û، فالـ F=F û؛ وإذا كان r_AB فـ û=r_AB/|r_AB|.</li>
+    <li>المركبة على المحور هي F cosθ والانسان عمودي هي F sinθ بشرط θ من المحور الموجب.</li>
+    <li>المحصل R=ΣF، ونحلّلها إلى Rx=ΣFx وRy=ΣFy وRz=ΣFz.</li>
+    <li>مقدار المحصلة R=√(Rx²+Ry²+Rz²) واتجاهها tanθ=Ry/Rx مع تصحيح الربع.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>F</dt>
+      <dd><strong>القوة المؤثرة على الجسم</strong><span>applied force — الوحدة: N</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ΣF</dt>
+      <dd><strong>مجموع كل قيم F</strong><span>sum of all F — الوحدة: نفس وحدة F</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>F<sub>x</sub></dt>
+      <dd><strong>القوة المؤثرة على الجسم (المركّبة على محور x)</strong><span>applied force (x-component) — الوحدة: N</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ΣF<sub>x</sub></dt>
+      <dd><strong>مجموع كل قيم F_x</strong><span>sum of all F_x — الوحدة: نفس وحدة F_x</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>F<sub>y</sub></dt>
+      <dd><strong>القوة المؤثرة على الجسم (المركّبة على محور y)</strong><span>applied force (y-component) — الوحدة: N</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ΣF<sub>y</sub></dt>
+      <dd><strong>مجموع كل قيم F_y</strong><span>sum of all F_y — الوحدة: نفس وحدة F_y</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>F<sub>z</sub></dt>
+      <dd><strong>القوة المؤثرة على الجسم (المركّبة على محور z)</strong><span>applied force (z-component) — الوحدة: N</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ΣF<sub>z</sub></dt>
+      <dd><strong>مجموع كل قيم F_z</strong><span>sum of all F_z — الوحدة: نفس وحدة F_z</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>R</dt>
+      <dd><strong>المحصلة الكلية للقوى = مجموع كل القوى</strong><span>resultant force — الوحدة: N</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>i</dt>
+      <dd><strong>متجه وحدة على محور x</strong><span>unit vector along x — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>j</dt>
+      <dd><strong>متجه وحدة على محور y</strong><span>unit vector along y — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>k</dt>
+      <dd><strong>متجه وحدة على محور z</strong><span>unit vector along z — الوحدة: بلا وحدة</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="vectors.html#law-m_vectors">m_vectors</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">F=Fû</div>
+      <div class="proof-step">نضرب المقدار في متجه الاتجاه للوحدة.</div>
+    </li>
+    <li>
+      <div class="proof-equation">Rx=ΣFx, Ry=ΣFy</div>
+      <div class="proof-step">نجمّع المركبات لكل محور.</div>
+    </li>
+    <li>
+      <div class="proof-equation">R=√(Rx²+Ry²)</div>
+      <div class="proof-step">المحصل هو متجه ناتج جمع مركباته المتعامدة.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>القوى بوحدة N، والزوايا بالراديان أو الدرجات مع اتساقها</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>جمع القوى كالقمم غير الموجهة أو نسيان سهم الإشارة السلبية.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Direction angles</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">cos α = R<sub>x</sub>/|R|, cos β = R<sub>y</sub>/|R|, cos γ = R<sub>z</sub>/|R|</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Check cos²α + cos²β + cos²γ = 1.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Direction angles» ثم اقرأ العلاقة نفسها: cos α = R_x/|R|, cos β = R_y/|R|, cos γ = R_z/|R|. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: cos يعني جيب تمام الزاوية = الضلع المجاور ÷ الوتر ووحدته بلا وحدة؛ α يعني زاوية الإطلاق أو الزاوية مع المحور ووحدته rad أو °؛ R_x يعني المحصلة الكلية للقوى = مجموع كل القوى (المركّبة على محور x) ووحدته N؛ R يعني المحصلة الكلية للقوى = مجموع كل القوى ووحدته N؛ β يعني زاوية الميل أو الزاوية الثانية ووحدته rad أو °؛ R_y يعني المحصلة الكلية للقوى = مجموع كل القوى (المركّبة على محور y) ووحدته N؛ γ يعني زاوية الاتجاه مع محور z ووحدته rad أو °؛ R_z يعني المحصلة الكلية للقوى = مجموع كل القوى (المركّبة على محور z) ووحدته N.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>cos</dt>
+      <dd><strong>جيب تمام الزاوية = الضلع المجاور ÷ الوتر</strong><span>cosine = adjacent / hypotenuse — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>α</dt>
+      <dd><strong>زاوية الإطلاق أو الزاوية مع المحور</strong><span>launch / direction angle — الوحدة: rad أو °</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>R<sub>x</sub></dt>
+      <dd><strong>المحصلة الكلية للقوى = مجموع كل القوى (المركّبة على محور x)</strong><span>resultant force (x-component) — الوحدة: N</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>R</dt>
+      <dd><strong>المحصلة الكلية للقوى = مجموع كل القوى</strong><span>resultant force — الوحدة: N</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>β</dt>
+      <dd><strong>زاوية الميل أو الزاوية الثانية</strong><span>incline angle / second angle — الوحدة: rad أو °</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>R<sub>y</sub></dt>
+      <dd><strong>المحصلة الكلية للقوى = مجموع كل القوى (المركّبة على محور y)</strong><span>resultant force (y-component) — الوحدة: N</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>γ</dt>
+      <dd><strong>زاوية الاتجاه مع محور z</strong><span>direction angle with z-axis — الوحدة: rad أو °</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>R<sub>z</sub></dt>
+      <dd><strong>المحصلة الكلية للقوى = مجموع كل القوى (المركّبة على محور z)</strong><span>resultant force (z-component) — الوحدة: N</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">cos α = R_x/|R|, cos β = R_y/|R|, cos γ = R_z/|R|</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Direction angles». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">2D resultant</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">R = √(R<sub>x</sub>²+R<sub>y</sub>²) ; tanθ = R<sub>y</sub>/R<sub>x</sub></div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Use atan2 for the correct quadrant.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «2D resultant» ثم اقرأ العلاقة نفسها: R = √(R_x²+R_y²) ; tanθ = R_y/R_x. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: tan يعني ظل الزاوية = الضلع المقابل ÷ الضلع المجاور ووحدته بلا وحدة؛ R يعني المحصلة الكلية للقوى = مجموع كل القوى ووحدته N؛ R_x يعني المحصلة الكلية للقوى = مجموع كل القوى (المركّبة على محور x) ووحدته N؛ R_y يعني المحصلة الكلية للقوى = مجموع كل القوى (المركّبة على محور y) ووحدته N؛ θ يعني الزاوية المقاسة من المحور الأفقي ووحدته rad أو °.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>tan</dt>
+      <dd><strong>ظل الزاوية = الضلع المقابل ÷ الضلع المجاور</strong><span>tangent = opposite / adjacent — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>R</dt>
+      <dd><strong>المحصلة الكلية للقوى = مجموع كل القوى</strong><span>resultant force — الوحدة: N</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>R<sub>x</sub></dt>
+      <dd><strong>المحصلة الكلية للقوى = مجموع كل القوى (المركّبة على محور x)</strong><span>resultant force (x-component) — الوحدة: N</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>R<sub>y</sub></dt>
+      <dd><strong>المحصلة الكلية للقوى = مجموع كل القوى (المركّبة على محور y)</strong><span>resultant force (y-component) — الوحدة: N</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>θ</dt>
+      <dd><strong>الزاوية المقاسة من المحور الأفقي</strong><span>angle from horizontal — الوحدة: rad أو °</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">R = √(R_x²+R_y²) ; tanθ = R_y/R_x</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «2D resultant». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Projection</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">proj<sub>u</sub> F = (F·û) û</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Scalar component = F·û.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Projection» ثم اقرأ العلاقة نفسها: proj_u F = (F·û) û. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: u يعني السرعة الابتدائية قبل الحركة أو قبل التصادم ووحدته m/s؛ F يعني القوة المؤثرة على الجسم ووحدته N.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>u</dt>
+      <dd><strong>السرعة الابتدائية قبل الحركة أو قبل التصادم</strong><span>initial velocity — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>F</dt>
+      <dd><strong>القوة المؤثرة على الجسم</strong><span>applied force — الوحدة: N</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">proj_u F = (F·û) û</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Projection». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
       </div>
     </section>
     <section class="section" id="moments">
       <div class="section-head"><div><div class="kicker">3 · Moments & Couples · العزوم والأزواج</div><h2>3 · Moments & Couples · العزوم والأزواج</h2></div></div>
       <div class="formula-grid">
-        <div class="formula"><div class="flabel">Moment about a point</div><div class="fbody">M_O = r × F</div><div class="fnote">r runs FROM O TO any point on the line of action; units N·m.</div></div>
-        <div class="formula"><div class="flabel">Moment about an axis</div><div class="fbody">M_λ = λ̂ · (r × F)</div><div class="fnote">Scalar component along the axis.</div></div>
-        <div class="formula"><div class="flabel">Varignon's theorem</div><div class="fbody">M_O(F) = Σ M_O(components of F)</div><div class="fnote">Often easier than using the perpendicular distance.</div></div>
-        <div class="formula"><div class="flabel">Couple</div><div class="fbody">M_c = r × F (free vector)</div><div class="fnote">Same moment about every point; a couple cannot be balanced by a single force.</div></div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Moment about a point</span><span class="flabel-en">Moment about point/axis &amp; couple</span></div>
+    <span class="law-id">m_moment</span>
+  </div>
+  <div class="fbody" aria-label="formula">M<sub>O</sub> = r × F</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> r runs FROM O TO any point on the line of action; units N·m.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>العزم هو تأثير القوة في دوران الجسم حول نقطة؛ M_O=r×F، حيث r من النقطة إلى نقطة تأثير القوة.</li>
+    <li>مقداره M=Fr sinθ=Fd، وحيث d أقصر مسافة عمودية من المحور إلى خط عمل القوة.</li>
+    <li>الاتجاه بتحديد قاعدة اليد اليمنى، والإيجابية تبع الاتفاق (غالبًا عكس عقارب الساعة للرسم ثنائي الأبعاد).</li>
+    <li>عزم عدة قوات حول O يساوي مجموع العزوم Σ(r_i×F_i) مع مراعاة الإشارات.</li>
+    <li>عزم حول محور λ هو Mλ=λ̂·(r×F)، أي مركبة العزم على اتجاه المحور.</li>
+    <li>زوج قوتين متساويتين ومعاكسين ومتوازيين يعطي عزمًا حرًّا M=r×F ومقداره Fd ولا يتأثر بنقل نقطة الموضع في الجسم الصلب.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>M<sub>O</sub></dt>
+      <dd><strong>عزم القوة حول نقطة الأصل O</strong><span>moment about the origin O — الوحدة: N·m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>r</dt>
+      <dd><strong>متجه الموضع من النقطة المرجعية إلى نقطة تأثير القوة</strong><span>position vector — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>F</dt>
+      <dd><strong>القوة المؤثرة على الجسم</strong><span>applied force — الوحدة: N</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="vectors.html#law-m_vectors">m_vectors</a></li>
+    <li><a href="formulas.html#law-m_forces">m_forces</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">M=r×F</div>
+      <div class="proof-step">تعريف العزم كحاصل متجهى قوة وذراع.</div>
+    </li>
+    <li>
+      <div class="proof-equation">M=Fd</div>
+      <div class="proof-step">نحلل r أو F لاستخراج المسافة العمودية d=r sinθ أو F sinθ.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>العزم بوحدة N·m</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>جمع العزم مع القوة أو نسيان ذراع العمودي d بدل المسافة المائلة.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Moment about an axis</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">M<sub>λ</sub> = λ̂ · (r × F)</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Scalar component along the axis.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Moment about an axis» ثم اقرأ العلاقة نفسها: M_λ = λ̂ · (r × F). هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: M_λ يعني العزم حول المحور الذي اتجاهه λ ووحدته N·m؛ λ يعني متجه وحدة بطول 1 يحدّد اتجاه المحور ووحدته بلا وحدة؛ r يعني متجه الموضع من النقطة المرجعية إلى نقطة تأثير القوة ووحدته m؛ F يعني القوة المؤثرة على الجسم ووحدته N.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>M<sub>λ</sub></dt>
+      <dd><strong>العزم حول المحور الذي اتجاهه λ</strong><span>moment about the axis λ — الوحدة: N·m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>λ</dt>
+      <dd><strong>متجه وحدة بطول 1 يحدّد اتجاه المحور</strong><span>unit vector along the axis — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>r</dt>
+      <dd><strong>متجه الموضع من النقطة المرجعية إلى نقطة تأثير القوة</strong><span>position vector — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>F</dt>
+      <dd><strong>القوة المؤثرة على الجسم</strong><span>applied force — الوحدة: N</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">M_λ = λ̂ · (r × F)</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Moment about an axis». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Varignon&#x27;s theorem</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">M<sub>O</sub>(F) = Σ M<sub>O</sub>(components of F)</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Often easier than using the perpendicular distance.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Varignon&#x27;s theorem» ثم اقرأ العلاقة نفسها: M_O(F) = Σ M_O(components of F). هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: M_O يعني عزم القوة حول نقطة الأصل O ووحدته N·m؛ F يعني القوة المؤثرة على الجسم ووحدته N.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>M<sub>O</sub></dt>
+      <dd><strong>عزم القوة حول نقطة الأصل O</strong><span>moment about the origin O — الوحدة: N·m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>F</dt>
+      <dd><strong>القوة المؤثرة على الجسم</strong><span>applied force — الوحدة: N</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">M_O(F) = Σ M_O(components of F)</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Varignon&#x27;s theorem». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card" id="law-m_moment" id="law-m_moment">
+  <div class="fhead">
+    <div><span class="flabel">Couple</span><span class="flabel-en">Moment about point/axis &amp; couple</span></div>
+    <span class="law-id">m_moment</span>
+  </div>
+  <div class="fbody" aria-label="formula">M<sub>c</sub> = r × F (free vector)</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Same moment about every point; a couple cannot be balanced by a single force.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>العزم هو تأثير القوة في دوران الجسم حول نقطة؛ M_O=r×F، حيث r من النقطة إلى نقطة تأثير القوة.</li>
+    <li>مقداره M=Fr sinθ=Fd، وحيث d أقصر مسافة عمودية من المحور إلى خط عمل القوة.</li>
+    <li>الاتجاه بتحديد قاعدة اليد اليمنى، والإيجابية تبع الاتفاق (غالبًا عكس عقارب الساعة للرسم ثنائي الأبعاد).</li>
+    <li>عزم عدة قوات حول O يساوي مجموع العزوم Σ(r_i×F_i) مع مراعاة الإشارات.</li>
+    <li>عزم حول محور λ هو Mλ=λ̂·(r×F)، أي مركبة العزم على اتجاه المحور.</li>
+    <li>زوج قوتين متساويتين ومعاكسين ومتوازيين يعطي عزمًا حرًّا M=r×F ومقداره Fd ولا يتأثر بنقل نقطة الموضع في الجسم الصلب.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>M<sub>c</sub></dt>
+      <dd><strong>العزم = ميل القوة لتدوير الجسم حول نقطة أو محور (البارد / التركيز / المادة C)</strong><span>moment of a force (cold / concentration / species C) — الوحدة: N·m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>r</dt>
+      <dd><strong>متجه الموضع من النقطة المرجعية إلى نقطة تأثير القوة</strong><span>position vector — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>F</dt>
+      <dd><strong>القوة المؤثرة على الجسم</strong><span>applied force — الوحدة: N</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="vectors.html#law-m_vectors">m_vectors</a></li>
+    <li><a href="formulas.html#law-m_forces">m_forces</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">M=r×F</div>
+      <div class="proof-step">تعريف العزم كحاصل متجهى قوة وذراع.</div>
+    </li>
+    <li>
+      <div class="proof-equation">M=Fd</div>
+      <div class="proof-step">نحلل r أو F لاستخراج المسافة العمودية d=r sinθ أو F sinθ.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>العزم بوحدة N·m</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>جمع العزم مع القوة أو نسيان ذراع العمودي d بدل المسافة المائلة.</span></div>
+  </div>
+</div>
       </div>
     </section>
     <section class="section" id="equilibrium">
       <div class="section-head"><div><div class="kicker">4 · Equilibrium · الاتزان</div><h2>4 · Equilibrium · الاتزان</h2></div></div>
       <div class="formula-grid">
-        <div class="formula"><div class="flabel">Rigid body in 3D</div><div class="fbody">ΣF = 0 ; ΣM_O = 0</div><div class="fnote">Six independent scalar equations.</div></div>
-        <div class="formula"><div class="flabel">Coplanar body</div><div class="fbody">ΣF_x = 0 ; ΣF_y = 0 ; ΣM_O = 0</div><div class="fnote">Draw the free-body diagram first.</div></div>
-        <div class="formula"><div class="flabel">Lami's theorem (3 coplanar concurrent)</div><div class="fbody">F₁/sin α = F₂/sin β = F₃/sin γ</div><div class="fnote">Angles are between the OTHER two forces.</div></div>
-        <div class="formula"><div class="flabel">Two-force member</div><div class="fbody">Forces are equal, opposite, collinear</div><div class="fnote">Act along the line joining the two end pins.</div></div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Rigid body in 3D</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">ΣF = 0 ; ΣM<sub>O</sub> = 0</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Six independent scalar equations.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Rigid body in 3D» ثم اقرأ العلاقة نفسها: ΣF = 0 ; ΣM_O = 0. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: F يعني القوة المؤثرة على الجسم ووحدته N؛ ΣF يعني مجموع كل قيم F ووحدته نفس وحدة F؛ M_O يعني العزم حول نقطة الأصل O ووحدته N·m؛ ΣM_O يعني مجموع كل قيم M_O ووحدته نفس وحدة M_O.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>F</dt>
+      <dd><strong>القوة المؤثرة على الجسم</strong><span>applied force — الوحدة: N</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ΣF</dt>
+      <dd><strong>مجموع كل قيم F</strong><span>sum of all F — الوحدة: نفس وحدة F</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>M<sub>O</sub></dt>
+      <dd><strong>العزم حول نقطة الأصل O</strong><span>moment about origin O — الوحدة: N·m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ΣM<sub>O</sub></dt>
+      <dd><strong>مجموع كل قيم M_O</strong><span>sum of all M_O — الوحدة: نفس وحدة M_O</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">ΣF = 0 ; ΣM_O = 0</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Rigid body in 3D». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Coplanar body</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">ΣF<sub>x</sub> = 0 ; ΣF<sub>y</sub> = 0 ; ΣM<sub>O</sub> = 0</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Draw the free-body diagram first.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Coplanar body» ثم اقرأ العلاقة نفسها: ΣF_x = 0 ; ΣF_y = 0 ; ΣM_O = 0. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: F_x يعني القوة المؤثرة على الجسم (المركّبة على محور x) ووحدته N؛ ΣF_x يعني مجموع كل قيم F_x ووحدته نفس وحدة F_x؛ F_y يعني القوة المؤثرة على الجسم (المركّبة على محور y) ووحدته N؛ ΣF_y يعني مجموع كل قيم F_y ووحدته نفس وحدة F_y؛ M_O يعني العزم حول نقطة الأصل O ووحدته N·m؛ ΣM_O يعني مجموع كل قيم M_O ووحدته نفس وحدة M_O.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>F<sub>x</sub></dt>
+      <dd><strong>القوة المؤثرة على الجسم (المركّبة على محور x)</strong><span>applied force (x-component) — الوحدة: N</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ΣF<sub>x</sub></dt>
+      <dd><strong>مجموع كل قيم F_x</strong><span>sum of all F_x — الوحدة: نفس وحدة F_x</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>F<sub>y</sub></dt>
+      <dd><strong>القوة المؤثرة على الجسم (المركّبة على محور y)</strong><span>applied force (y-component) — الوحدة: N</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ΣF<sub>y</sub></dt>
+      <dd><strong>مجموع كل قيم F_y</strong><span>sum of all F_y — الوحدة: نفس وحدة F_y</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>M<sub>O</sub></dt>
+      <dd><strong>العزم حول نقطة الأصل O</strong><span>moment about origin O — الوحدة: N·m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ΣM<sub>O</sub></dt>
+      <dd><strong>مجموع كل قيم M_O</strong><span>sum of all M_O — الوحدة: نفس وحدة M_O</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">ΣF_x = 0 ; ΣF_y = 0 ; ΣM_O = 0</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Coplanar body». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Lami&#x27;s theorem (3 coplanar concurrent)</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">F₁/sin α = F₂/sin β = F₃/sin γ</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Angles are between the OTHER two forces.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Lami&#x27;s theorem (3 coplanar concurrent)» ثم اقرأ العلاقة نفسها: F₁/sin α = F₂/sin β = F₃/sin γ. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: sin يعني جيب الزاوية = الضلع المقابل ÷ الوتر ووحدته بلا وحدة؛ F_1 يعني القوة المؤثرة على الجسم (الحالة الأولى أو الجسم الأول) ووحدته N؛ α يعني زاوية الإطلاق أو الزاوية مع المحور ووحدته rad أو °؛ F_2 يعني القوة المؤثرة على الجسم (الحالة الثانية أو الجسم الثاني) ووحدته N؛ β يعني زاوية الميل أو الزاوية الثانية ووحدته rad أو °؛ F_3 يعني القوة المؤثرة على الجسم ووحدته N؛ γ يعني زاوية الاتجاه مع محور z ووحدته rad أو °.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>sin</dt>
+      <dd><strong>جيب الزاوية = الضلع المقابل ÷ الوتر</strong><span>sine = opposite / hypotenuse — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>F<sub>1</sub></dt>
+      <dd><strong>القوة المؤثرة على الجسم (الحالة الأولى أو الجسم الأول)</strong><span>applied force (state 1 / body 1) — الوحدة: N</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>α</dt>
+      <dd><strong>زاوية الإطلاق أو الزاوية مع المحور</strong><span>launch / direction angle — الوحدة: rad أو °</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>F<sub>2</sub></dt>
+      <dd><strong>القوة المؤثرة على الجسم (الحالة الثانية أو الجسم الثاني)</strong><span>applied force (state 2 / body 2) — الوحدة: N</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>β</dt>
+      <dd><strong>زاوية الميل أو الزاوية الثانية</strong><span>incline angle / second angle — الوحدة: rad أو °</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>F<sub>3</sub></dt>
+      <dd><strong>القوة المؤثرة على الجسم</strong><span>applied force — الوحدة: N</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>γ</dt>
+      <dd><strong>زاوية الاتجاه مع محور z</strong><span>direction angle with z-axis — الوحدة: rad أو °</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">F₁/sin α = F₂/sin β = F₃/sin γ</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Lami&#x27;s theorem (3 coplanar concurrent)». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Two-force member</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">Forces are equal, opposite, collinear</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Act along the line joining the two end pins.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>عنوان البطاقة هو «Two-force member». اقرأ العبارة كما هي، ثم حدّد الكمية أو الفكرة التي تصفها بدل التعامل معها كمعادلة للحساب.</li>
+    <li>اربط العبارة بمعناها الفيزيائي أو الرياضي: Forces are equal, opposite, collinear. لا تستخدمها إلا عندما تنطبق الشروط المذكورة في الدرس أو السؤال.</li>
+    <li>إن احتوت البطاقة على رموز، فمعانيها هنا: لا توجد متغيرات مستقلة في هذه العبارة..</li>
+    <li>اكتب المعطيات بجانب الكمية المقابلة، ثم اشرح بجملة لماذا تنطبق العلاقة قبل اختيارها للإجابة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar"><dt>—</dt><dd><strong>لا توجد رموز رياضية مستقلة في هذه البطاقة المفاهيمية.</strong><span>Conceptual card — no independent variable symbols</span></dd></div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">Forces are equal, opposite, collinear</div>
+      <div class="proof-step">هذه علاقة وصفية بعنوان «Two-force member»، وليست خطوة جبرية مشتقة هنا. ابدأ من معناها، وطبّقها فقط عند تحقق شروطها.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
       </div>
     </section>
     <section class="section" id="wrench">
       <div class="section-head"><div><div class="kicker">5 · Wrench · المفتاح وأنظمة القوى</div><h2>5 · Wrench · المفتاح وأنظمة القوى</h2></div></div>
       <div class="formula-grid">
-        <div class="formula"><div class="flabel">Equivalent force-couple at O</div><div class="fbody">R = ΣF ; M_O = Σ(r × F) + ΣM_c</div><div class="fnote">Any system reduces to a force at O plus a couple.</div></div>
-        <div class="formula"><div class="flabel">Central axis</div><div class="fbody">r = (R × M_O) / |R|² + λ R</div><div class="fnote">Point where moment is parallel to R.</div></div>
-        <div class="formula"><div class="flabel">Least moment</div><div class="fbody">M_min = (R · M_O)/|R|² R</div><div class="fnote">Pitch p = (R · M_O)/|R|².</div></div>
-        <div class="formula"><div class="flabel">Wrench</div><div class="fbody">Force R on central axis + parallel couple M_min</div><div class="fnote">If R·M_O = 0, the system reduces to a single resultant force.</div></div>
+        <div class="formula law-card" id="law-m_forces" id="law-m_forces">
+  <div class="fhead">
+    <div><span class="flabel">Equivalent force-couple at O</span><span class="flabel-en">Forces, components &amp; resultant</span></div>
+    <span class="law-id">m_forces</span>
+  </div>
+  <div class="fbody" aria-label="formula">R = ΣF ; M<sub>O</sub> = Σ(r × F) + ΣM<sub>c</sub></div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Any system reduces to a force at O plus a couple.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>القوة متجه، فالتأثير يعرّف بمقدار واتجاه ونقطة تطبيق.</li>
+    <li>لو اتجاه القوة معطى بمتجه الوحدة û، فالـ F=F û؛ وإذا كان r_AB فـ û=r_AB/|r_AB|.</li>
+    <li>المركبة على المحور هي F cosθ والانسان عمودي هي F sinθ بشرط θ من المحور الموجب.</li>
+    <li>المحصل R=ΣF، ونحلّلها إلى Rx=ΣFx وRy=ΣFy وRz=ΣFz.</li>
+    <li>مقدار المحصلة R=√(Rx²+Ry²+Rz²) واتجاهها tanθ=Ry/Rx مع تصحيح الربع.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>F</dt>
+      <dd><strong>القوة المؤثرة على الجسم</strong><span>applied force — الوحدة: N</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ΣF</dt>
+      <dd><strong>مجموع كل قيم F</strong><span>sum of all F — الوحدة: نفس وحدة F</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>M<sub>c</sub></dt>
+      <dd><strong>العزم = ميل القوة لتدوير الجسم حول نقطة أو محور (البارد / التركيز / المادة C)</strong><span>moment of a force (cold / concentration / species C) — الوحدة: N·m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ΣM<sub>c</sub></dt>
+      <dd><strong>مجموع كل قيم M_c</strong><span>sum of all M_c — الوحدة: نفس وحدة M_c</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>R</dt>
+      <dd><strong>المحصلة الكلية للقوى = مجموع كل القوى</strong><span>resultant force — الوحدة: N</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>M<sub>O</sub></dt>
+      <dd><strong>عزم القوة حول نقطة الأصل O</strong><span>moment about the origin O — الوحدة: N·m</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="vectors.html#law-m_vectors">m_vectors</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">F=Fû</div>
+      <div class="proof-step">نضرب المقدار في متجه الاتجاه للوحدة.</div>
+    </li>
+    <li>
+      <div class="proof-equation">Rx=ΣFx, Ry=ΣFy</div>
+      <div class="proof-step">نجمّع المركبات لكل محور.</div>
+    </li>
+    <li>
+      <div class="proof-equation">R=√(Rx²+Ry²)</div>
+      <div class="proof-step">المحصل هو متجه ناتج جمع مركباته المتعامدة.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>القوى بوحدة N، والزوايا بالراديان أو الدرجات مع اتساقها</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>جمع القوى كالقمم غير الموجهة أو نسيان سهم الإشارة السلبية.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Central axis</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">r = (R × M<sub>O</sub>) / |R|² + λ R</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Point where moment is parallel to R.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Central axis» ثم اقرأ العلاقة نفسها: r = (R × M_O) / |R|² + λ R. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: r يعني متجه الموضع من النقطة المرجعية إلى نقطة تأثير القوة ووحدته m؛ M_O يعني العزم حول نقطة الأصل O ووحدته N·m؛ λ يعني متجه وحدة يحدّد اتجاه المحور ووحدته بلا وحدة.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>r</dt>
+      <dd><strong>متجه الموضع من النقطة المرجعية إلى نقطة تأثير القوة</strong><span>position vector — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>M<sub>O</sub></dt>
+      <dd><strong>العزم حول نقطة الأصل O</strong><span>moment about origin O — الوحدة: N·m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>λ</dt>
+      <dd><strong>متجه وحدة يحدّد اتجاه المحور</strong><span>unit vector along the axis — الوحدة: بلا وحدة</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">r = (R × M_O) / |R|² + λ R</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Central axis». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Least moment</span><span class="flabel-en">Equilibrium &amp; wrench</span></div>
+    <span class="law-id">m_wrench</span>
+  </div>
+  <div class="fbody" aria-label="formula">M<sub>min</sub> = (R · M<sub>O</sub>)/|R|² R</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Pitch p = (R · M_O)/|R|².</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>النظام متزن للأجسام الصلبة إذا المحصلة R=0 والعزم المحصل حول أي نقطة M_O=0.</li>
+    <li>يمكن استبدال نظام القوى بقوة محورية R وعزم جانبي M؛ لو R≠0 وR·M=0 نحصل نظام صرف متزن حول محور مركزي.</li>
+    <li>المركبة على المحور هي M∥=(R·M_O/R²)R، والمركبة العمودية M⊥=M_O−M∥.</li>
+    <li>إزالة المركبة العمودية بنقل القوة إلى المحور المركزي يعطي الموقع r=(R×M_O)/R²+λR.</li>
+    <li>النتيجة تسمى wrench: قوة على محور مركزي + زوج موازٍ لها؛ وهي أبسط تمثيل لنظام فيكون.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>min</dt>
+      <dd><strong>أصغر قيمة ممكنة</strong><span>minimum value — الوحدة: نفس وحدة الكمية</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>M</dt>
+      <dd><strong>العزم = ميل القوة لتدوير الجسم حول نقطة أو محور</strong><span>moment of a force — الوحدة: N·m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>R</dt>
+      <dd><strong>المحصلة الكلية للقوى = مجموع كل القوى</strong><span>resultant force — الوحدة: N</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>M<sub>O</sub></dt>
+      <dd><strong>عزم القوة حول نقطة الأصل O</strong><span>moment about the origin O — الوحدة: N·m</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="formulas.html#law-m_moment">m_moment</a></li>
+    <li><a href="formulas.html#law-m_forces">m_forces</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">ΣF=0, ΣM_O=0</div>
+      <div class="proof-step">شرطان لازم لثبات الجسم الصلب في السكون.</div>
+    </li>
+    <li>
+      <div class="proof-equation">M∥=(R·M_O/R²)R</div>
+      <div class="proof-step">المركبة الموازية للقوة تركّب في زوج محور القوة.</div>
+    </li>
+    <li>
+      <div class="proof-equation">r=(R×M_O)/R²+λR</div>
+      <div class="proof-step">نقل المحصلة للمحور المركزي يجعل العزم العمودي يختفي.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>R بوحدة N وM بوحدة N·m</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>اعتبار محور المركز حاصلًا فقط من R أو نسيان شرط R·M=0.</span></div>
+  </div>
+</div>
+        <div class="formula law-card" id="law-m_wrench" id="law-m_wrench">
+  <div class="fhead">
+    <div><span class="flabel">Wrench</span><span class="flabel-en">Equilibrium &amp; wrench</span></div>
+    <span class="law-id">m_wrench</span>
+  </div>
+  <div class="fbody" aria-label="formula">Force R on central axis + parallel couple M<sub>min</sub></div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> If R·M_O = 0, the system reduces to a single resultant force.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>النظام متزن للأجسام الصلبة إذا المحصلة R=0 والعزم المحصل حول أي نقطة M_O=0.</li>
+    <li>يمكن استبدال نظام القوى بقوة محورية R وعزم جانبي M؛ لو R≠0 وR·M=0 نحصل نظام صرف متزن حول محور مركزي.</li>
+    <li>المركبة على المحور هي M∥=(R·M_O/R²)R، والمركبة العمودية M⊥=M_O−M∥.</li>
+    <li>إزالة المركبة العمودية بنقل القوة إلى المحور المركزي يعطي الموقع r=(R×M_O)/R²+λR.</li>
+    <li>النتيجة تسمى wrench: قوة على محور مركزي + زوج موازٍ لها؛ وهي أبسط تمثيل لنظام فيكون.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>min</dt>
+      <dd><strong>أصغر قيمة ممكنة</strong><span>minimum value — الوحدة: نفس وحدة الكمية</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>R</dt>
+      <dd><strong>المحصلة الكلية للقوى = مجموع كل القوى</strong><span>resultant force — الوحدة: N</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>M</dt>
+      <dd><strong>العزم = ميل القوة لتدوير الجسم حول نقطة أو محور</strong><span>moment of a force — الوحدة: N·m</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="formulas.html#law-m_moment">m_moment</a></li>
+    <li><a href="formulas.html#law-m_forces">m_forces</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">ΣF=0, ΣM_O=0</div>
+      <div class="proof-step">شرطان لازم لثبات الجسم الصلب في السكون.</div>
+    </li>
+    <li>
+      <div class="proof-equation">M∥=(R·M_O/R²)R</div>
+      <div class="proof-step">المركبة الموازية للقوة تركّب في زوج محور القوة.</div>
+    </li>
+    <li>
+      <div class="proof-equation">r=(R×M_O)/R²+λR</div>
+      <div class="proof-step">نقل المحصلة للمحور المركزي يجعل العزم العمودي يختفي.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>R بوحدة N وM بوحدة N·m</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>اعتبار محور المركز حاصلًا فقط من R أو نسيان شرط R·M=0.</span></div>
+  </div>
+</div>
       </div>
     </section>
     <section class="section" id="friction">
       <div class="section-head"><div><div class="kicker">6 · Friction · الاحتكاك</div><h2>6 · Friction · الاحتكاك</h2></div></div>
       <div class="formula-grid">
-        <div class="formula"><div class="flabel">Static friction</div><div class="fbody">F ≤ μ_s N</div><div class="fnote">Equilibrium: F adjusts up to limiting value μ_s N.</div></div>
-        <div class="formula"><div class="flabel">Impending motion / kinetic</div><div class="fbody">F = μ_s N (limiting) ; F = μ_k N (sliding)</div><div class="fnote">μ_s ≥ μ_k.</div></div>
-        <div class="formula"><div class="flabel">Angle of friction</div><div class="fbody">tan φ = μ_s</div><div class="fnote">Resultant reaction inclined by φ to the normal.</div></div>
-        <div class="formula"><div class="flabel">Belt friction</div><div class="fbody">T_tight / T_slack = e^(μ β)</div><div class="fnote">β in radians; belt on the verge of slipping.</div></div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Static friction</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">F ≤ μ<sub>s</sub> N</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Equilibrium: F adjusts up to limiting value μ_s N.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Static friction» ثم اقرأ العلاقة نفسها: F ≤ μ_s N. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: F يعني القوة المؤثرة على الجسم ووحدته N؛ μ_s يعني معامل الاحتكاك الساكن (قبل أن تتحرّك) ووحدته بلا وحدة؛ N يعني الردّ العمودي من السطح على الجسم ووحدته N.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>F</dt>
+      <dd><strong>القوة المؤثرة على الجسم</strong><span>applied force — الوحدة: N</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>μ<sub>s</sub></dt>
+      <dd><strong>معامل الاحتكاك الساكن (قبل أن تتحرّك)</strong><span>coefficient of static friction — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>N</dt>
+      <dd><strong>الردّ العمودي من السطح على الجسم</strong><span>normal reaction — الوحدة: N</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">F ≤ μ_s N</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Static friction». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Impending motion / kinetic</span><span class="flabel-en">Friction &amp; belt friction</span></div>
+    <span class="law-id">m_friction</span>
+  </div>
+  <div class="fbody" aria-label="formula">F = μ<sub>s</sub> N (limiting) ; F = μ<sub>k</sub> N (sliding)</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> μ_s ≥ μ_k.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>الاحتكاك الساكن يضبط نفسه حتى حد أقصى F_s≤μ_sN، ولا يكون μ_sN دائمًا؛ نستخدم القيمة القصوى فقط عند التلامس المريد للحركة.</li>
+    <li>عند الانزلاق F_k=μ_kN ويكون اتجاهه عكس الحركة النسبية.</li>
+    <li>الزاوية عند الحد تكون tanφ=μ_s، وμ_s&gt;μ_k عادةً.</li>
+    <li>للحزام حول بكرة، نسبة شد الطرفين T_tight/T_slack=e^{μβ}، وβ زاوية التغليف بالراديان ومقيسة حول السطح تمامًا.</li>
+    <li>المحصل على التماس R=√(N²+F²).</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>F</dt>
+      <dd><strong>القوة المؤثرة على الجسم</strong><span>applied force — الوحدة: N</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>μ<sub>s</sub></dt>
+      <dd><strong>معامل الاحتكاك = المقاومة ÷ الرد العمودي (الصلب solid / المحيط surroundings)</strong><span>coefficient of friction (solid / surroundings) — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>N</dt>
+      <dd><strong>الرد العمودي من السطح على الجسم</strong><span>normal reaction — الوحدة: N</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>μ<sub>k</sub></dt>
+      <dd><strong>معامل الاحتكاك = المقاومة ÷ الرد العمودي</strong><span>coefficient of friction — الوحدة: بلا وحدة</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="formulas.html#law-m_forces">m_forces</a></li>
+    <li><a href="formulas.html#law-m_moment">m_moment</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">F_s≤μ_sN</div>
+      <div class="proof-step">نحسب التحليل وتفحص هل القوة المطلوبة تتجاوز الحد.</div>
+    </li>
+    <li>
+      <div class="proof-equation">F_k=μ_kN</div>
+      <div class="proof-step">نستبدلها بقيمة ثابتة بعد بداية الانزلاق.</div>
+    </li>
+    <li>
+      <div class="proof-equation">T_tight/T_slack=e^{μβ}</div>
+      <div class="proof-step">تكامل التوازن التفاضلي حول الحزام يعطي الأس التكاملي.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>μ بلا وحدة، وT وN بوحدة N</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>استخدام μ_s في الحركة أو μ_k في بدء الانزلاق، ونسيان β بالراديان.</span></div>
+  </div>
+</div>
+        <div class="formula law-card" id="law-m_friction" id="law-m_friction">
+  <div class="fhead">
+    <div><span class="flabel">Angle of friction</span><span class="flabel-en">Friction &amp; belt friction</span></div>
+    <span class="law-id">m_friction</span>
+  </div>
+  <div class="fbody" aria-label="formula">tan φ = μ<sub>s</sub></div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Resultant reaction inclined by φ to the normal.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>الاحتكاك الساكن يضبط نفسه حتى حد أقصى F_s≤μ_sN، ولا يكون μ_sN دائمًا؛ نستخدم القيمة القصوى فقط عند التلامس المريد للحركة.</li>
+    <li>عند الانزلاق F_k=μ_kN ويكون اتجاهه عكس الحركة النسبية.</li>
+    <li>الزاوية عند الحد تكون tanφ=μ_s، وμ_s&gt;μ_k عادةً.</li>
+    <li>للحزام حول بكرة، نسبة شد الطرفين T_tight/T_slack=e^{μβ}، وβ زاوية التغليف بالراديان ومقيسة حول السطح تمامًا.</li>
+    <li>المحصل على التماس R=√(N²+F²).</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>tan</dt>
+      <dd><strong>ظل الزاوية = الضلع المقابل ÷ الضلع المجاور</strong><span>tangent = opposite / adjacent — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>φ</dt>
+      <dd><strong>زاوية الاحتكاك = tan⁻¹μ</strong><span>angle of friction — الوحدة: rad أو °</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>μ<sub>s</sub></dt>
+      <dd><strong>معامل الاحتكاك الساكن (قبل أن تتحرّك)</strong><span>coefficient of static friction — الوحدة: بلا وحدة</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="formulas.html#law-m_forces">m_forces</a></li>
+    <li><a href="formulas.html#law-m_moment">m_moment</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">F_s≤μ_sN</div>
+      <div class="proof-step">نحسب التحليل وتفحص هل القوة المطلوبة تتجاوز الحد.</div>
+    </li>
+    <li>
+      <div class="proof-equation">F_k=μ_kN</div>
+      <div class="proof-step">نستبدلها بقيمة ثابتة بعد بداية الانزلاق.</div>
+    </li>
+    <li>
+      <div class="proof-equation">T_tight/T_slack=e^{μβ}</div>
+      <div class="proof-step">تكامل التوازن التفاضلي حول الحزام يعطي الأس التكاملي.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>μ بلا وحدة، وT وN بوحدة N</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>استخدام μ_s في الحركة أو μ_k في بدء الانزلاق، ونسيان β بالراديان.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Belt friction</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">T<sub>tight</sub> / T<sub>slack</sub> = e^{μβ}</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> β in radians; belt on the verge of slipping.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Belt friction» ثم اقرأ العلاقة نفسها: T_tight / T_slack = e^{μβ}. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: T يعني زمن الطيران أو الشدّ في الحبل ووحدته s أو N؛ e يعني معامل الارتداد = سرعة الافتراق ÷ سرعة الاقتراب ووحدته بلا وحدة؛ μ يعني معامل الاحتكاك = المقاومة ÷ الرد العمودي ووحدته بلا وحدة؛ β يعني زاوية التفاف الحبل حول الأسطوانة بالراديان ووحدته rad.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>T</dt>
+      <dd><strong>زمن الطيران أو الشدّ في الحبل</strong><span>time of flight / tension — الوحدة: s أو N</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>e</dt>
+      <dd><strong>معامل الارتداد = سرعة الافتراق ÷ سرعة الاقتراب</strong><span>coefficient of restitution — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>μ</dt>
+      <dd><strong>معامل الاحتكاك = المقاومة ÷ الرد العمودي</strong><span>coefficient of friction — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>β</dt>
+      <dd><strong>زاوية التفاف الحبل حول الأسطوانة بالراديان</strong><span>angle of contact in radians — الوحدة: rad</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">T_tight / T_slack = e^{μβ}</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Belt friction». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
       </div>
     </section>
     <section class="section" id="linear-motion">
       <div class="section-head"><div><div class="kicker">7 · Linear Motion · الحركة الخطية</div><h2>7 · Linear Motion · الحركة الخطية</h2></div></div>
       <div class="formula-grid">
-        <div class="formula"><div class="flabel">Average / instantaneous</div><div class="fbody">v_avg = Δs/Δt ; v = ds/dt ; a = dv/dt</div><div class="fnote">v² = v₀² + 2a(s - s₀) for constant a.</div></div>
-        <div class="formula"><div class="flabel">Constant acceleration</div><div class="fbody">v = v₀ + at ; s = s₀ + v₀t + ½at²</div><div class="fnote">Free fall: a = -g = -9.81 m/s².</div></div>
-        <div class="formula"><div class="flabel">Variable acceleration</div><div class="fbody">v = ∫a dt ; s = ∫v dt</div><div class="fnote">Use initial conditions to fix constants.</div></div>
+        <div class="formula law-card" id="law-m_kinetics_linear" id="law-m_kinetics_linear">
+  <div class="fhead">
+    <div><span class="flabel">Average / instantaneous</span><span class="flabel-en">Linear motion with constant acceleration</span></div>
+    <span class="law-id">m_kinetics_linear</span>
+  </div>
+  <div class="fbody" aria-label="formula">v<sub>avg</sub> = Δs/Δt ; v = ds/dt ; a = dv/dt</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> v² = v₀² + 2a(s - s₀) for constant a.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>نبدأ بالسرعة الابتدائية u والإسراع الثابت a والزمن t والمسافة s.</li>
+    <li>السرعة في أي وقت v=u+at؛ نأخذ المركبة واتجاه موجب موحدًا.</li>
+    <li>الموقع s=s₀+ut+½at²؛ ومنه يسري التكامل من العجلة الثابتة إلى السرعة إلى الموقع.</li>
+    <li>العلاقة التي لا تستخدم الزمن هي v²=u²+2a(s−s₀).</li>
+    <li>السرعة المتوسطة في الزمن المحدد =Δs/Δt وليست دائمًا المتوسط الحسابي u وv إلا للإسراع الثابت.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>s</dt>
+      <dd><strong>الإزاحة = التغيّر في الموضع</strong><span>displacement — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>Δs</dt>
+      <dd><strong>تغيّر s = القيمة النهائية − الابتدائية</strong><span>change in s = final minus initial — الوحدة: نفس وحدة s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>t</dt>
+      <dd><strong>الزمن المنقضي</strong><span>elapsed time — الوحدة: s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>Δt</dt>
+      <dd><strong>تغيّر t = القيمة النهائية − الابتدائية</strong><span>change in t = final minus initial — الوحدة: نفس وحدة t</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>v</dt>
+      <dd><strong>السرعة = معدّل تغيّر الموضع مع الزمن</strong><span>velocity — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>a</dt>
+      <dd><strong>العجلة = معدّل تغيّر السرعة مع الزمن</strong><span>acceleration — الوحدة: m/s²</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="vectors.html#law-m_vectors">m_vectors</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">a=dv/dt=const ⇒ v=u+at</div>
+      <div class="proof-step">نكامل التسارع الثابت مرة.</div>
+    </li>
+    <li>
+      <div class="proof-equation">v=ds/dt ⇒ s=s₀+ut+½at²</div>
+      <div class="proof-step">نكامل السرعة ونطبق s(0)=s₀.</div>
+    </li>
+    <li>
+      <div class="proof-equation">v²=u²+2a(s−s₀)</div>
+      <div class="proof-step">نحذف t بين المعادلتين الأولى والثانية.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>s،u،v بوحدة m أو m/s وa m/s² وt s</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>خلط الإزاحة مع المسافة الكلية أو اختلاف إشارات الجهات.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Constant acceleration</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">v = v₀ + at ; s = s₀ + v₀t + ½at²</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Free fall: a = -g = -9.81 m/s².</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Constant acceleration» ثم اقرأ العلاقة نفسها: v = v₀ + at ; s = s₀ + v₀t + ½at². هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: v يعني السرعة = معدّل تغيّر الموضع مع الزمن ووحدته m/s؛ v_0 يعني السرعة = معدّل تغيّر الموضع مع الزمن (الابتدائي / الأصلي قبل التغيّر) ووحدته m/s؛ s يعني الإزاحة = التغيّر في الموضع ووحدته m؛ s_0 يعني الموضع الابتدائي عند لحظة البداية ووحدته m؛ t يعني الزمن المنقضي ووحدته s.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>v</dt>
+      <dd><strong>السرعة = معدّل تغيّر الموضع مع الزمن</strong><span>velocity — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>v<sub>0</sub></dt>
+      <dd><strong>السرعة = معدّل تغيّر الموضع مع الزمن (الابتدائي / الأصلي قبل التغيّر)</strong><span>velocity (initial / original) — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>s</dt>
+      <dd><strong>الإزاحة = التغيّر في الموضع</strong><span>displacement — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>s<sub>0</sub></dt>
+      <dd><strong>الموضع الابتدائي عند لحظة البداية</strong><span>initial position — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>t</dt>
+      <dd><strong>الزمن المنقضي</strong><span>elapsed time — الوحدة: s</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">v = v₀ + at ; s = s₀ + v₀t + ½at²</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Constant acceleration». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card" id="law-m_kinetics_integral" id="law-m_kinetics_integral">
+  <div class="fhead">
+    <div><span class="flabel">Variable acceleration</span><span class="flabel-en">General motion &amp; integration</span></div>
+    <span class="law-id">m_kinetics_integral</span>
+  </div>
+  <div class="fbody" aria-label="formula">v = ∫a dt ; s = ∫v dt</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Use initial conditions to fix constants.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>إذا كانت العجلة دالة في الزمن فإن السرعة تكامُلاً: v=v₀+∫a(t)dt، والموقع s=s₀+∫v(t)dt.</li>
+    <li>إذا كانت العجلة دالة في السرعة فإن dt=dv/a(v)، وبالتكامل نحصل على الزمن المطلوب.</li>
+    <li>وللحركة على مسار حيث العجلة tangential تتبع السرعة، a_t=v dv/ds؛ أي أن dv/dt=(dv/ds)(ds/dt)=v dv/ds.</li>
+    <li>السرعة والمتجهات يجب أن تحفظ اتجاهها، وأحيانًا نعامل الإحداثيات x وy منفردة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>v</dt>
+      <dd><strong>السرعة = معدّل تغيّر الموضع مع الزمن</strong><span>velocity — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>a</dt>
+      <dd><strong>العجلة = معدّل تغيّر السرعة مع الزمن</strong><span>acceleration — الوحدة: m/s²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>s</dt>
+      <dd><strong>الإزاحة = التغيّر في الموضع</strong><span>displacement — الوحدة: m</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="formulas.html#law-m_kinetics_linear">m_kinetics_linear</a></li>
+    <li><a href="vectors.html#law-m_vectors">m_vectors</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">dv/dt=a(t)</div>
+      <div class="proof-step">نبدأ بحصل العجلة ونكاملها في الزمن.</div>
+    </li>
+    <li>
+      <div class="proof-equation">a_t=v dv/ds</div>
+      <div class="proof-step">لأن ds/dt=v، نطبق قاعدة السلسلة على dv/dt.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>v وds بوحدة القوانين؛ التكامل بوحدة المنطقة الفيزيائية الصحيحة</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>فقد شروط التكامل أو اعتبار الزمن بدل المسار دون تعويض.</span></div>
+  </div>
+</div>
       </div>
     </section>
     <section class="section" id="plane-motion">
       <div class="section-head"><div><div class="kicker">8 · Plane Motion · الحركة في مستوى</div><h2>8 · Plane Motion · الحركة في مستوى</h2></div></div>
       <div class="formula-grid">
-        <div class="formula"><div class="flabel">Cartesian</div><div class="fbody">v = ẋ i + ẏ j ; a = ẍ i + ÿ j</div><div class="fnote">Integrate or differentiate component-wise.</div></div>
-        <div class="formula"><div class="flabel">Polar / cylindrical</div><div class="fbody">v_r = ṙ, v_θ = rθ̇ ; a_r = r̈ - rθ̇², a_θ = rθ̈ + 2ṙθ̇</div><div class="fnote">2ṙθ̇ is the Coriolis term; -rθ̇² centripetal.</div></div>
-        <div class="formula"><div class="flabel">Intrinsic t-n</div><div class="fbody">v = Ṡ ; a_t = v̇ = (a·v)/|v| ; a_n = v²/ρ</div><div class="fnote">a_t changes speed; a_n changes direction.</div></div>
-        <div class="formula"><div class="flabel">Radius of curvature</div><div class="fbody">ρ = v³ / |v × a|</div><div class="fnote">For y(x): ρ = [1 + (y')²]^(3/2) / |y''|.</div></div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Cartesian</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">v = ẋ i + ẏ j ; a = ẍ i + ÿ j</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Integrate or differentiate component-wise.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Cartesian» ثم اقرأ العلاقة نفسها: v = ẋ i + ẏ j ; a = ẍ i + ÿ j. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: v يعني السرعة = معدّل تغيّر الموضع مع الزمن ووحدته m/s؛ x يعني الإحداثي الأفقي أو الإزاحة الأفقية ووحدته m؛ i يعني متجه وحدة على محور x ووحدته بلا وحدة؛ y يعني الإحداثي الرأسي أو الإزاحة الرأسية ووحدته m؛ j يعني متجه وحدة على محور y ووحدته بلا وحدة؛ a يعني العجلة = معدّل تغيّر السرعة مع الزمن ووحدته m/s².</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>v</dt>
+      <dd><strong>السرعة = معدّل تغيّر الموضع مع الزمن</strong><span>velocity — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>x</dt>
+      <dd><strong>الإحداثي الأفقي أو الإزاحة الأفقية</strong><span>horizontal coordinate / displacement — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>i</dt>
+      <dd><strong>متجه وحدة على محور x</strong><span>unit vector along x — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>y</dt>
+      <dd><strong>الإحداثي الرأسي أو الإزاحة الرأسية</strong><span>vertical coordinate / displacement — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>j</dt>
+      <dd><strong>متجه وحدة على محور y</strong><span>unit vector along y — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>a</dt>
+      <dd><strong>العجلة = معدّل تغيّر السرعة مع الزمن</strong><span>acceleration — الوحدة: m/s²</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">v = ẋ i + ẏ j ; a = ẍ i + ÿ j</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Cartesian». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Polar / cylindrical</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">v<sub>r</sub> = ṙ, v<sub>θ</sub> = rθ̇ ; a<sub>r</sub> = r̈ - rθ̇², a<sub>θ</sub> = rθ̈ + 2ṙθ̇</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> 2ṙθ̇ is the Coriolis term; -rθ̇² centripetal.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Polar / cylindrical» ثم اقرأ العلاقة نفسها: v_r = ṙ, v_θ = rθ̇ ; a_r = r̈ - rθ̇², a_θ = rθ̈ + 2ṙθ̇. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: v_r يعني السرعة = معدّل تغيّر الموضع مع الزمن (الاتجاه القطري radial / رد الفعل) ووحدته m/s؛ r يعني المسافة القطرية من نقطة الأصل ووحدته m؛ v_θ يعني السرعة = معدّل تغيّر الموضع مع الزمن (الاتجاه الزاوي) ووحدته m/s؛ θ يعني الزاوية المقاسة من المحور الأفقي ووحدته rad أو °؛ a_r يعني العجلة = معدّل تغيّر السرعة مع الزمن (الاتجاه القطري radial / رد الفعل) ووحدته m/s²؛ a_θ يعني العجلة = معدّل تغيّر السرعة مع الزمن (الاتجاه الزاوي) ووحدته m/s².</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>v<sub>r</sub></dt>
+      <dd><strong>السرعة = معدّل تغيّر الموضع مع الزمن (الاتجاه القطري radial / رد الفعل)</strong><span>velocity (radial / reaction) — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>r</dt>
+      <dd><strong>المسافة القطرية من نقطة الأصل</strong><span>radial distance — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>v<sub>θ</sub></dt>
+      <dd><strong>السرعة = معدّل تغيّر الموضع مع الزمن (الاتجاه الزاوي)</strong><span>velocity (angular (theta)) — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>θ</dt>
+      <dd><strong>الزاوية المقاسة من المحور الأفقي</strong><span>angle from horizontal — الوحدة: rad أو °</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>a<sub>r</sub></dt>
+      <dd><strong>العجلة = معدّل تغيّر السرعة مع الزمن (الاتجاه القطري radial / رد الفعل)</strong><span>acceleration (radial / reaction) — الوحدة: m/s²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>a<sub>θ</sub></dt>
+      <dd><strong>العجلة = معدّل تغيّر السرعة مع الزمن (الاتجاه الزاوي)</strong><span>acceleration (angular (theta)) — الوحدة: m/s²</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">v_r = ṙ, v_θ = rθ̇ ; a_r = r̈ - rθ̇², a_θ = rθ̈ + 2ṙθ̇</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Polar / cylindrical». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card" id="law-m_curvilinear" id="law-m_curvilinear">
+  <div class="fhead">
+    <div><span class="flabel">Intrinsic t-n</span><span class="flabel-en">Plane motion: path, polar &amp; normal-tangential</span></div>
+    <span class="law-id">m_curvilinear</span>
+  </div>
+  <div class="fbody" aria-label="formula">v = Ṡ ; a<sub>t</sub> = v̇ = (a·v)/|v| ; a<sub>n</sub> = v²/ρ</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> a_t changes speed; a_n changes direction.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>في طريق منحنٍ نفرّق السرعة المماسية v=Ṡ والعجلة إلى مركبة مماسية ونظمية.</li>
+    <li>المركبة المماسية تغيّر المقدار a_t=dv/dt=v dv/ds، والنظمية تغيّر الاتجاه a_n=v²/ρ.</li>
+    <li>في الإحداثيات القطبية: v=ṙe_r+rθ̇e_θ.</li>
+    <li>العجلة القطبية: a=(r̈−rθ̇²)e_r+(rθ̈+2ṙθ̇)e_θ. المركبة r̈−rθ̇² تجمع التغير الشعاعي والطمسّة إلى المركز.</li>
+    <li>للمسار الدائري r ثابت، فتختفي ṙ وr̈ ويبقى v=rθ̇ وa=-rθ̇²e_r+rθ̈e_θ.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>v</dt>
+      <dd><strong>السرعة = معدّل تغيّر الموضع مع الزمن</strong><span>velocity — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>a<sub>t</sub></dt>
+      <dd><strong>العجلة = معدّل تغيّر السرعة مع الزمن (الإجمالي total / عند الزمن t)</strong><span>acceleration (total / at time t) — الوحدة: m/s²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>a</dt>
+      <dd><strong>العجلة = معدّل تغيّر السرعة مع الزمن</strong><span>acceleration — الوحدة: m/s²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>a<sub>n</sub></dt>
+      <dd><strong>العجلة = معدّل تغيّر السرعة مع الزمن (الخطوة رقم n / الطبيعي)</strong><span>acceleration (iteration n / normal) — الوحدة: m/s²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>ρ</dt>
+      <dd><strong>نصف قطر الانحناء للمسار عند النقطة</strong><span>radius of curvature — الوحدة: m</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="formulas.html#law-m_kinetics_integral">m_kinetics_integral</a></li>
+    <li><a href="vectors.html#law-m_vectors">m_vectors</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">v=ṙe_r+rθ̇e_θ</div>
+      <div class="proof-step">نشتق متجه الموقع r=r e_r في الإحداثيات القطبية.</div>
+    </li>
+    <li>
+      <div class="proof-equation">a_r=r̈−rθ̇², a_θ=rθ̈+2ṙθ̇</div>
+      <div class="proof-step">نشتق السرعة مع اشتقاق اتجاهي e_r,e_θ.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>θ بالراديان، وv m/s وa m/s²</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>استعمال θ بالدرجات في مشتقة زاوية أو نسيان مركبة a_n تجاه المركز.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Radius of curvature</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">ρ = v³ / |v × a|</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> For y(x): ρ = [1 + (y&#x27;)²]^(3/2) / |y&#x27;&#x27;|.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Radius of curvature» ثم اقرأ العلاقة نفسها: ρ = v³ / |v × a|. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: ρ يعني نصف قطر الانحناء للمنحنى ووحدته m؛ v يعني السرعة = معدّل تغيّر الموضع مع الزمن ووحدته m/s؛ a يعني العجلة = معدّل تغيّر السرعة مع الزمن ووحدته m/s².</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>ρ</dt>
+      <dd><strong>نصف قطر الانحناء للمنحنى</strong><span>radius of curvature — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>v</dt>
+      <dd><strong>السرعة = معدّل تغيّر الموضع مع الزمن</strong><span>velocity — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>a</dt>
+      <dd><strong>العجلة = معدّل تغيّر السرعة مع الزمن</strong><span>acceleration — الوحدة: m/s²</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">ρ = v³ / |v × a|</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Radius of curvature». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
       </div>
     </section>
     <section class="section" id="relative-motion">
       <div class="section-head"><div><div class="kicker">9 · Relative Motion · الحركة النسبية</div><h2>9 · Relative Motion · الحركة النسبية</h2></div></div>
       <div class="formula-grid">
-        <div class="formula"><div class="flabel">Relative velocity</div><div class="fbody">v_A/B = v_A - v_B</div><div class="fnote">Similarly r_A/B = r_A - r_B and a_A/B = a_A - a_B.</div></div>
-        <div class="formula"><div class="flabel">Aircraft in wind</div><div class="fbody">v_ground = v_air + v_wind</div><div class="fnote">'Wind from NE' blows TOWARDS the south-west.</div></div>
-        <div class="formula"><div class="flabel">River crossing</div><div class="fbody">v_boat/ground = v_boat/water + v_water/ground</div><div class="fnote">Shortest time: aim perpendicular to current.</div></div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Relative velocity</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">v<sub>A</sub>/B = v<sub>A</sub> - v<sub>B</sub></div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Similarly r_A/B = r_A - r_B and a_A/B = a_A - a_B.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Relative velocity» ثم اقرأ العلاقة نفسها: v_A/B = v_A - v_B. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: v_A يعني السرعة = معدّل تغيّر الموضع مع الزمن (الجسم A أو المادة A) ووحدته m/s؛ B يعني المتجه B ووحدته حسب الكمية؛ v_B يعني السرعة = معدّل تغيّر الموضع مع الزمن (الجسم B أو المادة B) ووحدته m/s.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>v<sub>A</sub></dt>
+      <dd><strong>السرعة = معدّل تغيّر الموضع مع الزمن (الجسم A أو المادة A)</strong><span>velocity (body A / species A) — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>B</dt>
+      <dd><strong>المتجه B</strong><span>vector B — الوحدة: حسب الكمية</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>v<sub>B</sub></dt>
+      <dd><strong>السرعة = معدّل تغيّر الموضع مع الزمن (الجسم B أو المادة B)</strong><span>velocity (body B / species B) — الوحدة: m/s</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">v_A/B = v_A - v_B</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Relative velocity». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Aircraft in wind</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">v<sub>ground</sub> = v<sub>air</sub> + v<sub>wind</sub></div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> &#x27;Wind from NE&#x27; blows TOWARDS the south-west.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Aircraft in wind» ثم اقرأ العلاقة نفسها: v_ground = v_air + v_wind. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: v يعني السرعة = معدّل تغيّر الموضع مع الزمن ووحدته m/s.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>v</dt>
+      <dd><strong>السرعة = معدّل تغيّر الموضع مع الزمن</strong><span>velocity — الوحدة: m/s</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">v_ground = v_air + v_wind</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Aircraft in wind». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card" id="law-m_relative" id="law-m_relative">
+  <div class="fhead">
+    <div><span class="flabel">River crossing</span><span class="flabel-en">Relative motion</span></div>
+    <span class="law-id">m_relative</span>
+  </div>
+  <div class="fbody" aria-label="formula">v<sub>boat</sub>/ground = v<sub>boat</sub>/water + v<sub>water</sub>/ground</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Shortest time: aim perpendicular to current.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>الموضع النسبي للجسم A بالنسبة إلى B هو r_A/B=r_A−r_B؛ بمعنى أين يظهر A لرائد يجلس في B.</li>
+    <li>نشتق الموضع فنجد v_A/B=v_A−v_B وأيضًا a_A/B=a_A−a_B.</li>
+    <li>في مثال القارب، السرعة الأرضية=سرعة القارب بالنسبة للماء+سرعة الماء بالنسبة للأرض.</li>
+    <li>إذا كان الاتجاهان عكسين للسكان يمكن جمع القيم الشعاعية بعد حفظ الإشارات، أما المقدار النسبي له طرق مثل v_rel=|v_A−v_B|.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>v</dt>
+      <dd><strong>السرعة = معدّل تغيّر الموضع مع الزمن</strong><span>velocity — الوحدة: m/s</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="formulas.html#law-m_curvilinear">m_curvilinear</a></li>
+    <li><a href="vectors.html#law-m_vectors">m_vectors</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">r_A/B=r_A−r_B</div>
+      <div class="proof-step">تعريف موقع A من منصة راصد B.</div>
+    </li>
+    <li>
+      <div class="proof-equation">v_A/B=v_A−v_B</div>
+      <div class="proof-step">نشتق الموضع النسبي زمانيًا.</div>
+    </li>
+    <li>
+      <div class="proof-equation">v_boat/ground=v_boat/water+v_water/ground</div>
+      <div class="proof-step">قاعدة جمع سرعات الإطار.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>سرعات بوحدة m/s؛ المتجهات لها اتجاهات</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>عكس العلاقة بين الراصد والمتحرك أو جمع السرعات كأرقام بلا اتجاهات.</span></div>
+  </div>
+</div>
       </div>
     </section>
     <section class="section" id="projectiles">
       <div class="section-head"><div><div class="kicker">10 · Projectiles · المقذوفات</div><h2>10 · Projectiles · المقذوفات</h2></div></div>
       <div class="formula-grid">
-        <div class="formula"><div class="flabel">Components</div><div class="fbody">x = v₀ cosθ t ; y = v₀ sinθ t - ½ g t²</div><div class="fnote">Horizontal acceleration = 0.</div></div>
-        <div class="formula"><div class="flabel">Trajectory</div><div class="fbody">y = x tanθ - g x² / (2 v₀² cos²θ)</div><div class="fnote">Parabola.</div></div>
-        <div class="formula"><div class="flabel">Time of flight / height / range</div><div class="fbody">T = 2v₀ sinθ/g ; h = v₀²sin²θ/(2g) ; R = v₀² sin2θ/g</div><div class="fnote">Level ground, no air resistance; R_max at 45°.</div></div>
-        <div class="formula"><div class="flabel">Incline of angle β</div><div class="fbody">a_x = -g sinβ ; a_y = -g cosβ</div><div class="fnote">Use axes along and normal to the incline.</div></div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Components</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">x = v₀ cosθ t ; y = v₀ sinθ t - ½ g t²</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Horizontal acceleration = 0.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Components» ثم اقرأ العلاقة نفسها: x = v₀ cosθ t ; y = v₀ sinθ t - ½ g t². هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: cos يعني جيب تمام الزاوية = الضلع المجاور ÷ الوتر ووحدته بلا وحدة؛ sin يعني جيب الزاوية = الضلع المقابل ÷ الوتر ووحدته بلا وحدة؛ x يعني الإحداثي الأفقي أو الإزاحة الأفقية ووحدته m؛ v_0 يعني السرعة = معدّل تغيّر الموضع مع الزمن (الابتدائي / الأصلي قبل التغيّر) ووحدته m/s؛ θ يعني الزاوية المقاسة من المحور الأفقي ووحدته rad أو °؛ t يعني الزمن المنقضي ووحدته s؛ y يعني الإحداثي الرأسي أو الإزاحة الرأسية ووحدته m؛ g يعني عجلة الجاذبية ≈ 9.81 m/s² إلى أسفل ووحدته m/s².</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>cos</dt>
+      <dd><strong>جيب تمام الزاوية = الضلع المجاور ÷ الوتر</strong><span>cosine = adjacent / hypotenuse — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>sin</dt>
+      <dd><strong>جيب الزاوية = الضلع المقابل ÷ الوتر</strong><span>sine = opposite / hypotenuse — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>x</dt>
+      <dd><strong>الإحداثي الأفقي أو الإزاحة الأفقية</strong><span>horizontal coordinate / displacement — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>v<sub>0</sub></dt>
+      <dd><strong>السرعة = معدّل تغيّر الموضع مع الزمن (الابتدائي / الأصلي قبل التغيّر)</strong><span>velocity (initial / original) — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>θ</dt>
+      <dd><strong>الزاوية المقاسة من المحور الأفقي</strong><span>angle from horizontal — الوحدة: rad أو °</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>t</dt>
+      <dd><strong>الزمن المنقضي</strong><span>elapsed time — الوحدة: s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>y</dt>
+      <dd><strong>الإحداثي الرأسي أو الإزاحة الرأسية</strong><span>vertical coordinate / displacement — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>g</dt>
+      <dd><strong>عجلة الجاذبية ≈ 9.81 m/s² إلى أسفل</strong><span>gravitational acceleration — الوحدة: m/s²</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">x = v₀ cosθ t ; y = v₀ sinθ t - ½ g t²</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Components». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Trajectory</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">y = x tanθ - g x² / (2 v₀² cos²θ)</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Parabola.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Trajectory» ثم اقرأ العلاقة نفسها: y = x tanθ - g x² / (2 v₀² cos²θ). هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: tan يعني ظل الزاوية = الضلع المقابل ÷ الضلع المجاور ووحدته بلا وحدة؛ cos يعني جيب تمام الزاوية = الضلع المجاور ÷ الوتر ووحدته بلا وحدة؛ y يعني الإحداثي الرأسي أو الإزاحة الرأسية ووحدته m؛ x يعني الإحداثي الأفقي أو الإزاحة الأفقية ووحدته m؛ θ يعني الزاوية المقاسة من المحور الأفقي ووحدته rad أو °؛ g يعني عجلة الجاذبية ≈ 9.81 m/s² إلى أسفل ووحدته m/s²؛ v_0 يعني السرعة = معدّل تغيّر الموضع مع الزمن (الابتدائي / الأصلي قبل التغيّر) ووحدته m/s.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>tan</dt>
+      <dd><strong>ظل الزاوية = الضلع المقابل ÷ الضلع المجاور</strong><span>tangent = opposite / adjacent — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>cos</dt>
+      <dd><strong>جيب تمام الزاوية = الضلع المجاور ÷ الوتر</strong><span>cosine = adjacent / hypotenuse — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>y</dt>
+      <dd><strong>الإحداثي الرأسي أو الإزاحة الرأسية</strong><span>vertical coordinate / displacement — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>x</dt>
+      <dd><strong>الإحداثي الأفقي أو الإزاحة الأفقية</strong><span>horizontal coordinate / displacement — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>θ</dt>
+      <dd><strong>الزاوية المقاسة من المحور الأفقي</strong><span>angle from horizontal — الوحدة: rad أو °</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>g</dt>
+      <dd><strong>عجلة الجاذبية ≈ 9.81 m/s² إلى أسفل</strong><span>gravitational acceleration — الوحدة: m/s²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>v<sub>0</sub></dt>
+      <dd><strong>السرعة = معدّل تغيّر الموضع مع الزمن (الابتدائي / الأصلي قبل التغيّر)</strong><span>velocity (initial / original) — الوحدة: m/s</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">y = x tanθ - g x² / (2 v₀² cos²θ)</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Trajectory». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Time of flight / height / range</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">T = 2v₀ sinθ/g ; h = v₀²sin²θ/(2g) ; R = v₀² sin2θ/g</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Level ground, no air resistance; R_max at 45°.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Time of flight / height / range» ثم اقرأ العلاقة نفسها: T = 2v₀ sinθ/g ; h = v₀²sin²θ/(2g) ; R = v₀² sin2θ/g. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: sin يعني جيب الزاوية = الضلع المقابل ÷ الوتر ووحدته بلا وحدة؛ T يعني زمن الطيران أو الشدّ في الحبل ووحدته s أو N؛ v_0 يعني السرعة = معدّل تغيّر الموضع مع الزمن (الابتدائي / الأصلي قبل التغيّر) ووحدته m/s؛ θ يعني الزاوية المقاسة من المحور الأفقي ووحدته rad أو °؛ g يعني عجلة الجاذبية ≈ 9.81 m/s² إلى أسفل ووحدته m/s²؛ h يعني الارتفاع أو المسافة العمودية ووحدته m؛ R يعني المحصلة الكلية للقوى = مجموع كل القوى ووحدته N.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>sin</dt>
+      <dd><strong>جيب الزاوية = الضلع المقابل ÷ الوتر</strong><span>sine = opposite / hypotenuse — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>T</dt>
+      <dd><strong>زمن الطيران أو الشدّ في الحبل</strong><span>time of flight / tension — الوحدة: s أو N</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>v<sub>0</sub></dt>
+      <dd><strong>السرعة = معدّل تغيّر الموضع مع الزمن (الابتدائي / الأصلي قبل التغيّر)</strong><span>velocity (initial / original) — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>θ</dt>
+      <dd><strong>الزاوية المقاسة من المحور الأفقي</strong><span>angle from horizontal — الوحدة: rad أو °</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>g</dt>
+      <dd><strong>عجلة الجاذبية ≈ 9.81 m/s² إلى أسفل</strong><span>gravitational acceleration — الوحدة: m/s²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>h</dt>
+      <dd><strong>الارتفاع أو المسافة العمودية</strong><span>height / perpendicular distance — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>R</dt>
+      <dd><strong>المحصلة الكلية للقوى = مجموع كل القوى</strong><span>resultant force — الوحدة: N</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">T = 2v₀ sinθ/g ; h = v₀²sin²θ/(2g) ; R = v₀² sin2θ/g</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Time of flight / height / range». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Incline of angle β</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">a<sub>x</sub> = -g sinβ ; a<sub>y</sub> = -g cosβ</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Use axes along and normal to the incline.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Incline of angle β» ثم اقرأ العلاقة نفسها: a_x = -g sinβ ; a_y = -g cosβ. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: sin يعني جيب الزاوية = الضلع المقابل ÷ الوتر ووحدته بلا وحدة؛ cos يعني جيب تمام الزاوية = الضلع المجاور ÷ الوتر ووحدته بلا وحدة؛ a_x يعني العجلة = معدّل تغيّر السرعة مع الزمن (المركّبة على محور x) ووحدته m/s²؛ g يعني عجلة الجاذبية ≈ 9.81 m/s² إلى أسفل ووحدته m/s²؛ β يعني زاوية الميل أو الزاوية الثانية ووحدته rad أو °؛ a_y يعني العجلة = معدّل تغيّر السرعة مع الزمن (المركّبة على محور y) ووحدته m/s².</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>sin</dt>
+      <dd><strong>جيب الزاوية = الضلع المقابل ÷ الوتر</strong><span>sine = opposite / hypotenuse — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>cos</dt>
+      <dd><strong>جيب تمام الزاوية = الضلع المجاور ÷ الوتر</strong><span>cosine = adjacent / hypotenuse — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>a<sub>x</sub></dt>
+      <dd><strong>العجلة = معدّل تغيّر السرعة مع الزمن (المركّبة على محور x)</strong><span>acceleration (x-component) — الوحدة: m/s²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>g</dt>
+      <dd><strong>عجلة الجاذبية ≈ 9.81 m/s² إلى أسفل</strong><span>gravitational acceleration — الوحدة: m/s²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>β</dt>
+      <dd><strong>زاوية الميل أو الزاوية الثانية</strong><span>incline angle / second angle — الوحدة: rad أو °</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>a<sub>y</sub></dt>
+      <dd><strong>العجلة = معدّل تغيّر السرعة مع الزمن (المركّبة على محور y)</strong><span>acceleration (y-component) — الوحدة: m/s²</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">a_x = -g sinβ ; a_y = -g cosβ</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Incline of angle β». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
       </div>
     </section>
     <section class="section" id="impulsive-motion">
       <div class="section-head"><div><div class="kicker">11 · Impulsive Motion · الحركة الدفعية</div><h2>11 · Impulsive Motion · الحركة الدفعية</h2></div></div>
       <div class="formula-grid">
-        <div class="formula"><div class="flabel">Impulse–momentum</div><div class="fbody">I = ∫F dt = m v₂ - m v₁</div><div class="fnote">Impulse from a very large force over a very short time.</div></div>
-        <div class="formula"><div class="flabel">Conservation of momentum</div><div class="fbody">Σ m u = Σ m v</div><div class="fnote">Along the impact line; weight negligible DURING impact only.</div></div>
-        <div class="formula"><div class="flabel">Coefficient of restitution</div><div class="fbody">e = (v₂ - v₁)/(u₁ - u₂) = separation / approach</div><div class="fnote">0 ≤ e ≤ 1; along the line of centres.</div></div>
-        <div class="formula"><div class="flabel">Fixed smooth surface</div><div class="fbody">v'_n = e v_n ; v'_t = v_t</div><div class="fnote">Normal component reversed and reduced; tangential unchanged.</div></div>
-        <div class="formula"><div class="flabel">Drop & rebound</div><div class="fbody">e = sqrt(h₂ / h₁)</div><div class="fnote">NOT h₂/h₁.</div></div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Impulse–momentum</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">I = ∫F dt = m v₂ - m v₁</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Impulse from a very large force over a very short time.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Impulse–momentum» ثم اقرأ العلاقة نفسها: I = ∫F dt = m v₂ - m v₁. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: I يعني الدفع = التغيّر في كمية الحركة ووحدته N·s؛ F يعني القوة المؤثرة على الجسم ووحدته N؛ m يعني كتلة الجسم ووحدته kg؛ v_2 يعني السرعة = معدّل تغيّر الموضع مع الزمن (الحالة الثانية أو الجسم الثاني) ووحدته m/s؛ v_1 يعني السرعة = معدّل تغيّر الموضع مع الزمن (الحالة الأولى أو الجسم الأول) ووحدته m/s.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>I</dt>
+      <dd><strong>الدفع = التغيّر في كمية الحركة</strong><span>impulse = change in momentum — الوحدة: N·s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>F</dt>
+      <dd><strong>القوة المؤثرة على الجسم</strong><span>applied force — الوحدة: N</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>m</dt>
+      <dd><strong>كتلة الجسم</strong><span>mass of the body — الوحدة: kg</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>v<sub>2</sub></dt>
+      <dd><strong>السرعة = معدّل تغيّر الموضع مع الزمن (الحالة الثانية أو الجسم الثاني)</strong><span>velocity (state 2 / body 2) — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>v<sub>1</sub></dt>
+      <dd><strong>السرعة = معدّل تغيّر الموضع مع الزمن (الحالة الأولى أو الجسم الأول)</strong><span>velocity (state 1 / body 1) — الوحدة: m/s</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">I = ∫F dt = m v₂ - m v₁</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Impulse–momentum». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Conservation of momentum</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">Σ m u = Σ m v</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Along the impact line; weight negligible DURING impact only.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Conservation of momentum» ثم اقرأ العلاقة نفسها: Σ m u = Σ m v. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: m يعني كتلة الجسم ووحدته kg؛ u يعني السرعة الابتدائية قبل الحركة أو قبل التصادم ووحدته m/s؛ v يعني السرعة = معدّل تغيّر الموضع مع الزمن ووحدته m/s.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>m</dt>
+      <dd><strong>كتلة الجسم</strong><span>mass of the body — الوحدة: kg</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>u</dt>
+      <dd><strong>السرعة الابتدائية قبل الحركة أو قبل التصادم</strong><span>initial velocity — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>v</dt>
+      <dd><strong>السرعة = معدّل تغيّر الموضع مع الزمن</strong><span>velocity — الوحدة: m/s</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">Σ m u = Σ m v</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Conservation of momentum». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Coefficient of restitution</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">e = (v₂ - v₁)/(u₁ - u₂) = separation / approach</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> 0 ≤ e ≤ 1; along the line of centres.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Coefficient of restitution» ثم اقرأ العلاقة نفسها: e = (v₂ - v₁)/(u₁ - u₂) = separation / approach. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: e يعني معامل الارتداد = سرعة الافتراق ÷ سرعة الاقتراب ووحدته بلا وحدة؛ v_2 يعني سرعة الجسم بعد التصادم ووحدته m/s؛ v_1 يعني سرعة الجسم بعد التصادم ووحدته m/s؛ u_1 يعني سرعة الجسم قبل التصادم ووحدته m/s؛ u_2 يعني سرعة الجسم قبل التصادم ووحدته m/s.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>e</dt>
+      <dd><strong>معامل الارتداد = سرعة الافتراق ÷ سرعة الاقتراب</strong><span>coefficient of restitution — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>v<sub>2</sub></dt>
+      <dd><strong>سرعة الجسم بعد التصادم</strong><span>velocity after impact — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>v<sub>1</sub></dt>
+      <dd><strong>سرعة الجسم بعد التصادم</strong><span>velocity after impact — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>u<sub>1</sub></dt>
+      <dd><strong>سرعة الجسم قبل التصادم</strong><span>velocity before impact — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>u<sub>2</sub></dt>
+      <dd><strong>سرعة الجسم قبل التصادم</strong><span>velocity before impact — الوحدة: m/s</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">e = (v₂ - v₁)/(u₁ - u₂) = separation / approach</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Coefficient of restitution». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Fixed smooth surface</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">v&#x27;<sub>n</sub> = e v<sub>n</sub> ; v&#x27;<sub>t</sub> = v<sub>t</sub></div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Normal component reversed and reduced; tangential unchanged.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Fixed smooth surface» ثم اقرأ العلاقة نفسها: v&#x27;_n = e v_n ; v&#x27;_t = v_t. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: v يعني السرعة = معدّل تغيّر الموضع مع الزمن ووحدته m/s؛ n يعني الاتجاه العمودي على المسار ووحدته متجه وحدة؛ e يعني معامل الارتداد = سرعة الافتراق ÷ سرعة الاقتراب ووحدته بلا وحدة؛ v_n يعني السرعة = معدّل تغيّر الموضع مع الزمن (الخطوة رقم n / الطبيعي) ووحدته m/s؛ t يعني الزمن المنقضي ووحدته s؛ v_t يعني السرعة = معدّل تغيّر الموضع مع الزمن (الإجمالي total / عند الزمن t) ووحدته m/s.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>v</dt>
+      <dd><strong>السرعة = معدّل تغيّر الموضع مع الزمن</strong><span>velocity — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>n</dt>
+      <dd><strong>الاتجاه العمودي على المسار</strong><span>normal direction — الوحدة: متجه وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>e</dt>
+      <dd><strong>معامل الارتداد = سرعة الافتراق ÷ سرعة الاقتراب</strong><span>coefficient of restitution — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>v<sub>n</sub></dt>
+      <dd><strong>السرعة = معدّل تغيّر الموضع مع الزمن (الخطوة رقم n / الطبيعي)</strong><span>velocity (iteration n / normal) — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>t</dt>
+      <dd><strong>الزمن المنقضي</strong><span>elapsed time — الوحدة: s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>v<sub>t</sub></dt>
+      <dd><strong>السرعة = معدّل تغيّر الموضع مع الزمن (الإجمالي total / عند الزمن t)</strong><span>velocity (total / at time t) — الوحدة: m/s</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">v&#x27;_n = e v_n ; v&#x27;_t = v_t</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Fixed smooth surface». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Drop &amp; rebound</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">e = √(h₂ / h₁)</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> NOT h₂/h₁.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Drop &amp; rebound» ثم اقرأ العلاقة نفسها: e = √(h₂ / h₁). هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: e يعني معامل الارتداد = سرعة الافتراق ÷ سرعة الاقتراب ووحدته بلا وحدة؛ h_2 يعني الارتفاع أو المسافة العمودية (الحالة الثانية أو الجسم الثاني) ووحدته m؛ h_1 يعني الارتفاع أو المسافة العمودية (الحالة الأولى أو الجسم الأول) ووحدته m.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>e</dt>
+      <dd><strong>معامل الارتداد = سرعة الافتراق ÷ سرعة الاقتراب</strong><span>coefficient of restitution — الوحدة: بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>h<sub>2</sub></dt>
+      <dd><strong>الارتفاع أو المسافة العمودية (الحالة الثانية أو الجسم الثاني)</strong><span>height / perpendicular distance (state 2 / body 2) — الوحدة: m</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>h<sub>1</sub></dt>
+      <dd><strong>الارتفاع أو المسافة العمودية (الحالة الأولى أو الجسم الأول)</strong><span>height / perpendicular distance (state 1 / body 1) — الوحدة: m</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">e = √(h₂ / h₁)</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Drop &amp; rebound». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
       </div>
     </section>
   <section class="section">

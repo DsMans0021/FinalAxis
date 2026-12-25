@@ -70,10 +70,139 @@
     <section id="moles" class="section">
       <div class="section-head"><div><div class="kicker">2 · Amount of substance</div><h2>المول وعدد أفوجادرو · Moles &amp; Avogadro</h2></div></div>
       <div class="formula-grid">
-        <div class="formula"><div class="flabel">Number of moles · عدد المولات</div><div class="fbody">n = m / M</div><div class="fnote">m = mass of sample (g), M = molar mass (g/mol)</div></div>
-        <div class="formula"><div class="flabel">Avogadro's number · عدد أفوجادرو</div><div class="fbody">N<sub>A</sub> = 6.02 × 10²³ particles/mol</div><div class="fnote">One mole of any substance contains this many particles.</div></div>
-        <div class="formula"><div class="flabel">Number of molecules</div><div class="fbody">N = n N<sub>A</sub></div></div>
-        <div class="formula"><div class="flabel">Mass of one molecule</div><div class="fbody">m<sub>0</sub> = M / N<sub>A</sub></div><div class="fnote">Use M in kg/mol to get kg per molecule</div></div>
+        <div class="formula law-card" id="law-p_moles" id="law-p_moles">
+  <div class="fhead">
+    <div><span class="flabel">Number of moles · عدد المولات</span><span class="flabel-en">Moles &amp; Avogadro&#x27;s number</span></div>
+    <span class="law-id">p_moles</span>
+  </div>
+  <div class="fbody" aria-label="formula">n = m / M</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> m = mass of sample (g), M = molar mass (g/mol)</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>تخيّل عندك «حزمة» اسمها المول: زي ما «دستة = 12 حاجة»، فـ «مول = 6.02×10²³ جزيء». العدد ضخم لأن الجزيئات صغيرة جدًا.</li>
+    <li>عشان نعرف عدد المولات في كتلة معينة: نقسم الكتلة (m) على «كتلة مول واحد» (M) اللي بتتكتب على عبوة المادة أو تطلع من الوزن الذري/الجزيئي. فـ n = m/M.</li>
+    <li>ولو عايز عدد الجزيئات نفسها N: نضرب عدد المولات في عدد أفوجادرو N_A: N = n·N_A.</li>
+    <li>ولو عايز كتلة «جزيء واحد بس»: نقسم كتلة المول على عدد الجزيئات فيه: m₀ = M/N_A.</li>
+    <li>انتبه للوحدات: لو m بالجرام، لازم M تكون g/mol. لو m بالكيلوجرام، M تكون kg/mol.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>n</dt>
+      <dd><strong>عدد المولات = كتلة المادة ÷ كتلتها المولية</strong><span>number of moles — الوحدة: mol</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>m</dt>
+      <dd><strong>الكتلة المولية للغاز بالكيلوجرام لكل مول</strong><span>molar mass in kg/mol — الوحدة: kg/mol</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">n = m/M</div>
+      <div class="proof-step">تعريف المول: كتلة المادة ÷ كتلة مول واحد.</div>
+    </li>
+    <li>
+      <div class="proof-equation">N = n N_A</div>
+      <div class="proof-step">في كل مول N_A جزيء، فنضرب.</div>
+    </li>
+    <li>
+      <div class="proof-equation">m₀ = M/N_A</div>
+      <div class="proof-step">نقسم كتلة مول واحد على عدد الجزيئات فيه لنحصل على كتلة جزيء واحد.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>n بوحدة mol، وM بوحدة g/mol أو kg/mol، وm₀ بوحدة kg</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>الخلط بين m (الكتلة) وM (الكتلة المولية)، أو استعمال g/mol مع كتلة بالكيلوجرام.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Avogadro&#x27;s number · عدد أفوجادرو</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">N<sub>A</sub></div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> One mole of any substance contains this many particles.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>عنوان البطاقة هو «Avogadro&#x27;s number · عدد أفوجادرو». اقرأ العبارة كما هي، ثم حدّد الكمية أو الفكرة التي تصفها بدل التعامل معها كمعادلة للحساب.</li>
+    <li>اربط العبارة بمعناها الفيزيائي أو الرياضي: N_A. لا تستخدمها إلا عندما تنطبق الشروط المذكورة في الدرس أو السؤال.</li>
+    <li>إن احتوت البطاقة على رموز، فمعانيها هنا: N_A يعني عدد أفوجادرو = 6.02×10²³ جسيم في المول الواحد ووحدته particles/mol.</li>
+    <li>اكتب المعطيات بجانب الكمية المقابلة، ثم اشرح بجملة لماذا تنطبق العلاقة قبل اختيارها للإجابة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>N<sub>A</sub></dt>
+      <dd><strong>عدد أفوجادرو = 6.02×10²³ جسيم في المول الواحد</strong><span>Avogadro&#x27;s number — الوحدة: particles/mol</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">N_A</div>
+      <div class="proof-step">هذه علاقة وصفية بعنوان «Avogadro&#x27;s number · عدد أفوجادرو»، وليست خطوة جبرية مشتقة هنا. ابدأ من معناها، وطبّقها فقط عند تحقق شروطها.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Number of molecules</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">N = n N<sub>A</sub></div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Number of molecules» ثم اقرأ العلاقة نفسها: N = n N_A. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: N يعني عدد الجزيئات أو الذرات ووحدته عدد بلا وحدة؛ N_A يعني عدد أفوجادرو = 6.02×10²³ جسيم في المول الواحد ووحدته particles/mol.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>N</dt>
+      <dd><strong>عدد الجزيئات أو الذرات</strong><span>number of molecules / particles — الوحدة: عدد بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>N<sub>A</sub></dt>
+      <dd><strong>عدد أفوجادرو = 6.02×10²³ جسيم في المول الواحد</strong><span>Avogadro&#x27;s number — الوحدة: particles/mol</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">N = n N_A</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Number of molecules». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Mass of one molecule</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">m0</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Use M in kg/mol to get kg per molecule</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>عنوان البطاقة هو «Mass of one molecule». اقرأ العبارة كما هي، ثم حدّد الكمية أو الفكرة التي تصفها بدل التعامل معها كمعادلة للحساب.</li>
+    <li>اربط العبارة بمعناها الفيزيائي أو الرياضي: m0. لا تستخدمها إلا عندما تنطبق الشروط المذكورة في الدرس أو السؤال.</li>
+    <li>إن احتوت البطاقة على رموز، فمعانيها هنا: m يعني الكتلة = كمية المادة التي تقاوم التغيّر في حركتها ووحدته kg.</li>
+    <li>اكتب المعطيات بجانب الكمية المقابلة، ثم اشرح بجملة لماذا تنطبق العلاقة قبل اختيارها للإجابة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>m</dt>
+      <dd><strong>الكتلة = كمية المادة التي تقاوم التغيّر في حركتها</strong><span>mass — الوحدة: kg</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">m0</div>
+      <div class="proof-step">هذه علاقة وصفية بعنوان «Mass of one molecule»، وليست خطوة جبرية مشتقة هنا. ابدأ من معناها، وطبّقها فقط عند تحقق شروطها.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
       </div>
       <div class="callout tip">
         <div class="icon">mol</div>
@@ -90,21 +219,219 @@
           <h3 class="mt-2">P ∝ 1/V</h3>
           <p class="en">At constant temperature and amount of gas, pressure is inversely proportional to volume.</p>
           <p class="ar">عند ثبات درجة الحرارة وعدد المولات، الضغط يتناسب عكسيًا مع الحجم.</p>
-          <div class="formula" style="margin:12px 0 0"><div class="fbody">P₁V₁ = P₂V₂</div></div>
+          <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel"></span><span class="flabel-en">Ideal gas law &amp; its special cases</span></div>
+    <span class="law-id">p_ideal_gas</span>
+  </div>
+  <div class="fbody" aria-label="formula">P₁V₁ = P₂V₂</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>الغاز المثالي نموذج مبسّط: نفترض إن جزيئاته نقاط بلا حجم، وما بينهمش قوى جذب، وتصادماتهم مرنة تمامًا. عند الضغط المنخفض والحرارة العالية أي غاز حقيقي بيقترب منه جدًا.</li>
+    <li>القانون الجامع: PV = nRT. اقرأه هكذا: ضغط الغاز ينسب مع عدد جزيئاته (n) ومع حرارته (T)، وينخفض لما الحجم (V) يكبر.</li>
+    <li>إزاي استنتجنا القوانين القديمة منه؟ ببساطة بنُثبّت متغيّر ونشوف الباقي:
+• لو T وn ثابتين: PV = ثابت (بويل).
+• لو P وn ثابتين: V/T = ثابت (شارل).
+• لو V وn ثابتين: P/T = ثابت (جاي-لوساك).
+• لو P وT ثابتين: V/n = ثابت (أفوجادرو).</li>
+    <li>ولو نفس الكمية من الغاز انتقلت من حالة 1 لحالة 2، n وR ثابتان، فـ P₁V₁/T₁ = P₂V₂/T₂ (القانون المركّب).</li>
+    <li>R هو ثابت الغازات العام: 8.314 J/(mol·K) في وحدات SI، أو 0.0821 L·atm/(mol·K) لو الضغط atm والحجم لتر. اختار قيمة R على حسب وحدات السؤال!</li>
+    <li>أهم قاعدة: درجة الحرارة في كل قوانين الغازات لازم تكون بالكلفن K، مش °C أبدًا.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>P<sub>1</sub></dt>
+      <dd><strong>الضغط = القوة الموزّعة على وحدة المساحة (الحالة الأولى أو الجسم الأول)</strong><span>pressure (state 1 / body 1) — الوحدة: Pa = N/m²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>V<sub>1</sub></dt>
+      <dd><strong>الحجم = المساحة التي يشغلها الجسم أو الغاز (الحالة الأولى أو الجسم الأول)</strong><span>volume (state 1 / body 1) — الوحدة: m³</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>P<sub>2</sub></dt>
+      <dd><strong>الضغط = القوة الموزّعة على وحدة المساحة (الحالة الثانية أو الجسم الثاني)</strong><span>pressure (state 2 / body 2) — الوحدة: Pa = N/m²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>V<sub>2</sub></dt>
+      <dd><strong>الحجم = المساحة التي يشغلها الجسم أو الغاز (الحالة الثانية أو الجسم الثاني)</strong><span>volume (state 2 / body 2) — الوحدة: m³</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="ideal-gas.html#law-p_moles">p_moles</a></li>
+    <li><a href="formulas.html#law-p_units">p_units</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">V ∝ n (at const P,T)</div>
+      <div class="proof-step">أفوجادرو: كل مول إضافي يضيف نفس الحجم عند نفس الضغط والحرارة.</div>
+    </li>
+    <li>
+      <div class="proof-equation">V ∝ T (at const P,n)</div>
+      <div class="proof-step">شارل: تسخين الغاز يزيد حركية الجزيئات فيحتاج حجمًا أكبر ليحافظ على نفس الضغط.</div>
+    </li>
+    <li>
+      <div class="proof-equation">P ∝ 1/V (at const T,n)</div>
+      <div class="proof-step">بويل: ضغط الحجم إلى النصف يضاعف تصادمات الجزيئات مع الجدران.</div>
+    </li>
+    <li>
+      <div class="proof-equation">PV ∝ nT  ⇒  PV = nRT</div>
+      <div class="proof-step">نجمع التناسبات الثلاثة في معادلة واحدة، وثابت التناسب هو R.</div>
+    </li>
+    <li>
+      <div class="proof-equation">P₁V₁/T₁ = P₂V₂/T₂</div>
+      <div class="proof-step">بما إن nR ثابت لنفس الكمية من الغاز، نُساوي الطرفين.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>PV = nRT ⇒ Pa·m³ = mol·(J/(mol·K))·K = J ✓</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>استعمال °C بدل K، أو مزج R = 8.314 مع ضغط atm وحجم L.</span></div>
+  </div>
+</div>
         </div>
         <div class="card">
           <span class="badge gold">Charles's law</span>
           <h3 class="mt-2">V ∝ T</h3>
           <p class="en">At constant pressure and amount, volume is directly proportional to absolute temperature.</p>
           <p class="ar">عند ثبات الضغط وعدد المولات، الحجم يتناسب طرديًا مع درجة الحرارة المطلقة.</p>
-          <div class="formula" style="margin:12px 0 0"><div class="fbody">V₁/T₁ = V₂/T₂</div></div>
+          <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel"></span><span class="flabel-en">Ideal gas law &amp; its special cases</span></div>
+    <span class="law-id">p_ideal_gas</span>
+  </div>
+  <div class="fbody" aria-label="formula">V₁/T₁ = V₂/T₂</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>الغاز المثالي نموذج مبسّط: نفترض إن جزيئاته نقاط بلا حجم، وما بينهمش قوى جذب، وتصادماتهم مرنة تمامًا. عند الضغط المنخفض والحرارة العالية أي غاز حقيقي بيقترب منه جدًا.</li>
+    <li>القانون الجامع: PV = nRT. اقرأه هكذا: ضغط الغاز ينسب مع عدد جزيئاته (n) ومع حرارته (T)، وينخفض لما الحجم (V) يكبر.</li>
+    <li>إزاي استنتجنا القوانين القديمة منه؟ ببساطة بنُثبّت متغيّر ونشوف الباقي:
+• لو T وn ثابتين: PV = ثابت (بويل).
+• لو P وn ثابتين: V/T = ثابت (شارل).
+• لو V وn ثابتين: P/T = ثابت (جاي-لوساك).
+• لو P وT ثابتين: V/n = ثابت (أفوجادرو).</li>
+    <li>ولو نفس الكمية من الغاز انتقلت من حالة 1 لحالة 2، n وR ثابتان، فـ P₁V₁/T₁ = P₂V₂/T₂ (القانون المركّب).</li>
+    <li>R هو ثابت الغازات العام: 8.314 J/(mol·K) في وحدات SI، أو 0.0821 L·atm/(mol·K) لو الضغط atm والحجم لتر. اختار قيمة R على حسب وحدات السؤال!</li>
+    <li>أهم قاعدة: درجة الحرارة في كل قوانين الغازات لازم تكون بالكلفن K، مش °C أبدًا.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>V<sub>1</sub></dt>
+      <dd><strong>الحجم = المساحة التي يشغلها الجسم أو الغاز (الحالة الأولى أو الجسم الأول)</strong><span>volume (state 1 / body 1) — الوحدة: m³</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>T<sub>1</sub></dt>
+      <dd><strong>درجة الحرارة المطلقة بالكلفن (لا تستخدم °C في قوانين الغازات) (الحالة الأولى أو الجسم الأول)</strong><span>absolute temperature in kelvin (state 1 / body 1) — الوحدة: K</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>V<sub>2</sub></dt>
+      <dd><strong>الحجم = المساحة التي يشغلها الجسم أو الغاز (الحالة الثانية أو الجسم الثاني)</strong><span>volume (state 2 / body 2) — الوحدة: m³</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>T<sub>2</sub></dt>
+      <dd><strong>درجة الحرارة المطلقة بالكلفن (لا تستخدم °C في قوانين الغازات) (الحالة الثانية أو الجسم الثاني)</strong><span>absolute temperature in kelvin (state 2 / body 2) — الوحدة: K</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="ideal-gas.html#law-p_moles">p_moles</a></li>
+    <li><a href="formulas.html#law-p_units">p_units</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">V ∝ n (at const P,T)</div>
+      <div class="proof-step">أفوجادرو: كل مول إضافي يضيف نفس الحجم عند نفس الضغط والحرارة.</div>
+    </li>
+    <li>
+      <div class="proof-equation">V ∝ T (at const P,n)</div>
+      <div class="proof-step">شارل: تسخين الغاز يزيد حركية الجزيئات فيحتاج حجمًا أكبر ليحافظ على نفس الضغط.</div>
+    </li>
+    <li>
+      <div class="proof-equation">P ∝ 1/V (at const T,n)</div>
+      <div class="proof-step">بويل: ضغط الحجم إلى النصف يضاعف تصادمات الجزيئات مع الجدران.</div>
+    </li>
+    <li>
+      <div class="proof-equation">PV ∝ nT  ⇒  PV = nRT</div>
+      <div class="proof-step">نجمع التناسبات الثلاثة في معادلة واحدة، وثابت التناسب هو R.</div>
+    </li>
+    <li>
+      <div class="proof-equation">P₁V₁/T₁ = P₂V₂/T₂</div>
+      <div class="proof-step">بما إن nR ثابت لنفس الكمية من الغاز، نُساوي الطرفين.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>PV = nRT ⇒ Pa·m³ = mol·(J/(mol·K))·K = J ✓</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>استعمال °C بدل K، أو مزج R = 8.314 مع ضغط atm وحجم L.</span></div>
+  </div>
+</div>
         </div>
         <div class="card">
           <span class="badge pink">Gay-Lussac's law</span>
           <h3 class="mt-2">P ∝ T</h3>
           <p class="en">At constant volume and amount, pressure is directly proportional to absolute temperature.</p>
           <p class="ar">عند ثبات الحجم وعدد المولات، الضغط يتناسب طرديًا مع درجة الحرارة المطلقة.</p>
-          <div class="formula" style="margin:12px 0 0"><div class="fbody">P₁/T₁ = P₂/T₂</div></div>
+          <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel"></span><span class="flabel-en">Ideal gas law &amp; its special cases</span></div>
+    <span class="law-id">p_ideal_gas</span>
+  </div>
+  <div class="fbody" aria-label="formula">P₁/T₁ = P₂/T₂</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>الغاز المثالي نموذج مبسّط: نفترض إن جزيئاته نقاط بلا حجم، وما بينهمش قوى جذب، وتصادماتهم مرنة تمامًا. عند الضغط المنخفض والحرارة العالية أي غاز حقيقي بيقترب منه جدًا.</li>
+    <li>القانون الجامع: PV = nRT. اقرأه هكذا: ضغط الغاز ينسب مع عدد جزيئاته (n) ومع حرارته (T)، وينخفض لما الحجم (V) يكبر.</li>
+    <li>إزاي استنتجنا القوانين القديمة منه؟ ببساطة بنُثبّت متغيّر ونشوف الباقي:
+• لو T وn ثابتين: PV = ثابت (بويل).
+• لو P وn ثابتين: V/T = ثابت (شارل).
+• لو V وn ثابتين: P/T = ثابت (جاي-لوساك).
+• لو P وT ثابتين: V/n = ثابت (أفوجادرو).</li>
+    <li>ولو نفس الكمية من الغاز انتقلت من حالة 1 لحالة 2، n وR ثابتان، فـ P₁V₁/T₁ = P₂V₂/T₂ (القانون المركّب).</li>
+    <li>R هو ثابت الغازات العام: 8.314 J/(mol·K) في وحدات SI، أو 0.0821 L·atm/(mol·K) لو الضغط atm والحجم لتر. اختار قيمة R على حسب وحدات السؤال!</li>
+    <li>أهم قاعدة: درجة الحرارة في كل قوانين الغازات لازم تكون بالكلفن K، مش °C أبدًا.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>P<sub>1</sub></dt>
+      <dd><strong>الضغط = القوة الموزّعة على وحدة المساحة (الحالة الأولى أو الجسم الأول)</strong><span>pressure (state 1 / body 1) — الوحدة: Pa = N/m²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>T<sub>1</sub></dt>
+      <dd><strong>درجة الحرارة المطلقة بالكلفن (لا تستخدم °C في قوانين الغازات) (الحالة الأولى أو الجسم الأول)</strong><span>absolute temperature in kelvin (state 1 / body 1) — الوحدة: K</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>P<sub>2</sub></dt>
+      <dd><strong>الضغط = القوة الموزّعة على وحدة المساحة (الحالة الثانية أو الجسم الثاني)</strong><span>pressure (state 2 / body 2) — الوحدة: Pa = N/m²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>T<sub>2</sub></dt>
+      <dd><strong>درجة الحرارة المطلقة بالكلفن (لا تستخدم °C في قوانين الغازات) (الحالة الثانية أو الجسم الثاني)</strong><span>absolute temperature in kelvin (state 2 / body 2) — الوحدة: K</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="ideal-gas.html#law-p_moles">p_moles</a></li>
+    <li><a href="formulas.html#law-p_units">p_units</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">V ∝ n (at const P,T)</div>
+      <div class="proof-step">أفوجادرو: كل مول إضافي يضيف نفس الحجم عند نفس الضغط والحرارة.</div>
+    </li>
+    <li>
+      <div class="proof-equation">V ∝ T (at const P,n)</div>
+      <div class="proof-step">شارل: تسخين الغاز يزيد حركية الجزيئات فيحتاج حجمًا أكبر ليحافظ على نفس الضغط.</div>
+    </li>
+    <li>
+      <div class="proof-equation">P ∝ 1/V (at const T,n)</div>
+      <div class="proof-step">بويل: ضغط الحجم إلى النصف يضاعف تصادمات الجزيئات مع الجدران.</div>
+    </li>
+    <li>
+      <div class="proof-equation">PV ∝ nT  ⇒  PV = nRT</div>
+      <div class="proof-step">نجمع التناسبات الثلاثة في معادلة واحدة، وثابت التناسب هو R.</div>
+    </li>
+    <li>
+      <div class="proof-equation">P₁V₁/T₁ = P₂V₂/T₂</div>
+      <div class="proof-step">بما إن nR ثابت لنفس الكمية من الغاز، نُساوي الطرفين.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>PV = nRT ⇒ Pa·m³ = mol·(J/(mol·K))·K = J ✓</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>استعمال °C بدل K، أو مزج R = 8.314 مع ضغط atm وحجم L.</span></div>
+  </div>
+</div>
         </div>
       </div>
 
@@ -118,11 +445,82 @@
       </div>
 
       <h3 class="mt-3">Combined gas law · القانون المدمج</h3>
-      <div class="formula">
-        <div class="flabel">For a fixed amount of gas</div>
-        <div class="fbody">P₁V₁ / T₁ = P₂V₂ / T₂</div>
-        <div class="fnote">Combine Boyle + Charles + Gay-Lussac when n is constant. If only one variable is constant, the equation reduces to the matching law.</div>
-      </div>
+      <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">For a fixed amount of gas</span><span class="flabel-en">Ideal gas law &amp; its special cases</span></div>
+    <span class="law-id">p_ideal_gas</span>
+  </div>
+  <div class="fbody" aria-label="formula">P₁V₁ / T₁ = P₂V₂ / T₂</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Combine Boyle + Charles + Gay-Lussac when n is constant. If only one variable is constant, the equation reduces to the matching law.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>الغاز المثالي نموذج مبسّط: نفترض إن جزيئاته نقاط بلا حجم، وما بينهمش قوى جذب، وتصادماتهم مرنة تمامًا. عند الضغط المنخفض والحرارة العالية أي غاز حقيقي بيقترب منه جدًا.</li>
+    <li>القانون الجامع: PV = nRT. اقرأه هكذا: ضغط الغاز ينسب مع عدد جزيئاته (n) ومع حرارته (T)، وينخفض لما الحجم (V) يكبر.</li>
+    <li>إزاي استنتجنا القوانين القديمة منه؟ ببساطة بنُثبّت متغيّر ونشوف الباقي:
+• لو T وn ثابتين: PV = ثابت (بويل).
+• لو P وn ثابتين: V/T = ثابت (شارل).
+• لو V وn ثابتين: P/T = ثابت (جاي-لوساك).
+• لو P وT ثابتين: V/n = ثابت (أفوجادرو).</li>
+    <li>ولو نفس الكمية من الغاز انتقلت من حالة 1 لحالة 2، n وR ثابتان، فـ P₁V₁/T₁ = P₂V₂/T₂ (القانون المركّب).</li>
+    <li>R هو ثابت الغازات العام: 8.314 J/(mol·K) في وحدات SI، أو 0.0821 L·atm/(mol·K) لو الضغط atm والحجم لتر. اختار قيمة R على حسب وحدات السؤال!</li>
+    <li>أهم قاعدة: درجة الحرارة في كل قوانين الغازات لازم تكون بالكلفن K، مش °C أبدًا.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>P<sub>1</sub></dt>
+      <dd><strong>الضغط = القوة الموزّعة على وحدة المساحة (الحالة الأولى أو الجسم الأول)</strong><span>pressure (state 1 / body 1) — الوحدة: Pa = N/m²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>V<sub>1</sub></dt>
+      <dd><strong>الحجم = المساحة التي يشغلها الجسم أو الغاز (الحالة الأولى أو الجسم الأول)</strong><span>volume (state 1 / body 1) — الوحدة: m³</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>T<sub>1</sub></dt>
+      <dd><strong>درجة الحرارة المطلقة بالكلفن (لا تستخدم °C في قوانين الغازات) (الحالة الأولى أو الجسم الأول)</strong><span>absolute temperature in kelvin (state 1 / body 1) — الوحدة: K</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>P<sub>2</sub></dt>
+      <dd><strong>الضغط = القوة الموزّعة على وحدة المساحة (الحالة الثانية أو الجسم الثاني)</strong><span>pressure (state 2 / body 2) — الوحدة: Pa = N/m²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>V<sub>2</sub></dt>
+      <dd><strong>الحجم = المساحة التي يشغلها الجسم أو الغاز (الحالة الثانية أو الجسم الثاني)</strong><span>volume (state 2 / body 2) — الوحدة: m³</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>T<sub>2</sub></dt>
+      <dd><strong>درجة الحرارة المطلقة بالكلفن (لا تستخدم °C في قوانين الغازات) (الحالة الثانية أو الجسم الثاني)</strong><span>absolute temperature in kelvin (state 2 / body 2) — الوحدة: K</span></dd>
+    </div>
+  </dl></div>
+  <div class="law-chain"><h4>سلسلة الاشتقاق المطلوبة</h4><p>نبدأ بالقوانين السابقة بالترتيب:</p><ol>
+    <li><a href="ideal-gas.html#law-p_moles">p_moles</a></li>
+    <li><a href="formulas.html#law-p_units">p_units</a></li>
+  </ol></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">V ∝ n (at const P,T)</div>
+      <div class="proof-step">أفوجادرو: كل مول إضافي يضيف نفس الحجم عند نفس الضغط والحرارة.</div>
+    </li>
+    <li>
+      <div class="proof-equation">V ∝ T (at const P,n)</div>
+      <div class="proof-step">شارل: تسخين الغاز يزيد حركية الجزيئات فيحتاج حجمًا أكبر ليحافظ على نفس الضغط.</div>
+    </li>
+    <li>
+      <div class="proof-equation">P ∝ 1/V (at const T,n)</div>
+      <div class="proof-step">بويل: ضغط الحجم إلى النصف يضاعف تصادمات الجزيئات مع الجدران.</div>
+    </li>
+    <li>
+      <div class="proof-equation">PV ∝ nT  ⇒  PV = nRT</div>
+      <div class="proof-step">نجمع التناسبات الثلاثة في معادلة واحدة، وثابت التناسب هو R.</div>
+    </li>
+    <li>
+      <div class="proof-equation">P₁V₁/T₁ = P₂V₂/T₂</div>
+      <div class="proof-step">بما إن nR ثابت لنفس الكمية من الغاز، نُساوي الطرفين.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>PV = nRT ⇒ Pa·m³ = mol·(J/(mol·K))·K = J ✓</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>استعمال °C بدل K، أو مزج R = 8.314 مع ضغط atm وحجم L.</span></div>
+  </div>
+</div>
 
       <figure class="diagram">
         <svg viewBox="0 0 760 240" role="img" aria-label="Three gas law graphs">
@@ -157,20 +555,35 @@
 
     <section id="ideal-law" class="section">
       <div class="section-head"><div><div class="kicker">4 · Equation of state</div><h2>قانون الغاز المثالي · The ideal gas law</h2></div></div>
-      <div class="formula">
-        <div class="flabel">Ideal gas law · قانون الغاز المثالي</div>
-        <div class="fbody">PV = nRT &nbsp;&nbsp;=&nbsp;&nbsp; N k<sub>B</sub>T</div>
-        <div class="fvars">
-          <div><b>P</b> absolute pressure · الضغط المطلق (Pa)</div>
-          <div><b>V</b> volume · الحجم (m³)</div>
-          <div><b>n</b> number of moles · عدد المولات (mol)</div>
-          <div><b>N</b> number of molecules · عدد الجزيئات</div>
-          <div><b>T</b> absolute temperature · الحرارة المطلقة (K)</div>
-          <div><b>R</b> universal gas constant = 8.31 J/(mol·K)</div>
-          <div><b>k<sub>B</sub></b> Boltzmann's constant = 1.38 × 10⁻²³ J/K = R/N<sub>A</sub></div>
-        </div>
-        <div class="fnote">R = 0.0821 L·atm/(mol·K) when P in atm and V in litres. At STP (0 °C, 1 atm), 1 mol occupies 22.4 L.</div>
-      </div>
+      <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Ideal gas law · قانون الغاز المثالي</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">PV = nRT = N kB</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> R = 0.0821 L·atm/(mol·K) when P in atm and V in litres. At STP (0 °C, 1 atm), 1 mol occupies 22.4 L.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Ideal gas law · قانون الغاز المثالي» ثم اقرأ العلاقة نفسها: PV = nRT = N kB. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: N يعني عدد الجزيئات أو الذرات ووحدته عدد بلا وحدة.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>N</dt>
+      <dd><strong>عدد الجزيئات أو الذرات</strong><span>number of molecules / particles — الوحدة: عدد بلا وحدة</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">PV = nRT = N kB</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Ideal gas law · قانون الغاز المثالي». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
 
       <p class="en mt-2">The two forms are the same law. Multiply n by N<sub>A</sub> to get N, and use R = N<sub>A</sub>k<sub>B</sub>. Use n when you count moles; use N when you count molecules. The equation summarizes Boyle, Charles and Gay-Lussac: if T is constant, PV = constant; if P is constant, V/T = constant; if V is constant, P/T = constant.</p>
       <p class="ar mt-2">الصيغتين نفس القانون. اضرب n في N_A تحصل على N، واستخدم R = N_A k_B. استخدم n لما تعد بالمولات، وN لما تعد بالجزيئات. القانون بيلخص بويل وشارل وجاي لوساك: لو T ثابت يبقى PV ثابت؛ لو P ثابت يبقى V/T ثابت؛ لو V ثابت يبقى P/T ثابت.</p>
@@ -238,8 +651,88 @@
       <p class="en">A molecule of mass m moving with velocity −v<sub>x</sub> hits a wall and rebounds elastically with +v<sub>x</sub>. Its momentum change is Δp<sub>x</sub> = 2mv<sub>x</sub>. The round-trip time between hits on that wall is Δt = 2d/v<sub>x</sub>, so the average force from one molecule is F = Δp/Δt = mv<sub>x</sub>²/d. Summing over N molecules and all three directions, with random motion giving equal averages, yields:</p>
       <p class="ar">جزيء كتلته m يتحرك بسرعة −v_x يصطدم بالحائط ويرتد مرنًا بـ +v_x. تغير كمية الحركة Δp_x = 2mv_x. زمن الذهاب والعودة بين الصدمات Δt = 2d/v_x، فمتوسط قوة جزيء واحد F = mv_x²/d. بجمع N جزيء وفي الاتجاهات الثلاثة، مع تساوي المتوسطات للحركة العشوائية:</p>
       <div class="formula-grid">
-        <div class="formula"><div class="flabel">Pressure from molecular motion</div><div class="fbody">P = ⅓ (N/V) m <span style="border-top:1px solid currentColor">v²</span></div><div class="fnote">v² bar is the average of v², not the square of average v</div></div>
-        <div class="formula"><div class="flabel">In terms of kinetic energy</div><div class="fbody">P = ⅔ (N/V) (½ m v²)</div><div class="fnote">Pressure ∝ number density × average translational KE</div></div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Pressure from molecular motion</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">P = ⅓ (N/V) m v²</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> v² bar is the average of v², not the square of average v</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Pressure from molecular motion» ثم اقرأ العلاقة نفسها: P = ⅓ (N/V) m v². هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: P يعني الضغط = القوة الموزّعة على وحدة المساحة ووحدته Pa = N/m²؛ N يعني عدد الجزيئات أو الذرات ووحدته عدد بلا وحدة؛ V يعني الحجم = المساحة التي يشغلها الجسم أو الغاز ووحدته m³؛ m يعني الكتلة = كمية المادة التي تقاوم التغيّر في حركتها ووحدته kg.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>P</dt>
+      <dd><strong>الضغط = القوة الموزّعة على وحدة المساحة</strong><span>pressure — الوحدة: Pa = N/m²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>N</dt>
+      <dd><strong>عدد الجزيئات أو الذرات</strong><span>number of molecules / particles — الوحدة: عدد بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>V</dt>
+      <dd><strong>الحجم = المساحة التي يشغلها الجسم أو الغاز</strong><span>volume — الوحدة: m³</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>m</dt>
+      <dd><strong>الكتلة = كمية المادة التي تقاوم التغيّر في حركتها</strong><span>mass — الوحدة: kg</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">P = ⅓ (N/V) m v²</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Pressure from molecular motion». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">In terms of kinetic energy</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">P = ⅔ (N/V) (½ m v²)</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Pressure ∝ number density × average translational KE</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «In terms of kinetic energy» ثم اقرأ العلاقة نفسها: P = ⅔ (N/V) (½ m v²). هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: P يعني الضغط = القوة الموزّعة على وحدة المساحة ووحدته Pa = N/m²؛ N يعني عدد الجزيئات أو الذرات ووحدته عدد بلا وحدة؛ V يعني سرعة جزيء واحد في لحظة ما ووحدته m/s؛ m يعني الكتلة المولية للغاز بالكيلوجرام لكل مول ووحدته kg/mol.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>P</dt>
+      <dd><strong>الضغط = القوة الموزّعة على وحدة المساحة</strong><span>pressure — الوحدة: Pa = N/m²</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>N</dt>
+      <dd><strong>عدد الجزيئات أو الذرات</strong><span>number of molecules / particles — الوحدة: عدد بلا وحدة</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>V</dt>
+      <dd><strong>سرعة جزيء واحد في لحظة ما</strong><span>speed of one molecule — الوحدة: m/s</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>m</dt>
+      <dd><strong>الكتلة المولية للغاز بالكيلوجرام لكل مول</strong><span>molar mass in kg/mol — الوحدة: kg/mol</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">P = ⅔ (N/V) (½ m v²)</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «In terms of kinetic energy». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
       </div>
       <div class="callout tip">
         <div class="icon">→</div>
@@ -254,10 +747,129 @@
     <section id="temperature" class="section">
       <div class="section-head"><div><div class="kicker">6 · Temperature &amp; speed</div><h2>الحرارة = متوسط طاقة الحركة</h2></div></div>
       <div class="formula-grid">
-        <div class="formula"><div class="flabel">Average translational KE per molecule</div><div class="fbody">½ m <span style="border-top:1px solid currentColor">v²</span> = (3/2) k<sub>B</sub>T</div></div>
-        <div class="formula"><div class="flabel">Total translational KE</div><div class="fbody">KE = (3/2) N k<sub>B</sub>T = (3/2) nRT</div></div>
-        <div class="formula"><div class="flabel">RMS speed · سرعة الجذر التربيعي للمتوسط</div><div class="fbody">v<sub>rms</sub> = √(3k<sub>B</sub>T/m) = √(3RT/M)</div><div class="fnote">M in kg/mol. Use M = molar mass, not molecular mass in u.</div></div>
-        <div class="formula"><div class="flabel">Internal energy · monatomic ideal gas</div><div class="fbody">U = (3/2) nRT</div><div class="fnote">Depends only on n and T, not on molar mass</div></div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Average translational KE per molecule</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">½ m v²</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>عنوان البطاقة هو «Average translational KE per molecule». اقرأ العبارة كما هي، ثم حدّد الكمية أو الفكرة التي تصفها بدل التعامل معها كمعادلة للحساب.</li>
+    <li>اربط العبارة بمعناها الفيزيائي أو الرياضي: ½ m v². لا تستخدمها إلا عندما تنطبق الشروط المذكورة في الدرس أو السؤال.</li>
+    <li>إن احتوت البطاقة على رموز، فمعانيها هنا: m يعني الكتلة = كمية المادة التي تقاوم التغيّر في حركتها ووحدته kg؛ v يعني السرعة = المسافة المقطوعة في الثانية ووحدته m/s.</li>
+    <li>اكتب المعطيات بجانب الكمية المقابلة، ثم اشرح بجملة لماذا تنطبق العلاقة قبل اختيارها للإجابة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>m</dt>
+      <dd><strong>الكتلة = كمية المادة التي تقاوم التغيّر في حركتها</strong><span>mass — الوحدة: kg</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>v</dt>
+      <dd><strong>السرعة = المسافة المقطوعة في الثانية</strong><span>speed / velocity — الوحدة: m/s</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">½ m v²</div>
+      <div class="proof-step">هذه علاقة وصفية بعنوان «Average translational KE per molecule»، وليست خطوة جبرية مشتقة هنا. ابدأ من معناها، وطبّقها فقط عند تحقق شروطها.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Total translational KE</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">KE = (3/2) N kB</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Total translational KE» ثم اقرأ العلاقة نفسها: KE = (3/2) N kB. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: K يعني طاقة حركية أو معامل تناسب ووحدته J؛ E يعني الطاقة أو معامل المرونة حسب القانون ووحدته J أو Pa؛ N يعني عدد الجزيئات أو الذرات ووحدته عدد بلا وحدة.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>K</dt>
+      <dd><strong>طاقة حركية أو معامل تناسب</strong><span>kinetic energy / coefficient — الوحدة: J</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>E</dt>
+      <dd><strong>الطاقة أو معامل المرونة حسب القانون</strong><span>energy / elastic modulus — الوحدة: J أو Pa</span></dd>
+    </div>
+    <div class="fvar">
+      <dt>N</dt>
+      <dd><strong>عدد الجزيئات أو الذرات</strong><span>number of molecules / particles — الوحدة: عدد بلا وحدة</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">KE = (3/2) N kB</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Total translational KE». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">RMS speed · سرعة الجذر التربيعي للمتوسط</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">vrms</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> M in kg/mol. Use M = molar mass, not molecular mass in u.</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>عنوان البطاقة هو «RMS speed · سرعة الجذر التربيعي للمتوسط». اقرأ العبارة كما هي، ثم حدّد الكمية أو الفكرة التي تصفها بدل التعامل معها كمعادلة للحساب.</li>
+    <li>اربط العبارة بمعناها الفيزيائي أو الرياضي: vrms. لا تستخدمها إلا عندما تنطبق الشروط المذكورة في الدرس أو السؤال.</li>
+    <li>إن احتوت البطاقة على رموز، فمعانيها هنا: لا توجد متغيرات مستقلة في هذه العبارة..</li>
+    <li>اكتب المعطيات بجانب الكمية المقابلة، ثم اشرح بجملة لماذا تنطبق العلاقة قبل اختيارها للإجابة.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar"><dt>—</dt><dd><strong>لا توجد رموز رياضية مستقلة في هذه البطاقة المفاهيمية.</strong><span>Conceptual card — no independent variable symbols</span></dd></div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">vrms</div>
+      <div class="proof-step">هذه علاقة وصفية بعنوان «RMS speed · سرعة الجذر التربيعي للمتوسط»، وليست خطوة جبرية مشتقة هنا. ابدأ من معناها، وطبّقها فقط عند تحقق شروطها.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
+        <div class="formula law-card">
+  <div class="fhead">
+    <div><span class="flabel">Internal energy · monatomic ideal gas</span><span class="flabel-en">Formula</span></div>
+  </div>
+  <div class="fbody" aria-label="formula">U = (3/2) nRT</div>
+  <div class="fnote"><strong>معلومة سريعة:</strong> Depends only on n and T, not on molar mass</div>
+  <div class="fwalk"><h4>شرح تفصيلي جدًا — خطوة بخطوة</h4><ol>
+    <li>ابدأ بعنوان «Internal energy · monatomic ideal gas» ثم اقرأ العلاقة نفسها: U = (3/2) nRT. هذه هي الصلة المحددة بين الكميات في البطاقة، وليست قاعدة منفصلة عن رموزها.</li>
+    <li>اقرأ طرفي المعادلة: الطرف الأيسر يحدد الكمية التي تصفها العلاقة، والطرف الأيمن يبين كيف تعتمد على الكميات الأخرى. معاني الرموز في هذا القانون: U يعني الطاقة الكامنة أو الجهد الجاذبي ووحدته J أو J/kg.</li>
+    <li>حدّد المطلوب من السؤال. إذا كان المطلوب في الطرف الأيمن، أعد ترتيب المعادلة بعكس العمليات وبالمحافظة على المساواة قبل التعويض.</li>
+    <li>وحّد الوحدات أولًا، وعوّض قيمة كل رمز في مكانه، ثم احسب بالترتيب وتحقق أن وحدة الناتج واتجاهه منطقيان.</li>
+  </ol></div>
+  <div class="fsyms"><h4>تعريف كل رمز — في كل ظهور</h4><dl class="fvars">
+    <div class="fvar">
+      <dt>U</dt>
+      <dd><strong>الطاقة الكامنة أو الجهد الجاذبي</strong><span>potential energy / gravitational potential — الوحدة: J أو J/kg</span></dd>
+    </div>
+  </dl></div>
+  <div class="fproof"><h4>اثبات مرتب — من أين جاء القانون؟</h4><ol>
+    <li>
+      <div class="proof-equation">U = (3/2) nRT</div>
+      <div class="proof-step">هذه هي العلاقة الأصلية بعنوان «Internal energy · monatomic ideal gas». إذا كان المطلوب متغيرًا آخر، أجرِ العمليات العكسية على الطرفين معًا لعزله، ثم عوّض القيم بعد إعادة ترتيب القانون.</div>
+    </li>
+  </ol></div>
+  <div class="fchecks">
+    <div><strong>فحص الوحدات والنتيجة</strong><span>افحص أن وحدات الطرفين متكافئة، ثم افحص أن وحدة الناتج توافق الكمية المطلوبة.</span></div>
+    <div><strong>غلط شائع يتكرر</strong><span>لا تعوّض قبل تحديد المطلوب والشروط؛ أكثر الأخطاء هنا خلط معنى الرمز أو وحدته أو استخدام القانون خارج شرطه.</span></div>
+  </div>
+</div>
       </div>
       <div class="callout mt-2">
         <div class="icon">T</div>
