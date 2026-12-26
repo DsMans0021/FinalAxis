@@ -722,28 +722,14 @@
     }
   }
 
-  function ensureSansFallback(){
-    if(document.querySelector('.sans-panel')) return;
-    let fab=document.querySelector('.sans-fab');
-    if(!fab){
-      fab=document.createElement('button');
-      fab.className='sans-fab'; fab.dataset.fallback='1';
-      fab.type='button';
-      fab.title='\u0645\u0633\u0627\u0639\u062f FinalAxis';
-      fab.setAttribute('aria-label','\u0627\u0641\u062a\u062d \u0645\u0633\u0627\u0639\u062f FinalAxis');
-      fab.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8L12 3z"/><path d="M19 15l.8 1.8 1.8.8-1.8.8L19 20.2l-.8-1.8-1.8-.8 1.8-.8.8-1.8z"/></svg><span style="position:absolute;bottom:-18px;left:50%;transform:translateX(-50%);font:800 9px/1 sans-serif;color:#45e0c0;white-space:nowrap">Sans</span>';
-      fab.style.cssText='position:fixed;right:16px;bottom:92px;width:56px;height:56px;border-radius:50%;border:2px solid #45e0c0;background:#0b1a2e;color:#45e0c0;display:grid;place-items:center;z-index:9999;cursor:pointer;box-shadow:0 10px 28px rgba(0,0,0,.35);overflow:visible';
-      fab.onclick=()=>{ initSansAssistant(); const p=document.querySelector('.sans-panel'); if(p) p.hidden=!p.hidden; };
-      document.body.appendChild(fab);
-    }
-  }
+  function ensureSansFallback(){ initSansAssistant(); }
 
   function initSansAssistant(){
     if(document.querySelector('.sans-panel')) return;
     document.querySelectorAll('.sans-fab[data-fallback]').forEach(n=>n.remove());
     if(document.querySelector('.sans-fab')) return;
     const fab=document.createElement('button'); fab.className='sans-fab'; fab.type='button'; fab.title='مساعد FinalAxis'; fab.setAttribute('aria-label','افتح مساعد FinalAxis');
-    fab.innerHTML=`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8L12 3z"/><path d="M19 14l.9 2.1 2.1.9-2.1.9L19 20l-.9-2.1L16 17l2.1-.9L19 14z"/><path d="M5 14l.7 1.6L7.3 16l-1.6.7L5 18.3l-.7-1.6L2.7 16l1.6-.4L5 14z"/></svg>`;
+    fab.innerHTML=`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8L12 3z"/><path d="M19 14l.9 2.1 2.1.9-2.1.9L19 20l-.9-2.1L16 17l2.1-.9L19 14z"/><path d="M5 14l.7 1.6L7.3 16l-1.6.7L5 18.3l-.7-1.6L2.7 16l1.6-.4L5 14z"/></svg><span class="sans-fab-label">Sans</span>`;
     const panel=document.createElement('div'); panel.className='sans-panel'; panel.hidden=true;
     panel.innerHTML=`<div class="sans-head"><img src="${isHome?'assets/sans.png':'../assets/sans.png'}" alt=""><div style="flex:1"><b>Sans Helper</b><small>مساعد FinalAxis الذكي</small></div><button class="btn ghost" id="sansClose" style="padding:6px 10px">×</button></div><div class="sans-body" id="sansBody"></div><div class="sans-quick" id="sansQuick"></div><form class="sans-input" id="sansForm"><input id="sansInput" type="text" placeholder="اسأل عن قانون، موضوع، امتحان..." autocomplete="off"><button type="submit">اسأل</button></form>`;
     document.body.appendChild(fab); document.body.appendChild(panel);
