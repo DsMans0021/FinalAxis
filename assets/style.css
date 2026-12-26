@@ -860,10 +860,9 @@ html[data-theme="light"] .search-hit-sub{color:#854d0e}
 .home-progress-dash .kicker{margin-bottom:2px}
 
 /* Sans Assistant ? matches the site's retro paper/ink theme */
-.sans-fab,.sans-fab[hidden]{position:fixed;right:22px;bottom:22px;width:62px;height:66px;border-radius:4px;background:var(--retro-accent)!important;color:var(--retro-bg)!important;border:2px solid var(--retro-text)!important;display:grid!important;place-items:center;align-content:center;gap:0;z-index:9999!important;cursor:pointer;padding:4px;font-family:var(--sans);visibility:visible!important;opacity:1!important;pointer-events:auto!important;box-shadow:none!important;animation:none!important;text-decoration:none!important}
-.sans-fab img.sans-fab-img,.sans-fab svg{width:auto;height:44px;max-width:44px;object-fit:contain;object-position:center;display:block;flex:0 0 auto;background:var(--retro-bg);border-radius:3px;padding:1px;box-sizing:border-box}
-.sans-fab svg{width:22px;height:22px;background:none;border:0;padding:0}
-.sans-fab-label{display:block;font:800 9px/1 var(--sans);letter-spacing:.3px;text-align:center;margin-top:3px}
+.sans-fab,.sans-fab[hidden]{position:fixed;right:22px;bottom:22px;width:58px;height:58px;border-radius:4px;background:var(--retro-accent)!important;color:var(--retro-bg)!important;border:2px solid var(--retro-text)!important;display:grid!important;place-items:center;align-content:center;gap:0;z-index:9999!important;cursor:pointer;padding:4px;font-family:var(--sans);visibility:visible!important;opacity:1!important;pointer-events:auto!important;box-shadow:none!important;animation:none!important;text-decoration:none!important}
+.sans-fab svg{width:26px;height:26px;display:block}
+.sans-fab-label,.sans-fab img{display:none!important}
 .sans-fab:hover{filter:brightness(1.04)}
 .sans-panel{position:fixed;right:22px;bottom:90px;width:min(380px,calc(100vw - 24px));max-height:min(62vh,560px);display:none;flex-direction:column;background:var(--retro-panel)!important;color:var(--retro-text)!important;border:2px solid var(--retro-line)!important;border-radius:6px;z-index:9999!important;overflow:hidden;font-family:var(--sans);box-shadow:none!important}
 .sans-panel[hidden]{display:none!important}
