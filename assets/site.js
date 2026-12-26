@@ -678,7 +678,7 @@
       <a href="${isHome ? 'formulas.html' : '../formulas.html'}"><span style="font-size:18px">∑</span><span>قوانين</span></a>`;
     document.body.appendChild(bar);
     bar.querySelector('#mobileSearch').addEventListener('click', ()=> document.getElementById('searchToggle')?.click());
-    bar.querySelector('#mobileTimer').addEventListener('click', ()=> window.toggleStudyTimer && window.toggleStudyTimer());
+    bar.querySelector('#mobileTimer')?.addEventListener('click', ()=> window.toggleStudyTimer && window.toggleStudyTimer());
     
   }
 
@@ -729,8 +729,8 @@
       fab=document.createElement('button');
       fab.className='sans-fab'; fab.dataset.fallback='1';
       fab.type='button';
-      fab.title='????? FinalAxis';
-      fab.setAttribute('aria-label','???? ????? FinalAxis');
+      fab.title='\u0645\u0633\u0627\u0639\u062f FinalAxis';
+      fab.setAttribute('aria-label','\u0627\u0641\u062a\u062d \u0645\u0633\u0627\u0639\u062f FinalAxis');
       fab.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8L12 3z"/><path d="M19 15l.8 1.8 1.8.8-1.8.8L19 20.2l-.8-1.8-1.8-.8 1.8-.8.8-1.8z"/></svg><span style="position:absolute;bottom:-18px;left:50%;transform:translateX(-50%);font:800 9px/1 sans-serif;color:#45e0c0;white-space:nowrap">Sans</span>';
       fab.style.cssText='position:fixed;right:16px;bottom:92px;width:56px;height:56px;border-radius:50%;border:2px solid #45e0c0;background:#0b1a2e;color:#45e0c0;display:grid;place-items:center;z-index:9999;cursor:pointer;box-shadow:0 10px 28px rgba(0,0,0,.35);overflow:visible';
       fab.onclick=()=>{ initSansAssistant(); const p=document.querySelector('.sans-panel'); if(p) p.hidden=!p.hidden; };
@@ -883,25 +883,11 @@
     else document.body.classList.add("subject-home");
     buildHeader();
     buildFooter();
-    initTheme();
-    initSearch();
-    initPWA();
-    initLang();
-    initQuiz();
-    initLooseReveals();
-    initRevealAll();
-    initProgress();
-    initContinue();
-    initLastVisited();
-    initScrollProgress();
-    initAnchorSidebar();
-    initRoadmap();
-    initBackToTop();
-    drawSubjectProgress();
-    initHomeStats();
-    initMobileBar();
-    initStudyTools();
-    ensureSansFallback();
-    initSansAssistant();
+    // Sans is initialized first and guarded so no later error can hide it.
+  try { ensureSansFallback(); initSansAssistant(); } catch (e) { console.error('Sans boot error', e); }
+  [initTheme, initSearch, initPWA, initLang, initQuiz, initLooseReveals, initRevealAll,
+   initProgress, initContinue, initLastVisited, initScrollProgress, initAnchorSidebar,
+   initRoadmap, initBackToTop, drawSubjectProgress, initHomeStats, initMobileBar, initStudyTools]
+   .forEach(fn => { try { fn(); } catch (e) { console.error('Init error:', fn.name, e); } });
   });
 })();
