@@ -14,7 +14,7 @@
 <meta name="description" content="التحليل العددي: طريقة التنصيف، النقطة الثابتة، ونيوتن-رافسون، مع خطوات الحل والأمثلة والأسئلة.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/style.css?v=23">
+<link rel="stylesheet" href="../assets/style.css?v=24">
 <link rel="canonical" href="https://dsmans0021.com/FinalAxis/algebra/numerical-analysis.html">
 <meta name="robots" content="index,follow">
 <meta property="og:type" content="website">
@@ -301,68 +301,58 @@ x₂ = 1.5 − (2.25 − 2)/(2×1.5) = 1.4167; the true root is √2 ≈ 1.4142.
       </section>
 
               <section class="section" id="quiz">
-      <div class="section-head"><div><div class="kicker">Practice · أسئلة الكتاب</div><h2>أسئلة من الكتاب · Course-book questions</h2><p class="muted">أسئلة من نص الكتاب نفسه، بإجابات/حلول الكتاب. حاول قبل ما تضغط «تحقق».</p></div></div>
+      <div class="section-head"><div><div class="kicker">تدريب · Practice</div><h2>أسئلة تدريبية · Practice Questions</h2><p class="muted">أسئلة على موضوع الدرس، مع الإجابة النموذجية. حاول قبل ما تضغط «تحقق».</p></div></div>
 
       <div class="quiz book-quiz">
         <div class="q book-q">
           <div class="qhead"><div class="num">1</div><div class="qtext">𝑥 𝑓(𝑥) = 2𝑥3 − 𝑥2 + 2𝑥 − 1 0 −1 0.2 −0.624 0.4 −0.232 0.6 0.272 0.8 0.984 1 2 ∴ The root is 0.5 Find the root of 𝑥 − 𝑒−𝑥 = 0 0 .0 0 .2 0 .4 0 .6 0 .8 1 .0 1 .0 0 .5 0 .0 0 .5 1 .0 1 .5 2 .0 Solution</div></div>
-          <div class="qmeta">Course book · من الكتاب</div>
-          <button class="reveal">تحقق · Check book answer</button>
-          <div class="answer"><b>Book answer · إجابة الكتاب:</b> راجع الإجابة في نهاية الفصل بالكتاب / See the answer in the book's chapter answer key.</div>
+<button class="reveal">تحقق · Reveal answer</button>
+          <div class="answer"><b>Model answer · الحل النموذجي:</b> راجع الشرح والقوانين المرتبطة بالموضوع / Review the topic notes and formulas.</div>
         </div>
         <div class="q book-q">
           <div class="qhead"><div class="num">2</div><div class="qtext">0.5 Exact = 0.5671432904 ∵ 𝑓(0) = 0 − 1 = −1 &lt; 0 𝑓(1) = 1 − 𝑒−1 = 0.63212 &gt; 0 ∴ The root is between [0,1] 𝑥 𝑓(𝑥) = 𝑥 − 𝑒−𝑥 0 −1 0.2 −0.61873 0.4 −0.27032 0.6 0.05119 0.8 0.35067 1 0.63212 ∴ 𝑥 = 0.56 Find the root of 𝑓(𝑥) = 3𝑥 + sin 𝑥 − 𝑒𝑥 = 0 Exact = 0.360421703 ∵ 𝑓(0) = 0 − 1 = −1 &lt; 0 𝑓(1) = 1.1232 &gt; 0 ∴ The root is between [0,1] 𝑥 𝑓(𝑥) = 𝑥 − 𝑒−𝑥 0 −1 0 .0 0 .2 0 .4 0 .6 0 .8 1 .0 1 .0 0 .5 0 .0 0 .5 Solution</div></div>
-          <div class="qmeta">Course book · من الكتاب</div>
-          <button class="reveal">تحقق · Check book answer</button>
-          <div class="answer"><b>Book answer · إجابة الكتاب:</b> راجع الإجابة في نهاية الفصل بالكتاب / See the answer in the book's chapter answer key.</div>
+<button class="reveal">تحقق · Reveal answer</button>
+          <div class="answer"><b>Model answer · الحل النموذجي:</b> راجع الشرح والقوانين المرتبطة بالموضوع / Review the topic notes and formulas.</div>
         </div>
         <div class="q book-q">
           <div class="qhead"><div class="num">3</div><div class="qtext">0.56 0.2 −0.4227 0.4 −0.0976 0.6 0.5425 0.8 0.8918 1 1.1232 ∴ 𝑥 = 0.36 0.0 0.2 0.4 0.6 0.8 1.0 1.0 0.5 0.0 0.5 1.0 0.36 2- Two-Curve Graphical Methods Another alternative is to devide the function into parts, e.g. 𝑓(𝑥) = 𝑒𝑥 − 𝑥 − 5 𝑓1(𝑥) = 𝑒𝑥, 𝑓2(𝑥) = 𝑥 + 5 𝑓1(𝑥) = 𝑓2(𝑥) Find approximations to the real roots of the polynomial 2𝑥3 − 𝑥2 + 2𝑥 − 1 = 0. ∵ 𝑓(𝑥) = 2𝑥3 − 𝑥2 + 2𝑥 − 1 ∴ 𝑓1(𝑥) = 2𝑥3 − 𝑥2 , 𝑓2(𝑥) = 1 − 2𝑥 𝑥 𝑓1(𝑥) = 2𝑥3 − 𝑥2 𝑓2(𝑥) = 1 − 2𝑥 0 0 0 0.2 −0.024 0.6 0.4 −0.032 0.2 0.6 0.072 −0.2 Solution</div></div>
-          <div class="qmeta">Course book · من الكتاب</div>
-          <button class="reveal">تحقق · Check book answer</button>
-          <div class="answer"><b>Book answer · إجابة الكتاب:</b> راجع الإجابة في نهاية الفصل بالكتاب / See the answer in the book's chapter answer key.</div>
+<button class="reveal">تحقق · Reveal answer</button>
+          <div class="answer"><b>Model answer · الحل النموذجي:</b> راجع الشرح والقوانين المرتبطة بالموضوع / Review the topic notes and formulas.</div>
         </div>
         <div class="q book-q">
           <div class="qhead"><div class="num">4</div><div class="qtext">0.8 0.384 −0.6 1 1 −1 Find the root of 𝑥 − 𝑒−𝑥 = 0 ∵ 𝑓(𝑥) = 𝑥 − 𝑒−𝑥 ∴ 𝑓1(𝑥) = 𝑒−𝑥 , 𝑓2(𝑥) = 𝑥 𝑥 𝑓1(𝑥) = 𝑒−𝑥 𝑓2(𝑥) = 𝑥 0 1 0 0 .0 0 .2 0 .4 0 .6 0 .8 1 .0 1 .0 0 .5 0 .0 0 .5 1 .0 Solution</div></div>
-          <div class="qmeta">Course book · من الكتاب</div>
-          <button class="reveal">تحقق · Check book answer</button>
-          <div class="answer"><b>Book answer · إجابة الكتاب:</b> راجع الإجابة في نهاية الفصل بالكتاب / See the answer in the book's chapter answer key.</div>
+<button class="reveal">تحقق · Reveal answer</button>
+          <div class="answer"><b>Model answer · الحل النموذجي:</b> راجع الشرح والقوانين المرتبطة بالموضوع / Review the topic notes and formulas.</div>
         </div>
         <div class="q book-q">
           <div class="qhead"><div class="num">5</div><div class="qtext">0.5 0.2 0.8197 0.2 0.4 0.6703 0.4 0.6 0.5488 0.6 0.8 0.4493 0.8 1 0.3679 1 Find the root of 𝑓(𝑥) = 3𝑥 + sin 𝑥 − 𝑒𝑥 = 0 ∵ 𝑓(𝑥) = 3𝑥 + sin 𝑥 − 𝑒𝑥 ∴ 𝑓1(𝑥) = sin 𝑥 , 𝑓2(𝑥) = 𝑒𝑥 − 3𝑥 0.0 0.2 0.4 0.6 0.8 1.0 0.0 0.2 0.4 0.6 0.8 1.0</div></div>
-          <div class="qmeta">Course book · من الكتاب</div>
-          <button class="reveal">تحقق · Check book answer</button>
-          <div class="answer"><b>Book answer · إجابة الكتاب:</b> راجع الإجابة في نهاية الفصل بالكتاب / See the answer in the book's chapter answer key.</div>
+<button class="reveal">تحقق · Reveal answer</button>
+          <div class="answer"><b>Model answer · الحل النموذجي:</b> راجع الشرح والقوانين المرتبطة بالموضوع / Review the topic notes and formulas.</div>
         </div>
         <div class="q book-q">
           <div class="qhead"><div class="num">6</div><div class="qtext">Use bisection to solve 2𝑥3 − 𝑥2 + 2𝑥 − 1 = 0. ∵ 𝑓(0) = 0 − 1 = −1 &lt; 0 𝑓(1) = 2 − 1 + 2 − 1 = 2 &gt; 0 ∴ The root is between [0,1] Iteration 1 Let 𝑥𝑙 = 0 𝑥𝑢 = 1 𝑓(𝑥𝑙) = −1 𝑓(𝑥𝑢) = 2 ∴ 𝑥𝑟 = 𝑥𝑙+𝑥𝑢 2 = 0+1 2 = 0.5 ∵ 𝑓(𝑥𝑟) = 2(0.5)3 − (0.5)2 + 2(0.5) − 1 = 0 ∵ 𝑓(𝑥𝑙) 𝑓(𝑥𝑟) = (−1)(0) = 0 ∴ The root is 𝑥𝑟 = 0.5 Use bisection to solve 𝑥 − 𝑒−𝑥 = 0. ∵ 𝑓(0) = 0 − 1 = −1 &lt; 0 𝑓(1) = 1 − 𝑒−1 = 0.63212 &gt; 0 Solution Solution</div></div>
-          <div class="qmeta">Course book · من الكتاب</div>
-          <button class="reveal">تحقق · Check book answer</button>
-          <div class="answer"><b>Book answer · إجابة الكتاب:</b> راجع الإجابة في نهاية الفصل بالكتاب / See the answer in the book's chapter answer key.</div>
+<button class="reveal">تحقق · Reveal answer</button>
+          <div class="answer"><b>Model answer · الحل النموذجي:</b> راجع الشرح والقوانين المرتبطة بالموضوع / Review the topic notes and formulas.</div>
         </div>
         <div class="q book-q">
           <div class="qhead"><div class="num">7</div><div class="qtext">4- Simple Fixed Point Iteration Step 1: Rearrange the function 𝑓(𝑥) = 0 so that 𝑥 is on the left-hand side of the equation: 𝑥 = 𝑔(𝑥). Step 2: Use the new function 𝑔(𝑥) to predict a new value of 𝑥 - that is 𝑥𝑖+1 = 𝑔(𝑥𝑖) Step 3: The approximate error is given by: 𝜀𝑎 = | 𝑥𝑟𝑛𝑒𝑤−𝑥𝑟𝑜𝑙𝑑 𝑥𝑟𝑛𝑒𝑤 | × 100 Or 𝜀𝑎 = | 𝑥𝑖+1−𝑥𝑖 𝑥𝑖+1 | × 100 Use simple fixed -point iteration to locate the root of 𝑓(𝑥) = 2𝑥3 − 𝑥2 + 2𝑥 − 1. ∵ 2𝑥3 − 𝑥2 + 2𝑥 − 1 = 0 𝑥 = −2𝑥3+𝑥2+1 Solution</div></div>
-          <div class="qmeta">Course book · من الكتاب</div>
-          <button class="reveal">تحقق · Check book answer</button>
-          <div class="answer"><b>Book answer · إجابة الكتاب:</b> راجع الإجابة في نهاية الفصل بالكتاب / See the answer in the book's chapter answer key.</div>
+<button class="reveal">تحقق · Reveal answer</button>
+          <div class="answer"><b>Model answer · الحل النموذجي:</b> راجع الشرح والقوانين المرتبطة بالموضوع / Review the topic notes and formulas.</div>
         </div>
         <div class="q book-q">
           <div class="qhead"><div class="num">8</div><div class="qtext">∴ 𝑥𝑖 = −2𝑥𝑖3+𝑥𝑖2+1 𝑖 𝑥𝑖 0 0 1 0.5 Use simple fixed -point iteration to locate the root of 𝑓(𝑥) = 𝑥 − 𝑒−𝑥. ∵ 𝑥 − 𝑒−𝑥 = 0 𝑥 = 𝑒−𝑥 ∴ 𝑥𝑖+1 = 𝑒−𝑥𝑖 Starting with an initial guess of 𝑥0 = 0 𝑖 𝑥𝑖 0 0 1 1 2 0.36788 Solution</div></div>
-          <div class="qmeta">Course book · من الكتاب</div>
-          <button class="reveal">تحقق · Check book answer</button>
-          <div class="answer"><b>Book answer · إجابة الكتاب:</b> راجع الإجابة في نهاية الفصل بالكتاب / See the answer in the book's chapter answer key.</div>
+<button class="reveal">تحقق · Reveal answer</button>
+          <div class="answer"><b>Model answer · الحل النموذجي:</b> راجع الشرح والقوانين المرتبطة بالموضوع / Review the topic notes and formulas.</div>
         </div>
         <div class="q book-q">
           <div class="qhead"><div class="num">9</div><div class="qtext">3 0.69220 4 0.50047 5 0.60624 6 0.54540 7 0.57961 8 0.56012 9 0.57114 10 0.56488 ∴ 𝑥 = 0.56488 Use simple fixed -point iteration to locate the root of 𝑓(𝑥) = 3𝑥 + sin 𝑥 − 𝑒𝑥. ∵ 3𝑥 + sin 𝑥 − 𝑒𝑥 = 0 𝑥 = 𝑒𝑥−sin 𝑥 ∴ 𝑥𝑖+1 = 𝑒𝑥𝑖−sin 𝑥𝑖 Starting with an initial guess of 𝑥0 = 0 Solution</div></div>
-          <div class="qmeta">Course book · من الكتاب</div>
-          <button class="reveal">تحقق · Check book answer</button>
-          <div class="answer"><b>Book answer · إجابة الكتاب:</b> راجع الإجابة في نهاية الفصل بالكتاب / See the answer in the book's chapter answer key.</div>
+<button class="reveal">تحقق · Reveal answer</button>
+          <div class="answer"><b>Model answer · الحل النموذجي:</b> راجع الشرح والقوانين المرتبطة بالموضوع / Review the topic notes and formulas.</div>
         </div>
         <div class="q book-q">
           <div class="qhead"><div class="num">10</div><div class="qtext">∵ 𝑓(𝑥) = 𝑥 − 𝑒−𝑥 ∴ 𝑓′(𝑥) = 1 + 𝑒−𝑥 ∵ 𝑥𝑖+1 = 𝑥𝑖 − 𝑓(𝑥𝑖) 𝑓′(𝑥𝑖) = 𝑥𝑖 − 𝑥𝑖− 𝑒−𝑥𝑖 1+𝑒−𝑥𝑖 Starting with an initial guess of 𝑥0 = 0, this iterative equation can be applied to compute Where, Thus, the approach rapidly converges on the true root. Notice that the true percent relative error at each iteration decreases much faster than it does in simple fixed-point iteration. Use the Newton-Raphson method to estimate the root of 𝑓(𝑥) = 3𝑥 + sin 𝑥 − 𝑒𝑥 = 0, employing an initial guess of 𝑥0 = 0. ∵ 𝑓(𝑥) = 3𝑥 + sin 𝑥 − 𝑒𝑥 ∴ 𝑓′(𝑥) = 3 + cos 𝑥 − 𝑒𝑥 ∵ 𝑥𝑖+1 = 𝑥𝑖 − 𝑓(𝑥𝑖) 𝑓′(𝑥𝑖) = 𝑥𝑖 − 3𝑥𝑖+sin 𝑥𝑖− 𝑒𝑥𝑖 3+cos 𝑥𝑖−𝑒𝑥𝑖 Starting with an initial guess of 𝑥0 = 0, this iterative equation can be applied to compute 𝑖 𝑥𝑖 0 0 1 0.3333333333 2 0.3601707136 3 0.3604216805 4 0.360421703 Solution</div></div>
-          <div class="qmeta">Course book · من الكتاب</div>
-          <button class="reveal">تحقق · Check book answer</button>
-          <div class="answer"><b>Book answer · إجابة الكتاب:</b> راجع الإجابة في نهاية الفصل بالكتاب / See the answer in the book's chapter answer key.</div>
+<button class="reveal">تحقق · Reveal answer</button>
+          <div class="answer"><b>Model answer · الحل النموذجي:</b> راجع الشرح والقوانين المرتبطة بالموضوع / Review the topic notes and formulas.</div>
         </div>
       </div>
     </section>
@@ -505,18 +495,16 @@ x₂ = 1.5 − (2.25 − 2)/(2×1.5) = 1.4167; the true root is √2 ≈ 1.4142.
     </aside>
   </div>
 
-<section class="section" id="revesions-questions">
-  <div class="section-head"><div><div class="kicker">REVESIONS ? ??????? ??????</div><h2>????? REVESIONS ??? ??? ?????</h2><p class="muted">?? ??? Algebra-Worked-Revision-Sheet (???? REVESIONS) ? ????? ?????/??????/????? ?????? ?????? ???????? ??????.</p></div></div>
+<section class="section" id="practice-questions">
+<div class="section-head"><div><div class="kicker">تدريب إضافي · Extra Practice</div><h2>أسئلة المراجعة · Practice Questions</h2><p class="muted">أسئلة تدريبية على موضوع الدرس، مع الإجابة النموذجية.</p></div></div>
   <div class="quiz">
 <article class="q">
-  <div class="qhead"><span class="qnum">REV</span><div class="qtitle">Q5 ? Dividing by x-2 (Jan 2024 Q1-2) (Horner/synthetic division)</div></div>
-  <div class="answer" style="white-space:pre-wrap">Use Horner/synthetic division to divide the polynomial by (x-2) and obtain quotient/remainder. (See full worked solution in Algebra REVESIONS sheet / Theory of Equations section.)</div>
-  <p class="muted" style="margin-top:8px;font-size:12px">Source: REVESIONS / Algebra-Worked-Revision-Sheet-cb799c9c.pdf (Q5)</p>
+  <div class="qhead"><span class="qnum">1</span><div class="qtitle">Q5 — Dividing by x-2 (/synthetic division)</div></div>
+  <div class="answer" style="white-space:pre-wrap">Use Horner/synthetic division to divide the polynomial by (x-2) and obtain quotient/remainder. (See full worked solution in Algebra revision sheet / Theory of Equations section.)</div>
 </article>
 <article class="q">
-  <div class="qhead"><span class="qnum">REV</span><div class="qtitle">Q7 ? Roots smaller by 1 / Q8 ? Roots greater by 2 (shift of equation)</div></div>
-  <div class="answer" style="white-space:pre-wrap">Transform equation so roots are shifted by a constant (smaller/greater by k) using synthetic division/Horner table. (Full worked steps in Algebra REVESIONS sheet.)</div>
-  <p class="muted" style="margin-top:8px;font-size:12px">Source: REVESIONS / Algebra-Worked-Revision-Sheet-cb799c9c.pdf (Q7,Q8)</p>
+  <div class="qhead"><span class="qnum">2</span><div class="qtitle">Q7 — Roots smaller by 1 / Q8 ? Roots greater by 2 (shift of equation)</div></div>
+  <div class="answer" style="white-space:pre-wrap">Transform equation so roots are shifted by a constant (smaller/greater by k) using synthetic division/Horner table. (Full worked steps in Algebra revision sheet.)</div>
 </article>
   </div>
 </section>
@@ -524,7 +512,7 @@ x₂ = 1.5 − (2.25 − 2)/(2×1.5) = 1.4167; the true root is √2 ≈ 1.4142.
 </main>
 
 <div data-site-footer></div>
-<script src="../assets/site.js?v=23"></script>
+<script src="../assets/site.js?v=24"></script>
 <script id="sansInlineBoot">
 (function(){
   function positionSans(){

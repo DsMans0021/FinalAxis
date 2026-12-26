@@ -466,9 +466,9 @@
       const isRev = quiz.classList.contains("rev-quiz");
       const isBook = quiz.classList.contains("book-quiz");
       score.innerHTML = isRev
-        ? `<span>أسئلة ملفات المراجعة · REVESIONS exam questions:</span><b class="scoreval">${questions.length} questions</b><span class="muted">— اكتب الحل ثم اضغط «تحقق» لرؤية الحل النموذجي من المصدر</span>`
+        ? `<span>أسئلة تدريبية · Practice questions:</span><b class="scoreval">${questions.length} questions</b><span class="muted">— اكتب الحل ثم اضغط «تحقق» لرؤية الحل النموذجي</span>`
         : isBook
-        ? `<span>أسئلة الكتاب · Course-book practice:</span><b class="scoreval">${questions.length} questions</b><span class="muted">— اكتب الحل ثم اضغط «تحقق» لرؤية إجابة الكتاب</span>`
+        ? `<span>أسئلة تدريبية · Practice questions:</span><b class="scoreval">${questions.length} questions</b><span class="muted">— اكتب الحل ثم اضغط «تحقق» لرؤية الحل النموذجي</span>`
         : `<span>Quiz score · نتيجة الاختبار:</span><b class="scoreval">0 / ${questions.length}</b><span class="muted">— اضغط "تحقق" بعد اختيار إجابتك</span>`;
       quiz.prepend(score);
       const state = { answered: new Set(), correct: new Set(), score, total: questions.length };
@@ -603,7 +603,7 @@
       return `
       <div class="step-card ${isDone ? "done" : ""} ${isResource ? "resource" : ""}">
         <div class="n">${isResource ? "★" : isDone ? "✓" : String(i + 1).padStart(2, "0")}</div>
-        <div><h3>${p.en} · ${p.ar}</h3><p>${p.id === "formulas" ? "راجع كل القوانين قبل الامتحان." : p.id === "revision" ? "مراجعة مركزة من REVESIONS مفلترة على المنهج." : p.id.startsWith("exam") ? "اختبر نفسك بأسئلة الكتاب وإجاباتها." : "شرح + قوانين + أمثلة + أسئلة الكتاب."}</p></div>
+        <div><h3>${p.en} · ${p.ar}</h3><p>${p.id === "formulas" ? "راجع كل القوانين قبل الامتحان." : p.id === "revision" ? "مراجعة مركزة مفلترة على المنهج." : p.id.startsWith("exam") ? "اختبر نو1سك بأسئلة تدريبية وإجاباتها." : "شرح + قوانين + أمثلة + أسئلة تدريبية."}</p></div>
         <a class="btn ${isDone || isResource ? "primary" : ""}" href="${p.file}">${isResource || isDone ? "راجع" : "ابدأ"} →</a>
       </div>`;
     }).join("");
@@ -790,7 +790,7 @@
           '• <a href="'+link(map.chemistry+'/final-exam.html')+'">كيمياء · Chemistry</a><br>'+
           '• <a href="'+link(map.algebra+'/final-exam.html')+'">جبر · Algebra</a><br>'+
           '• <a href="'+link(map.mechanics+'/final-exam.html')+'">ميكانيكا · Mechanics</a><br>'+
-          '<span style="color:var(--muted)">كل مادة فيها ٥ نماذج: الكتاب + REVESIONS.</span>');
+          '<span style="color:var(--muted)">كل مادة فيها ٥ نماذج: التدريب والمراجعة.</span>');
         return;
       }
 
@@ -831,7 +831,7 @@
         const subj=detectSubj(nq);
         if(subj){
           const base=subj+'/';
-          add(`نماذج امتحان ${SUBJECTS[subj].ar} (٥ نماذج بأسئلة الكتاب):<br>• <a href="${link(base+'final-exam.html')}">نموذج 1</a><br>• <a href="${link(base+'final-exam-2.html')}">نموذج 2</a><br>• <a href="${link(base+'final-exam-3.html')}">نموذج 3</a><br>• <a href="${link(base+'final-exam-4.html')}">نموذج 4</a><br>• <a href="${link(base+'final-exam-5.html')}">نموذج 5</a><br>• <a href="${link(base+'revision.html')}">مراجعة الامتحان · Exam revision</a>`);
+          add(`نماذج امتحان ${SUBJECTS[subj].ar} (٥ نماذج بأسئلة تدريبية):<br>• <a href="${link(base+'final-exam.html')}">نموذج 1</a><br>• <a href="${link(base+'final-exam-2.html')}">نموذج 2</a><br>• <a href="${link(base+'final-exam-3.html')}">نموذج 3</a><br>• <a href="${link(base+'final-exam-4.html')}">نموذج 4</a><br>• <a href="${link(base+'final-exam-5.html')}">نموذج 5</a><br>• <a href="${link(base+'revision.html')}">مراجعة الامتحان · Exam revision</a>`);
           return;
         }
         add('حدد المادة اللي عايز امتحانها: فيزياء، كيمياء، جبر، أو ميكانيكا؟');
