@@ -952,7 +952,7 @@ footer,html[data-theme="light"] footer{background:var(--retro-bg)!important;bord
 .search-modal{background:rgba(36,38,31,.55)!important}
 .search-panel,.search-input,html[data-theme="light"] .search-panel,html[data-theme="light"] .search-input{background:var(--retro-panel)!important;color:var(--retro-text)!important;border-color:var(--retro-line)!important}
 .search-hit:hover{background:var(--retro-bg)!important}
-.sans-fab{background:var(--retro-accent)!important;border:2px solid var(--retro-line)!important;color:var(--retro-bg)!important;animation:none!important}
+.sans-fab{background:var(--retro-accent)!important;border:2px solid var(--retro-text)!important;color:var(--retro-bg)!important;animation:none!important}
 .sans-panel{background:var(--retro-panel)!important;border:2px solid var(--retro-line)!important}
 .sans-msg.bot,.sans-msg.user,.sans-input input,.sans-quick button{background:var(--retro-bg)!important;color:var(--retro-text)!important;border-color:var(--retro-line)!important}
 .sans-input button{background:var(--retro-accent)!important;color:var(--retro-bg)!important}
