@@ -14,7 +14,7 @@
 <meta name="description" content="المنهج النهائي بالظبط للكيمياء (٩ مواضيع): الوحدات والأبعاد، الموازنة المادية، الغازات، الأسمدة والأسمنت، المحاليل، الكيمياء الكهربية، التآكل، معالجة المياه، والتلوث — أسئلة الكتاب و٥ نماذج امتحانات.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/style.css?v=21">
+<link rel="stylesheet" href="../assets/style.css?v=22">
 <link rel="canonical" href="https://dsmans0021.com/FinalAxis/chemistry/index.html">
 <meta name="robots" content="index,follow">
 <meta property="og:type" content="website">
@@ -246,11 +246,18 @@
   </aside>
 </div>
 <div data-site-footer></div>
-<script src="../assets/site.js?v=21"></script>
+<script src="../assets/site.js?v=22"></script>
 <script id="sansInlineBoot">
 (function(){
+  function positionSans(){
+    var bar=document.querySelector('.mobile-bar');
+    if(!bar || getComputedStyle(bar).display==='none') return;
+    var above=Math.ceil(window.innerHeight - bar.getBoundingClientRect().top) + 28;
+    document.documentElement.style.setProperty('--sans-bottom', above+'px');
+    document.documentElement.style.setProperty('--sans-panel-bottom', (above+76)+'px');
+  }
   function bootSans(){
-    if(document.querySelector('.sans-fab')) return;
+    if(document.querySelector('.sans-fab')) { positionSans(); return; }
     var isHome=!/(\/)(physics|chemistry|algebra|mechanics)\//.test(location.pathname);
     var pre=isHome?'':'../';
     var b=document.createElement('button');
@@ -267,10 +274,13 @@
     };
     p.querySelector('#sansInlineClose').onclick=function(){p.hidden=true;};
     document.body.appendChild(b); document.body.appendChild(p);
+    positionSans();
   }
   window.addEventListener('error',bootSans);
-  window.addEventListener('load',function(){setTimeout(bootSans,180);});
-  setTimeout(bootSans,650);
+  window.addEventListener('resize',positionSans);
+  window.addEventListener('orientationchange',function(){setTimeout(positionSans,150);});
+  window.addEventListener('load',function(){setTimeout(function(){bootSans();positionSans();},180);});
+  setTimeout(function(){bootSans();positionSans();},650);
 })();
 </script>
 </body>

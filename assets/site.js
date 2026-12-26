@@ -679,7 +679,7 @@
     document.body.appendChild(bar);
     bar.querySelector('#mobileSearch').addEventListener('click', ()=> document.getElementById('searchToggle')?.click());
     bar.querySelector('#mobileTimer')?.addEventListener('click', ()=> window.toggleStudyTimer && window.toggleStudyTimer());
-    
+    syncSansPosition();
   }
 
   function initStudyTools(){
@@ -723,6 +723,19 @@
   }
 
   function ensureSansFallback(){ initSansAssistant(); }
+
+  function syncSansPosition(){
+    const bar=document.querySelector('.mobile-bar');
+    if(!bar || getComputedStyle(bar).display==='none'){
+      document.documentElement.style.removeProperty('--sans-bottom');
+      document.documentElement.style.removeProperty('--sans-panel-bottom');
+      return;
+    }
+    const r=bar.getBoundingClientRect();
+    const above=Math.ceil(window.innerHeight - r.top) + 28;
+    document.documentElement.style.setProperty('--sans-bottom', above+'px');
+    document.documentElement.style.setProperty('--sans-panel-bottom', (above+76)+'px');
+  }
 
   function initSansAssistant(){
     if(document.querySelector('.sans-panel')) return;
@@ -870,7 +883,11 @@
     buildHeader();
     buildFooter();
     // Sans is initialized first and guarded so no later error can hide it.
-  try { ensureSansFallback(); initSansAssistant(); } catch (e) { console.error('Sans boot error', e); }
+  try { ensureSansFallback(); initSansAssistant(); syncSansPosition(); } catch (e) { console.error('Sans boot error', e); }
+  window.addEventListener('resize', ()=>{ try{ syncSansPosition(); }catch(e){} });
+  window.addEventListener('orientationchange', ()=>{ setTimeout(()=>{ try{ syncSansPosition(); }catch(e){} }, 150); });
+  window.addEventListener('load', ()=>{ try{ syncSansPosition(); }catch(e){} });
+  setTimeout(()=>{ try{ syncSansPosition(); }catch(e){} }, 400);
   [initTheme, initSearch, initPWA, initLang, initQuiz, initLooseReveals, initRevealAll,
    initProgress, initContinue, initLastVisited, initScrollProgress, initAnchorSidebar,
    initRoadmap, initBackToTop, drawSubjectProgress, initHomeStats, initMobileBar, initStudyTools]
