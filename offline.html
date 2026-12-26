@@ -30,7 +30,7 @@
   small{display:block;margin-top:16px;color:var(--muted);font-size:12px}
   @media(max-width:520px){.links{grid-template-columns:1fr}}
 </style>
-  <link rel="stylesheet" href="assets/style.css?v=17">
+  <link rel="stylesheet" href="assets/style.css?v=18">
 </head>
 <body>
   <main class="box">
@@ -62,5 +62,35 @@
       document.querySelectorAll("[data-mechanics]").forEach(function(a){ a.href = base + "mechanics/"; });
     })();
   </script>
+<script id="sansInlineBoot">
+(function(){
+  function bootSans(){
+    if(document.querySelector('.sans-fab')) return;
+    var isHome=!/(\/)(physics|chemistry|algebra|mechanics)\//.test(location.pathname);
+    var pre=isHome?'':'../';
+    var b=document.createElement('button');
+    b.className='sans-fab'; b.id='sansFabInline'; b.type='button';
+    b.setAttribute('aria-label','Sans'); b.title='Sans';
+    b.innerHTML='<svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8L12 3z"/><path d="M19 14l.9 2.1 2.1.9-2.1.9L19 20l-.9-2.1L16 17l2.1-.9L19 14z"/></svg><span style="position:absolute;bottom:-16px;left:50%;transform:translateX(-50%);font:800 9px/1 sans-serif;color:#45e0c0;white-space:nowrap;pointer-events:none">Sans</span>';
+    b.style.cssText='position:fixed;left:14px;bottom:calc(86px + env(safe-area-inset-bottom));width:58px;height:58px;border-radius:50%;border:3px solid #45e0c0;background:#0b1a2e;color:#45e0c0;display:grid;place-items:center;z-index:2147483647;cursor:pointer;box-shadow:0 10px 28px rgba(0,0,0,.45);overflow:visible;padding:0;opacity:1;visibility:visible';
+    var p=document.createElement('div');
+    p.className='sans-panel'; p.id='sansPanelInline'; p.hidden=true;
+    p.style.cssText='position:fixed;left:12px;bottom:calc(154px + env(safe-area-inset-bottom));width:min(380px,calc(100vw - 24px));max-height:60vh;display:none;flex-direction:column;background:#0f2238;border:2px solid #45e0c0;border-radius:14px;box-shadow:0 24px 60px rgba(0,0,0,.4);z-index:2147483647;overflow:hidden;color:#e7f2ff;font-family:Cairo,system-ui,sans-serif';
+    p.innerHTML='<div style="display:flex;justify-content:space-between;align-items:center;padding:12px 14px;border-bottom:1px solid rgba(69,224,192,.3);background:#0b1a2e"><b style="font-size:14px;color:#45e0c0">Sans Helper</b><button type="button" id="sansInlineClose" style="border:1px solid rgba(69,224,192,.4);background:transparent;color:#45e0c0;border-radius:8px;padding:5px 10px;cursor:pointer">&#10005;</button></div><div style="padding:14px;font-size:13px;line-height:1.8">\u0623\u0647\u0644\u0627\u064b! \u0623\u0646\u0627 <b>Sans</b> \u0645\u0633\u0627\u0639\u062f FinalAxis.<br><br><a href="'+pre+'index.html#subjects" style="color:#45e0c0;font-weight:700">\u0627\u0644\u0645\u0648\u0627\u062f</a> \u00b7 <a href="'+pre+'formulas.html" style="color:#45e0c0;font-weight:700">\u0627\u0644\u0642\u0648\u0627\u0646\u064a\u0646</a> \u00b7 <a href="'+pre+'exams.html" style="color:#45e0c0;font-weight:700">\u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a</a></div>';
+    b.onclick=function(){
+      var open=p.hidden;
+      p.hidden=!open; p.style.display=open?'flex':'none';
+      if(open && typeof initSansAssistant==='function'){ try{ initSansAssistant(); }catch(e){} }
+    };
+    p.querySelector('#sansInlineClose').onclick=function(){p.hidden=true;p.style.display='none';};
+    document.body.appendChild(b); document.body.appendChild(p);
+    function place(){ if(window.innerWidth>=821){b.style.left='auto';b.style.right='22px';b.style.bottom='22px';p.style.left='auto';p.style.right='22px';p.style.bottom='90px';}else{b.style.left='14px';b.style.right='auto';b.style.bottom='calc(86px + env(safe-area-inset-bottom))';p.style.left='12px';p.style.right='12px';p.style.bottom='calc(154px + env(safe-area-inset-bottom))';} }
+    place(); window.addEventListener('resize',place);
+  }
+  window.addEventListener('error',bootSans);
+  window.addEventListener('load',function(){setTimeout(bootSans,180);});
+  setTimeout(bootSans,650);
+})();
+</script>
 </body>
 </html>
