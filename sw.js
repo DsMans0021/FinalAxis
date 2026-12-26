@@ -1,4 +1,4 @@
-﻿const CACHE = "final-lab-v9";
+﻿const CACHE = "final-lab-v13";
 const CORE = [
   "./",
   "./index.html",
@@ -14,6 +14,7 @@ const CORE = [
   "./assets/icon-512.png",
   "./index.html",
   "./formulas.html",
+  "./exams.html",
   "./physics/deformation.html",
   "./physics/energy-transfer.html",
   "./physics/final-exam-2.html",

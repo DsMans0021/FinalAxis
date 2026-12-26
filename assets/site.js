@@ -201,6 +201,7 @@
           </a>
           <nav class="navlinks" aria-label="Main navigation">${links}</nav>
           <div class="tools">
+            <a class="btn ghost" href="${isHome ? 'exams.html' : '../exams.html'}" title="نماذج الامتحانات">✓ امتحانات</a>
             <a class="btn ghost" href="${isHome ? 'formulas.html' : '../formulas.html'}" title="بنك القوانين السريع">∑ قوانين</a>
             <button class="btn themebtn" id="themeToggle" type="button" aria-label="تبديل الوضع الفاتح والداكن" title="تبديل الوضع الفاتح والداكن">◐</button>
             <button class="btn themebtn" id="searchToggle" type="button" aria-label="بحث سريع" title="بحث سريع">⌕</button>
@@ -673,7 +674,7 @@
       <a href="${home}" class="${isHome?'active':''}"><span style="font-size:18px">⌂</span><span>الرئيسية</span></a>
       <a href="${sub}"><span style="font-size:18px">▦</span><span>المواد</span></a>
       <button type="button" id="mobileSearch"><span style="font-size:18px">⌕</span><span>بحث</span></button>
-      <a href="${isHome ? '#quick-exams' : 'final-exam.html'}"><span style="font-size:18px">✓</span><span>امتحانات</span></a>
+      <a href="${isHome ? 'exams.html' : '../exams.html'}"><span style="font-size:18px">✓</span><span>امتحانات</span></a>
       <a href="${isHome ? 'formulas.html' : '../formulas.html'}"><span style="font-size:18px">∑</span><span>قوانين</span></a>`;
     document.body.appendChild(bar);
     bar.querySelector('#mobileSearch').addEventListener('click', ()=> document.getElementById('searchToggle')?.click());
@@ -721,7 +722,21 @@
     }
   }
 
+  function ensureSansFallback(){
+    if(document.querySelector('.sans-fab') || document.querySelector('.sans-panel')) return;
+    const fab=document.createElement('button');
+    fab.className='sans-fab'; fab.dataset.fallback='1';
+    fab.type='button';
+    fab.title='مساعد FinalAxis';
+    fab.setAttribute('aria-label','افتح مساعد FinalAxis');
+    fab.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8L12 3z"/></svg>';
+    fab.onclick=()=>{ initSansAssistant(); const p=document.querySelector('.sans-panel'); if(p) p.hidden=!p.hidden; };
+    document.body.appendChild(fab);
+  }
+
   function initSansAssistant(){
+    if(document.querySelector('.sans-panel')) return;
+    document.querySelectorAll('.sans-fab[data-fallback]').forEach(n=>n.remove());
     if(document.querySelector('.sans-fab')) return;
     const fab=document.createElement('button'); fab.className='sans-fab'; fab.type='button'; fab.title='مساعد FinalAxis'; fab.setAttribute('aria-label','افتح مساعد FinalAxis');
     fab.innerHTML=`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8L12 3z"/><path d="M19 14l.9 2.1 2.1.9-2.1.9L19 20l-.9-2.1L16 17l2.1-.9L19 14z"/><path d="M5 14l.7 1.6L7.3 16l-1.6.7L5 18.3l-.7-1.6L2.7 16l1.6-.4L5 14z"/></svg>`;
@@ -882,6 +897,7 @@
     initHomeStats();
     initMobileBar();
     initStudyTools();
+    ensureSansFallback();
     initSansAssistant();
   });
 })();
