@@ -14,7 +14,7 @@
 <meta name="description" content="Final exam model 5 for Physics — 22 practice questions covering all first-term syllabus topics, with model answers and solutions.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/style.css?v=24">
+<link rel="stylesheet" href="../assets/style.css?v=25">
 <link rel="canonical" href="https://dsmans0021.com/FinalAxis/physics/final-exam-5.html">
 <meta name="robots" content="index,follow">
 <meta property="og:type" content="website">
@@ -280,7 +280,7 @@
   </aside>
 </div>
 <div data-site-footer></div>
-<script src="../assets/site.js?v=24"></script>
+<script src="../assets/site.js?v=25"></script>
 <script id="sansInlineBoot">
 (function(){
   function positionSans(){
@@ -288,7 +288,7 @@
     if(!bar || getComputedStyle(bar).display==='none') return;
     var above=Math.ceil(window.innerHeight - bar.getBoundingClientRect().top) + 28;
     document.documentElement.style.setProperty('--sans-bottom', above+'px');
-    document.documentElement.style.setProperty('--sans-panel-bottom', (above+76)+'px');
+    document.documentElement.style.setProperty('--sans-panel-bottom', (above+86)+'px');
   }
   function bootSans(){
     if(document.querySelector('.sans-fab')) { positionSans(); return; }
@@ -297,10 +297,10 @@
     var b=document.createElement('button');
     b.className='sans-fab'; b.id='sansFabInline'; b.type='button';
     b.setAttribute('aria-label','Sans'); b.title='Sans';
-    b.innerHTML='<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8L12 3z"/><path d="M19 14l.9 2.1 2.1.9-2.1.9L19 20l-.9-2.1L16 17l2.1-.9L19 14z"/></svg><span class="sans-fab-label">Sans</span>';
+    b.innerHTML='<img class="sans-fab-img" src="'+pre+'assets/sans.png" alt=""><span class="sans-fab-label">Sans</span>';
     var p=document.createElement('div');
     p.className='sans-panel'; p.id='sansPanelInline'; p.hidden=true;
-    p.innerHTML='<div class="sans-head"><b>Sans Helper</b><button type="button" id="sansInlineClose" class="btn ghost" style="padding:5px 9px">&#10005;</button></div><div class="sans-body"><div class="sans-msg">\u0623\u0647\u0644\u0627\u064b! \u0623\u0646\u0627 <b>Sans</b> \u0645\u0633\u0627\u0639\u062f FinalAxis.<br><br><a href="'+pre+'index.html#subjects">\u0627\u0644\u0645\u0648\u0627\u062f</a> \u00b7 <a href="'+pre+'formulas.html">\u0627\u0644\u0642\u0648\u0627\u0646\u064a\u0646</a> \u00b7 <a href="'+pre+'exams.html">\u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a</a></div></div>';
+    p.innerHTML='<div class="sans-head"><img src="'+pre+'assets/sans.png" alt=""><b>Sans Helper</b><button type="button" id="sansInlineClose" class="btn ghost" style="padding:5px 9px">&#10005;</button></div><div class="sans-body"><div class="sans-msg">\u0623\u0647\u0644\u0627\u064b! \u0623\u0646\u0627 <b>Sans</b> \u0645\u0633\u0627\u0639\u062f FinalAxis.<br><br><a href="'+pre+'index.html#subjects">\u0627\u0644\u0645\u0648\u0627\u062f</a> \u00b7 <a href="'+pre+'formulas.html">\u0627\u0644\u0642\u0648\u0627\u0646\u064a\u0646</a> \u00b7 <a href="'+pre+'exams.html">\u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a</a></div></div>';
     b.onclick=function(){
       var open=p.hidden;
       p.hidden=!open;

@@ -734,7 +734,7 @@
     const r=bar.getBoundingClientRect();
     const above=Math.ceil(window.innerHeight - r.top) + 28;
     document.documentElement.style.setProperty('--sans-bottom', above+'px');
-    document.documentElement.style.setProperty('--sans-panel-bottom', (above+76)+'px');
+    document.documentElement.style.setProperty('--sans-panel-bottom', (above+86)+'px');
   }
 
   function initSansAssistant(){
@@ -742,7 +742,7 @@
     document.querySelectorAll('.sans-fab[data-fallback]').forEach(n=>n.remove());
     if(document.querySelector('.sans-fab')) return;
     const fab=document.createElement('button'); fab.className='sans-fab'; fab.type='button'; fab.title='مساعد FinalAxis'; fab.setAttribute('aria-label','افتح مساعد FinalAxis');
-    fab.innerHTML=`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8L12 3z"/><path d="M19 14l.9 2.1 2.1.9-2.1.9L19 20l-.9-2.1L16 17l2.1-.9L19 14z"/><path d="M5 14l.7 1.6L7.3 16l-1.6.7L5 18.3l-.7-1.6L2.7 16l1.6-.4L5 14z"/></svg><span class="sans-fab-label">Sans</span>`;
+    fab.innerHTML=`<img class="sans-fab-img" src="${isHome?'assets/sans.png':'../assets/sans.png'}" alt=""><span class="sans-fab-label">Sans</span>`;
     const panel=document.createElement('div'); panel.className='sans-panel'; panel.hidden=true;
     panel.innerHTML=`<div class="sans-head"><img src="${isHome?'assets/sans.png':'../assets/sans.png'}" alt=""><div style="flex:1"><b>Sans Helper</b><small>مساعد FinalAxis الذكي</small></div><button class="btn ghost" id="sansClose" style="padding:6px 10px">×</button></div><div class="sans-body" id="sansBody"></div><div class="sans-quick" id="sansQuick"></div><form class="sans-input" id="sansForm"><input id="sansInput" type="text" placeholder="اسأل عن قانون، موضوع، امتحان..." autocomplete="off"><button type="submit">اسأل</button></form>`;
     document.body.appendChild(fab); document.body.appendChild(panel);
