@@ -224,8 +224,11 @@ details.acc .accbody{padding:0 16px 16px;color:#cfe0f2;font-size:14px}
 .progress-ring{width:76px;height:76px;border-radius:50%;display:grid;place-items:center;background:conic-gradient(var(--brand) calc(var(--p,0)*1%),rgba(255,255,255,.08) 0);margin:0 auto 8px}
 .progress-ring span{width:58px;height:58px;border-radius:50%;background:#0c1e33;display:grid;place-items:center;font-weight:900;font-size:14px}
 .mini-nav{display:grid;gap:6px}
-.mini-nav a{display:flex;gap:8px;align-items:center;padding:7px 8px;border-radius:8px;color:#cfe0f2;font-size:13px}
-.mini-nav a:hover{background:rgba(255,255,255,.05);color:var(--brand)}
+.mini-nav a{display:flex;gap:8px;align-items:center;padding:7px 8px;border-radius:8px;color:var(--text);font-size:13px}
+.mini-nav a:hover{background:rgba(127,160,200,.12);color:var(--brand)}
+.toc-inline{margin:18px auto 0}
+.toc-inline .mini-nav{display:flex;flex-wrap:wrap;gap:8px}
+.toc-inline .mini-nav a{border:1px solid var(--line);padding:8px 12px;border-radius:10px}
 .dot{width:7px;height:7px;border-radius:50%;background:var(--brand);flex:0 0 7px}
 .dot.gold{background:var(--gold)}.dot.pink{background:var(--pink)}.dot.blue{background:var(--brand2)}
 
